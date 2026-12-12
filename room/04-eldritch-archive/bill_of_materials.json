@@ -28,12 +28,20 @@
    "display": "Ancient Rock"
   },
   {
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
    "material": null,
-   "count": 65,
-   "stacks": 2,
-   "display": "Warded Glass"
+   "count": 53,
+   "stacks": 1,
+   "display": "Cray ⑩"
+  },
+  {
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "material": null,
+   "count": 12,
+   "stacks": 1,
+   "display": "Purple Stained Glass"
   },
   {
    "reg": "minecraft:glowstone",

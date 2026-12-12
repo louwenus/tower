@@ -92,18 +92,18 @@
    "texture": "thaumcraft:obsidiantile"
   },
   "wallTrim": {
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 2,
-   "display": "Warded Glass",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "display": "Cray ⑩",
    "shape": "cube",
-   "texture": "thaumcraft:warded_glass_1"
+   "texture": "ztones:sets/cray/cray_ (10)"
   },
   "windowGlass": {
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 2,
-   "display": "Warded Glass",
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "display": "Purple Stained Glass",
    "shape": "cube",
-   "texture": "thaumcraft:warded_glass_1"
+   "texture": "minecraft:glass_purple"
   },
   "windowFrame": {
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -363,7 +363,7 @@
  "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
  "progression": {
   "tier": "late MV / mid Thaumcraft (eldritch/obsidian cosmetic tier)",
-  "notes": "Ancient stone/rock and obsidian tile are TC cosmetic (mid TC, some need eldritch-era research in GTNH - flagged as mild push). Warded glass is TC alchemy. No Botania.",
+  "notes": "Ancient stone/rock and obsidian tile are TC cosmetic (mid TC, some need eldritch-era research in GTNH - flagged as mild push). No Botania.",
   "pushes": [
    "Ancient Stone/Rock (Thaumcraft meta 11/12) may require later TC research than early TC; if gated, substitute cracked stone bricks (verified) for wallLower/floorAccent without changing pattern."
   ]
@@ -424,5 +424,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed warded glass -> obsidian tile (warded-glass micro not registered; obsidian renders via tile.* key)."
+ "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed warded glass -> obsidian tile (warded-glass micro not registered; obsidian renders via tile.* key). R5: warded glass REMOVED entirely (requires nether star + infusion; micro also unavailable) - trim band now Ztones Cray@10 purple tile, window glass purple stained glass."
 }

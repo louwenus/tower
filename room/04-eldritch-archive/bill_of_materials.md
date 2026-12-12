@@ -7,7 +7,8 @@ Total plan blocks: **865** · microblock trim parts: **5**
 | `Thaumcraft:blockCosmeticSolid@11` | Ancient Stone | 323 | 6 |  |
 | `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 294 | 5 |  |
 | `Thaumcraft:blockCosmeticSolid@12` | Ancient Rock | 169 | 3 |  |
-| `Thaumcraft:blockCosmeticOpaque@2` | Warded Glass | 65 | 2 |  |
+| `Ztones:tile.crayBlock@10` | Cray ⑩ | 53 | 1 |  |
+| `minecraft:stained_glass@10` | Purple Stained Glass | 12 | 1 |  |
 | `minecraft:glowstone@0` | Glowstone | 5 | 1 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 5 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
 | `Thaumcraft:blockCrystal@2` | Water Crystal Cluster | 4 | 1 |  |
