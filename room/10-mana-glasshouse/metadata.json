@@ -167,11 +167,11 @@
    "texture": "botania:blazeBlock"
   },
   "microTrim": {
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "display": "Livingwood Planks",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "display": "Block of Copper",
    "shape": "cube",
-   "texture": "botania:livingwood1"
+   "texture": "chisel:metals/copper/bolted"
   }
  },
  "lighting": [
@@ -439,5 +439,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 225 (45 from balcony), 270 (90 from all), 315 (45 from tunnel). Tunnel lining = Livingrock jambs at rel0. GLOWFLOWER VERDICT: Botania:specialFlower@0 exists in dump with verified icon (botania:flower16) but that is the generic/species-NBT block - no Daybloom/glowflower species is selectable by reg:meta in gtnh_blocks.js/meta dump, so glowflowers are NOT specified (unverifiable species = would violate the verify-everything rule); sea lamps carry the light instead. Commons: Blaze Lamp (lightAccent) is the same beyond-extremely-early Botania tier as sea lamp - keep only 2 sconces; drop to null if Botania is capped strictly at livingrock/livingwood. R2: sea-lantern insets replaced by glowstone (no prismarine). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again."
+ "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 225 (45 from balcony), 270 (90 from all), 315 (45 from tunnel). Tunnel lining = Livingrock jambs at rel0. GLOWFLOWER VERDICT: Botania:specialFlower@0 exists in dump with verified icon (botania:flower16) but that is the generic/species-NBT block - no Daybloom/glowflower species is selectable by reg:meta in gtnh_blocks.js/meta dump, so glowflowers are NOT specified (unverifiable species = would violate the verify-everything rule); sea lamps carry the light instead. Commons: Blaze Lamp (lightAccent) is the same beyond-extremely-early Botania tier as sea lamp - keep only 2 sconces; drop to null if Botania is capped strictly at livingrock/livingwood. R2: sea-lantern insets replaced by glowstone (no prismarine). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Chisel copper (livingwood not FMP-registered; copper renders, greenhouse-frame read)."
 }

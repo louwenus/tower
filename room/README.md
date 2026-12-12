@@ -35,17 +35,19 @@ Per room: `plan.json` (block 3D plan + microblock trims + openings, incl. plenum
 (real-renderer export; conventions documented inside `cameras.json`).
 
 **In-game renders** (`renders/game-*.png`, via ScreenshotJob + `tools/render_game.py`):
-the first batch was shot at night in the `render` world (origin `-411,12,34`, next to the
-player at spawn) — interiors are valid and moody, exteriors are dark. Two fixes are already
-applied on disk but need a client restart to take effect: (1) six FMP material lines appended
-to the instance `config/microblocks.cfg` (backup: `microblocks.cfg.bak-roomtools`) — without a
-restart, microblocks in those materials render as pink/black checker; (2) the plan-schematic
-floorplan fix (the mod's effective eye sits ~1.6 blocks above the requested y, so a camera just
-under the ceiling ends up inside it). To refresh everything: restart the client, set daytime
-(`/time set day`, optionally `/gamerule doDaylightCycle false`), keep the window unminimized
-near spawn, then run:
+interior/detail/floorplan views are verified clean in-game (0 missing-material checker).
+Microblock materials must be ones the client actually registers — `microblocks.cfg` is
+**not** editable in the multiplayer setup, so this is solved by material/key choice, not
+config: Thaumcraft microblocks export with `tile.*` material keys (fixed in the tower
+exporter's `fmpMaterialKey`), and Botania livingwood / warded-glass micro were swapped for
+registered equivalents (Forestry bronze, Chisel copper, obsidian tile). Remaining known
+unregistered: Thaumcraft wooden-device micro (not used in rooms). The mod's effective eye
+sits ~1.6 blocks above the requested y (floorplan uses the plan-cut schematic from above
+for this reason), and each room job is preceded by a warm-up build to absorb first-view
+chunk lag. Exterior/ceiling shots in the current batch were taken at night — to refresh
+them in daylight: `/time set day` (optionally `/gamerule doDaylightCycle false`), window
+unminimized near spawn, then:
 `python3 room/tools/render_game.py --origin -411,12,34 --settle 60 --view-settle 20`
-(a warm-up build job per room absorbs first-view chunk lag).
 
 Texture rule: every reg:meta verified against `../gtnh_blocks.js` + `../gtnh_meta.js` icons +
 `../gtnh_textures.js`; Carpenters blocks verify via their copied material. Build: **11/11 OK,

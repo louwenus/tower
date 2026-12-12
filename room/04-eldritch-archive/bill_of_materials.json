@@ -44,12 +44,12 @@
    "display": "Glowstone"
   },
   {
-   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticOpaque",
-   "meta": 2,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticOpaque@2",
+   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "meta": 1,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1",
    "count": 5,
    "stacks": 1,
-   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticOpaque"
+   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid"
   },
   {
    "reg": "Thaumcraft:blockCrystal",

@@ -9,7 +9,7 @@ Total plan blocks: **865** · microblock trim parts: **5**
 | `Thaumcraft:blockCosmeticSolid@12` | Ancient Rock | 169 | 3 |  |
 | `Thaumcraft:blockCosmeticOpaque@2` | Warded Glass | 65 | 2 |  |
 | `minecraft:glowstone@0` | Glowstone | 5 | 1 |  |
-| `ForgeMicroblock:Thaumcraft_blockCosmeticOpaque@2` | ForgeMicroblock:Thaumcraft_blockCosmeticOpaque | 5 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticOpaque@2 |
+| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 5 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
 | `Thaumcraft:blockCrystal@2` | Water Crystal Cluster | 4 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 2 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@1 |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies Thaumcraft:blockCosmeticSolid@11 |

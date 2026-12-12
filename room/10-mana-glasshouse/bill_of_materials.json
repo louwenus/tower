@@ -52,12 +52,12 @@
    "display": "Livingwood"
   },
   {
-   "reg": "ForgeMicroblock:Botania_livingwood",
-   "meta": 1,
-   "material": "microblock cover x2/8 material Botania:livingwood@1",
+   "reg": "ForgeMicroblock:chisel_copperblock",
+   "meta": 5,
+   "material": "microblock cover x2/8 material chisel:copperblock@5",
    "count": 30,
    "stacks": 1,
-   "display": "ForgeMicroblock:Botania_livingwood"
+   "display": "ForgeMicroblock:chisel_copperblock"
   },
   {
    "reg": "minecraft:glowstone",

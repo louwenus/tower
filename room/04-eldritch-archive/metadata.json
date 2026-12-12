@@ -148,11 +148,11 @@
    "texture": "thaumcraft:crystal"
   },
   "microTrim": {
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 2,
-   "display": "Warded Glass",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "display": "Obsidian Tile",
    "shape": "cube",
-   "texture": "thaumcraft:warded_glass_1"
+   "texture": "thaumcraft:obsidiantile"
   }
  },
  "lighting": [
@@ -424,5 +424,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again."
+ "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed warded glass -> obsidian tile (warded-glass micro not registered; obsidian renders via tile.* key)."
 }

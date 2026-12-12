@@ -52,12 +52,12 @@
    "display": "Silverwood Leaves"
   },
   {
-   "reg": "ForgeMicroblock:Botania_livingwood",
+   "reg": "ForgeMicroblock:Forestry_resourceStorage",
    "meta": 3,
-   "material": "microblock cover x2/8 material Botania:livingwood@3",
+   "material": "microblock cover x2/8 material Forestry:resourceStorage@3",
    "count": 39,
    "stacks": 1,
-   "display": "ForgeMicroblock:Botania_livingwood"
+   "display": "ForgeMicroblock:Forestry_resourceStorage"
   },
   {
    "reg": "Botania:livingwood",
