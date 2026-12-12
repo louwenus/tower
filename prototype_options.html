@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Magic Tree Tower — material prototypes</title>
+<style>
+  html, body { margin: 0; background: #0b0907; color: #e8dfcf; font-family: "DejaVu Sans", Arial, sans-serif; }
+  body { padding: 18px; }
+  h1 { font-size: 22px; font-weight: 600; letter-spacing: .04em; margin: 0 0 2px; color: #f4e6c8; }
+  .sub { font-size: 12px; color: #a89474; margin-bottom: 12px; }
+  #sheet, #single { display: block; border: 1px solid #3b2f22; box-shadow: 0 8px 40px #0008; }
+  .caption { font-size: 13px; color: #bda985; margin-top: 8px; }
+</style>
+</head>
+<body>
+<h1 id="title">Magic Tree Tower — GTNH material prototypes</h1>
+<div class="sub" id="subtitle">Non-integrated vignettes. Textures from the local GTNH 2.9.2 dump; geometry is prototype-only.</div>
+<canvas id="sheet"></canvas>
+<canvas id="single" style="display:none"></canvas>
+<div class="caption" id="caption"></div>
+
+<script src="three.min.js"></script>
+<script src="gtnh_meta.js"></script>
+<script src="gtnh_textures.js"></script>
+<script>
+(function () {
+  'use strict';
+  const META = window.GTNH_META || {};
+  const TEX = window.GTNH_TEXTURES || {};
+  const DATA = window.GTNH_TEXTURE_DATA || [];
+  const TAU = Math.PI * 2;
+  const params = new URLSearchParams(location.search);
+  const only = params.get('option');
+  const isSheet = !only;
+  const W = isSheet ? 600 : 1000;
+  const H = isSheet ? 500 : 1000;
+  const STAIR_ANG = [0, Math.PI, -Math.PI / 2, Math.PI / 2];
+
+  /* ---------- block lookup ---------- */
+  function info(reg, meta) {
+    const m = META[reg];
+    if (!m) return { shape: 'cube', color: '#ff00ff', icon: null, display: reg };
+    const i = (meta | 0) & 15;
+    return {
+      shape: (m.shapes && m.shapes[i]) || m.shape || 'cube',
+      color: (m.colors && m.colors[i]) || '#ffffff',
+      icon: (m.icons && m.icons[i]) || null,
+      display: (m.displays && m.displays[i]) || reg
+    };
+  }
+  function iconUrl(reg, meta) {
+    const i = info(reg, meta);
+    if (!i.icon) return null;
+    const v = TEX[i.icon];
+    if (typeof v === 'number') return DATA[v] || null;
+    return v || null;
+  }
+
+  const matCache = new Map();
+  const texPromises = [];
+  function material(reg, meta) {
+    const key = reg + '@' + meta;
+    if (matCache.has(key)) return matCache.get(key);
+    const i = info(reg, meta);
+    const url = iconUrl(reg, meta);
+    const label = (reg + ' ' + i.display).toLowerCase();
+    const glass = /glass|pane|window/.test(label) && !/ethereal/.test(label);
+    const ethereal = /etherealglass|ineffableglass/.test(label);
+    const leaves = /leaves|vine|plant|flower|shimmerleaf|bloom/.test(label);
+    let m;
+    if (url) {
+      const img = new Image();
+      const tex = new THREE.Texture(img);
+      tex.magFilter = THREE.NearestFilter;
+      tex.minFilter = THREE.NearestFilter;
+      tex.generateMipmaps = false;
+      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+      texPromises.push(new Promise(function (resolve) {
+        img.onload = function () { tex.needsUpdate = true; resolve(); };
+        img.onerror = function () { resolve(); };
+      }));
+      img.src = url;
+      m = new THREE.MeshLambertMaterial({
+        map: tex,
+        color: 0xffffff,
+        transparent: glass || ethereal || leaves,
+        opacity: glass ? 0.52 : (ethereal ? 0.36 : 1),
+        depthWrite: !(glass || ethereal),
+        alphaTest: leaves ? 0.35 : 0,
+        side: (glass || ethereal || leaves) ? THREE.DoubleSide : THREE.FrontSide
+      });
+    } else {
+      m = new THREE.MeshLambertMaterial({ color: i.color, transparent: glass || ethereal, opacity: glass ? 0.5 : 1 });
+    }
+    matCache.set(key, m);
+    return m;
+  }
+
+  /* ---------- voxel collection ---------- */
+  function add(v, x, y, z, reg, meta, opt) {
+    opt = opt || {};
+    const i = info(reg, meta || 0);
+    const q = { x: x, y: y, z: z, reg: reg, meta: meta || 0, shape: opt.shape || i.shape, rot: opt.rot || 0, thin: opt.thin || 0 };
+    if (!v._map) v._map = new Map();
+    const k = x + ',' + y + ',' + z;
+    if (v._map.has(k)) { v[v._map.get(k)] = q; return; }
+    v._map.set(k, v.length);
+    v.push(q);
+  }
+  function stairMeta(a) {
+    const dx = -Math.sin(a), dz = Math.cos(a);
+    return Math.abs(dx) >= Math.abs(dz) ? (dx > 0 ? 0 : 1) : (dz > 0 ? 2 : 3);
+  }
+
+  /* ---------- geometry ---------- */
+  function shapeGeom(shape, thin) {
+    if (shape === 'slab') return new THREE.BoxGeometry(1, 0.5, 1);
+    if (shape === 'slab_top') return new THREE.BoxGeometry(1, 0.5, 1);
+    if (shape === 'thin') return new THREE.BoxGeometry(1, 1, thin || 0.1);
+    if (shape === 'fence') return new THREE.BoxGeometry(1, 1, 0.3);
+    if (shape === 'pane') return new THREE.BoxGeometry(1, 1, 0.08);
+    if (shape === 'flat') return new THREE.BoxGeometry(1, 0.08, 1);
+    if (shape === 'small') return new THREE.BoxGeometry(0.5, 0.5, 0.5);
+    if (shape === 'vine') return new THREE.BoxGeometry(0.9, 0.9, 0.06);
+    return new THREE.BoxGeometry(1, 1, 1);
+  }
+  function yOff(shape) {
+    if (shape === 'slab') return 0.25;
+    if (shape === 'slab_top') return 0.75;
+    if (shape === 'flat') return 0.04;
+    if (shape === 'small') return 0.25;
+    if (shape === 'thin' || shape === 'fence' || shape === 'pane' || shape === 'vine') return 0.5;
+    return 0.5;
+  }
+
+  function stairMesh(q) {
+    const g = new THREE.Group();
+    const m = material(q.reg, q.meta);
+    const lower = new THREE.Mesh(new THREE.BoxGeometry(1, 0.5, 1), m);
+    lower.position.y = 0.25;
+    const upper = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.5, 1), m);
+    upper.position.set(0.25, 0.75, 0);
+    g.add(lower, upper);
+    g.position.set(q.x + 0.5, q.y, q.z + 0.5);
+    g.rotation.y = STAIR_ANG[q.meta & 3] || 0;
+    return g;
+  }
+
+  function build(v) {
+    const root = new THREE.Group();
+    const buckets = new Map();
+    for (let n = 0; n < v.length; n++) {
+      const q = v[n];
+      if (q.shape === 'invisible') continue;
+      if (q.shape === 'stairs' || q.shape === 'stairs_flip') { root.add(stairMesh(q)); continue; }
+      const key = q.reg + '@' + q.meta + '|' + q.shape + '|' + q.rot + '|' + q.thin;
+      let b = buckets.get(key);
+      if (!b) { b = { q: q, arr: [] }; buckets.set(key, b); }
+      b.arr.push(q);
+    }
+    for (const b of buckets.values()) {
+      const q = b.q;
+      const geom = shapeGeom(q.shape, q.thin);
+      const mesh = new THREE.InstancedMesh(geom, material(q.reg, q.meta), b.arr.length);
+      mesh.frustumCulled = false;
+      const mat4 = new THREE.Matrix4(), quat = new THREE.Quaternion(), pos = new THREE.Vector3(), scl = new THREE.Vector3(1, 1, 1);
+      const eul = new THREE.Euler(0, q.rot || 0, 0);
+      quat.setFromEuler(eul);
+      for (let k = 0; k < b.arr.length; k++) {
+        const a = b.arr[k];
+        pos.set(a.x + 0.5, a.y + yOff(q.shape), a.z + 0.5);
+        mat4.compose(pos, quat, scl);
+        mesh.setMatrixAt(k, mat4);
+      }
+      mesh.instanceMatrix.needsUpdate = true;
+      root.add(mesh);
+    }
+    return root;
+  }
+
+  /* ---------- scene helpers ---------- */
+  function scene() {
+    const s = new THREE.Scene();
+    s.background = new THREE.Color('#1b1711');
+    const hemi = new THREE.HemisphereLight(0xfff0d0, 0x2b2115, 1.18);
+    const dir = new THREE.DirectionalLight(0xffe6bd, 1.05);
+    dir.position.set(35, 70, 30);
+    const fill = new THREE.DirectionalLight(0x9fb8ff, 0.22);
+    fill.position.set(-40, 30, -20);
+    const amb = new THREE.AmbientLight(0xfff2dd, 0.18);
+    s.add(hemi, dir, fill, amb);
+    return s;
+  }
+  function pedestal(s, radius) {
+    const geo = new THREE.CylinderGeometry(radius, radius, 0.9, 56);
+    const m = new THREE.MeshLambertMaterial({ color: 0x3a3024 });
+    const mesh = new THREE.Mesh(geo, m);
+    mesh.position.y = -0.45;
+    s.add(mesh);
+  }
+  function cameraFor(kind, opt) {
+    const c = new THREE.PerspectiveCamera(kind === 'trunk' ? 30 : 34, W / H, 0.1, 600);
+    if (kind === 'trunk') {
+      if (opt === 'T2') { c.position.set(26, 34, 36); c.lookAt(0, 18, 0); }
+      else if (opt === 'T4') { c.position.set(-30, 50, 19); c.lookAt(0, 44, 0); }
+      else if (opt === 'T3') { c.position.set(24, 48, 32); c.lookAt(0, 44, 0); }
+      else { c.position.set(22, 46, 30); c.lookAt(0, 40, 0); }
+    } else if (kind === 'door') { c.position.set(10.5, 7.5, 15); c.lookAt(0, 3.2, 0); }
+    else { c.position.set(10, 9, 14); c.lookAt(4, 4, 0); }
+    return c;
+  }
+
+  /* ---------- guard vignettes ---------- */
+  function makeGuard(type) {
+    const v = [], s = scene();
+    const steps = 9;
+    // A straight run is easier to read than a spiral at vignette scale: the
+    // guard, the tread and the bark wall are all visible at once.
+    for (let x = -1; x <= 9; x++) for (let y = 0; y <= 10; y++) add(v, x, y, -2, 'Thaumcraft:blockMagicalLog', 0);
+    for (let i = 0; i < steps; i++) {
+      const x = i, y = i, z = 0;
+      add(v, x, y, z, 'Thaumcraft:blockStairsGreatwood', 0, { shape: 'stairs' });
+      if (type === 'G1') {
+        if (i % 8 === 0) add(v, x, y + 1, 2, 'Automagy:blockTranslucent', 0);
+        else if (i % 4 === 0) add(v, x, y + 1, 2, 'TConstruct:MetalBlock', 4);
+        else add(v, x, y + 1, 2, 'Thaumcraft:blockMagicalLog', 0);
+        if (i % 8 !== 0) add(v, x, y + 2, 2, 'Thaumcraft:blockCosmeticSlabStone', 0, { shape: 'slab' });
+      } else if (type === 'G2') {
+        if (i % 4 === 0) {
+          add(v, x, y + 1, 2, 'TConstruct:MetalBlock', 4);
+          add(v, x, y + 2, 2, 'TConstruct:MetalBlock', 4);
+        } else {
+          add(v, x, y + 1, 2, 'minecraft:trapdoor', 0, { shape: 'thin', thin: 0.1 });
+        }
+      } else {
+        add(v, x, y, 2, 'Botania:dreamwood0Slab', 0, { shape: 'slab' });
+        if (i % 4 === 0) {
+          add(v, x, y + 1, 2, 'Botania:livingwood0Wall', 0, { shape: 'fence' });
+          add(v, x, y + 2, 2, 'Botania:livingwood0Wall', 0, { shape: 'fence' });
+        } else {
+          add(v, x, y + 1, 2, 'Thaumcraft:blockMagicalLeaves', (i % 2 === 0) ? 1 : 0);
+          if (i % 2 === 0) add(v, x, y + 2, 2, 'Botania:dreamwood0Slab', 0, { shape: 'slab' });
+        }
+        if (i % 8 === 0) add(v, x, y + 2, 2, 'Automagy:blockTranslucent', 0);
+        if (i % 3 === 0) for (let d = 1; d <= 3; d++) add(v, x, y + d, 3, 'minecraft:vine', 0, { shape: 'vine' });
+      }
+    }
+    s.add(build(v));
+    pedestal(s, 12.5);
+    return { scene: s, camera: cameraFor('guard'), label: type, caption: type === 'G1' ? 'Root-and-Brass Parapet' : type === 'G2' ? 'Shutter Screen' : 'Living Balustrade' };
+  }
+
+  /* ---------- door vignettes ---------- */
+  function wall(v, w, h, z) {
+    for (let x = -w; x <= w; x++) for (let y = 0; y <= h; y++) add(v, x, y, z, 'Thaumcraft:blockMagicalLog', 0);
+  }
+  function makeDoor(type) {
+    const v = [], s = scene();
+    const wide = type === 'D1' ? 6 : type === 'D2' ? 5 : type === 'D3' ? 5 : 7;
+    wall(v, 5, 8, 0);
+    if (type === 'D1') {
+      for (let y = 0; y <= 4; y++) { add(v, -3, y, 0, 'Thaumcraft:blockMagicalLog', 1); add(v, 2, y, 0, 'Thaumcraft:blockMagicalLog', 1); }
+      for (let x = -2; x <= 1; x++) { add(v, x, 2, 0, 'Thaumcraft:blockMagicalLog', 1); add(v, x, 3, 0, 'Thaumcraft:blockStairsGreatwood', 0, { shape: 'stairs' }); add(v, x, 4, 0, 'Thaumcraft:blockCosmeticSlabWood', 1, { shape: 'slab' }); }
+      add(v, -1, 0, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, -1, 1, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, 0, 0, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, 0, 1, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      for (const x of [-2, 1]) for (let y = 0; y <= 2; y++) add(v, x, y, 0, 'ExtraUtilities:etherealglass', 0);
+      for (let x = -2; x <= 1; x++) add(v, x, 2, 0, 'ExtraUtilities:etherealglass', 0);
+      add(v, -1, 3, 0, 'Automagy:blockTranslucent', 0);
+      add(v, 0, 3, 0, 'Automagy:blockTranslucent', 0);
+      add(v, -2, 5, 0, 'Thaumcraft:blockCosmeticSlabWood', 1, { shape: 'slab' });
+      add(v, 1, 5, 0, 'Thaumcraft:blockCosmeticSlabWood', 1, { shape: 'slab' });
+      for (let x = -2; x <= 1; x++) add(v, x, 5, 0, 'Thaumcraft:blockCosmeticSlabWood', 1, { shape: 'slab' });
+      for (let x = -3; x <= 2; x++) add(v, x, 6, 0, 'Thaumcraft:blockCosmeticSlabWood', 1, { shape: 'slab' });
+      for (let x = -3; x <= 2; x++) add(v, x, 0, 1, 'TConstruct:MetalBlock', 4);
+    } else if (type === 'D2') {
+      for (let y = 0; y <= 4; y++) { add(v, -2, y, 0, 'Thaumcraft:blockCosmeticSolid', 7); add(v, 2, y, 0, 'Thaumcraft:blockCosmeticSolid', 7); }
+      for (let x = -1; x <= 1; x++) {
+        add(v, x, 3, 0, 'Thaumcraft:blockCosmeticOpaque', 2);
+        add(v, x, 4, 0, 'Thaumcraft:blockCosmeticOpaque', 2);
+      }
+      add(v, -1, 0, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, 0, 0, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, -1, 1, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, 0, 1, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      for (const x of [-1, 0, 1]) add(v, x, 2, 0, 'ExtraUtilities:etherealglass', 0);
+      add(v, 1, 0, 0, 'ExtraUtilities:etherealglass', 0);
+      add(v, 1, 1, 0, 'ExtraUtilities:etherealglass', 0);
+      add(v, -2, 3, 0, 'Thaumcraft:blockEldritch', 10);
+      add(v, 2, 3, 0, 'Thaumcraft:blockEldritch', 10);
+      add(v, -2, 4, 0, 'Thaumcraft:blockStairsEldritch', 0, { shape: 'stairs' });
+      add(v, 2, 4, 0, 'Thaumcraft:blockStairsEldritch', 0, { shape: 'stairs' });
+      add(v, 0, 2, 0, 'Automagy:blockTranslucent', 0);
+      add(v, 0, 5, 0, 'Automagy:blockTranslucent', 0);
+      for (let x = -2; x <= 2; x++) add(v, x, 0, 1, 'Thaumcraft:blockCosmeticSolid', 7);
+      for (let x = -2; x <= 2; x++) for (let z = 2; z <= 6; z++) add(v, x, 0, z, 'Thaumcraft:blockCosmeticSolid', 7);
+      add(v, 0, 0, 4, 'Thaumcraft:blockEldritch', 10);
+      add(v, -2, 2, 0, 'Thaumcraft:blockMetalDevice', 7);
+    } else if (type === 'D3') {
+      for (let x = -2; x <= 2; x++) {
+        add(v, x, 0, 0, 'TConstruct:MetalBlock', 4);
+        add(v, x, 4, 0, 'TConstruct:MetalBlock', 4);
+      }
+      for (let y = 0; y <= 4; y++) { add(v, -2, y, 0, 'TConstruct:MetalBlock', 4); add(v, 2, y, 0, 'TConstruct:MetalBlock', 4); }
+      add(v, -2, 0, 0, 'HardcoreEnderExpansion:laboratory_stairs', 0, { shape: 'stairs' });
+      add(v, 2, 0, 0, 'HardcoreEnderExpansion:laboratory_stairs', 0, { shape: 'stairs' });
+      add(v, -2, 4, 0, 'HardcoreEnderExpansion:laboratory_stairs', 0, { shape: 'stairs' });
+      add(v, 2, 4, 0, 'HardcoreEnderExpansion:laboratory_stairs', 0, { shape: 'stairs' });
+      add(v, -1, 0, 0, 'IC2:blockDoorAlloy', 0, { shape: 'thin', thin: 0.1 });
+      add(v, 0, 0, 0, 'IC2:blockDoorAlloy', 0, { shape: 'thin', thin: 0.1 });
+      add(v, -1, 1, 0, 'IC2:blockDoorAlloy', 0, { shape: 'thin', thin: 0.1 });
+      add(v, 0, 1, 0, 'IC2:blockDoorAlloy', 0, { shape: 'thin', thin: 0.1 });
+      for (const x of [-2, 2]) for (let y = 1; y <= 3; y++) add(v, x, y, 0, 'minecraft:iron_bars', 0, { shape: 'pane' });
+      for (let x = -2; x <= 2; x++) add(v, x, 4, 0, 'minecraft:iron_bars', 0, { shape: 'pane' });
+      for (const x of [-1, 0, 1]) add(v, x, 2, 0, 'ExtraUtilities:etherealglass', 0);
+      add(v, 1, 0, 0, 'ExtraUtilities:etherealglass', 0);
+      add(v, 1, 1, 0, 'ExtraUtilities:etherealglass', 0);
+      for (const x of [-1, 0, 1]) add(v, x, 3, 0, 'ExtraUtilities:etherealglass', 0);
+      add(v, 2, 3, 0, 'TConstruct:MetalBlock', 4);
+      add(v, 2, 2, 0, 'TConstruct:MetalBlock', 4);
+      add(v, 0, 4, 0, 'Automagy:blockTranslucent', 0);
+      add(v, 0, 0, 1, 'TConstruct:MetalBlock', 4);
+    } else {
+      for (let y = 0; y <= 4; y++) { add(v, -2, y, 0, 'Thaumcraft:blockMagicalLog', 1); add(v, 2, y, 0, 'Thaumcraft:blockMagicalLog', 1); }
+      for (let x = -1; x <= 1; x++) { add(v, x, 4, 0, 'Thaumcraft:blockStairsArcaneStone', 0, { shape: 'stairs' }); add(v, x, 5, 0, 'Thaumcraft:blockCosmeticSlabStone', 0, { shape: 'slab' }); }
+      add(v, -1, 0, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, 0, 0, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, -1, 1, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, 0, 1, 0, 'Thaumcraft:blockArcaneDoor', 0, { shape: 'thin', thin: 0.1 });
+      add(v, 1, 0, 0, 'ExtraUtilities:etherealglass', 0);
+      add(v, 1, 1, 0, 'ExtraUtilities:etherealglass', 0);
+      for (const x of [-1, 0, 1]) add(v, x, 2, 0, 'ExtraUtilities:etherealglass', 0);
+      for (const x of [-1, 0, 1]) add(v, x, 3, 0, 'ExtraUtilities:etherealglass', 0);
+      for (const x of [-3, 3]) for (let y = 0; y <= 4; y++) for (let z = 1; z <= 2; z++) add(v, x, y, z, 'Thaumcraft:blockMagicalLog', 0);
+      for (let x = -3; x <= 3; x++) add(v, x, 5, 1, 'Thaumcraft:blockCosmeticSlabWood', 1, { shape: 'slab' });
+      for (let x = -3; x <= 3; x++) add(v, x, 6, 0, 'Thaumcraft:blockCosmeticSlabWood', 1, { shape: 'slab' });
+      for (let x = -2; x <= 2; x++) add(v, x, 0, 1, 'chisel:moss_carpet', 0, { shape: 'flat' });
+      add(v, -3, 0, 2, 'chisel:moss_carpet', 0, { shape: 'flat' });
+      add(v, 3, 0, 2, 'chisel:moss_carpet', 0, { shape: 'flat' });
+      add(v, 0, 3, 0, 'Automagy:blockTranslucent', 0);
+    }
+    s.add(build(v));
+    pedestal(s, 12);
+    return { scene: s, camera: cameraFor('door'), label: type, caption: type === 'D1' ? 'Double Door + Sidelights' : type === 'D2' ? 'Warded Seal' : type === 'D3' ? 'Iris Airlock' : 'Projecting Portico' };
+  }
+
+  /* ---------- trunk vignettes ---------- */
+  function trunkShell(v, reg) {
+    for (let y = 0; y < 80; y++) for (let x = -10; x <= 10; x++) for (let z = -10; z <= 10; z++) {
+      const r = Math.hypot(x, z);
+      if (r >= 8.35 && r <= 9.65) add(v, x, y, z, reg || 'Thaumcraft:blockMagicalLog', 0);
+    }
+  }
+  function atR(r, a) { return [Math.round(r * Math.cos(a)), Math.round(r * Math.sin(a))]; }
+
+  function makeTrunk(type) {
+    const v = [], s = scene();
+    trunkShell(v);
+    const a0 = 0.5;
+    if (type === 'T1') {
+      const pitch = 80 / 4;
+      for (let y = 0; y < 80; y++) {
+        for (const sign of [-1, 1]) {
+          const a = a0 + sign * y * TAU / pitch;
+          const aNext = a0 + sign * (y + 1) * TAU / pitch;
+          const steps = Math.max(1, Math.ceil(Math.abs(aNext - a) * 9.9));
+          for (let k = 0; k <= steps; k++) {
+            const aa = a + (aNext - a) * k / steps;
+            const p = atR(9.9, aa), q = atR(9.9, aa + sign * 0.065);
+            if (y % 16 === 0) { add(v, p[0], y, p[1], 'Automagy:blockTranslucent', 0); add(v, q[0], y, q[1], 'Automagy:blockTranslucent', 0); }
+            else if (y % 6 === 0) { add(v, p[0], y, p[1], 'TConstruct:MetalBlock', 4); add(v, q[0], y, q[1], 'TConstruct:MetalBlock', 4); }
+            else { add(v, p[0], y, p[1], 'Thaumcraft:blockMagicalLog', 1); add(v, q[0], y, q[1], 'Thaumcraft:blockMagicalLog', 1); }
+          }
+        }
+      }
+      for (const y of [0, 20, 40, 60, 79]) {
+        const p = atR(10.6, a0);
+        for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1; dz++) {
+          const x = p[0] + dx, z = p[1] + dz;
+          if (Math.hypot(x, z) > 9.9 && Math.hypot(x, z) < 11.2) add(v, x, y, z, 'TConstruct:MetalBlock', 4);
+        }
+        add(v, p[0], y, p[1], 'Automagy:blockTranslucent', 0);
+      }
+    } else if (type === 'T2') {
+      for (let j = 0; j < 6; j++) {
+        const a = j * TAU / 6 + 0.25;
+        for (let y = 0; y <= 28; y++) {
+          const rad = 9 + 4 * (1 - y / 28);
+          const w = Math.max(0, Math.round(3 * (1 - y / 28)));
+          for (let k = -w; k <= w; k++) {
+            const p = atR(rad + Math.abs(k) * 0.35, a + k * 0.035);
+            add(v, p[0], y, p[1], 'Thaumcraft:blockMagicalLog', 0);
+          }
+        }
+        for (let y = 28; y <= 38; y++) {
+          const p = atR(9.8, a);
+          add(v, p[0], y, p[1], 'Thaumcraft:blockMagicalLog', 0);
+        }
+      }
+      for (let k = 0; k < 72; k++) {
+        const a = k * TAU / 72;
+        const p = atR(10.1, a);
+        add(v, p[0], 28, p[1], 'TConstruct:MetalBlock', 4);
+      }
+      for (let j = 0; j < 6; j++) {
+        const a = j * TAU / 6 + 0.25 + TAU / 12;
+        for (let y = 8; y <= 22; y += 3) {
+          const p = atR(9.9, a);
+          add(v, p[0], y, p[1], 'Thaumcraft:blockCosmeticSolid', 7);
+          add(v, p[0], y + 1, p[1], 'minecraft:iron_bars', 0, { shape: 'pane' });
+          add(v, p[0], y + 2, p[1], 'Automagy:blockTranslucent', 0);
+        }
+      }
+    } else if (type === 'T3') {
+      const y0 = 44;
+      for (let d = 0; d < 14; d++) {
+        const y = y0 + d;
+        const a = a0 + 0.4 * d / 14;
+        const w = Math.round(1 + 2 * Math.sin(Math.PI * d / 14));
+        for (let k = -w; k <= w; k++) {
+          const p = atR(9.9, a + k * 0.035);
+          add(v, p[0], y, p[1], 'Automagy:blockTranslucent', 0);
+          if (d % 4 === 0 && Math.abs(k) === w) add(v, p[0], y, p[1], 'TConstruct:MetalBlock', 4);
+        }
+      }
+      const c = atR(10.4, a0 + 0.2);
+      add(v, c[0], 51, c[1], 'Thaumcraft:blockCrystal', 6);
+      add(v, c[0], 52, c[1], 'Thaumcraft:blockCrystal', 6);
+      add(v, c[0], 51, c[1], 'TConstruct:MetalBlock', 4);
+      for (const yy of [48, 50, 52, 54, 56]) {
+        const p = atR(9.9, a0 + 0.1 + (yy - 44) * 0.01);
+        add(v, p[0], yy, p[1], 'TConstruct:MetalBlock', 4);
+        add(v, Math.round(10.2 * Math.cos(a0 + 0.1 + (yy - 44) * 0.01)), yy, Math.round(10.2 * Math.sin(a0 + 0.1 + (yy - 44) * 0.01)), 'TConstruct:GlassPane', 0, { shape: 'pane' });
+      }
+    } else {
+      const levels = [24, 44, 64];
+      for (let i = 0; i < levels.length; i++) {
+        const base = levels[i], a = a0 + i * TAU / 3;
+        for (let k = -3; k <= 3; k++) {
+          const p = atR(9.9, a + k * 0.055);
+          add(v, p[0], base, p[1], 'Thaumcraft:blockCosmeticSlabWood', 1, { shape: 'slab' });
+          for (let h = 1; h <= 3; h++) add(v, p[0], base + h, p[1], 'Thaumcraft:blockMagicalLeaves', (k === -3 || k === 3) ? 0 : 1);
+          if (k === -3 || k === 3) for (let h = 1; h <= 2; h++) add(v, p[0], base + h, p[1], 'Botania:livingwood0Wall', 0, { shape: 'fence' });
+          if (k === 0) {
+            add(v, p[0], base + 1, p[1], 'chisel:moss_carpet', 0, { shape: 'flat' });
+            add(v, p[0], base + 2, p[1], 'Thaumcraft:blockCustomPlant', 2, { shape: 'small' });
+            add(v, p[0], base + 3, p[1], 'Automagy:blockTranslucent', 0);
+          }
+          if (k === -2 || k === 0 || k === 2) {
+            const vp = atR(10.3, a + k * 0.055);
+            for (let d = 1; d <= 3; d++) add(v, vp[0], base - d, vp[1], 'minecraft:vine', 0, { shape: 'vine' });
+          }
+        }
+        const bp = atR(10.2, a);
+        add(v, bp[0], base - 1, bp[1], 'TConstruct:MetalBlock', 4);
+      }
+    }
+    s.add(build(v));
+    pedestal(s, 13);
+    return { scene: s, camera: cameraFor('trunk', type), label: type, caption: type === 'T1' ? 'Twin Ley Helix' : type === 'T2' ? 'Buttress Cathedral' : type === 'T3' ? 'Amber Heart Scar' : 'Hanging Garden Collars' };
+  }
+
+  const makers = {
+    G1: () => makeGuard('G1'), G2: () => makeGuard('G2'), G3: () => makeGuard('G3'),
+    D1: () => makeDoor('D1'), D2: () => makeDoor('D2'), D3: () => makeDoor('D3'), D4: () => makeDoor('D4'),
+    T1: () => makeTrunk('T1'), T2: () => makeTrunk('T2'), T3: () => makeTrunk('T3'), T4: () => makeTrunk('T4')
+  };
+  const order = ['G1', 'G2', 'G3', 'D1', 'D2', 'D3', 'D4', 'T1', 'T2', 'T3', 'T4'];
+
+  function renderOne(opt, w, h) {
+    const r = new THREE.WebGLRenderer({ antialias: true, alpha: false, preserveDrawingBuffer: true });
+    r.setPixelRatio(1);
+    r.setSize(w, h, false);
+    const data = makers[opt]();
+    data.camera.aspect = w / h;
+    data.camera.updateProjectionMatrix();
+    r.render(data.scene, data.camera);
+    return { r: r, data: data };
+  }
+
+  function renderSheet() {
+    const cols = 4, rows = 3, pw = 600, ph = 500, head = 78;
+    const out = document.getElementById('sheet');
+    out.width = cols * pw;
+    out.height = head + rows * ph;
+    const ctx = out.getContext('2d');
+    ctx.fillStyle = '#0b0907'; ctx.fillRect(0, 0, out.width, out.height);
+    ctx.fillStyle = '#f4e6c8'; ctx.font = '600 24px "DejaVu Sans", Arial'; ctx.fillText('Magic Tree Tower — GTNH material prototypes', 20, 34);
+    ctx.fillStyle = '#a89474'; ctx.font = '13px "DejaVu Sans", Arial'; ctx.fillText('Non-integrated vignettes. T1/T3/T4 are the serious trunk prototypes; the rest are style tests.', 20, 56);
+    const built = order.map(function (opt) { return { opt: opt, data: makers[opt]() }; });
+    Promise.all(texPromises).then(function () {
+      const r = new THREE.WebGLRenderer({ antialias: true, alpha: false, preserveDrawingBuffer: true });
+      r.setPixelRatio(1); r.setSize(pw, ph, false);
+      for (let i = 0; i < built.length; i++) {
+        const opt = built[i].opt, data = built[i].data, x = (i % cols) * pw, y = head + Math.floor(i / cols) * ph;
+        data.camera.aspect = pw / ph; data.camera.updateProjectionMatrix();
+        r.render(data.scene, data.camera);
+        ctx.drawImage(r.domElement, x, y);
+        ctx.fillStyle = '#0b0907cc'; ctx.fillRect(x, y + ph - 48, pw, 48);
+        ctx.fillStyle = '#f4e6c8'; ctx.font = '600 18px "DejaVu Sans", Arial'; ctx.fillText(opt + '  ' + data.caption, x + 14, y + ph - 22);
+        ctx.fillStyle = '#a89474'; ctx.font = '11px "DejaVu Sans", Arial'; ctx.fillText('prototype vignette', x + 14, y + ph - 7);
+        ctx.strokeStyle = '#3b2f22'; ctx.strokeRect(x + .5, y + .5, pw - 1, ph - 1);
+      }
+      r.dispose();
+    });
+  }
+
+  function renderSingle(opt) {
+    const data = makers[opt]();
+    Promise.all(texPromises).then(function () {
+      const r = new THREE.WebGLRenderer({ antialias: true, alpha: false, preserveDrawingBuffer: true });
+      r.setPixelRatio(1); r.setSize(W, H, false);
+      data.camera.aspect = W / H; data.camera.updateProjectionMatrix();
+      r.render(data.scene, data.camera);
+      const single = document.getElementById('single');
+      single.width = W; single.height = H; single.style.display = 'block';
+      single.getContext('2d').drawImage(r.domElement, 0, 0);
+      document.getElementById('sheet').style.display = 'none';
+      document.getElementById('title').textContent = opt + ' — ' + data.caption;
+      document.getElementById('subtitle').textContent = 'Non-integrated GTNH material prototype. Textures from the local GTNH 2.9.2 dump.';
+      document.getElementById('caption').textContent = 'Magic Tree Tower / ' + opt + ' / ' + data.caption;
+    });
+  }
+
+  // Let the texture images load before the final render.
+  setTimeout(function () {
+    if (only && makers[only]) renderSingle(only);
+    else renderSheet();
+  }, 2500);
+})();
+</script>
+</body>
+</html>
