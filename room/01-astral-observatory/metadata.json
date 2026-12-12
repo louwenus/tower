@@ -1,0 +1,358 @@
+{
+ "id": "01-astral-observatory",
+ "name": "Astral Observatory",
+ "theme": "Purple-and-white arcane observatory: tall stained windows, star-chart ceiling, thaumium/brass trim",
+ "mood": "Quiet, lofty, starlit; cool violet-white with warm brass pinpoints",
+ "balcony": {
+  "present": true,
+  "relAngleDeg": 150,
+  "widthCells": 2,
+  "heightCells": 2,
+  "passageLook": "Open 2x2 (y1-y2) through RG0-RG2 with thaumium threshold strip at y0/y1 jamb and quartz deck outside; no door leaf, brass microblock lintel strip above y2. Radial 2-wide keep-clear."
+ },
+ "windows": {
+  "count": 2,
+  "relAnglesDeg": [
+   70,
+   310
+  ],
+  "widthCells": 2,
+  "heightCells": 3,
+  "sillY": 2
+ },
+ "cablePit": {
+  "relAngleDeg": 240,
+  "widthCells": 1,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "underfloorTrapdoor": {
+  "relAngleDeg": 240,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "tunnel": {
+  "relAngleDeg": 0,
+  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "stairWall": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "display": "Arcane Stone Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:arcane_stone"
+  }
+ },
+ "materials": {
+  "floor": {
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "display": "Block of Quartz",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_side"
+  },
+  "floorAccent": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "ceiling": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "display": "Arcane Stone Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:arcane_stone"
+  },
+  "ceilingAccent": {
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "display": "Block of Quartz",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_side"
+  },
+  "beam": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "wallLower": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "display": "Arcane Stone Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:arcane_stone"
+  },
+  "wallUpper": {
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "display": "Block of Quartz",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_side"
+  },
+  "wallTrim": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "windowGlass": {
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "display": "Purple Stained Glass",
+   "shape": "cube",
+   "texture": "minecraft:glass_purple"
+  },
+  "windowFrame": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "stairWall": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "display": "Arcane Stone Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:arcane_stone"
+  },
+  "pitDoorMaterial": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "trapdoorMaterial": {
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "display": "Block of Quartz",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_side"
+  },
+  "balconyDeck": {
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "display": "Block of Quartz",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_side"
+  },
+  "balconyThreshold": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "light": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "display": "Arcane Lamp",
+   "shape": "cube",
+   "texture": "thaumcraft:lamp_side"
+  },
+  "lightAccent": {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "display": "Glowstone",
+   "shape": "cube",
+   "texture": "minecraft:glowstone"
+  },
+  "microTrim": {
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "display": "Block of Brass",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/BLOCK_BRASS"
+  }
+ },
+ "lighting": [
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "radius": 5
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    90,
+    180,
+    270,
+    0
+   ],
+   "y": 4
+  }
+ ],
+ "patterns": {
+  "floor": {
+   "mode": "rings",
+   "field": "floor",
+   "accent": "floorAccent",
+   "accentRadii": [
+    [
+     3.01,
+     5
+    ],
+    [
+     7.01,
+     99
+    ]
+   ]
+  },
+  "ceiling": {
+   "mode": "ringsWithStars",
+   "field": "ceiling",
+   "accent": "ceilingAccent",
+   "accentRadii": [
+    [
+     6.01,
+     7
+    ]
+   ],
+   "accent2": "beam",
+   "accentRadii2": [
+    [
+     3.01,
+     4
+    ]
+   ],
+   "starMat": "lightAccent",
+   "starMod": {
+    "a": 3,
+    "b": 5,
+    "m": 7
+   },
+   "starR": [
+    4,
+    7
+   ]
+  },
+  "wall": {
+   "lowerH": 1,
+   "lower": "wallLower",
+   "upper": "wallUpper",
+   "trim": "wallTrim",
+   "trimRows": [
+    2,
+    5
+   ],
+   "pilaster": "wallTrim",
+   "pilasterEveryDeg": 45
+  }
+ },
+ "noBuildSpokes": [
+  {
+   "type": "tunnel",
+   "relAngleDeg": 0,
+   "widthCells": 2
+  },
+  {
+   "type": "balcony",
+   "relAngleDeg": 150,
+   "widthCells": 2
+  },
+  {
+   "type": "service",
+   "relAngleDeg": 240,
+   "widthCells": 2
+  }
+ ],
+ "centreKeepClear": {
+  "discRadius": 3,
+  "cells": 29,
+  "accentDisc": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4
+  },
+  "elevator": {
+   "reg": "OpenBlocks:elevator",
+   "meta": 0
+  }
+ },
+ "progression": {
+  "tier": "late MV (GregTech) / mid-early Thaumcraft",
+  "notes": "Thaumium (TC mid), arcane stone bricks, quartz (Nether), GT brass only as microblock/window-frame trim (9 ingots/block equivalent kept to small pieces). No Botania.",
+  "pushes": [
+   "GT brass trim blocks are MV-plausible but costly if used as full cubes; restricted here to Forge microblock frames/microtrim only."
+  ]
+ },
+ "textureCheck": {
+  "ok": true,
+  "missing": [],
+  "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "cablePit width-1 interval voxelised empty; used nearest RG2 cell -5,-7"
+  ]
+ },
+ "counts": {
+  "blocks": 887,
+  "microblockParts": 76,
+  "openings": [
+   {
+    "name": "stairTunnel",
+    "relAngleDeg": 0,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "balcony",
+    "relAngleDeg": 150,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "window70",
+    "relAngleDeg": 70,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 8
+   },
+   {
+    "name": "window310",
+    "relAngleDeg": 310,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 9
+   },
+   {
+    "name": "cablePit",
+    "relAngleDeg": 240,
+    "widthCells": 1,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 2
+   }
+  ]
+ },
+ "integration": [
+  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
+  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
+  "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
+ ],
+ "notes": "Separations: tunnel0; windows70/310 (>=50deg from tunnel, >=80deg from balcony150, >=70deg from pit240); balcony150 to pit240 =90deg. Carpenter door/hatch texture via copied thaumium/quartz (verified). Hatch shape in dump is cube, real hatch is thin plate."
+}

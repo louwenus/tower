@@ -1,0 +1,19 @@
+# Bill of material — 01-astral-observatory (Astral Observatory)
+
+Total plan blocks: **887** · microblock trim parts: **76**
+
+| block (registry@meta) | display | count | stacks (64) | note |
+|---|---|---:|---:|---|
+| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 315 | 5 |  |
+| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 314 | 5 |  |
+| `minecraft:quartz_block@0` | Block of Quartz | 210 | 4 |  |
+| `ForgeMicroblock:gregtech_gt.blockmetal1@15` | ForgeMicroblock:gregtech_gt.blockmetal1 | 76 | 2 | microblock cover x2/8 material gregtech:gt.blockmetal1@15 |
+| `minecraft:stained_glass@10` | Purple Stained Glass | 18 | 1 |  |
+| `minecraft:glowstone@0` | Glowstone | 18 | 1 |  |
+| `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 8 | 1 |  |
+| `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 2 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@4 |
+| `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies minecraft:quartz_block@0 |
+| `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |
+
+Carpenter's blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.
+Microblock covers: one Forge microblock item per part (Schematica-Plus printer supported, see ../MICROBLOCKS.md).

@@ -1,0 +1,488 @@
+#!/usr/bin/env node
+/* Room plan builder: rooms.json (specs) -> room/<id>/{plan.json,bill_of_materials.*,metadata.json}
+   Geometry mirrors generate_v2.js ring map (R=11, S=9, plenum=2 => room y0..y6, usable y1..y5).
+   All azimuths are RELATIVE to the stair tunnel mouth (rel 0 deg), atan2(z,x) convention.
+   Fails (exit 1) on: unknown block reg:meta, missing texture icon, opening overlap,
+   blocks inside the centre keep-clear disc (y1..y5, dist<=3) or no-build spokes,
+   pit not on RG2, trapdoor not on RG>=3 interior. Carpenter blocks verify via material. */
+'use strict';
+const fs = require('fs'), path = require('path'), vm = require('vm');
+const ROOT = path.join(__dirname, '..');
+const mode = process.argv[2] || 'build';           // build | check
+const onlyId = process.argv[3] || null;
+
+function loadWindow(file) {
+  const ctx = { window: {} };
+  vm.createContext(ctx);
+  vm.runInContext(fs.readFileSync(path.join(ROOT, file), 'utf8'), ctx, { filename: file });
+  return ctx.window;
+}
+const BLOCKS = loadWindow('gtnh_blocks.js').GTNH_BLOCKS || [];
+const META = loadWindow('gtnh_meta.js').GTNH_META || {};
+const TEX = loadWindow('gtnh_textures.js').GTNH_TEXTURES || {};
+const blockSet = new Set(BLOCKS.map(b => b[0] + '|' + b[6]));
+const blockInfo = new Map(BLOCKS.map(b => [b[0] + '|' + b[6], b]));
+
+function texCheck(reg, meta) {
+  const key = reg + '|' + (meta & 15) === reg ? '' : '';
+  const m = META[reg];
+  if (!m) return { ok: false, icon: null, why: 'no GTNH_META entry' };
+  const icon = m.icons && m.icons[meta & 15];
+  if (!icon) return { ok: false, icon: null, why: 'empty icon in gtnh_meta' };
+  if (!(icon in TEX)) return { ok: false, icon, why: 'icon missing in gtnh_textures.js' };
+  return { ok: true, icon };
+}
+function shapeOf(reg, meta) {
+  const m = META[reg]; if (!m) return 'cube';
+  return (m.shapes && m.shapes[meta & 15]) || m.shape || 'cube';
+}
+
+/* ---------- ring map (same BFS as generate_v2.js section 4) ---------- */
+const R = 11, LIM = 18, W = 2 * LIM + 1;
+const RG = (() => {
+  const inside = new Uint8Array(W * W), idx = (x, z) => (z + LIM) * W + (x + LIM);
+  for (let z = -LIM; z <= LIM; z++) for (let x = -LIM; x <= LIM; x++)
+    if (x * x + z * z <= (R + 0.5) * (R + 0.5)) inside[idx(x, z)] = 1;
+  function bfs(src) {
+    const d = new Int16Array(W * W).fill(-1); let q = [];
+    for (let i = 0; i < W * W; i++) if (inside[i] === src) { d[i] = 0; q.push(i); }
+    while (q.length) { const nq = [];
+      for (const i of q) { const x = (i % W) - LIM, z = ((i / W) | 0) - LIM;
+        for (let dz = -1; dz <= 1; dz++) for (let dx = -1; dx <= 1; dx++) {
+          if (!dx && !dz) continue; const nx = x + dx, nz = z + dz;
+          if (nx < -LIM || nx > LIM || nz < -LIM || nz > LIM) continue;
+          const j = idx(nx, nz); if (d[j] < 0) { d[j] = d[i] + 1; nq.push(j); } } }
+      q = nq; }
+    return d;
+  }
+  const dOut = bfs(0), dIn = bfs(1), map = new Int16Array(W * W);
+  for (let z = -LIM; z <= LIM; z++) for (let x = -LIM; x <= LIM; x++)
+    map[idx(x, z)] = inside[idx(x, z)] ? dOut[idx(x, z)] - 1 : -dIn[idx(x, z)];
+  return (x, z) => (x < -LIM || x > LIM || z < -LIM || z > LIM) ? -999 : map[idx(x, z)];
+})();
+
+const D2R = Math.PI / 180;
+const polar = (deg, r) => [r * Math.cos(deg * D2R), r * Math.sin(deg * D2R)];
+function ptPr(x, z, aDeg) {                       // radial / tangential coords about axis a
+  const a = aDeg * D2R, c = Math.cos(a), s = Math.sin(a);
+  return { pr: x * c + z * s, pt: -x * s + z * c };
+}
+function angDistDeg(a, b) { let d = Math.abs((a - b) % 360); return Math.min(d, 360 - d); }
+function nearestCellAt(deg, r, rgWanted) {
+  const [tx, tz] = polar(deg, r); let best = null, bd = 1e18;
+  for (let z = -LIM; z <= LIM; z++) for (let x = -LIM; x <= LIM; x++) {
+    if (rgWanted != null && RG(x, z) !== rgWanted) continue;
+    const d = (x - tx) ** 2 + (z - tz) ** 2; if (d < bd) { bd = d; best = [x, z]; }
+  }
+  return best;
+}
+function sectorHit(x, z, aDeg) {                  // inside a 2-wide spoke along axis aDeg (pt in [-1.5,0.5])
+  const { pr, pt } = ptPr(x, z, aDeg);
+  return pr > 0 && pt >= -1.5 && pt <= 0.5;
+}
+
+/* ---------- pattern evaluation ---------- */
+function patternMat(pat, mats, x, z, kind) {
+  if (!pat) return null;
+  const field = mats[pat.field || (kind === 'floor' ? 'floor' : 'ceiling')];
+  const accent = pat.accent ? mats[pat.accent] : null;
+  if (!pat.mode || pat.mode === 'field') return field;
+  const d = Math.hypot(x, z);
+  if (pat.mode === 'rings' || pat.mode === 'ringsWithStars') {
+    if (pat.mode === 'ringsWithStars' && pat.starMat && pat.starMod) {
+      const [slo, shi] = pat.starR || [0, 99];
+      const v = pat.starMod.a * x + pat.starMod.b * z;
+      if (d >= slo && d <= shi && (((v % pat.starMod.m) + pat.starMod.m) % pat.starMod.m) === 0) return mats[pat.starMat];
+    }
+    if (pat.accent2 && pat.accentRadii2) for (const [lo, hi] of pat.accentRadii2) if (d >= lo && d <= hi) return mats[pat.accent2];
+    if (pat.accentAngles) for (const aDeg of pat.accentAngles) {
+      const [px, pz] = polar(aDeg, pat.accentRadius || 4);
+      if (Math.hypot(x - px, z - pz) < 0.75) return mats[pat.accent2 || pat.accent];
+    }
+    for (const [lo, hi] of (pat.accentRadii || [])) if (d >= lo && d <= hi) return accent || field;
+    return field;
+  }
+  if (pat.mode === 'checkerRing') {
+    if (d > (pat.borderR || 7)) return accent || field;
+    const [lo, hi] = pat.checkerRing || [0, 99];
+    if (d >= lo && d <= hi && (((x + z) % 2) + 2) % 2 === 0) return accent || field;
+    return field;
+  }
+  if (pat.mode === 'checkerRim') {
+    if (d >= (pat.rimR || 7)) return field;
+    return (((x + z) % 2) + 2) % 2 === 0 ? field : (accent || field);
+  }
+  if (pat.mode === 'checker') {
+    const s = pat.checkerSize || 1, v = Math.floor(x / s), u = Math.floor(z / s);
+    return (((v + u) % 2 + 2) % 2 === 0) ? field : (accent || field);
+  }
+  if (pat.mode === 'spokes') {
+    const n = pat.spokeCount || 8, w = pat.spokeWidthDeg || 20;
+    let a = Math.atan2(z, x) / D2R; if (a < 0) a += 360;
+    const m = a % (360 / n);
+    return (m < w || m > 360 / n - w) ? (accent || field) : field;
+  }
+  if (pat.mode === 'beams') {
+    const every = pat.beamEvery || 4, ax = pat.beamAxis || 'x';
+    const c = ax === 'x' ? x : z;
+    return ((((c % every) + every) % every) === 0) ? (mats[pat.beam || 'beam'] || field) : field;
+  }
+  return field;
+}
+
+/* ---------- per-room build ---------- */
+function buildRoom(spec, tower) {
+  const errors = [], warnings = [];
+  const mats = spec.materials;
+  const grid = new Map();                          // "x,y,z" -> entry
+  const micro = [];
+  const claimed = new Map();                       // opening-claim conflicts
+  const key = (x, y, z) => x + ',' + y + ',' + z;
+  const set = (x, y, z, e) => grid.set(key(x, y, z), Object.assign({ x, y, z }, e));
+  const del = (x, y, z) => grid.delete(key(x, y, z));
+  const get = (x, y, z) => grid.get(key(x, y, z));
+  const matEntry = (matKey, role) => {
+    const m = mats[matKey]; if (!m) { errors.push('missing material key ' + matKey); return null; }
+    return { reg: m.reg, meta: m.meta | 0, role, shape: shapeOf(m.reg, m.meta) };
+  };
+
+  const discMat = tower.accentDisc, elevMat = tower.elevator;
+  const spokes = [{ type: 'tunnel', relAngleDeg: 0, widthCells: 2 }];
+  if (spec.balcony && spec.balcony.present) spokes.push({ type: 'balcony', relAngleDeg: spec.balcony.relAngleDeg, widthCells: 2 });
+  if (spec.cablePit) spokes.push({ type: 'service', relAngleDeg: spec.cablePit.relAngleDeg, widthCells: 2 });
+  const inSpoke = (x, z) => spokes.some(s => sectorHit(x, z, s.relAngleDeg));
+  const wp = spec.wallPattern || {};
+
+  /* floor y0 */
+  for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
+    const rg = RG(x, z), d = Math.hypot(x, z);
+    let e = null;
+    if (rg >= 3) {
+      const pm = patternMat(spec.floorPattern, mats, x, z, 'floor');
+      e = pm ? { reg: pm.reg, meta: pm.meta, role: d <= 3 ? 'centreDisc' : 'floor', shape: shapeOf(pm.reg, pm.meta) } : null;
+      if (d <= 3) e = { reg: discMat.reg, meta: discMat.meta, role: 'centreDisc', shape: shapeOf(discMat.reg, discMat.meta) };
+    } else if (rg === 2) e = matEntry(wp.lower || 'wallLower', 'wallBase');
+    if (e) set(x, 0, z, e);
+  }
+  set(0, 0, 0, { reg: elevMat.reg, meta: elevMat.meta, role: 'elevator', shape: shapeOf(elevMat.reg, elevMat.meta) });
+
+  /* ceiling y6 */
+  for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
+    if (RG(x, z) < 2) continue;
+    const pm = patternMat(spec.ceilingPattern, mats, x, z, 'ceiling');
+    if (pm) set(x, 6, z, { reg: pm.reg, meta: pm.meta, role: 'ceiling', shape: shapeOf(pm.reg, pm.meta) });
+  }
+
+  /* walls y1..y5 (RG2) */
+  const pilasterCells = new Set();
+  if (wp.pilasterEveryDeg) {
+    for (let a = 0; a < 360; a += wp.pilasterEveryDeg) {
+      const c = nearestCellAt(a, R - 2, 2); if (c) pilasterCells.add(c[0] + ',' + c[1]);
+    }
+  }
+  const trimRows = new Set(wp.trimRows || []);
+  for (let y = 1; y <= 5; y++) for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
+    if (RG(x, z) !== 2) continue;
+    let mk = y <= (wp.lowerH || 2) ? (wp.lower || 'wallLower') : (wp.upper || 'wallUpper');
+    let role = y <= (wp.lowerH || 2) ? 'wallLower' : 'wallUpper';
+    if (pilasterCells.has(x + ',' + z) && !trimRows.has(y) && wp.pilaster) { mk = wp.pilaster; role = 'wallPilaster'; }
+    if (trimRows.has(y) && wp.trim) { mk = wp.trim; role = 'wallTrim'; }
+    const e = matEntry(mk, role); if (e) set(x, y, z, e);
+  }
+
+  /* openings: tunnel / balcony / windows punch RG0..RG2 */
+  const openings = [];
+  function punch(name, aDeg, width, yLo, yHi, jambMatKey, floorMatKey, glassMatKey) {
+    // width2 -> tangential cell-centres pt in [-1.5,0.5]; width1 -> [-1,0]; width3 -> [-1.5,1.5]
+    const inWin = pt => pt >= (width === 1 ? -1 : -1.5) && pt <= (width === 1 ? 0 : 0.5) + (width - 2);
+    const cells = [];
+    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+      const rg = RG(x, z); if (rg < 0 || rg > 2) continue;
+      const { pr, pt } = ptPr(x, z, aDeg);
+      if (pr <= 0 || !inWin(pt)) continue;
+      cells.push([x, z, rg]);
+    }
+    for (const [x, z] of cells) for (let y = yLo; y <= yHi; y++) {
+      const k = key(x, y, z);
+      if (claimed.has(k) && claimed.get(k) !== name) errors.push(name + ' overlaps ' + claimed.get(k) + ' at ' + k);
+      claimed.set(k, name);
+      if (glassMatKey && RG(x, z) === 2) { const e = matEntry(glassMatKey, 'windowGlass'); if (e) set(x, y, z, e); }
+      else del(x, y, z);
+    }
+    // jambs + lintel + sill (RG2 cells just outside the interval / rows above+below)
+    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+      if (RG(x, z) !== 2) continue;
+      const { pr, pt } = ptPr(x, z, aDeg); if (pr <= 0) continue;
+      const side = (pt > (width === 1 ? 0 : 0.5) + (width - 2) && pt <= (width === 1 ? 1 : 1.5) + (width - 2)) ||
+                   (pt < (width === 1 ? -1 : -1.5) && pt >= (width === 1 ? -2 : -2.5));
+      const inSpan = pt >= (width === 1 ? -1 : -1.5) && pt <= (width === 1 ? 0 : 0.5) + (width - 2);
+      if (jambMatKey && (side)) for (let y = yLo; y <= yHi; y++) { const e = matEntry(jambMatKey, 'jamb'); if (e && !claimed.has(key(x, y, z))) set(x, y, z, e); }
+      if (jambMatKey && inSpan && yHi + 1 <= 5) { const e = matEntry(jambMatKey, 'lintel'); if (e) set(x, yHi + 1, z, e); }
+      if (jambMatKey && inSpan && yLo - 1 >= 1) { const e = matEntry(jambMatKey, 'sill'); if (e) set(x, yLo - 1, z, e); }
+    }
+    if (floorMatKey) for (const [x, z] of cells) { const e = matEntry(floorMatKey, 'threshold'); if (e) set(x, 0, z, e); }
+    openings.push({ name, relAngleDeg: aDeg, widthCells: width, yLo, yHi, cells: cells.length });
+    return cells;
+  }
+
+  punch('stairTunnel', 0, 2, 1, 2, 'stairWall', 'stairWall', null);
+  if (spec.balcony && spec.balcony.present) {
+    const b = spec.balcony;
+    const cells = punch('balcony', b.relAngleDeg, b.widthCells || 2, 1, 2, b.jamb || 'wallTrim', b.threshold || 'floorAccent', null);
+    // deck stub outside bark (RG -1..-3) at y0 + corbels at y-1
+    for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
+      const rg = RG(x, z); if (rg >= 0 || rg < -5) continue;
+      const { pr, pt } = ptPr(x, z, b.relAngleDeg);
+      if (pr <= 0 || pt < -1.5 || pt > 0.5) continue;
+      if (b.deck) { const e = matEntry(b.deck, 'balconyDeckStub'); if (e) set(x, 0, z, e); }
+      if (rg <= -2 && b.corbel) { const e = matEntry(b.corbel, 'balconyCorbel'); if (e) set(x, -1, z, e); }
+    }
+    void cells;
+  }
+  const win = spec.windows;
+  if (win) for (const a of win.relAnglesDeg)
+    punch('window' + a, a, win.widthCells || 2, win.sillY || 2, (win.sillY || 2) + (win.heightCells || 2) - 1, win.frame || 'windowFrame', null, win.glass || 'windowGlass');
+
+  /* cable pit (RG2 only; RG1 cavity + RG0 bark behind stay) */
+  if (spec.cablePit) {
+    const p = spec.cablePit, w = p.widthCells || 2, yLo = p.sillY || 1, yHi = yLo + (p.heightCells || 2) - 1;
+    let n = 0;
+    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+      if (RG(x, z) !== 2) continue;
+      const { pr, pt } = ptPr(x, z, p.relAngleDeg);
+      const inSpan = pt >= (w === 1 ? -1 : -1.5) && pt <= (w === 1 ? 0 : 0.5) + (w - 2);
+      if (pr <= 0 || !inSpan) continue;
+      // inward facing = toward centre (cardinal dominant)
+      const dx = Math.abs(x) >= Math.abs(z) ? -Math.sign(x) : 0, dz = dx ? 0 : -Math.sign(z);
+      for (let y = yLo; y <= yHi; y++) {
+        const k = key(x, y, z);
+        if (claimed.has(k)) errors.push('cablePit overlaps ' + claimed.get(k) + ' at ' + k);
+        claimed.set(k, 'cablePit'); n++;
+        const mm = mats[p.material || 'pitDoorMaterial'] || mats.pitDoorMaterial;
+        set(x, y, z, { reg: p.door, meta: 0, role: 'cablePitDoor', shape: 'thin', textureViaMaterial: true,
+          material: mm ? { reg: mm.reg, meta: mm.meta } : null, facing: { dx, dz } });
+      }
+      if (p.frame) for (let y = yLo; y <= yHi; y++) for (const [ox, oz] of [[1,0],[-1,0],[0,1],[0,-1]]) {
+        const fx = x + ox, fz = z + oz;
+        if (RG(fx, fz) === 2 && !claimed.has(key(fx, y, fz))) { const e = matEntry(p.frame, 'pitFrame'); if (e) set(fx, y, fz, e); }
+      }
+    }
+    if (!n) { // width-1 interval can miss every RG2 cell diagonally; fall back to the nearest RG2 cell on-axis
+      const c = nearestCellAt(p.relAngleDeg, R - 2, 2);
+      const mm = mats[p.material || 'pitDoorMaterial'] || mats.pitDoorMaterial;
+      const dx = Math.abs(c[0]) >= Math.abs(c[1]) ? -Math.sign(c[0]) : 0, dz = dx ? 0 : -Math.sign(c[1]);
+      for (let y = yLo; y <= yHi; y++) set(c[0], y, c[1], { reg: p.door, meta: 0, role: 'cablePitDoor', shape: 'thin',
+        textureViaMaterial: true, material: mm ? { reg: mm.reg, meta: mm.meta } : null, facing: { dx, dz } });
+      warnings.push('cablePit width-1 interval voxelised empty; used nearest RG2 cell ' + c);
+      n = yHi - yLo + 1;
+    }
+    openings.push({ name: 'cablePit', relAngleDeg: p.relAngleDeg, widthCells: w, yLo, yHi, cells: n });
+  }
+
+  /* underfloor trapdoor (Carpenter hatch flush in floor) */
+  if (spec.trapdoor) {
+    const t = spec.trapdoor, [tx, tz] = polar(t.relAngleDeg, t.radius);
+    const c = nearestCellAt(t.relAngleDeg, t.radius, null);
+    if (!c || RG(c[0], c[1]) < 3) errors.push('trapdoor cell not interior RG>=3 at ' + c);
+    else if (Math.hypot(c[0], c[1]) <= 3) errors.push('trapdoor inside centre disc');
+    else {
+      const mm = mats[t.material || 'trapdoorMaterial'] || mats.trapdoorMaterial;
+      set(c[0], 0, c[1], { reg: 'CarpentersBlocks:blockCarpentersHatch', meta: 0, role: 'underfloorTrapdoor',
+        shape: 'flat', textureViaMaterial: true, material: mm ? { reg: mm.reg, meta: mm.meta } : null });
+      void tx; void tz;
+    }
+  }
+
+  /* lighting fixtures */
+  for (const fx of (spec.lighting || [])) {
+    const e0 = matEntry(fx.mat || 'light', 'light'); if (!e0) continue;
+    if (fx.type === 'sconce') {
+      for (const a of fx.relAnglesDeg) {
+        const c = nearestCellAt(a, R - 2, 2); if (!c) continue;
+        const cur = get(c[0], fx.y || 3, c[1]);
+        if (!cur) { warnings.push('sconce at ' + a + 'deg lands on opening/air - skipped'); continue; }
+        if (claimed.has(key(c[0], fx.y || 3, c[1]))) { warnings.push('sconce at ' + a + 'deg on opening - skipped'); continue; }
+        set(c[0], fx.y || 3, c[1], e0);
+      }
+    } else if (fx.type === 'ceilingInset') {
+      for (const a of fx.relAnglesDeg) {
+        const c = nearestCellAt(a, fx.radius || 5, null); if (c) set(c[0], 6, c[1], e0);
+      }
+    } else if (fx.type === 'floorInset') {
+      for (const a of fx.relAnglesDeg) {
+        const c = nearestCellAt(a, fx.radius || 6, 3); if (!c) continue;
+        if (Math.hypot(c[0], c[1]) <= 3) { warnings.push('floorInset inside disc skipped'); continue; }
+        const cur2 = get(c[0], 0, c[1]);
+        if (cur2 && cur2.role === 'underfloorTrapdoor') { warnings.push('floorInset would cover trapdoor - skipped'); continue; }
+        set(c[0], 0, c[1], Object.assign({}, e0, { role: 'floorInsetLight' }));
+      }
+    } else if (fx.type === 'wallBand') {
+      for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
+        if (RG(x, z) !== 2) continue;
+        let a = Math.atan2(z, x) / D2R; if (a < 0) a += 360; a = (a - (fx.phaseDeg || 0) + 360) % 360;
+        if (a % (fx.everyDeg || 45) < (fx.everyDeg || 45) * 0.18 && !claimed.has(key(x, fx.y || 4, z)))
+          set(x, fx.y || 4, z, e0);
+      }
+    }
+  }
+
+  /* microblock trim panels (cover on interior face of a wall cell; part lives in the interior neighbour cell) */
+  const microSpec = spec.microTrim;
+  if (microSpec && microSpec.mat) {
+    const mm = mats[microSpec.mat]; if (!mm) errors.push('microTrim material missing');
+    const inwardNeighbour = (x, z) => {
+      for (const [dx, dz] of [[1,0],[-1,0],[0,1],[0,-1]]) {
+        const nx = x + dx, nz = z + dz;
+        if (RG(nx, nz) >= 3 && Math.hypot(nx, nz) < Math.hypot(x, z)) return [nx, nz, dx, dz];
+      }
+      return null;
+    };
+    const spans = [];
+    if ((microSpec.places || []).includes('wallRail') && wp.trimRows)
+      for (const y of wp.trimRows) spans.push({ y, kind: 'wall' });
+    if ((microSpec.places || []).includes('windowSill') && win)
+      for (const a of win.relAnglesDeg) {
+        const c = nearestCellAt(a, R - 2, 2);
+        if (c) spans.push({ y: Math.max(1, (win.sillY || 2) - 1), around: c, kind: 'sill' });
+      }
+    for (const sp of spans) {
+      for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
+        if (RG(x, z) !== 2 || claimed.has(key(x, sp.y, z))) continue;
+        if (sp.around && Math.hypot(x - sp.around[0], z - sp.around[1]) > 1.6) continue;
+        const nb = inwardNeighbour(x, z); if (!nb) continue;
+        const [nx, nz, dx, dz] = nb;
+        if (inSpoke(nx, nz)) continue;
+        micro.push({ x: nx, y: sp.y, z: nz, reg: mm.reg, meta: mm.meta, role: 'microTrim',
+          part: { type: 'cover', thicknessEighths: microSpec.thicknessEighths || 2, face: { dx: -dx, dz: -dz },
+                  against: [x, sp.y, z] } });
+      }
+    }
+  }
+
+  /* ---------- validation ---------- */
+  const texMissing = new Map();
+  const checkMat = (reg, meta, where) => {
+    if (!blockSet.has(reg + '|' + meta)) errors.push('unknown block ' + reg + '@' + meta + ' (' + where + ')');
+    const t = texCheck(reg, meta & 15);
+    if (!t.ok) texMissing.set(reg + '@' + meta + ' :: ' + t.why + ' icon=' + t.icon, true);
+  };
+  for (const [k, m] of Object.entries(mats)) if (m) checkMat(m.reg, m.meta | 0, 'materials.' + k);
+  checkMat(tower.accentDisc.reg, tower.accentDisc.meta, 'tower.accentDisc');
+  checkMat(tower.elevator.reg, tower.elevator.meta, 'tower.elevator');
+  for (const e of grid.values()) {
+    if (e.textureViaMaterial) { if (e.material) checkMat(e.material.reg, e.material.meta, e.role + ' material'); }
+    if (e.y >= 1 && e.y <= 5 && Math.hypot(e.x, e.z) <= 3) errors.push('block in centre disc at ' + e.x + ',' + e.y + ',' + e.z);
+    if (e.y >= 1 && e.y <= 5 && RG(e.x, e.z) >= 3 && inSpoke(e.x, e.z)) errors.push('block in no-build spoke at ' + e.x + ',' + e.y + ',' + e.z);
+  }
+  for (const mc of micro) {
+    if (mc.y >= 1 && mc.y <= 5 && Math.hypot(mc.x, mc.z) <= 3) errors.push('micro in centre disc');
+    if (inSpoke(mc.x, mc.z)) errors.push('micro in no-build spoke');
+  }
+  // angular separation report (features vs tunnel=0)
+  const feats = [{ n: 'tunnel', a: 0 }];
+  if (win) for (const a of win.relAnglesDeg) feats.push({ n: 'window', a });
+  if (spec.balcony && spec.balcony.present) feats.push({ n: 'balcony', a: spec.balcony.relAngleDeg });
+  if (spec.cablePit) feats.push({ n: 'cablePit', a: spec.cablePit.relAngleDeg });
+  for (let i = 0; i < feats.length; i++) for (let j = i + 1; j < feats.length; j++) {
+    const d = angDistDeg(feats[i].a, feats[j].a);
+    const min = (feats[i].n === 'window' && feats[j].n === 'window') ? 30 : 45;
+    if (d < min) warnings.push('angle crowding: ' + feats[i].n + '@' + feats[i].a + ' vs ' + feats[j].n + '@' + feats[j].a + ' = ' + d + 'deg (< ' + min + ')');
+  }
+
+  const blocks = [...grid.values()].sort((a, b) => a.y - b.y || a.z - b.z || a.x - b.x);
+  return { spec, blocks, micro, openings, spokes, errors, warnings,
+           texMissing: [...texMissing.keys()] };
+}
+
+/* ---------- BOM ---------- */
+function bom(room) {
+  const agg = new Map();
+  const add = (reg, meta, extra) => {
+    const k = reg + '@' + meta + (extra ? '|' + extra : '');
+    const e = agg.get(k) || { reg, meta, material: extra || null, count: 0 };
+    e.count++; agg.set(k, e);
+  };
+  for (const b of room.blocks) {
+    if (b.textureViaMaterial) add(b.reg, b.meta, b.role + ' copies ' + (b.material ? b.material.reg + '@' + b.material.meta : '?'));
+    else add(b.reg, b.meta, null);
+  }
+  for (const m of room.micro) add('ForgeMicroblock:' + m.reg.replace(':', '_'), m.meta, 'microblock cover x' + (m.part.thicknessEighths || 2) + '/8 material ' + m.reg + '@' + m.meta);
+  const rows = [...agg.values()].sort((a, b) => b.count - a.count)
+    .map(e => Object.assign(e, { stacks: Math.ceil(e.count / 64),
+      display: (blockInfo.get(e.reg + '|' + e.meta) || [])[1] || e.reg }));
+  return rows;
+}
+
+/* ---------- main ---------- */
+const specFile = JSON.parse(fs.readFileSync(path.join(__dirname, 'rooms.json'), 'utf8'));
+const tower = specFile.tower;
+let failed = false;
+for (const spec of specFile.rooms) {
+  if (onlyId && spec.id !== onlyId) continue;
+  const room = buildRoom(spec, tower);
+  const rows = bom(room);
+  const matSummary = {};
+  for (const [k, m] of Object.entries(spec.materials)) if (m) matSummary[k] = {
+    reg: m.reg, meta: m.meta, display: (blockInfo.get(m.reg + '|' + (m.meta | 0)) || [])[1] || null,
+    shape: shapeOf(m.reg, m.meta), texture: texCheck(m.reg, m.meta).icon };
+  const status = room.errors.length || room.texMissing.length ? 'FAIL' : 'OK';
+  console.log('[' + status + '] ' + spec.id + ': blocks=' + room.blocks.length + ' micro=' + room.micro.length +
+    ' bomRows=' + rows.length + (room.errors.length ? ' errors=' + room.errors.length : '') +
+    (room.texMissing.length ? ' TEXMISSING=' + room.texMissing.length : ''));
+  room.errors.forEach(e => console.log('   ERR ' + e));
+  room.texMissing.forEach(e => console.log('   TEX ' + e));
+  room.warnings.forEach(e => console.log('   warn ' + e));
+  if (status === 'FAIL') failed = true;
+  if (mode === 'check') continue;
+
+  const dir = path.join(__dirname, spec.id);
+  fs.mkdirSync(path.join(dir, 'renders'), { recursive: true });
+  const plan = {
+    room: spec.id, name: spec.name,
+    coordinateSystem: { origin: 'elevator cell (0,0,0); y=0 floor surface block layer; y1..y5 room air; y6 ceiling; y-1..-2 plenum below',
+      angles: 'relative to stair tunnel mouth (rel 0 deg = tunnel, generator-fixed); atan2(z,x): 0=+X, 90=+Z',
+      trunkRadius: R, floorToFloor: 9, ringMap: 'RG0 bark, RG1 cable cavity, RG2 inner wall, RG>=3 interior' },
+    towerAccent: tower,
+    openings: room.openings, noBuildSpokes: room.spokes,
+    blocks: room.blocks, microblocks: room.micro,
+  };
+  fs.writeFileSync(path.join(dir, 'plan.json'), JSON.stringify(plan, null, 1));
+  fs.writeFileSync(path.join(dir, 'bill_of_materials.json'), JSON.stringify(
+    { room: spec.id, totalBlocks: room.blocks.length, microblockParts: room.micro.length, items: rows }, null, 1));
+  const md = ['# Bill of material — ' + spec.id + ' (' + spec.name + ')', '',
+    'Total plan blocks: **' + room.blocks.length + '** · microblock trim parts: **' + room.micro.length + '**', '',
+    '| block (registry@meta) | display | count | stacks (64) | note |', '|---|---|---:|---:|---|',
+    ...rows.map(r => '| `' + r.reg + '@' + r.meta + '` | ' + r.display + ' | ' + r.count + ' | ' + r.stacks + ' | ' + (r.material || '') + ' |'),
+    '', 'Carpenter\'s blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.',
+    'Microblock covers: one Forge microblock item per part (Schematica-Plus printer supported, see ../MICROBLOCKS.md).', ''].join('\n');
+  fs.writeFileSync(path.join(dir, 'bill_of_materials.md'), md);
+  const metaOut = {
+    id: spec.id, name: spec.name, theme: spec.theme, mood: spec.mood || null,
+    balcony: spec.balcony && spec.balcony.present ? { present: true, relAngleDeg: spec.balcony.relAngleDeg, widthCells: spec.balcony.widthCells || 2, heightCells: 2, passageLook: spec.balcony.passage || null } : { present: false },
+    windows: win0(spec), cablePit: spec.cablePit || null, underfloorTrapdoor: spec.trapdoor || null,
+    tunnel: { relAngleDeg: 0, note: 'generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement', stairWall: matSummary.stairWall },
+    materials: matSummary, lighting: spec.lighting || [],
+    patterns: { floor: spec.floorPattern, ceiling: spec.ceilingPattern, wall: spec.wallPattern },
+    noBuildSpokes: room.spokes,
+    centreKeepClear: { discRadius: 3, cells: 29, accentDisc: tower.accentDisc, elevator: tower.elevator },
+    progression: spec.progression || {},
+    textureCheck: { ok: !room.texMissing.length, missing: room.texMissing,
+      note: 'CarpentersBlocks verify via copied material (placeholder icon in dump).' },
+    validation: { ok: !room.errors.length, errors: room.errors, warnings: room.warnings },
+    counts: { blocks: room.blocks.length, microblockParts: room.micro.length, openings: room.openings },
+    integration: [
+      'Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.',
+      'Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.',
+      'Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).',
+      'Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side.',
+    ],
+    notes: spec.notes || '',
+  };
+  fs.writeFileSync(path.join(dir, 'metadata.json'), JSON.stringify(metaOut, null, 1));
+}
+function win0(spec) {
+  if (!spec.windows) return null; const w = spec.windows;
+  return { count: w.relAnglesDeg.length, relAnglesDeg: w.relAnglesDeg, widthCells: w.widthCells || 2,
+    heightCells: w.heightCells || 2, sillY: w.sillY || 2 };
+}
+process.exitCode = failed ? 1 : 0;

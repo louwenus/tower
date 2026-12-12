@@ -1,0 +1,323 @@
+{
+ "id": "02-alchemical-stillroom",
+ "name": "Alchemical Stillroom",
+ "theme": "Steampunk-magic stillroom: copper/bronze/amber, warm tallow-candle and flat-lamp light",
+ "mood": "Warm, busy, alembic-noir; amber glow against dark wood and copper",
+ "balcony": {
+  "present": false
+ },
+ "windows": {
+  "count": 2,
+  "relAnglesDeg": [
+   90,
+   270
+  ],
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 3
+ },
+ "cablePit": {
+  "relAngleDeg": 180,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersGarageDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "underfloorTrapdoor": {
+  "relAngleDeg": 180,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "tunnel": {
+  "relAngleDeg": 0,
+  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "stairWall": {
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "display": "Nether Bricks",
+   "shape": "cube",
+   "texture": "minecraft:nether_brick"
+  }
+ },
+ "materials": {
+  "floor": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "display": "Greatwood Planks",
+   "shape": "cube",
+   "texture": "thaumcraft:planks_greatwood"
+  },
+  "floorAccent": {
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "display": "Block of Bronze",
+   "shape": "cube",
+   "texture": "forestry:storage/bronze"
+  },
+  "ceiling": {
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "display": "Dark Oak Planks",
+   "shape": "cube",
+   "texture": "minecraft:planks_big_oak"
+  },
+  "ceilingAccent": {
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "display": "Amber Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:amberbrick"
+  },
+  "beam": {
+   "reg": "TConstruct:MetalBlock",
+   "meta": 3,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "tinker:compressed_copper"
+  },
+  "wallLower": {
+   "reg": "TConstruct:MetalBlock",
+   "meta": 3,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "tinker:compressed_copper"
+  },
+  "wallUpper": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 5,
+   "display": "Tallow Block",
+   "shape": "cube",
+   "texture": "thaumcraft:tallowblock"
+  },
+  "wallTrim": {
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "display": "Block of Bronze",
+   "shape": "cube",
+   "texture": "forestry:storage/bronze"
+  },
+  "windowGlass": {
+   "reg": "minecraft:stained_glass",
+   "meta": 1,
+   "display": "Orange Stained Glass",
+   "shape": "cube",
+   "texture": "minecraft:glass_orange"
+  },
+  "windowFrame": {
+   "reg": "TConstruct:MetalBlock",
+   "meta": 3,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "tinker:compressed_copper"
+  },
+  "stairWall": {
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "display": "Nether Bricks",
+   "shape": "cube",
+   "texture": "minecraft:nether_brick"
+  },
+  "pitDoorMaterial": {
+   "reg": "TConstruct:MetalBlock",
+   "meta": 3,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "tinker:compressed_copper"
+  },
+  "trapdoorMaterial": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "display": "Greatwood Planks",
+   "shape": "cube",
+   "texture": "thaumcraft:planks_greatwood"
+  },
+  "light": {
+   "reg": "Ztones:lampf",
+   "meta": 0,
+   "display": "Flat Lamp",
+   "shape": "cube",
+   "texture": "ztones:lampf"
+  },
+  "lightAccent": {
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "display": "White Tallow Candle",
+   "shape": "slab",
+   "texture": "thaumcraft:candle"
+  },
+  "microTrim": {
+   "reg": "TConstruct:MetalBlock",
+   "meta": 3,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "tinker:compressed_copper"
+  }
+ },
+ "lighting": [
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "radius": 6
+  },
+  {
+   "type": "sconce",
+   "mat": "lightAccent",
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "y": 4
+  }
+ ],
+ "patterns": {
+  "floor": {
+   "mode": "rings",
+   "field": "floor",
+   "accent": "floorAccent",
+   "accentRadii": [
+    [
+     4.01,
+     5
+    ],
+    [
+     7.01,
+     99
+    ]
+   ]
+  },
+  "ceiling": {
+   "mode": "ringsWithStars",
+   "field": "ceiling",
+   "accent": "ceilingAccent",
+   "accentRadii": [
+    [
+     6.01,
+     7.5
+    ]
+   ],
+   "accent2": "beam",
+   "accentAngles": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "accentRadius": 4.5
+  },
+  "wall": {
+   "lowerH": 2,
+   "lower": "wallLower",
+   "upper": "wallUpper",
+   "trim": "wallTrim",
+   "trimRows": [
+    3
+   ],
+   "pilaster": "wallLower",
+   "pilasterEveryDeg": 45
+  }
+ },
+ "noBuildSpokes": [
+  {
+   "type": "tunnel",
+   "relAngleDeg": 0,
+   "widthCells": 2
+  },
+  {
+   "type": "service",
+   "relAngleDeg": 180,
+   "widthCells": 2
+  }
+ ],
+ "centreKeepClear": {
+  "discRadius": 3,
+  "cells": 29,
+  "accentDisc": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4
+  },
+  "elevator": {
+   "reg": "OpenBlocks:elevator",
+   "meta": 0
+  }
+ },
+ "progression": {
+  "tier": "late MV (GregTech) / early-mid Thaumcraft (alembic tier)",
+  "notes": "Copper/bronze are base metals (TConstruct/Forestry blocks used sparingly as wall band/rings); tallow candles are early TC; Ztones flat lamps are cheap stone lamps. No Botania push.",
+  "pushes": [
+   "Bronze floor rings (Forestry block) are the priciest element: limit to r>7 border + mid ring only, not full field."
+  ]
+ },
+ "textureCheck": {
+  "ok": true,
+  "missing": [],
+  "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "counts": {
+  "blocks": 864,
+  "microblockParts": 42,
+  "openings": [
+   {
+    "name": "stairTunnel",
+    "relAngleDeg": 0,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "window90",
+    "relAngleDeg": 90,
+    "widthCells": 2,
+    "yLo": 3,
+    "yHi": 4,
+    "cells": 7
+   },
+   {
+    "name": "window270",
+    "relAngleDeg": 270,
+    "widthCells": 2,
+    "yLo": 3,
+    "yHi": 4,
+    "cells": 7
+   },
+   {
+    "name": "cablePit",
+    "relAngleDeg": 180,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 6
+   }
+  ]
+ },
+ "integration": [
+  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
+  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
+  "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
+ ],
+ "notes": "Separations: tunnel0, windows90/270 (90deg from tunnel and pit180), pit180 opposite tunnel. No balcony spoke. Carpenter garage/hatch texture via copied copper/greatwood (verified). Fallback if Ztones lamp emissive is too low in-game: swap ceiling ring cells to minecraft:glowstone (verified) without pattern change."
+}

@@ -1,0 +1,8998 @@
+{
+ "room": "05-thaumium-workshop",
+ "name": "Thaumium Workshop",
+ "coordinateSystem": {
+  "origin": "elevator cell (0,0,0); y=0 floor surface block layer; y1..y5 room air; y6 ceiling; y-1..-2 plenum below",
+  "angles": "relative to stair tunnel mouth (rel 0 deg = tunnel, generator-fixed); atan2(z,x): 0=+X, 90=+Z",
+  "trunkRadius": 11,
+  "floorToFloor": 9,
+  "ringMap": "RG0 bark, RG1 cable cavity, RG2 inner wall, RG>=3 interior"
+ },
+ "towerAccent": {
+  "accentDisc": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4
+  },
+  "elevator": {
+   "reg": "OpenBlocks:elevator",
+   "meta": 0
+  },
+  "accentColour": "purple (single colour for whole build, centre/elevator zones)",
+  "accentColourNote": "Purple: Thaumium Block disc (renders true muted purple). Rejected on visual check: Purple Terracotta (salmon-pink), Purple Wool (vivid magenta), Ztones Cray@10 (pink under scene lighting)."
+ },
+ "openings": [
+  {
+   "name": "stairTunnel",
+   "relAngleDeg": 0,
+   "widthCells": 2,
+   "yLo": 1,
+   "yHi": 2,
+   "cells": 7
+  },
+  {
+   "name": "balcony",
+   "relAngleDeg": 140,
+   "widthCells": 2,
+   "yLo": 1,
+   "yHi": 2,
+   "cells": 8
+  },
+  {
+   "name": "window70",
+   "relAngleDeg": 70,
+   "widthCells": 2,
+   "yLo": 2,
+   "yHi": 4,
+   "cells": 8
+  },
+  {
+   "name": "window300",
+   "relAngleDeg": 300,
+   "widthCells": 2,
+   "yLo": 2,
+   "yHi": 4,
+   "cells": 8
+  },
+  {
+   "name": "cablePit",
+   "relAngleDeg": 230,
+   "widthCells": 2,
+   "yLo": 1,
+   "yHi": 2,
+   "cells": 6
+  }
+ ],
+ "noBuildSpokes": [
+  {
+   "type": "tunnel",
+   "relAngleDeg": 0,
+   "widthCells": 2
+  },
+  {
+   "type": "balcony",
+   "relAngleDeg": 140,
+   "widthCells": 2
+  },
+  {
+   "type": "service",
+   "relAngleDeg": 230,
+   "widthCells": 2
+  }
+ ],
+ "blocks": [
+  {
+   "x": -11,
+   "y": -1,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 10,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": 10,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": 10,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": 11,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 11,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": 11,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": 12,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": 12,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 12,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -5,
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "meta": 0,
+   "role": "underfloorTrapdoor",
+   "shape": "flat",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Thaumcraft:blockWoodenDevice",
+    "meta": 6
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -5,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "reg": "OpenBlocks:elevator",
+   "meta": 0,
+   "role": "elevator",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 5,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 5,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -13,
+   "y": 0,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": 0,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -14,
+   "y": 0,
+   "z": 12,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -13,
+   "y": 0,
+   "z": 12,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": 0,
+   "z": 12,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -6,
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Thaumcraft:blockCosmeticSolid",
+    "meta": 4
+   },
+   "facing": {
+    "dx": 1,
+    "dz": 0
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -6,
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Thaumcraft:blockCosmeticSolid",
+    "meta": 4
+   },
+   "facing": {
+    "dx": 0,
+    "dz": 1
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -5,
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Thaumcraft:blockCosmeticSolid",
+    "meta": 4
+   },
+   "facing": {
+    "dx": 1,
+    "dz": 0
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -6,
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Thaumcraft:blockCosmeticSolid",
+    "meta": 4
+   },
+   "facing": {
+    "dx": 1,
+    "dz": 0
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -6,
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Thaumcraft:blockCosmeticSolid",
+    "meta": 4
+   },
+   "facing": {
+    "dx": 0,
+    "dz": 1
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -5,
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Thaumcraft:blockCosmeticSolid",
+    "meta": 4
+   },
+   "facing": {
+    "dx": 1,
+    "dz": 0
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -9,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": 0,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 9,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  }
+ ],
+ "microblocks": [
+  {
+   "x": 0,
+   "y": 3,
+   "z": -8,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    },
+    "against": [
+     0,
+     3,
+     -9
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    },
+    "against": [
+     -2,
+     3,
+     -8
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -8,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -1,
+     3,
+     -8
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -8,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     1,
+     3,
+     -8
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    },
+    "against": [
+     2,
+     3,
+     -8
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    },
+    "against": [
+     -4,
+     3,
+     -7
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -3,
+     3,
+     -7
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -5,
+     3,
+     -6
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     5,
+     3,
+     -6
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -5,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     6,
+     3,
+     -5
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -4,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -7,
+     3,
+     -4
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -4,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     7,
+     3,
+     -4
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -3,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -7,
+     3,
+     -3
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -3,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     7,
+     3,
+     -3
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -2,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -8,
+     3,
+     -2
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -2,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     8,
+     3,
+     -2
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -1,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -8,
+     3,
+     -1
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -9,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 1,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -8,
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 1,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     8,
+     3,
+     1
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 2,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -8,
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 2,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     8,
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -7,
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     7,
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -7,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     7,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 5,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     6,
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -5,
+     3,
+     6
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     5,
+     3,
+     6
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     -4,
+     3,
+     7
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -3,
+     3,
+     7
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     -2,
+     3,
+     8
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -1,
+     3,
+     8
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     1,
+     3,
+     8
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     2,
+     3,
+     8
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     0,
+     3,
+     9
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     3,
+     1,
+     7
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     4,
+     1,
+     7
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     2,
+     1,
+     8
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -6,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    },
+    "against": [
+     4,
+     1,
+     -7
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -6,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     5,
+     1,
+     -6
+    ]
+   }
+  }
+ ]
+}

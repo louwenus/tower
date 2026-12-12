@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Room render</title>
+<style>
+  html,body{margin:0;background:#14100c;color:#e8dfcf;font-family:"DejaVu Sans",Arial,sans-serif;height:100%}
+  #hud{position:fixed;left:10px;top:8px;z-index:5;font-size:13px;background:#000a;padding:6px 10px;border-radius:4px;max-width:70%}
+  canvas{display:block}
+</style>
+</head>
+<body>
+<div id="hud">loading…</div>
+<script src="../../three.min.js"></script>
+<script src="../../gtnh_meta.js"></script>
+<script src="../../gtnh_textures.js"></script>
+<script>
+(function(){
+'use strict';
+const META=window.GTNH_META||{}, TEX=window.GTNH_TEXTURES||{}, DATA=window.GTNH_TEXTURE_DATA||[];
+const q=new URLSearchParams(location.search);
+const room=q.get('room')||'00-test', view=q.get('view')||'orbit';
+const hud=document.getElementById('hud');
+function info(reg,meta){const m=META[reg];if(!m)return{shape:'cube',color:'#ff00ff',icon:null};
+  const i=(meta|0)&15;return{shape:(m.shapes&&m.shapes[i])||m.shape||'cube',color:(m.colors&&m.colors[i])||'#ffffff',icon:(m.icons&&m.icons[i])||null};}
+function iconUrl(reg,meta){const i=info(reg,meta);if(!i.icon)return null;const v=TEX[i.icon];
+  return typeof v==='number'?(DATA[v]||null):(v||null);}
+const matCache=new Map(), texProm=[];
+function material(reg,meta,role){
+  const key=reg+'@'+meta+'|'+role; if(matCache.has(key))return matCache.get(key);
+  const i=info(reg,meta), url=iconUrl(reg,meta);
+  const glass=/glass|pane/.test(reg+' '+((META[reg]||{}).displays||[])[meta&15]||'');
+  let m;
+  if(url){ const img=new Image(); const tex=new THREE.Texture(img);
+    tex.magFilter=THREE.NearestFilter; tex.minFilter=THREE.NearestFilter; tex.generateMipmaps=false;
+    tex.wrapS=tex.wrapT=THREE.RepeatWrapping;
+    texProm.push(new Promise(r=>{img.onload=()=>{tex.needsUpdate=true;r();}; img.onerror=()=>r();}));
+    img.src=url;
+    m=new THREE.MeshLambertMaterial({map:tex,transparent:glass,opacity:glass?0.55:1,depthWrite:!glass});
+  } else m=new THREE.MeshLambertMaterial({color:i.color||'#ff00ff'});
+  matCache.set(key,m); return m;
+}
+/* ring map for bark context shell (orbit view only) */
+function barkCells(openSet, openings){
+  const R=11,LIM=16,W=2*LIM+1,inside=new Uint8Array(W*W),idx=(x,z)=>(z+LIM)*W+x+LIM;
+  for(let z=-LIM;z<=LIM;z++)for(let x=-LIM;x<=LIM;x++)if(x*x+z*z<=(R+0.5)*(R+0.5))inside[idx(x,z)]=1;
+  function bfs(src){const d=new Int16Array(W*W).fill(-1);let qq=[];
+    for(let i=0;i<W*W;i++)if(inside[i]===src){d[i]=0;qq.push(i);}
+    while(qq.length){const nq=[];for(const i of qq){const x=(i%W)-LIM,z=((i/W)|0)-LIM;
+      for(let dz=-1;dz<=1;dz++)for(let dx=-1;dx<=1;dx++){if(!dx&&!dz)continue;const nx=x+dx,nz=z+dz;
+        if(nx<-LIM||nx>LIM||nz<-LIM||nz>LIM)continue;const j=idx(nx,nz);if(d[j]<0){d[j]=d[i]+1;nq.push(j);}}}qq=nq;}return d;}
+  const dOut=bfs(0),out=[];
+  const inOpening=(x,y,z)=>{
+    for(const o of (openings||[])){ if(o.name==='cablePit')continue;
+      const a=o.relAngleDeg*Math.PI/180, pr=x*Math.cos(a)+z*Math.sin(a), pt=-x*Math.sin(a)+z*Math.cos(a);
+      const w=o.widthCells||2, lo=w===1?-1:-1.5, hi=w===1?0:0.5+(w-2);
+      if(pr>0&&pt>=lo&&pt<=hi&&y>=o.yLo&&y<=o.yHi)return true; }
+    return false;
+  };
+  for(let z=-LIM;z<=LIM;z++)for(let x=-LIM;x<=LIM;x++){if(!inside[idx(x,z)])continue;
+    if(dOut[idx(x,z)]-1!==0)continue;
+    for(let y=0;y<=6;y++)if(!openSet.has(x+','+y+','+z)&&!inOpening(x,y,z))out.push([x,y,z]);}
+  return out;
+}
+function shapeGeom(shape){
+  if(shape==='slab'||shape==='slab_top')return new THREE.BoxGeometry(1,0.5,1);
+  if(shape==='flat')return new THREE.BoxGeometry(1,0.12,1);
+  if(shape==='thin')return new THREE.BoxGeometry(1,1,0.14);
+  if(shape==='pane')return new THREE.BoxGeometry(1,1,0.08);
+  if(shape==='fence')return new THREE.BoxGeometry(1,1,0.3);
+  if(shape==='small')return new THREE.BoxGeometry(0.55,0.55,0.55);
+  return new THREE.BoxGeometry(1,1,1);
+}
+function yOff(shape){return (shape==='slab')?0.25:(shape==='slab_top')?0.75:(shape==='flat')?0.06:0.5;}
+function buildScene(plan){
+  const s=new THREE.Scene(); s.background=new THREE.Color('#211a13');
+  s.add(new THREE.HemisphereLight(0xfff0d0,0x2b2115,0.85));
+  const dir=new THREE.DirectionalLight(0xffe6bd,0.75); dir.position.set(35,70,30); s.add(dir);
+  const amb=new THREE.AmbientLight(0xfff2dd,0.18); s.add(amb);
+  const root=new THREE.Group(); s.add(root);
+  const hideCeil = view==='top';
+  const openSet=new Set();
+  for(const o of (plan.openings||[])){} // openings recorded; bark shell excludes only cells absent from plan near ring -- handled below by plan absence check
+  const planKeys=new Set(plan.blocks.map(b=>b.x+','+b.y+','+b.z));
+  const entries=[];
+  for(const b of plan.blocks){
+    if(hideCeil&&b.y>=6)continue;
+    entries.push(b);
+  }
+  if(view==='orbit'){
+    for(const [x,y,z] of barkCells(new Set(), plan.openings)) if(!planKeys.has(x+','+y+','+z))
+      entries.push({x,y,z,reg:'minecraft:log',meta:0,role:'barkContext',shape:'cube'});
+  }
+  const buckets=new Map();
+  const addInst=(reg,meta,shape,rot,item,matReg,matMeta)=>{
+    const k=reg+'@'+meta+'|'+shape+'|'+rot+'|'+(matReg||'');
+    let bk=buckets.get(k); if(!bk){bk={reg:matReg||reg,meta:matMeta!=null?matMeta:meta,shape,rot,arr:[]};buckets.set(k,bk);}
+    bk.arr.push(item);
+  };
+  for(const e of entries){
+    const isCarp = e.textureViaMaterial;
+    const reg=isCarp&&e.material?e.material.reg:e.reg, meta=isCarp&&e.material?e.material.meta:e.meta;
+    let rot=0;
+    if(e.facing) rot=Math.atan2(e.facing.dx,e.facing.dz);
+    else if(e.shape==='pane'||e.shape==='thin') rot=0;
+    addInst(e.reg,e.meta,e.shape||'cube',rot,e,reg,meta);
+  }
+  for(const mc of (plan.microblocks||[])){
+    if(hideCeil&&mc.y>=6)continue;
+    const f=mc.part&&mc.part.face?mc.part.face:{dx:0,dz:1};
+    addInst(mc.reg,mc.meta,'microCover',Math.atan2(f.dx,f.dz),mc,mc.reg,mc.meta);
+  }
+  const mat4=new THREE.Matrix4(),quat=new THREE.Quaternion(),eul=new THREE.Euler(),pos=new THREE.Vector3(),scl=new THREE.Vector3(1,1,1);
+  for(const bk of buckets.values()){
+    const geom=bk.shape==='microCover'?new THREE.BoxGeometry(1,1,2/8):shapeGeom(bk.shape);
+    const mesh=new THREE.InstancedMesh(geom,material(bk.reg,bk.meta,''),bk.arr.length);
+    mesh.frustumCulled=false;
+    bk.arr.forEach((e,i)=>{
+      let px=e.x+0.5,py=e.y+yOff(bk.shape),pz=e.z+0.5;
+      if(bk.shape==='microCover'&&e.part&&e.part.face){
+        // panel hugs the wall face of this cell (toward `against`)
+        px+= (e.part.face.dx||0)*0.5; pz+= (e.part.face.dz||0)*0.5; py=e.y+0.5;
+      }
+      eul.set(0,bk.rot||0,0); quat.setFromEuler(eul);
+      pos.set(px,py,pz); mat4.compose(pos,quat,scl); mesh.setMatrixAt(i,mat4);
+    });
+    mesh.instanceMatrix.needsUpdate=true; root.add(mesh);
+  }
+  // pedestal disc under the room slice
+  const ped=new THREE.Mesh(new THREE.CylinderGeometry(15,16,0.8,48),new THREE.MeshLambertMaterial({color:0x3a3024}));
+  ped.position.y=-0.9; root.add(ped);
+  return s;
+}
+function cameraFor(plan){
+  const W=1100,H=850,c=new THREE.PerspectiveCamera(42,W/H,0.1,600);
+  const detail=plan.openings.find(o=>o.name==='balcony')||plan.openings.find(o=>o.name.startsWith('window'))||plan.openings[0];
+  if(view==='top'){c.position.set(0,34,0.02);c.lookAt(0,0,0);}
+  else if(view==='interior'){c.fov=58;c.position.set(-2.6,3.4,4.2);c.lookAt(9,1.9,-1.2);}
+  else if(view==='detail'&&detail){
+    const a=detail.relAngleDeg*Math.PI/180;
+    c.position.set(Math.cos(a)*1.8,3.1,Math.sin(a)*1.8);
+    c.lookAt(Math.cos(a)*12,2.3,Math.sin(a)*12);
+  }
+  else {c.position.set(21,17,21);c.lookAt(0,3,0);}
+  return c;
+}
+fetch('../'+room+'/plan.json').then(r=>r.json()).then(plan=>{
+  const scene=buildScene(plan), cam=cameraFor(plan);
+  const ren=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+  ren.setSize(1100,850); document.body.appendChild(ren.domElement);
+  hud.textContent=plan.room+' — '+view+' · '+plan.blocks.length+' blocks · '+((plan.microblocks||[]).length)+' micro parts';
+  function frame(){ ren.render(scene,cam); }
+  Promise.all(texProm).then(()=>{ frame(); window.__done=true; document.title='done'; });
+  setTimeout(()=>{frame();window.__done=true;},4000);
+}).catch(e=>{hud.textContent='ERR '+e; window.__done=true;});
+})();
+</script>
+</body>
+</html>

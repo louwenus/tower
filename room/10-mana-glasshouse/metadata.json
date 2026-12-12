@@ -1,0 +1,351 @@
+{
+ "id": "10-mana-glasshouse",
+ "name": "Mana Glasshouse",
+ "theme": "Botania extremely-early glasshouse: livingrock/livingwood, vanilla quartz, managlass panes, three tall glass walls to a garden-terrace balcony.",
+ "mood": "Bright, pale, daylight-drenched conservatory shell. Empty-room finished by checker quartz floor, livingwood beams and sea-lantern insets; no plants/furniture (architecture only).",
+ "balcony": {
+  "present": true,
+  "relAngleDeg": 180,
+  "widthCells": 2,
+  "heightCells": 2,
+  "passageLook": "Garden terrace: livingrock deck through RG0-RG2, livingwood-plank threshold, livingwood trim at y3 over lintel. 2-wide radial keep-clear spoke. Balcony at 180 sits between the 225 window (45deg) and pit quadrant - checked below."
+ },
+ "windows": {
+  "count": 3,
+  "relAnglesDeg": [
+   225,
+   270,
+   315
+  ],
+  "widthCells": 3,
+  "heightCells": 4,
+  "sillY": 1
+ },
+ "cablePit": {
+  "relAngleDeg": 90,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "underfloorTrapdoor": {
+  "relAngleDeg": 90,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "tunnel": {
+  "relAngleDeg": 0,
+  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "stairWall": {
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "display": "Livingrock",
+   "shape": "cube",
+   "texture": "botania:livingrock0"
+  }
+ },
+ "materials": {
+  "floor": {
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "display": "Block of Quartz",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_side"
+  },
+  "floorAccent": {
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "display": "Livingrock Brick",
+   "shape": "cube",
+   "texture": "botania:livingrock1"
+  },
+  "ceiling": {
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "display": "Livingrock",
+   "shape": "cube",
+   "texture": "botania:livingrock0"
+  },
+  "ceilingAccent": {
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "display": "Livingwood Planks",
+   "shape": "cube",
+   "texture": "botania:livingwood1"
+  },
+  "beam": {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "display": "Livingwood",
+   "shape": "cube",
+   "texture": "botania:livingwood0"
+  },
+  "wallLower": {
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "display": "Livingrock Brick",
+   "shape": "cube",
+   "texture": "botania:livingrock1"
+  },
+  "wallUpper": {
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "display": "Block of Quartz",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_side"
+  },
+  "wallTrim": {
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "display": "Livingwood Planks",
+   "shape": "cube",
+   "texture": "botania:livingwood1"
+  },
+  "windowGlass": {
+   "reg": "Botania:manaGlass",
+   "meta": 0,
+   "display": "Managlass",
+   "shape": "cube",
+   "texture": "botania:manaGlass"
+  },
+  "windowFrame": {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "display": "Livingwood",
+   "shape": "cube",
+   "texture": "botania:livingwood0"
+  },
+  "stairWall": {
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "display": "Livingrock",
+   "shape": "cube",
+   "texture": "botania:livingrock0"
+  },
+  "pitDoorMaterial": {
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "display": "Livingwood Planks",
+   "shape": "cube",
+   "texture": "botania:livingwood1"
+  },
+  "trapdoorMaterial": {
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "display": "Livingrock Brick",
+   "shape": "cube",
+   "texture": "botania:livingrock1"
+  },
+  "balconyDeck": {
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "display": "Livingrock",
+   "shape": "cube",
+   "texture": "botania:livingrock0"
+  },
+  "balconyThreshold": {
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "display": "Livingwood Planks",
+   "shape": "cube",
+   "texture": "botania:livingwood1"
+  },
+  "light": {
+   "reg": "Botania:seaLamp",
+   "meta": 0,
+   "display": "Sea Lantern",
+   "shape": "cube",
+   "texture": "botania:seaLamp"
+  },
+  "lightAccent": {
+   "reg": "Botania:blazeBlock",
+   "meta": 0,
+   "display": "Blaze Lamp",
+   "shape": "cube",
+   "texture": "botania:blazeBlock"
+  },
+  "microTrim": {
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "display": "Livingwood Planks",
+   "shape": "cube",
+   "texture": "botania:livingwood1"
+  }
+ },
+ "lighting": [
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 6
+  },
+  {
+   "type": "floorInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    45,
+    135
+   ],
+   "radius": 7
+  },
+  {
+   "type": "sconce",
+   "mat": "lightAccent",
+   "relAnglesDeg": [
+    45,
+    135
+   ],
+   "y": 4
+  }
+ ],
+ "patterns": {
+  "floor": {
+   "mode": "checkerRim",
+   "field": "floor",
+   "accent": "floorAccent",
+   "rimR": 7
+  },
+  "ceiling": {
+   "mode": "ringsWithStars",
+   "field": "ceiling",
+   "accent": "ceilingAccent",
+   "accentRadii": [
+    [
+     5.51,
+     6.5
+    ]
+   ]
+  },
+  "wall": {
+   "lowerH": 2,
+   "lower": "wallLower",
+   "upper": "wallUpper",
+   "trim": "wallTrim",
+   "trimRows": [
+    3
+   ],
+   "pilaster": "beam",
+   "pilasterEveryDeg": 45
+  }
+ },
+ "noBuildSpokes": [
+  {
+   "type": "tunnel",
+   "relAngleDeg": 0,
+   "widthCells": 2
+  },
+  {
+   "type": "balcony",
+   "relAngleDeg": 180,
+   "widthCells": 2
+  },
+  {
+   "type": "service",
+   "relAngleDeg": 90,
+   "widthCells": 2
+  }
+ ],
+ "centreKeepClear": {
+  "discRadius": 3,
+  "cells": 29,
+  "accentDisc": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4
+  },
+  "elevator": {
+   "reg": "OpenBlocks:elevator",
+   "meta": 0
+  }
+ },
+ "progression": {
+  "tier": "Extremely early Botania (livingrock + livingwood only as Botania structural blocks) + Nether quartz (vanilla) - managlass/sea-lamp flagged beyond 'extremely early'",
+  "notes": "Deliberately NOT used: Botania Elven/Mana quartz variants (Botania:quartzTypeElf@* is Alfheim-tier - would be a major push) and Botania glowflowers (see notes). Vanilla quartz_block needs Nether access (given). Livingrock/Livingwood are the first Botania blocks (mana-pool stage).",
+  "pushes": [
+   "Managlass (Botania:manaGlass@0) window glass: Botania mana-pool tier, beyond livingrock/livingwood minimum - FLAGGED, design-critical for the pale blue-green glasshouse look. Fallback: minecraft:glass (verified) loses tint only.",
+   "Sea Lantern light (Botania:seaLamp@0): Botania beyond-extremely-early recipe tier - FLAGGED. Fallback: minecraft:glowstone insets (verified) at same positions, warmer/less pale.",
+   "Livingrock Brick/Livingwood bulk: mana-pool throughput cost only; no research push beyond pool."
+  ]
+ },
+ "textureCheck": {
+  "ok": true,
+  "missing": [],
+  "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "counts": {
+  "blocks": 880,
+  "microblockParts": 30,
+  "openings": [
+   {
+    "name": "stairTunnel",
+    "relAngleDeg": 0,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "balcony",
+    "relAngleDeg": 180,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "window225",
+    "relAngleDeg": 225,
+    "widthCells": 3,
+    "yLo": 1,
+    "yHi": 4,
+    "cells": 15
+   },
+   {
+    "name": "window270",
+    "relAngleDeg": 270,
+    "widthCells": 3,
+    "yLo": 1,
+    "yHi": 4,
+    "cells": 11
+   },
+   {
+    "name": "window315",
+    "relAngleDeg": 315,
+    "widthCells": 3,
+    "yLo": 1,
+    "yHi": 4,
+    "cells": 15
+   },
+   {
+    "name": "cablePit",
+    "relAngleDeg": 90,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 6
+   }
+  ]
+ },
+ "integration": [
+  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
+  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
+  "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
+ ],
+ "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 225 (45 from balcony), 270 (90 from all), 315 (45 from tunnel). Tunnel lining = Livingrock jambs at rel0. GLOWFLOWER VERDICT: Botania:specialFlower@0 exists in dump with verified icon (botania:flower16) but that is the generic/species-NBT block - no Daybloom/glowflower species is selectable by reg:meta in gtnh_blocks.js/meta dump, so glowflowers are NOT specified (unverifiable species = would violate the verify-everything rule); sea lamps carry the light instead. Commons: Blaze Lamp (lightAccent) is the same beyond-extremely-early Botania tier as sea lamp - keep only 2 sconces; drop to null if Botania is capped strictly at livingrock/livingwood."
+}

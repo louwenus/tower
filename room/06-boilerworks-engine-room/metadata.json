@@ -1,0 +1,334 @@
+{
+ "id": "06-boilerworks-engine-room",
+ "name": "Boilerworks Engine Room",
+ "theme": "Steampunk boiler/engine hall: bronze plated brick, copper, riveted iron, seared firebrick; a pipe-deck balcony.",
+ "mood": "Hot, heavy, mechanical; warm furnace glow against dark seared walls. Finished empty: rivet bands, pilasters and ceiling firebox ring carry it.",
+ "balcony": {
+  "present": true,
+  "relAngleDeg": 180,
+  "widthCells": 2,
+  "heightCells": 2,
+  "passageLook": "Pipe-deck: copper deck plates (balconyDeckMat) through RG0-RG2 at y0-y2 opening, iron-rivet threshold at inner face, copper trim band continues over lintel at y3. Radial 2-wide keep-clear spoke from centre disc to opening."
+ },
+ "windows": {
+  "count": 2,
+  "relAnglesDeg": [
+   90,
+   135
+  ],
+  "widthCells": 2,
+  "heightCells": 3,
+  "sillY": 2
+ },
+ "cablePit": {
+  "relAngleDeg": 270,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersGarageDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "underfloorTrapdoor": {
+  "relAngleDeg": 270,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "tunnel": {
+  "relAngleDeg": 0,
+  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "stairWall": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "display": "Bronze Plated Bricks",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_BRONZEPLATEDBRICKS"
+  }
+ },
+ "materials": {
+  "floor": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "display": "Bronze Plated Bricks",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_BRONZEPLATEDBRICKS"
+  },
+  "floorAccent": {
+   "reg": "gregtech:gt.blockmetal2",
+   "meta": 7,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/BLOCK_COPPER"
+  },
+  "ceiling": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "display": "Seared Bricks",
+   "shape": "cube",
+   "texture": "tinker:searedbrick"
+  },
+  "ceilingAccent": {
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "display": "Bronze Firebox Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_FIREBOX_BRONZE"
+  },
+  "beam": {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "wallLower": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "display": "Bronze Plated Bricks",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_BRONZEPLATEDBRICKS"
+  },
+  "wallUpper": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "display": "Seared Bricks",
+   "shape": "cube",
+   "texture": "tinker:searedbrick"
+  },
+  "wallTrim": {
+   "reg": "gregtech:gt.blockmetal2",
+   "meta": 7,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/BLOCK_COPPER"
+  },
+  "windowGlass": {
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "display": "Yellow Stained Glass",
+   "shape": "cube",
+   "texture": "minecraft:glass_yellow"
+  },
+  "windowFrame": {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "stairWall": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "display": "Bronze Plated Bricks",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_BRONZEPLATEDBRICKS"
+  },
+  "pitDoorMaterial": {
+   "reg": "gregtech:gt.blockmetal2",
+   "meta": 7,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/BLOCK_COPPER"
+  },
+  "trapdoorMaterial": {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "balconyDeck": {
+   "reg": "gregtech:gt.blockmetal2",
+   "meta": 7,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/BLOCK_COPPER"
+  },
+  "balconyThreshold": {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "light": {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "display": "Copper Lantern",
+   "shape": "cube",
+   "texture": "railcraft:cube.copper"
+  },
+  "lightAccent": {
+   "reg": "minecraft:lit_furnace",
+   "meta": 2,
+   "display": "Furnace",
+   "shape": "cube",
+   "texture": "minecraft:furnace_front_on"
+  },
+  "microTrim": {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-rivets-side"
+  }
+ },
+ "lighting": [
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    45,
+    225,
+    315
+   ],
+   "y": 4
+  },
+  {
+   "type": "floorInset",
+   "mat": "lightAccent",
+   "relAnglesDeg": [
+    45,
+    225,
+    315
+   ],
+   "radius": 7
+  }
+ ],
+ "patterns": {
+  "floor": {
+   "mode": "rings",
+   "field": "floor",
+   "accent": "floorAccent",
+   "accentRadii": [
+    [
+     5.51,
+     6.5
+    ]
+   ]
+  },
+  "ceiling": {
+   "mode": "ringsWithStars",
+   "field": "ceiling",
+   "accent": "ceilingAccent",
+   "accentRadii": [
+    [
+     5.51,
+     6.5
+    ]
+   ]
+  },
+  "wall": {
+   "lowerH": 2,
+   "lower": "wallLower",
+   "upper": "wallUpper",
+   "trim": "wallTrim",
+   "trimRows": [
+    3
+   ],
+   "pilaster": "windowFrame",
+   "pilasterEveryDeg": 45
+  }
+ },
+ "noBuildSpokes": [
+  {
+   "type": "tunnel",
+   "relAngleDeg": 0,
+   "widthCells": 2
+  },
+  {
+   "type": "balcony",
+   "relAngleDeg": 180,
+   "widthCells": 2
+  },
+  {
+   "type": "service",
+   "relAngleDeg": 270,
+   "widthCells": 2
+  }
+ ],
+ "centreKeepClear": {
+  "discRadius": 3,
+  "cells": 29,
+  "accentDisc": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4
+  },
+  "elevator": {
+   "reg": "OpenBlocks:elevator",
+   "meta": 0
+  }
+ },
+ "progression": {
+  "tier": "LV-MV GregTech bronze era + early TConstruct smeltery + Railcraft lanterns",
+  "notes": "Bronze Plated Bricks and Bronze Firebox Casing are GT bronze-tier casings (LV, within late-MV limit). TConstruct seared bricks are smeltery-basic. No steel/HV+ blocks used.",
+  "pushes": [
+   "Block of Copper / Block of Bronze are 9 ingots per block: EXPENSIVE, use only as thin ring (floor), y3 trim band and door copy; Forge microblocks of copper (microTrim) are the cheap substitute for most visible trim area.",
+   "Bronze Firebox Casing (gregtech:gt.blockcasings3@13): GT bronze firebox recipe assumed LV; if its recipe is bricked-bronze gated, substitute Bronze Plated Bricks ring (same palette).",
+   "Railcraft Copper Lantern: needs glowstone + copper; mild Railcraft push, glowstone is the real cost (4 dust each, keep count as specified)."
+  ]
+ },
+ "textureCheck": {
+  "ok": true,
+  "missing": [],
+  "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "counts": {
+  "blocks": 880,
+  "microblockParts": 39,
+  "openings": [
+   {
+    "name": "stairTunnel",
+    "relAngleDeg": 0,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "balcony",
+    "relAngleDeg": 180,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "window90",
+    "relAngleDeg": 90,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 7
+   },
+   {
+    "name": "window135",
+    "relAngleDeg": 135,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 9
+   },
+   {
+    "name": "cablePit",
+    "relAngleDeg": 270,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 6
+   }
+  ]
+ },
+ "integration": [
+  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
+  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
+  "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
+ ],
+ "notes": "Angular check (circular): tunnel0, balcony180, pit270 (>=60 from tunnel+balcony), windows 90/135 (>=45 from tunnel/balcony/pit; 135 is exactly 45 from balcony180). Tunnel lining = Bronze Plated Bricks jambs at rel0. Lit furnace meta2 in dump is the lit-front icon; placement facing must be set by builder, otherwise it reads as a plain furnace side - fallback if facing is unsupported: replace 3 floor insets with Copper Lanterns on y1 wall-base cells at same angles (still verified). Carpenters door/hatch copy materials above (verified); their own dump icon is placeholder, textureViaMaterial=true."
+}

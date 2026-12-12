@@ -1,0 +1,346 @@
+{
+ "id": "05-thaumium-workshop",
+ "name": "Thaumium Workshop",
+ "theme": "Magic-steampunk workshop: thaumium blocks, brass trim, arcane bricks, greatwood, amber insets",
+ "mood": "Industrious arcane forge-lab; dark metal and warm wood with amber points",
+ "balcony": {
+  "present": true,
+  "relAngleDeg": 140,
+  "widthCells": 2,
+  "heightCells": 2,
+  "passageLook": "Open 2x2 (y1-y2) with thaumium threshold, greatwood deck outside, brass microblock lintel strip. Radial 2-wide keep-clear."
+ },
+ "windows": {
+  "count": 2,
+  "relAnglesDeg": [
+   70,
+   300
+  ],
+  "widthCells": 2,
+  "heightCells": 3,
+  "sillY": 2
+ },
+ "cablePit": {
+  "relAngleDeg": 230,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersGarageDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "underfloorTrapdoor": {
+  "relAngleDeg": 230,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "tunnel": {
+  "relAngleDeg": 0,
+  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "stairWall": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "display": "Arcane Stone Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:arcane_stone"
+  }
+ },
+ "materials": {
+  "floor": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "floorAccent": {
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "display": "Amber Block",
+   "shape": "cube",
+   "texture": "thaumcraft:amberblock"
+  },
+  "ceiling": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "display": "Greatwood Planks",
+   "shape": "cube",
+   "texture": "thaumcraft:planks_greatwood"
+  },
+  "ceilingAccent": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "beam": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "wallLower": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "display": "Arcane Stone Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:arcane_stone"
+  },
+  "wallUpper": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "display": "Greatwood Planks",
+   "shape": "cube",
+   "texture": "thaumcraft:planks_greatwood"
+  },
+  "wallTrim": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "windowGlass": {
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "display": "Yellow Stained Glass",
+   "shape": "cube",
+   "texture": "minecraft:glass_yellow"
+  },
+  "windowFrame": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "stairWall": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "display": "Arcane Stone Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:arcane_stone"
+  },
+  "pitDoorMaterial": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "trapdoorMaterial": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "display": "Greatwood Planks",
+   "shape": "cube",
+   "texture": "thaumcraft:planks_greatwood"
+  },
+  "balconyDeck": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "display": "Greatwood Planks",
+   "shape": "cube",
+   "texture": "thaumcraft:planks_greatwood"
+  },
+  "balconyThreshold": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "light": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "display": "Arcane Lamp",
+   "shape": "cube",
+   "texture": "thaumcraft:lamp_side"
+  },
+  "lightAccent": {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "display": "Glowstone",
+   "shape": "cube",
+   "texture": "minecraft:glowstone"
+  },
+  "microTrim": {
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "display": "Block of Brass",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/BLOCK_BRASS"
+  }
+ },
+ "lighting": [
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "radius": 5
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    90,
+    180,
+    270
+   ],
+   "y": 4
+  },
+  {
+   "type": "floorInset",
+   "mat": "lightAccent",
+   "relAnglesDeg": [
+    45,
+    135,
+    315
+   ],
+   "radius": 7
+  }
+ ],
+ "patterns": {
+  "floor": {
+   "mode": "checkerRing",
+   "field": "floor",
+   "accent": "floorAccent",
+   "borderR": 7,
+   "checkerRing": [
+    5,
+    6
+   ]
+  },
+  "ceiling": {
+   "mode": "ringsWithStars",
+   "field": "ceiling",
+   "accent": "ceilingAccent",
+   "accentRadii": [
+    [
+     4.01,
+     5
+    ],
+    [
+     6.01,
+     7
+    ]
+   ]
+  },
+  "wall": {
+   "lowerH": 2,
+   "lower": "wallLower",
+   "upper": "wallUpper",
+   "trim": "wallTrim",
+   "trimRows": [
+    3
+   ],
+   "pilaster": "wallTrim",
+   "pilasterEveryDeg": 45
+  }
+ },
+ "noBuildSpokes": [
+  {
+   "type": "tunnel",
+   "relAngleDeg": 0,
+   "widthCells": 2
+  },
+  {
+   "type": "balcony",
+   "relAngleDeg": 140,
+   "widthCells": 2
+  },
+  {
+   "type": "service",
+   "relAngleDeg": 230,
+   "widthCells": 2
+  }
+ ],
+ "centreKeepClear": {
+  "discRadius": 3,
+  "cells": 29,
+  "accentDisc": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4
+  },
+  "elevator": {
+   "reg": "OpenBlocks:elevator",
+   "meta": 0
+  }
+ },
+ "progression": {
+  "tier": "late MV (GT brass/thaumium casing tier) / mid Thaumcraft",
+  "notes": "Thaumium block is TC mid (thaumium ingots - costly as full field, hence floor field but walls mostly arcane/greatwood). GT brass only micro-frame/trim. Amber block limited to border ring/insets.",
+  "pushes": [
+   "Thaumium floor field (~150 blocks) is the main cost driver: if budget-tight, swap floor field to arcane stone bricks and keep thaumium as border ring only (pattern radii unchanged). Amber border ring uses ~40 amber blocks - flag as luxury trim."
+  ]
+ },
+ "textureCheck": {
+  "ok": true,
+  "missing": [],
+  "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "counts": {
+  "blocks": 888,
+  "microblockParts": 41,
+  "openings": [
+   {
+    "name": "stairTunnel",
+    "relAngleDeg": 0,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "balcony",
+    "relAngleDeg": 140,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 8
+   },
+   {
+    "name": "window70",
+    "relAngleDeg": 70,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 8
+   },
+   {
+    "name": "window300",
+    "relAngleDeg": 300,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 8
+   },
+   {
+    "name": "cablePit",
+    "relAngleDeg": 230,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 6
+   }
+  ]
+ },
+ "integration": [
+  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
+  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
+  "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
+ ],
+ "notes": "Separations: tunnel0; windows70/300 (70/60deg from tunnel, 70/160deg from balcony140, 160/70deg from pit230); balcony140 to pit230 =90deg. Carpenter textures via copied thaumium/greatwood (verified)."
+}

@@ -1,0 +1,95 @@
+{
+ "room": "05-thaumium-workshop",
+ "totalBlocks": 888,
+ "microblockParts": 41,
+ "items": [
+  {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "material": null,
+   "count": 328,
+   "stacks": 6,
+   "display": "Thaumium Block"
+  },
+  {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "material": null,
+   "count": 306,
+   "stacks": 5,
+   "display": "Greatwood Planks"
+  },
+  {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "material": null,
+   "count": 165,
+   "stacks": 3,
+   "display": "Arcane Stone Bricks"
+  },
+  {
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "material": null,
+   "count": 53,
+   "stacks": 1,
+   "display": "Amber Block"
+  },
+  {
+   "reg": "ForgeMicroblock:gregtech_gt.blockmetal1",
+   "meta": 15,
+   "material": "microblock cover x2/8 material gregtech:gt.blockmetal1@15",
+   "count": 41,
+   "stacks": 1,
+   "display": "ForgeMicroblock:gregtech_gt.blockmetal1"
+  },
+  {
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "material": null,
+   "count": 18,
+   "stacks": 1,
+   "display": "Yellow Stained Glass"
+  },
+  {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "material": null,
+   "count": 7,
+   "stacks": 1,
+   "display": "Arcane Lamp"
+  },
+  {
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "material": "cablePitDoor copies Thaumcraft:blockCosmeticSolid@4",
+   "count": 6,
+   "stacks": 1,
+   "display": "Carpenter's Garage Door"
+  },
+  {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "count": 3,
+   "stacks": 1,
+   "display": "Glowstone"
+  },
+  {
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "meta": 0,
+   "material": "underfloorTrapdoor copies Thaumcraft:blockWoodenDevice@6",
+   "count": 1,
+   "stacks": 1,
+   "display": "Carpenter's Hatch"
+  },
+  {
+   "reg": "OpenBlocks:elevator",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Elevator"
+  }
+ ]
+}
