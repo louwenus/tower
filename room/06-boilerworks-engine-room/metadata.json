@@ -171,13 +171,6 @@
    "display": "Iron Block",
    "shape": "cube",
    "texture": "chisel:iron/terrain-iron-rivets-side"
-  },
-  "glow": {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "display": "Glowstone",
-   "shape": "cube",
-   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
@@ -200,103 +193,6 @@
     315
    ],
    "radius": 7
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 5
-  },
-  {
-   "type": "floorInset",
-   "mat": "lightAccent",
-   "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    90,
-    180,
-    270
-   ],
-   "radius": 4
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
-   ],
-   "radius": 5
   }
  ],
  "patterns": {
@@ -368,13 +264,97 @@
  "elevatorDye": "purple",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 8,
-  "minLightSpawnable": 9,
-  "spawnableDarkCells": 0,
-  "darkSample": [],
-  "verdict": "OK: no spawnable cell below light 8"
+  "minLightAnyAir": 0,
+  "minLightSpawnable": 3,
+  "spawnableDarkCells": 90,
+  "darkSample": [
+   [
+    0,
+    1,
+    -8,
+    5
+   ],
+   [
+    -1,
+    1,
+    -7,
+    7
+   ],
+   [
+    0,
+    1,
+    -7,
+    6
+   ],
+   [
+    1,
+    1,
+    -7,
+    7
+   ],
+   [
+    0,
+    1,
+    -6,
+    7
+   ],
+   [
+    0,
+    1,
+    -4,
+    7
+   ],
+   [
+    -1,
+    1,
+    -3,
+    7
+   ],
+   [
+    0,
+    1,
+    -3,
+    6
+   ],
+   [
+    1,
+    1,
+    -3,
+    7
+   ],
+   [
+    -2,
+    1,
+    -2,
+    7
+   ],
+   [
+    -1,
+    1,
+    -2,
+    6
+   ],
+   [
+    0,
+    1,
+    -2,
+    5
+   ]
+  ],
+  "chandelier": {
+   "cell": [
+    0,
+    8,
+    0
+   ],
+   "block": "ExtraUtilities:chandelier",
+   "radius": 16,
+   "maxSpawnableDist": 10.63,
+   "uncoveredSpawnableCells": 0
+  },
+  "verdict": "OK: spawn-proof via plenum chandelier (16-block radius covers room); light levels are aesthetic only, dark cells below are intentional where present"
  },
- "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
+ "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
  "progression": {
   "tier": "LV-MV GregTech bronze era + early TConstruct smeltery + Railcraft lanterns",
   "notes": "Bronze Plated Bricks and Bronze Firebox Casing are GT bronze-tier casings (LV, within late-MV limit). TConstruct seared bricks are smeltery-basic. No steel/HV+ blocks used.",
@@ -392,10 +372,7 @@
  "validation": {
   "ok": true,
   "errors": [],
-  "warnings": [
-   "sconce at 90deg on opening - skipped",
-   "sconce at 135deg on opening - skipped"
-  ]
+  "warnings": []
  },
  "counts": {
   "blocks": 881,
@@ -449,5 +426,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check (circular): tunnel0, balcony180, pit270 (>=60 from tunnel+balcony), windows 90/135 (>=45 from tunnel/balcony/pit; 135 is exactly 45 from balcony180). Tunnel lining = Bronze Plated Bricks jambs at rel0. Lit furnace meta2 in dump is the lit-front icon; placement facing must be set by builder, otherwise it reads as a plain furnace side - fallback if facing is unsupported: replace 3 floor insets with Copper Lanterns on y1 wall-base cells at same angles (still verified). Carpenters door/hatch copy materials above (verified); their own dump icon is placeholder, textureViaMaterial=true. R2: copper ring/trim now segmented bolted-Chisel copper pieces. Lit-furnace floor insets REMOVED (a furnace facing up in the floor is unplaceable/meaningless) - replaced by flush glowstone grate insets at the same cells (hot-grate read, no facing needed). Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
+ "notes": "Angular check (circular): tunnel0, balcony180, pit270 (>=60 from tunnel+balcony), windows 90/135 (>=45 from tunnel/balcony/pit; 135 is exactly 45 from balcony180). Tunnel lining = Bronze Plated Bricks jambs at rel0. Lit furnace meta2 in dump is the lit-front icon; placement facing must be set by builder, otherwise it reads as a plain furnace side - fallback if facing is unsupported: replace 3 floor insets with Copper Lanterns on y1 wall-base cells at same angles (still verified). Carpenters door/hatch copy materials above (verified); their own dump icon is placeholder, textureViaMaterial=true. R2: copper ring/trim now segmented bolted-Chisel copper pieces. Lit-furnace floor insets REMOVED (a furnace facing up in the floor is unplaceable/meaningless) - replaced by flush glowstone grate insets at the same cells (hot-grate read, no facing needed). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again."
 }

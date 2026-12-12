@@ -215,9 +215,9 @@
    "x": 0,
    "y": 0,
    "z": -7,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -404,9 +404,9 @@
    "x": -5,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -494,9 +494,9 @@
    "x": 5,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -584,9 +584,9 @@
    "x": 0,
    "y": 0,
    "z": -4,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1169,9 +1169,9 @@
    "x": -7,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1196,9 +1196,9 @@
    "x": -4,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1269,9 +1269,9 @@
    "x": 4,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1296,9 +1296,9 @@
    "x": 7,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1881,9 +1881,9 @@
    "x": 0,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1971,9 +1971,9 @@
    "x": -5,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2066,9 +2066,9 @@
    "x": 5,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2255,9 +2255,9 @@
    "x": 0,
    "y": 0,
    "z": 7,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -4352,8 +4352,8 @@
    "x": 0,
    "y": 4,
    "z": -9,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
    "role": "light",
    "shape": "cube"
   },
@@ -4415,9 +4415,9 @@
    "x": 3,
    "y": 4,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4478,9 +4478,9 @@
    "x": -6,
    "y": 4,
    "z": -6,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "gregtech:gt.blockmetal2",
    "meta": 0,
-   "role": "light",
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -4505,9 +4505,9 @@
    "x": 6,
    "y": 4,
    "z": -6,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "gregtech:gt.blockmetal2",
    "meta": 0,
-   "role": "light",
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -4568,9 +4568,9 @@
    "x": -8,
    "y": 4,
    "z": -3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4595,9 +4595,9 @@
    "x": 8,
    "y": 4,
    "z": -3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4667,9 +4667,9 @@
    "x": 9,
    "y": 4,
    "z": 0,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "gregtech:gt.blockmetal2",
    "meta": 0,
-   "role": "light",
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -4730,9 +4730,9 @@
    "x": -8,
    "y": 4,
    "z": 3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4757,9 +4757,9 @@
    "x": 8,
    "y": 4,
    "z": 3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4820,9 +4820,9 @@
    "x": -6,
    "y": 4,
    "z": 6,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "gregtech:gt.blockmetal2",
    "meta": 0,
-   "role": "light",
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -4847,9 +4847,9 @@
    "x": 6,
    "y": 4,
    "z": 6,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "gregtech:gt.blockmetal2",
    "meta": 0,
-   "role": "light",
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -4955,9 +4955,9 @@
    "x": 3,
    "y": 4,
    "z": 8,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4973,8 +4973,8 @@
    "x": 0,
    "y": 4,
    "z": 9,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
    "role": "light",
    "shape": "cube"
   },
@@ -5312,15 +5312,6 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 5,
-   "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "chandelier",
-   "shape": "cube"
-  },
-  {
    "x": 9,
    "y": 5,
    "z": 0,
@@ -5999,9 +5990,9 @@
    "x": -2,
    "y": 6,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6017,9 +6008,9 @@
    "x": 0,
    "y": 6,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6035,9 +6026,9 @@
    "x": 2,
    "y": 6,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6118,7 +6109,7 @@
    "z": -4,
    "reg": "Automagy:blockTranslucent",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6190,7 +6181,7 @@
    "z": -4,
    "reg": "Automagy:blockTranslucent",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6404,9 +6395,9 @@
    "x": -5,
    "y": 6,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6494,9 +6485,9 @@
    "x": 5,
    "y": 6,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6737,9 +6728,9 @@
    "x": -5,
    "y": 6,
    "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6782,9 +6773,9 @@
    "x": 0,
    "y": 6,
    "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "chandelierMount",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6827,9 +6818,9 @@
    "x": 5,
    "y": 6,
    "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7070,9 +7061,9 @@
    "x": -5,
    "y": 6,
    "z": 2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7160,9 +7151,9 @@
    "x": 5,
    "y": 6,
    "z": 2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7378,7 +7369,7 @@
    "z": 4,
    "reg": "Automagy:blockTranslucent",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7450,7 +7441,7 @@
    "z": 4,
    "reg": "Automagy:blockTranslucent",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7529,9 +7520,9 @@
    "x": -2,
    "y": 6,
    "z": 5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7547,9 +7538,9 @@
    "x": 0,
    "y": 6,
    "z": 5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7565,9 +7556,9 @@
    "x": 2,
    "y": 6,
    "z": 5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "light",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7919,6 +7910,15 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 0,
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "role": "spawnChandelier",
    "shape": "cube"
   }
  ],

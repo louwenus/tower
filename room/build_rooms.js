@@ -387,14 +387,13 @@ function buildRoom(spec, tower) {
     }
   }
 
-  /* central chandelier: mount replaces ceiling centre (0,6,0), lamp body hangs at (0,5,0).
-     The single disc exception (top centre, 4 blocks of headroom) - mob-spawn-proofing anchor. */
+  /* Extra Utilities chandelier hidden in the plenum (y8, under the next floor):
+     magical spawn-blocker (16-block radius), emits no useful light through the
+     ceiling - lighting design is purely aesthetic again, dark rooms allowed. */
+  let chandelierCell = null;
   if (spec.chandelier !== false) {
-    const cm = mats[(spec.chandelier && spec.chandelier.mat) || 'light'];
-    if (cm) {
-      set(0, 6, 0, { reg: cm.reg, meta: cm.meta, role: 'chandelierMount', shape: shapeOf(cm.reg, cm.meta) });
-      set(0, 5, 0, { reg: cm.reg, meta: cm.meta, role: 'chandelier', shape: shapeOf(cm.reg, cm.meta) });
-    } else errors.push('chandelier material missing');
+    chandelierCell = [0, 8, 0];
+    set(0, 8, 0, { reg: 'ExtraUtilities:chandelier', meta: 0, role: 'spawnChandelier', shape: 'cube' });
   }
 
   /* microblock trim panels (cover on interior face of a wall cell; part lives in the interior neighbour cell) */
@@ -480,11 +479,27 @@ function buildRoom(spec, tower) {
       const spawnable = below && !isGlass(below) && !above;
       if (spawnable) { if (lv < minSpawn) minSpawn = lv; if (lv < 8) darkSpawn.push([x, y, z, lv]); }
     }
+    // spawn protection comes from the plenum chandelier (16-block radius), not light level
+    let uncovered = 0, maxChandelierDist = 0;
+    if (chandelierCell) {
+      for (let y = 1; y <= 5; y++) for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
+        if (RG(x, z) < 3 || grid.has(key(x, y, z))) continue;
+        const below = grid.get(key(x, y - 1, z)), above = grid.get(key(x, y + 1, z));
+        if (!below || isGlass(below) || above) continue;
+        const dd = Math.hypot(x - chandelierCell[0], y - chandelierCell[1], z - chandelierCell[2]);
+        if (dd > maxChandelierDist) maxChandelierDist = dd;
+        if (dd > 16) uncovered++;
+      }
+    }
     return { minLightAnyAir: minAll, minLightSpawnable: minSpawn, spawnableDarkCells: darkSpawn.length,
              darkSample: darkSpawn.slice(0, 12),
-             verdict: darkSpawn.length ? 'DARK POCKETS: mob spawns possible - add sconces or hang a chandelier through the ceiling (see metadata note)' : 'OK: no spawnable cell below light 8' };
+             chandelier: chandelierCell ? { cell: chandelierCell, block: 'ExtraUtilities:chandelier', radius: 16, maxSpawnableDist: +maxChandelierDist.toFixed(2), uncoveredSpawnableCells: uncovered } : null,
+             verdict: chandelierCell && !uncovered
+               ? 'OK: spawn-proof via plenum chandelier (16-block radius covers room); light levels are aesthetic only, dark cells below are intentional where present'
+               : 'CHECK: spawnable cells outside chandelier radius (or no chandelier) - see uncovered count' };
   })();
-  if (lightAudit.spawnableDarkCells) warnings.push('mob-spawn light: ' + lightAudit.spawnableDarkCells + ' spawnable cells below light 8 (min ' + lightAudit.minLightSpawnable + '); see lightingAudit');
+  if (lightAudit.chandelier && lightAudit.chandelier.uncoveredSpawnableCells) warnings.push('mob-spawn: ' + lightAudit.chandelier.uncoveredSpawnableCells + ' spawnable cells outside chandelier radius');
+  if (!lightAudit.chandelier) warnings.push('mob-spawn: no plenum chandelier in this room');
 
   /* ---------- validation ---------- */
   const texMissing = new Map();
@@ -496,6 +511,7 @@ function buildRoom(spec, tower) {
   for (const [k, m] of Object.entries(mats)) if (m) checkMat(m.reg, m.meta | 0, 'materials.' + k);
   checkMat(tower.accentDisc.reg, tower.accentDisc.meta, 'tower.accentDisc');
   checkMat(tower.elevator.reg, tower.elevator.meta, 'tower.elevator');
+  if (spec.chandelier !== false) checkMat('ExtraUtilities:chandelier', 0, 'plenum spawn chandelier');
   for (const e of grid.values()) {
     if (e.textureViaMaterial) { if (e.material) checkMat(e.material.reg, e.material.meta, e.role + ' material'); }
     if (e.y >= 1 && e.y <= 5 && Math.hypot(e.x, e.z) <= 3 && !(e.role === 'chandelier' && e.x === 0 && e.z === 0 && e.y === 5)) errors.push('block in centre disc at ' + e.x + ',' + e.y + ',' + e.z);
@@ -596,9 +612,7 @@ for (const spec of specFile.rooms) {
     elevatorDye: tower.elevatorDye || 'purple',
     elevatorNote: 'OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.',
     lightingAudit: room.lightAudit,
-    mobSpawnNote: room.lightAudit.spawnableDarkCells
-      ? 'Audit found spawnable cells below light 8. Fix in-game: hang a chandelier through the ceiling centre cell (0,6,0) (mount in the plenum above, body in y5) or add the sconces implied by darkSample. A chandelier placed wholly in the plenum ABOVE the solid ceiling will not light the room.'
-      : 'Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.',
+    mobSpawnNote: 'Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.',
     progression: spec.progression || {},
     textureCheck: { ok: !room.texMissing.length, missing: room.texMissing,
       note: 'CarpentersBlocks verify via copied material (placeholder icon in dump).' },

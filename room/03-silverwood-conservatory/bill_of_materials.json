@@ -7,7 +7,7 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "material": null,
-   "count": 352,
+   "count": 373,
    "stacks": 6,
    "display": "Silverwood Planks"
   },
@@ -23,7 +23,7 @@
    "reg": "Botania:livingrock",
    "meta": 0,
    "material": null,
-   "count": 111,
+   "count": 114,
    "stacks": 2,
    "display": "Livingrock"
   },
@@ -31,7 +31,7 @@
    "reg": "Botania:livingwood",
    "meta": 1,
    "material": null,
-   "count": 79,
+   "count": 86,
    "stacks": 2,
    "display": "Livingwood Planks"
   },
@@ -60,14 +60,6 @@
    "display": "ForgeMicroblock:Botania_livingwood"
   },
   {
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
-   "material": null,
-   "count": 32,
-   "stacks": 1,
-   "display": "Lamp of Growth"
-  },
-  {
    "reg": "Botania:livingwood",
    "meta": 0,
    "material": null,
@@ -79,7 +71,7 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "material": null,
-   "count": 20,
+   "count": 26,
    "stacks": 1,
    "display": "Silverwood Log"
   },
@@ -92,12 +84,12 @@
    "display": "White Stained Glass"
   },
   {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
    "material": null,
-   "count": 12,
+   "count": 6,
    "stacks": 1,
-   "display": "Glowstone"
+   "display": "Lamp of Growth"
   },
   {
    "reg": "Botania:livingwood",
@@ -130,6 +122,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Elevator"
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Chandelier"
   }
  ]
 }

@@ -99,12 +99,14 @@ magic+steampunk, shell for a Thaumcraft essentia setup).
 
 ## Design rules learned (round 2)
 
-- **Mob-spawn-proof lighting is mandatory.** The builder runs a light-propagation
-  audit (`metadata.lightingAudit`): every spawnable cell (solid below, 2 air above)
-  must be ≥ light 8. Every room carries a centre **chandelier** (mount at ceiling
-  centre (0,6,0), lamp body at (0,5,0) — the one disc exception, 4 blocks of
-  headroom) plus ring fixtures. A chandelier wholly in the plenum *above* the solid
-  ceiling does not light the room; hang it through the ceiling layer.
+- **Mob-spawn-proofing by chandelier, not by light level.** Every room hides an
+  **Extra Utilities chandelier** (`ExtraUtilities:chandelier`, a magical block
+  preventing monster spawns in a 16-block radius) in the **plenum at (0,8,0)**,
+  under the next floor. It needs no visible light through the ceiling. Room
+  lighting is therefore purely aesthetic — **intentionally dark rooms are fine**
+  (e.g. 04 Eldritch Archive). The builder audits chandelier coverage
+  (`metadata.lightingAudit.chandelier`: max spawnable distance ≈10.6 < 16 = covered)
+  and still reports light levels as darkness information only.
 - **Continuous metal panels look bad side by side.** Use segmented pieces instead:
   Chisel bolted metal variants (`chisel:copperblock@5`, `chisel:bronzeblock@5`,
   `chisel:iron_block@6` rivets) in segmented bands/rings over a contrasting backing,
@@ -156,6 +158,7 @@ RG≥3 interior (181 cells/layer). Openings (tunnel/balcony/windows) punch RG0..
 the cable pit punches RG2 only (RG0 bark stays, RG1 cavity is the pit).
 Keep-clear centre disc: Euclidean `dist ≤ 3` (29 cells) — floor disc material
 varies per room, `(0,0,0)` is the (purple-dyed) elevator block, no blocks at
-y1..y5 inside it except the chandelier lamp body at (0,5,0).
+y1..y5 inside it. (The spawn chandelier sits in the plenum at (0,8,0), outside
+the room slice y0..y6.)
 No-build spokes (2 cells wide, y1..y5, RG≥3): tunnel spoke (mandatory), balcony
 spoke (if balcony), service spoke (pit door + underfloor trapdoor aligned).

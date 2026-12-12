@@ -153,13 +153,6 @@
    "display": "Warded Glass",
    "shape": "cube",
    "texture": "thaumcraft:warded_glass_1"
-  },
-  "glow": {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "display": "Glowstone",
-   "shape": "cube",
-   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
@@ -192,114 +185,6 @@
     315
    ],
    "y": 3
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
-   ],
-   "y": 4
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 5
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    90,
-    180,
-    270
-   ],
-   "radius": 4
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
-   ],
-   "radius": 5
   }
  ],
  "patterns": {
@@ -385,13 +270,97 @@
  "elevatorDye": "purple",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 8,
-  "minLightSpawnable": 9,
-  "spawnableDarkCells": 0,
-  "darkSample": [],
-  "verdict": "OK: no spawnable cell below light 8"
+  "minLightAnyAir": 1,
+  "minLightSpawnable": 1,
+  "spawnableDarkCells": 78,
+  "darkSample": [
+   [
+    -5,
+    1,
+    -5,
+    6
+   ],
+   [
+    -4,
+    1,
+    -5,
+    7
+   ],
+   [
+    5,
+    1,
+    -5,
+    7
+   ],
+   [
+    -5,
+    1,
+    -4,
+    7
+   ],
+   [
+    -4,
+    1,
+    -4,
+    6
+   ],
+   [
+    -3,
+    1,
+    -4,
+    7
+   ],
+   [
+    6,
+    1,
+    -4,
+    7
+   ],
+   [
+    -4,
+    1,
+    -3,
+    7
+   ],
+   [
+    -3,
+    1,
+    -3,
+    6
+   ],
+   [
+    -2,
+    1,
+    -3,
+    7
+   ],
+   [
+    2,
+    1,
+    -3,
+    7
+   ],
+   [
+    3,
+    1,
+    -3,
+    7
+   ]
+  ],
+  "chandelier": {
+   "cell": [
+    0,
+    8,
+    0
+   ],
+   "block": "ExtraUtilities:chandelier",
+   "radius": 16,
+   "maxSpawnableDist": 10.63,
+   "uncoveredSpawnableCells": 0
+  },
+  "verdict": "OK: spawn-proof via plenum chandelier (16-block radius covers room); light levels are aesthetic only, dark cells below are intentional where present"
  },
- "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
+ "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
  "progression": {
   "tier": "late MV / mid Thaumcraft (eldritch/obsidian cosmetic tier)",
   "notes": "Ancient stone/rock and obsidian tile are TC cosmetic (mid TC, some need eldritch-era research in GTNH - flagged as mild push). Warded glass is TC alchemy. No Botania.",
@@ -408,9 +377,7 @@
   "ok": true,
   "errors": [],
   "warnings": [
-   "cablePit width-1 interval voxelised empty; used nearest RG2 cell -8,-3",
-   "sconce at 90deg on opening - skipped",
-   "sconce at 292deg on opening - skipped"
+   "cablePit width-1 interval voxelised empty; used nearest RG2 cell -8,-3"
   ]
  },
  "counts": {
@@ -457,5 +424,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; 4 extra glowstone wall sconces at y4 for mob-spawn-proof light (dim mood kept - points of light, far floor stays gloomy but >=8 at spawnable cells per audit). Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
+ "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again."
 }

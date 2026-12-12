@@ -7,7 +7,7 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "material": null,
-   "count": 216,
+   "count": 229,
    "stacks": 4,
    "display": "Seared Bricks"
   },
@@ -15,8 +15,8 @@
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 1,
    "material": null,
-   "count": 186,
-   "stacks": 3,
+   "count": 204,
+   "stacks": 4,
    "display": "Amber Bricks"
   },
   {
@@ -31,7 +31,7 @@
    "reg": "gregtech:gt.blockmetal2",
    "meta": 0,
    "material": null,
-   "count": 113,
+   "count": 118,
    "stacks": 2,
    "display": "Block of Bronze"
   },
@@ -44,14 +44,6 @@
    "display": "Seared Stone"
   },
   {
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "material": null,
-   "count": 67,
-   "stacks": 2,
-   "display": "Glowing Amber"
-  },
-  {
    "reg": "minecraft:stained_glass",
    "meta": 4,
    "material": null,
@@ -60,20 +52,20 @@
    "display": "Yellow Stained Glass"
   },
   {
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "material": null,
+   "count": 40,
+   "stacks": 1,
+   "display": "Glowing Amber"
+  },
+  {
    "reg": "ForgeMicroblock:gregtech_gt.blockmetal2",
    "meta": 0,
    "material": "microblock cover x2/8 material gregtech:gt.blockmetal2@0",
    "count": 39,
    "stacks": 1,
    "display": "ForgeMicroblock:gregtech_gt.blockmetal2"
-  },
-  {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "material": null,
-   "count": 12,
-   "stacks": 1,
-   "display": "Glowstone"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersDoor",
@@ -87,7 +79,7 @@
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 7,
    "material": null,
-   "count": 4,
+   "count": 6,
    "stacks": 1,
    "display": "Arcane Lamp"
   },
@@ -106,6 +98,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Carpenter's Hatch"
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Chandelier"
   }
  ]
 }

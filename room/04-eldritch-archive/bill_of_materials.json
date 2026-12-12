@@ -7,15 +7,15 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 11,
    "material": null,
-   "count": 308,
-   "stacks": 5,
+   "count": 323,
+   "stacks": 6,
    "display": "Ancient Stone"
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 1,
    "material": null,
-   "count": 272,
+   "count": 294,
    "stacks": 5,
    "display": "Obsidian Tile"
   },
@@ -23,7 +23,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 12,
    "material": null,
-   "count": 168,
+   "count": 169,
    "stacks": 3,
    "display": "Ancient Rock"
   },
@@ -39,7 +39,7 @@
    "reg": "minecraft:glowstone",
    "meta": 0,
    "material": null,
-   "count": 44,
+   "count": 5,
    "stacks": 1,
    "display": "Glowstone"
   },
@@ -82,6 +82,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Elevator"
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Chandelier"
   }
  ]
 }

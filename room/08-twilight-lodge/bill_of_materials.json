@@ -7,7 +7,7 @@
    "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
    "material": null,
-   "count": 232,
+   "count": 240,
    "stacks": 4,
    "display": "Etched Nagastone"
   },
@@ -15,7 +15,7 @@
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
    "material": null,
-   "count": 219,
+   "count": 231,
    "stacks": 4,
    "display": "Darkwood Planks"
   },
@@ -23,7 +23,7 @@
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 6,
    "material": null,
-   "count": 200,
+   "count": 209,
    "stacks": 4,
    "display": "Minewood Planks"
   },
@@ -52,18 +52,10 @@
    "display": "ForgeMicroblock:TwilightForest_tile.TFPlank"
   },
   {
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "material": null,
-   "count": 32,
-   "stacks": 1,
-   "display": "Iron Lantern"
-  },
-  {
    "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
    "meta": 0,
    "material": null,
-   "count": 19,
+   "count": 22,
    "stacks": 1,
    "display": "Mossy Etched Nagastone"
   },
@@ -79,7 +71,7 @@
    "reg": "minecraft:glowstone",
    "meta": 0,
    "material": null,
-   "count": 12,
+   "count": 8,
    "stacks": 1,
    "display": "Glowstone"
   },
@@ -90,6 +82,14 @@
    "count": 6,
    "stacks": 1,
    "display": "Carpenter's Door"
+  },
+  {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 0,
+   "material": null,
+   "count": 3,
+   "stacks": 1,
+   "display": "Iron Lantern"
   },
   {
    "reg": "OpenBlocks:elevator",
@@ -106,6 +106,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Carpenter's Hatch"
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Chandelier"
   }
  ]
 }

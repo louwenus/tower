@@ -7,7 +7,7 @@
    "reg": "minecraft:planks",
    "meta": 5,
    "material": null,
-   "count": 164,
+   "count": 177,
    "stacks": 3,
    "display": "Dark Oak Planks"
   },
@@ -15,7 +15,7 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
    "material": null,
-   "count": 163,
+   "count": 171,
    "stacks": 3,
    "display": "Greatwood Planks"
   },
@@ -23,7 +23,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 5,
    "material": null,
-   "count": 134,
+   "count": 142,
    "stacks": 3,
    "display": "Tallow Block"
   },
@@ -31,7 +31,7 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "material": null,
-   "count": 90,
+   "count": 92,
    "stacks": 2,
    "display": "Block of Copper"
   },
@@ -47,7 +47,7 @@
    "reg": "TConstruct:MetalBlock",
    "meta": 3,
    "material": null,
-   "count": 77,
+   "count": 81,
    "stacks": 2,
    "display": "Block of Copper"
   },
@@ -55,7 +55,7 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "material": null,
-   "count": 65,
+   "count": 69,
    "stacks": 2,
    "display": "Block of Bronze"
   },
@@ -68,28 +68,12 @@
    "display": "ForgeMicroblock:TConstruct_MetalBlock"
   },
   {
-   "reg": "Ztones:lampf",
-   "meta": 0,
-   "material": null,
-   "count": 40,
-   "stacks": 1,
-   "display": "Flat Lamp"
-  },
-  {
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "material": null,
    "count": 16,
    "stacks": 1,
    "display": "Nether Bricks"
-  },
-  {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "material": null,
-   "count": 12,
-   "stacks": 1,
-   "display": "Glowstone"
   },
   {
    "reg": "minecraft:stained_glass",
@@ -100,12 +84,28 @@
    "display": "Orange Stained Glass"
   },
   {
+   "reg": "Ztones:lampf",
+   "meta": 0,
+   "material": null,
+   "count": 8,
+   "stacks": 1,
+   "display": "Flat Lamp"
+  },
+  {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
    "meta": 0,
    "material": "cablePitDoor copies TConstruct:MetalBlock@3",
    "count": 6,
    "stacks": 1,
    "display": "Carpenter's Garage Door"
+  },
+  {
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "material": null,
+   "count": 4,
+   "stacks": 1,
+   "display": "White Tallow Candle"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",
@@ -122,6 +122,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Elevator"
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Chandelier"
   }
  ]
 }

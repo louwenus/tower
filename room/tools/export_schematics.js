@@ -28,7 +28,7 @@ const T = sandbox.TowerGen;
 if (!T || typeof T.buildSchematic !== 'function') { console.error('TowerGen.buildSchematic missing'); process.exit(2); }
 const MICRO_SLOT = T.SLOT_INDEX.micro;
 
-const X0 = -18, Y0 = -1, Z0 = -18, W = 37, H = 8, L = 37;   // plan coords -> schematic indices (+18,+1,+18)
+const X0 = -18, Y0 = -1, Z0 = -18, W = 37, H = 10, L = 37;   // plan coords -> schematic indices (+18,+1,+18); height includes plenum chandelier at y8
 const OFF = [18, 1, 18];
 const faceMask = f => {
   if (f.up) return 0x33;                       // bottom corners (bits 0,1,4,5): cover hugging the top face of the block below
@@ -111,7 +111,7 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
     schematic: 'room.schematic',
     exportedBy: 'room/tools/export_schematics.js reusing tower buildSchematic (view.html core) - single code path',
     coordinateConvention: {
-      schematic: 'classic .schematic, Width=37 Height=8 Length=37; block index (i,j,k) centre at (i+0.5, j+0.5, k+0.5) in schematic space',
+      schematic: 'classic .schematic, Width=37 Height=10 Length=37 (includes plenum chandelier layer); block index (i,j,k) centre at (i+0.5, j+0.5, k+0.5) in schematic space',
       planToSchematic: 'plan cell (x,y,z) -> schematic block (x+18, y+1, z+18); plan y in [-1..6], x/z in [-18..18]',
       cameraPositions: 'given in schematic space (block-centre convention above); renderer world pos + (18,1,18)',
       yawPitch: 'Minecraft convention: yawDeg = atan2(-dx, dz) (0 = +Z/south, -90 = +X/east, 180 = -Z/north); pitchDeg = atan2(-dy, hypot(dx,dz)) (positive = looking down). direction[] is authoritative if ambiguous.',
@@ -128,7 +128,7 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
       microExportedAsCorners: microExported.length,
       microNote: 'Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted.',
     },
-    boundsPlanCoords: { x: [-18, 18], y: [-1, 6], z: [-18, 18] },
+    boundsPlanCoords: { x: [-18, 18], y: [-1, 8], z: [-18, 18] },
     note: 'Room slice only (no bark shell; tower generator provides bark/stairs/plenum). Balcony deck stub outside RG0 is included.',
   };
   fs.writeFileSync(path.join(ROOMDIR, roomId, 'cameras.json'), JSON.stringify(cams, null, 1));

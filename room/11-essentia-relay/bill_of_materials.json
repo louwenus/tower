@@ -7,7 +7,7 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
    "material": null,
-   "count": 286,
+   "count": 304,
    "stacks": 5,
    "display": "Greatwood Planks"
   },
@@ -15,7 +15,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "material": null,
-   "count": 245,
+   "count": 249,
    "stacks": 4,
    "display": "Arcane Stone Bricks"
   },
@@ -23,7 +23,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "material": null,
-   "count": 159,
+   "count": 164,
    "stacks": 3,
    "display": "Thaumium Block"
   },
@@ -31,7 +31,7 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "material": null,
-   "count": 105,
+   "count": 113,
    "stacks": 2,
    "display": "Block of Copper"
   },
@@ -44,14 +44,6 @@
    "display": "ForgeMicroblock:chisel_copperblock"
   },
   {
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 7,
-   "material": null,
-   "count": 32,
-   "stacks": 1,
-   "display": "Arcane Lamp"
-  },
-  {
    "reg": "minecraft:stained_glass",
    "meta": 4,
    "material": null,
@@ -60,20 +52,28 @@
    "display": "Yellow Stained Glass"
   },
   {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "material": null,
-   "count": 12,
-   "stacks": 1,
-   "display": "Glowstone"
-  },
-  {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
    "meta": 0,
    "material": "cablePitDoor copies TConstruct:MetalBlock@3",
    "count": 6,
    "stacks": 1,
    "display": "Carpenter's Garage Door"
+  },
+  {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "material": null,
+   "count": 4,
+   "stacks": 1,
+   "display": "Arcane Lamp"
+  },
+  {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "count": 4,
+   "stacks": 1,
+   "display": "Glowstone"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",
@@ -90,6 +90,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Elevator"
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Chandelier"
   }
  ]
 }

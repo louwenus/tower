@@ -292,9 +292,9 @@
    "x": 0,
    "y": 0,
    "z": -7,
-   "reg": "minecraft:glowstone",
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -481,9 +481,9 @@
    "x": -5,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:glowstone",
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -571,9 +571,9 @@
    "x": 5,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:glowstone",
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -661,9 +661,9 @@
    "x": 0,
    "y": 0,
    "z": -4,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1309,9 +1309,9 @@
    "x": -7,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1336,9 +1336,9 @@
    "x": -4,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1409,9 +1409,9 @@
    "x": 4,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1436,9 +1436,9 @@
    "x": 7,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2084,9 +2084,9 @@
    "x": 0,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2174,9 +2174,9 @@
    "x": -5,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:glowstone",
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2264,9 +2264,9 @@
    "x": 5,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:glowstone",
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2458,3716 +2458,3707 @@
    "x": 0,
    "y": 0,
    "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 8,
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "TwilightForest:tile.TFPlank",
+    "meta": 3
+   },
+   "facing": {
+    "dx": 0,
+    "dz": -1
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 9,
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "TwilightForest:tile.TFPlank",
+    "meta": 3
+   },
+   "facing": {
+    "dx": 0,
+    "dz": -1
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 9,
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "TwilightForest:tile.TFPlank",
+    "meta": 3
+   },
+   "facing": {
+    "dx": 0,
+    "dz": -1
+   }
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -9,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -9,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -8,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 5,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 5,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 6,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 8,
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "TwilightForest:tile.TFPlank",
+    "meta": 3
+   },
+   "facing": {
+    "dx": 0,
+    "dz": -1
+   }
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 9,
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "TwilightForest:tile.TFPlank",
+    "meta": 3
+   },
+   "facing": {
+    "dx": 0,
+    "dz": -1
+   }
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 9,
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "TwilightForest:tile.TFPlank",
+    "meta": 3
+   },
+   "facing": {
+    "dx": 0,
+    "dz": -1
+   }
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -9,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -9,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -8,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 0,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 0,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 5,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 5,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 6,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -9,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -9,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -8,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -6,
+   "reg": "Railcraft:lantern.metal",
+   "meta": 0,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -6,
+   "reg": "Railcraft:lantern.metal",
+   "meta": 0,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": 0,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 0,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 5,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 5,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 6,
+   "reg": "Railcraft:lantern.metal",
+   "meta": 0,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 6,
+   "reg": "minecraft:glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 0,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 0,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 3,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -5,
    "reg": "minecraft:glowstone",
    "meta": 0,
-   "role": "floorInsetLight",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 8,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "TwilightForest:tile.TFPlank",
-    "meta": 3
-   },
-   "facing": {
-    "dx": 0,
-    "dz": -1
-   }
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "pitFrame",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "pitFrame",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": 9,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "TwilightForest:tile.TFPlank",
-    "meta": 3
-   },
-   "facing": {
-    "dx": 0,
-    "dz": -1
-   }
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 9,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "TwilightForest:tile.TFPlank",
-    "meta": 3
-   },
-   "facing": {
-    "dx": 0,
-    "dz": -1
-   }
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": -9,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": -9,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": -8,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": 5,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": 5,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": 6,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": 8,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "TwilightForest:tile.TFPlank",
-    "meta": 3
-   },
-   "facing": {
-    "dx": 0,
-    "dz": -1
-   }
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "pitFrame",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "pitFrame",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": 9,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "TwilightForest:tile.TFPlank",
-    "meta": 3
-   },
-   "facing": {
-    "dx": 0,
-    "dz": -1
-   }
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": 9,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "TwilightForest:tile.TFPlank",
-    "meta": 3
-   },
-   "facing": {
-    "dx": 0,
-    "dz": -1
-   }
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": -9,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": -9,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": -8,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 0,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 0,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 5,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 5,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 6,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": -9,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": -9,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": -8,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 4,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": -8,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 4,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": -8,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 4,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 4,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": -6,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": -6,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": -3,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": -3,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": 0,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": 0,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 3,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": 3,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": 5,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": 5,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": 6,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": 6,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 4,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 4,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": 8,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 4,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 4,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": 8,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": 9,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 5,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 5,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": -4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": -3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": -2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": -1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 0,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 0,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "chandelier",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": 0,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 3,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 5,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 5,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": -8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 6,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 6,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 6,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": -5,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -5,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
    "role": "light",
    "shape": "cube"
   },
@@ -6184,9 +6175,9 @@
    "x": 2,
    "y": 6,
    "z": -5,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6265,7 +6256,7 @@
    "x": -4,
    "y": 6,
    "z": -4,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -6337,7 +6328,7 @@
    "x": 4,
    "y": 6,
    "z": -4,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -6553,9 +6544,9 @@
    "x": -5,
    "y": 6,
    "z": -2,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6643,9 +6634,9 @@
    "x": 5,
    "y": 6,
    "z": -2,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6886,7 +6877,7 @@
    "x": -5,
    "y": 6,
    "z": 0,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -6931,9 +6922,9 @@
    "x": 0,
    "y": 6,
    "z": 0,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "chandelierMount",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6976,7 +6967,7 @@
    "x": 5,
    "y": 6,
    "z": 0,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -7219,9 +7210,9 @@
    "x": -5,
    "y": 6,
    "z": 2,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7309,9 +7300,9 @@
    "x": 5,
    "y": 6,
    "z": 2,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7525,7 +7516,7 @@
    "x": -4,
    "y": 6,
    "z": 4,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -7597,7 +7588,7 @@
    "x": 4,
    "y": 6,
    "z": 4,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -7678,9 +7669,9 @@
    "x": -2,
    "y": 6,
    "z": 5,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7696,7 +7687,7 @@
    "x": 0,
    "y": 6,
    "z": 5,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -7714,9 +7705,9 @@
    "x": 2,
    "y": 6,
    "z": 5,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "role": "light",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 6,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -8068,6 +8059,15 @@
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 6,
    "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 0,
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "role": "spawnChandelier",
    "shape": "cube"
   }
  ],

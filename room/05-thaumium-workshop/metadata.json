@@ -185,13 +185,6 @@
    "display": "Arcane Stone Bricks",
    "shape": "cube",
    "texture": "thaumcraft:arcane_stone"
-  },
-  "glow": {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "display": "Glowstone",
-   "shape": "cube",
-   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
@@ -225,103 +218,6 @@
     315
    ],
    "radius": 7
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 5
-  },
-  {
-   "type": "floorInset",
-   "mat": "lightAccent",
-   "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    90,
-    180,
-    270
-   ],
-   "radius": 4
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
-   ],
-   "radius": 5
   }
  ],
  "patterns": {
@@ -399,13 +295,97 @@
  "elevatorDye": "purple",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 8,
-  "minLightSpawnable": 9,
-  "spawnableDarkCells": 0,
-  "darkSample": [],
-  "verdict": "OK: no spawnable cell below light 8"
+  "minLightAnyAir": 3,
+  "minLightSpawnable": 3,
+  "spawnableDarkCells": 70,
+  "darkSample": [
+   [
+    -2,
+    1,
+    -7,
+    7
+   ],
+   [
+    -4,
+    1,
+    -6,
+    7
+   ],
+   [
+    -3,
+    1,
+    -6,
+    6
+   ],
+   [
+    -2,
+    1,
+    -6,
+    6
+   ],
+   [
+    -1,
+    1,
+    -6,
+    7
+   ],
+   [
+    -5,
+    1,
+    -5,
+    7
+   ],
+   [
+    -3,
+    1,
+    -5,
+    7
+   ],
+   [
+    -2,
+    1,
+    -5,
+    6
+   ],
+   [
+    -1,
+    1,
+    -5,
+    7
+   ],
+   [
+    -6,
+    1,
+    -4,
+    7
+   ],
+   [
+    -2,
+    1,
+    -4,
+    7
+   ],
+   [
+    -1,
+    1,
+    -4,
+    6
+   ]
+  ],
+  "chandelier": {
+   "cell": [
+    0,
+    8,
+    0
+   ],
+   "block": "ExtraUtilities:chandelier",
+   "radius": 16,
+   "maxSpawnableDist": 10.63,
+   "uncoveredSpawnableCells": 0
+  },
+  "verdict": "OK: spawn-proof via plenum chandelier (16-block radius covers room); light levels are aesthetic only, dark cells below are intentional where present"
  },
- "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
+ "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
  "progression": {
   "tier": "late MV (GT brass/thaumium casing tier) / mid Thaumcraft",
   "notes": "Thaumium block is TC mid (thaumium ingots - costly as full field, hence floor field but walls mostly arcane/greatwood). GT brass only micro-frame/trim. Amber block limited to border ring/insets.",
@@ -421,10 +401,7 @@
  "validation": {
   "ok": true,
   "errors": [],
-  "warnings": [
-   "sconce at 67deg on opening - skipped",
-   "sconce at 292deg on opening - skipped"
-  ]
+  "warnings": []
  },
  "counts": {
   "blocks": 889,
@@ -478,5 +455,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; windows70/300 (70/60deg from tunnel, 70/160deg from balcony140, 160/70deg from pit230); balcony140 to pit230 =90deg. Carpenter textures via copied thaumium/greatwood (verified). R2: thaumium cost slashed - floor is now arcane bricks with a thaumium microblock-cover skin (2/8 plates, ~1/4 material per cell); wall trim band likewise arcane with thaumium micro covers; ceiling thaumium rings segmented. Full thaumium only for pilasters/threshold/frames. Amber floor checker replaced by a rune glyph ring. Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
+ "notes": "Separations: tunnel0; windows70/300 (70/60deg from tunnel, 70/160deg from balcony140, 160/70deg from pit230); balcony140 to pit230 =90deg. Carpenter textures via copied thaumium/greatwood (verified). R2: thaumium cost slashed - floor is now arcane bricks with a thaumium microblock-cover skin (2/8 plates, ~1/4 material per cell); wall trim band likewise arcane with thaumium micro covers; ceiling thaumium rings segmented. Full thaumium only for pilasters/threshold/frames. Amber floor checker replaced by a rune glyph ring. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again."
 }

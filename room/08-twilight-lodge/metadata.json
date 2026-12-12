@@ -171,13 +171,6 @@
    "display": "Darkwood Planks",
    "shape": "cube",
    "texture": "twilightforest:wood/planks_darkwood_0"
-  },
-  "glow": {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "display": "Glowstone",
-   "shape": "cube",
-   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
@@ -203,103 +196,6 @@
     225,
     270,
     315
-   ],
-   "radius": 5
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 5
-  },
-  {
-   "type": "floorInset",
-   "mat": "lightAccent",
-   "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    90,
-    180,
-    270
-   ],
-   "radius": 4
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
    ],
    "radius": 5
   }
@@ -371,13 +267,97 @@
  "elevatorDye": "purple",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 8,
-  "minLightSpawnable": 9,
-  "spawnableDarkCells": 0,
-  "darkSample": [],
-  "verdict": "OK: no spawnable cell below light 8"
+  "minLightAnyAir": 4,
+  "minLightSpawnable": 4,
+  "spawnableDarkCells": 141,
+  "darkSample": [
+   [
+    0,
+    1,
+    -8,
+    6
+   ],
+   [
+    -2,
+    1,
+    -7,
+    5
+   ],
+   [
+    -1,
+    1,
+    -7,
+    6
+   ],
+   [
+    0,
+    1,
+    -7,
+    7
+   ],
+   [
+    1,
+    1,
+    -7,
+    6
+   ],
+   [
+    2,
+    1,
+    -7,
+    5
+   ],
+   [
+    -4,
+    1,
+    -6,
+    7
+   ],
+   [
+    -3,
+    1,
+    -6,
+    6
+   ],
+   [
+    -2,
+    1,
+    -6,
+    6
+   ],
+   [
+    -1,
+    1,
+    -6,
+    7
+   ],
+   [
+    1,
+    1,
+    -6,
+    7
+   ],
+   [
+    2,
+    1,
+    -6,
+    6
+   ]
+  ],
+  "chandelier": {
+   "cell": [
+    0,
+    8,
+    0
+   ],
+   "block": "ExtraUtilities:chandelier",
+   "radius": 16,
+   "maxSpawnableDist": 10.63,
+   "uncoveredSpawnableCells": 0
+  },
+  "verdict": "OK: spawn-proof via plenum chandelier (16-block radius covers room); light levels are aesthetic only, dark cells below are intentional where present"
  },
- "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
+ "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
  "progression": {
   "tier": "Twilight Forest: Naga tier (killed Naga + Lich)",
   "notes": "Nagastone family from the Naga courtyard (already cleared). Mazestone (previous draft) is Labyrinth/Minoshroom-tier stone: the hedge-maze/Labyrinth progression step after the Lich - not yet accessed. No steel/HV.",
@@ -391,10 +371,7 @@
  "validation": {
   "ok": true,
   "errors": [],
-  "warnings": [
-   "sconce at 45deg on opening - skipped",
-   "sconce at 270deg on opening - skipped"
-  ]
+  "warnings": []
  },
  "counts": {
   "blocks": 881,
@@ -448,5 +425,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 45 (45 from tunnel, 45 from pit) and 270 (90 from tunnel/balcony, 180 from pit). Tunnel lining = Mazestone Brick jambs at rel0. TFLog metas in dump use side icon (meta3=darkwood_side, verified); builder sets log orientation meta for vertical pilasters/frames - texture itself exists either way. R2: mazestone replaced by Nagastone (etched/mossy) throughout - available now from the Naga courtyard. Mazestone would need the Labyrinth (Minoshroom) tier, one boss tier beyond Lich. Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
+ "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 45 (45 from tunnel, 45 from pit) and 270 (90 from tunnel/balcony, 180 from pit). Tunnel lining = Mazestone Brick jambs at rel0. TFLog metas in dump use side icon (meta3=darkwood_side, verified); builder sets log orientation meta for vertical pilasters/frames - texture itself exists either way. R2: mazestone replaced by Nagastone (etched/mossy) throughout - available now from the Naga courtyard. Mazestone would need the Labyrinth (Minoshroom) tier, one boss tier beyond Lich. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again."
 }

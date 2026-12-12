@@ -153,13 +153,6 @@
    "display": "Block of Copper",
    "shape": "cube",
    "texture": "chisel:metals/copper/bolted"
-  },
-  "glow": {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "display": "Glowstone",
-   "shape": "cube",
-   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
@@ -182,103 +175,6 @@
     135,
     225,
     315
-   ],
-   "radius": 5
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 5
-  },
-  {
-   "type": "floorInset",
-   "mat": "lightAccent",
-   "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
-   ],
-   "radius": 7
-  },
-  {
-   "type": "floorInset",
-   "mat": "glow",
-   "relAnglesDeg": [
-    0,
-    90,
-    180,
-    270
-   ],
-   "radius": 4
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
-   ],
-   "y": 4
-  },
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
    ],
    "radius": 5
   }
@@ -348,13 +244,97 @@
  "elevatorDye": "purple",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 8,
-  "minLightSpawnable": 9,
-  "spawnableDarkCells": 0,
-  "darkSample": [],
-  "verdict": "OK: no spawnable cell below light 8"
+  "minLightAnyAir": 1,
+  "minLightSpawnable": 1,
+  "spawnableDarkCells": 161,
+  "darkSample": [
+   [
+    0,
+    1,
+    -8,
+    1
+   ],
+   [
+    -2,
+    1,
+    -7,
+    4
+   ],
+   [
+    -1,
+    1,
+    -7,
+    3
+   ],
+   [
+    0,
+    1,
+    -7,
+    2
+   ],
+   [
+    1,
+    1,
+    -7,
+    3
+   ],
+   [
+    2,
+    1,
+    -7,
+    4
+   ],
+   [
+    -4,
+    1,
+    -6,
+    7
+   ],
+   [
+    -3,
+    1,
+    -6,
+    6
+   ],
+   [
+    -2,
+    1,
+    -6,
+    5
+   ],
+   [
+    -1,
+    1,
+    -6,
+    4
+   ],
+   [
+    0,
+    1,
+    -6,
+    3
+   ],
+   [
+    1,
+    1,
+    -6,
+    4
+   ]
+  ],
+  "chandelier": {
+   "cell": [
+    0,
+    8,
+    0
+   ],
+   "block": "ExtraUtilities:chandelier",
+   "radius": 16,
+   "maxSpawnableDist": 10.63,
+   "uncoveredSpawnableCells": 0
+  },
+  "verdict": "OK: spawn-proof via plenum chandelier (16-block radius covers room); light levels are aesthetic only, dark cells below are intentional where present"
  },
- "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
+ "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
  "progression": {
   "tier": "Advanced Thaumcraft research + good alchemy setup (user-confirmed); no infusion-crafted or large-vis blocks in the shell (thaumium here is crucible/alchemy tier, kept to trim/disc only)",
   "notes": "Shell only: alembics, essentia pipes, relays and jars are contents, not architecture. Pipe runs are suggested by segmented copper inlay rings in the floor aligned to the pit spoke.",
@@ -368,10 +348,7 @@
  "validation": {
   "ok": true,
   "errors": [],
-  "warnings": [
-   "sconce at 90deg on opening - skipped",
-   "sconce at 270deg on opening - skipped"
-  ]
+  "warnings": []
  },
  "counts": {
   "blocks": 865,
@@ -417,5 +394,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Mixed-theme room for the essentia setup itself: segment of copper pipe-inlay rings in the floor (8 spokes = pipe drops/relays), thaumium trim/pilasters, greatwood beam ceiling. Centre disc + service spoke + tunnel spoke stay free for alembic arrays and pipe runs; garage-door pit (copper copy) is the essentia pipe feed-through from the cable cavity. Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
+ "notes": "Mixed-theme room for the essentia setup itself: segment of copper pipe-inlay rings in the floor (8 spokes = pipe drops/relays), thaumium trim/pilasters, greatwood beam ceiling. Centre disc + service spoke + tunnel spoke stay free for alembic arrays and pipe runs; garage-door pit (copper copy) is the essentia pipe feed-through from the cable cavity. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again."
 }

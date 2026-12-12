@@ -300,9 +300,9 @@
    "x": 0,
    "y": 0,
    "z": -7,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -489,9 +489,9 @@
    "x": -5,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -579,9 +579,9 @@
    "x": 5,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -669,9 +669,9 @@
    "x": 0,
    "y": 0,
    "z": -4,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1317,9 +1317,9 @@
    "x": -7,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1344,9 +1344,9 @@
    "x": -4,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1417,9 +1417,9 @@
    "x": 4,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1444,9 +1444,9 @@
    "x": 7,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2092,9 +2092,9 @@
    "x": 0,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2466,9 +2466,9 @@
    "x": 0,
    "y": 0,
    "z": 7,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floorInsetLight",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -4527,9 +4527,9 @@
    "x": -3,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4572,9 +4572,9 @@
    "x": 3,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4725,9 +4725,9 @@
    "x": -8,
    "y": 4,
    "z": -3,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4752,9 +4752,9 @@
    "x": 8,
    "y": 4,
    "z": -3,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4815,18 +4815,18 @@
    "x": -9,
    "y": 4,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "light",
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 4,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "light",
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -4887,9 +4887,9 @@
    "x": -8,
    "y": 4,
    "z": 3,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4914,9 +4914,9 @@
    "x": 8,
    "y": 4,
    "z": 3,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4977,7 +4977,7 @@
    "x": -6,
    "y": 4,
    "z": 6,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:blazeBlock",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -5004,7 +5004,7 @@
    "x": 6,
    "y": 4,
    "z": 6,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:blazeBlock",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -5067,9 +5067,9 @@
    "x": -3,
    "y": 4,
    "z": 8,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -5112,9 +5112,9 @@
    "x": 3,
    "y": 4,
    "z": 8,
-   "reg": "minecraft:glowstone",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -5130,9 +5130,9 @@
    "x": 0,
    "y": 4,
    "z": 9,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "light",
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -5466,15 +5466,6 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "chandelier",
    "shape": "cube"
   },
   {
@@ -6156,9 +6147,9 @@
    "x": -2,
    "y": 6,
    "z": -5,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6174,9 +6165,9 @@
    "x": 0,
    "y": 6,
    "z": -5,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6192,9 +6183,9 @@
    "x": 2,
    "y": 6,
    "z": -5,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6561,9 +6552,9 @@
    "x": -5,
    "y": 6,
    "z": -2,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6651,9 +6642,9 @@
    "x": 5,
    "y": 6,
    "z": -2,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6894,9 +6885,9 @@
    "x": -5,
    "y": 6,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6939,9 +6930,9 @@
    "x": 0,
    "y": 6,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "chandelierMount",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6984,9 +6975,9 @@
    "x": 5,
    "y": 6,
    "z": 0,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7227,9 +7218,9 @@
    "x": -5,
    "y": 6,
    "z": 2,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7317,9 +7308,9 @@
    "x": 5,
    "y": 6,
    "z": 2,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7686,9 +7677,9 @@
    "x": -2,
    "y": 6,
    "z": 5,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7704,9 +7695,9 @@
    "x": 0,
    "y": 6,
    "z": 5,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7722,9 +7713,9 @@
    "x": 2,
    "y": 6,
    "z": 5,
-   "reg": "minecraft:glowstone",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -8076,6 +8067,15 @@
    "reg": "Botania:livingrock",
    "meta": 0,
    "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 0,
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "role": "spawnChandelier",
    "shape": "cube"
   }
  ],

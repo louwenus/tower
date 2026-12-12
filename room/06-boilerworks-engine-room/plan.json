@@ -292,9 +292,9 @@
    "x": 0,
    "y": 0,
    "z": -7,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -666,9 +666,9 @@
    "x": 0,
    "y": 0,
    "z": -4,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1314,9 +1314,9 @@
    "x": -7,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1341,9 +1341,9 @@
    "x": -4,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1414,9 +1414,9 @@
    "x": 4,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1441,9 +1441,9 @@
    "x": 7,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2089,9 +2089,9 @@
    "x": 0,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2179,9 +2179,9 @@
    "x": -5,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2458,9 +2458,9 @@
    "x": 0,
    "y": 0,
    "z": 7,
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "role": "floorInsetLight",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -4501,9 +4501,9 @@
    "x": 0,
    "y": 4,
    "z": -9,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "role": "light",
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -4519,9 +4519,9 @@
    "x": -3,
    "y": 4,
    "z": -8,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4564,9 +4564,9 @@
    "x": 3,
    "y": 4,
    "z": -8,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4717,9 +4717,9 @@
    "x": -8,
    "y": 4,
    "z": -3,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4744,9 +4744,9 @@
    "x": 8,
    "y": 4,
    "z": -3,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4807,18 +4807,18 @@
    "x": -9,
    "y": 4,
    "z": 0,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "role": "light",
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 4,
    "z": 0,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "role": "light",
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -4879,9 +4879,9 @@
    "x": -8,
    "y": 4,
    "z": 3,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4906,9 +4906,9 @@
    "x": 8,
    "y": 4,
    "z": 3,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -5059,9 +5059,9 @@
    "x": -3,
    "y": 4,
    "z": 8,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -5104,9 +5104,9 @@
    "x": 3,
    "y": 4,
    "z": 8,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -5458,15 +5458,6 @@
    "reg": "chisel:iron_block",
    "meta": 6,
    "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 0,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "role": "chandelier",
    "shape": "cube"
   },
   {
@@ -6148,9 +6139,9 @@
    "x": -2,
    "y": 6,
    "z": -5,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6166,9 +6157,9 @@
    "x": 0,
    "y": 6,
    "z": -5,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6184,9 +6175,9 @@
    "x": 2,
    "y": 6,
    "z": -5,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6265,9 +6256,9 @@
    "x": -4,
    "y": 6,
    "z": -4,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "role": "light",
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6337,9 +6328,9 @@
    "x": 4,
    "y": 6,
    "z": -4,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "role": "light",
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6553,9 +6544,9 @@
    "x": -5,
    "y": 6,
    "z": -2,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6643,9 +6634,9 @@
    "x": 5,
    "y": 6,
    "z": -2,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6886,9 +6877,9 @@
    "x": -5,
    "y": 6,
    "z": 0,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6931,9 +6922,9 @@
    "x": 0,
    "y": 6,
    "z": 0,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "chandelierMount",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -6976,9 +6967,9 @@
    "x": 5,
    "y": 6,
    "z": 0,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7219,9 +7210,9 @@
    "x": -5,
    "y": 6,
    "z": 2,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7309,9 +7300,9 @@
    "x": 5,
    "y": 6,
    "z": 2,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7525,9 +7516,9 @@
    "x": -4,
    "y": 6,
    "z": 4,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "role": "light",
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7597,9 +7588,9 @@
    "x": 4,
    "y": 6,
    "z": 4,
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "role": "light",
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7678,9 +7669,9 @@
    "x": -2,
    "y": 6,
    "z": 5,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7696,9 +7687,9 @@
    "x": 0,
    "y": 6,
    "z": 5,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -7714,9 +7705,9 @@
    "x": 2,
    "y": 6,
    "z": 5,
-   "reg": "Railcraft:lantern.metal",
+   "reg": "TConstruct:Smeltery",
    "meta": 2,
-   "role": "light",
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -8068,6 +8059,15 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 0,
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "role": "spawnChandelier",
    "shape": "cube"
   }
  ],

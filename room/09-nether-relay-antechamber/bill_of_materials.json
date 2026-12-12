@@ -7,15 +7,15 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "material": null,
-   "count": 490,
-   "stacks": 8,
+   "count": 515,
+   "stacks": 9,
    "display": "Nether Bricks"
   },
   {
    "reg": "etfuturum:red_netherbrick",
    "meta": 0,
    "material": null,
-   "count": 214,
+   "count": 232,
    "stacks": 4,
    "display": "Red Nether Bricks"
   },
@@ -28,20 +28,20 @@
    "display": "Obsidian Tile"
   },
   {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "material": null,
-   "count": 60,
-   "stacks": 1,
-   "display": "Glowstone"
-  },
-  {
    "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
    "meta": 1,
    "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1",
    "count": 42,
    "stacks": 1,
    "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid"
+  },
+  {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "count": 16,
+   "stacks": 1,
+   "display": "Glowstone"
   },
   {
    "reg": "minecraft:stained_glass",
@@ -74,6 +74,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Elevator"
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Chandelier"
   }
  ]
 }

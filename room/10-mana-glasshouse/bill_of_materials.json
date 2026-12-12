@@ -7,7 +7,7 @@
    "reg": "Botania:livingrock",
    "meta": 0,
    "material": null,
-   "count": 226,
+   "count": 239,
    "stacks": 4,
    "display": "Livingrock"
   },
@@ -23,7 +23,7 @@
    "reg": "minecraft:quartz_block",
    "meta": 0,
    "material": null,
-   "count": 169,
+   "count": 187,
    "stacks": 3,
    "display": "Block of Quartz"
   },
@@ -47,17 +47,9 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "material": null,
-   "count": 56,
+   "count": 59,
    "stacks": 1,
    "display": "Livingwood"
-  },
-  {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "material": null,
-   "count": 47,
-   "stacks": 1,
-   "display": "Glowstone"
   },
   {
    "reg": "ForgeMicroblock:Botania_livingwood",
@@ -68,12 +60,28 @@
    "display": "ForgeMicroblock:Botania_livingwood"
   },
   {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "count": 10,
+   "stacks": 1,
+   "display": "Glowstone"
+  },
+  {
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "material": "cablePitDoor copies Botania:livingwood@1",
    "count": 6,
    "stacks": 1,
    "display": "Carpenter's Door"
+  },
+  {
+   "reg": "Botania:blazeBlock",
+   "meta": 0,
+   "material": null,
+   "count": 2,
+   "stacks": 1,
+   "display": "Blaze Lamp"
   },
   {
    "reg": "OpenBlocks:elevator",
@@ -90,6 +98,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Carpenter's Hatch"
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Chandelier"
   }
  ]
 }

@@ -7,7 +7,7 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "material": null,
-   "count": 360,
+   "count": 381,
    "stacks": 6,
    "display": "Seared Bricks"
   },
@@ -15,7 +15,7 @@
    "reg": "gregtech:gt.blockcasings",
    "meta": 10,
    "material": null,
-   "count": 284,
+   "count": 293,
    "stacks": 5,
    "display": "Bronze Plated Bricks"
   },
@@ -31,9 +31,17 @@
    "reg": "chisel:iron_block",
    "meta": 6,
    "material": null,
-   "count": 57,
+   "count": 60,
    "stacks": 1,
    "display": "Iron Block"
+  },
+  {
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "material": null,
+   "count": 40,
+   "stacks": 1,
+   "display": "Bronze Firebox Casing"
   },
   {
    "reg": "ForgeMicroblock:chisel_iron_block",
@@ -44,36 +52,12 @@
    "display": "ForgeMicroblock:chisel_iron_block"
   },
   {
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "material": null,
-   "count": 36,
-   "stacks": 1,
-   "display": "Bronze Firebox Casing"
-  },
-  {
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "material": null,
-   "count": 32,
-   "stacks": 1,
-   "display": "Copper Lantern"
-  },
-  {
    "reg": "minecraft:stained_glass",
    "meta": 4,
    "material": null,
    "count": 18,
    "stacks": 1,
    "display": "Yellow Stained Glass"
-  },
-  {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "material": null,
-   "count": 12,
-   "stacks": 1,
-   "display": "Glowstone"
   },
   {
    "reg": "gregtech:gt.blockmetal2",
@@ -92,6 +76,22 @@
    "display": "Carpenter's Garage Door"
   },
   {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "count": 3,
+   "stacks": 1,
+   "display": "Glowstone"
+  },
+  {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "material": null,
+   "count": 3,
+   "stacks": 1,
+   "display": "Copper Lantern"
+  },
+  {
    "reg": "CarpentersBlocks:blockCarpentersHatch",
    "meta": 0,
    "material": "underfloorTrapdoor copies chisel:iron_block@6",
@@ -106,6 +106,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Elevator"
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "count": 1,
+   "stacks": 1,
+   "display": "Chandelier"
   }
  ]
 }
