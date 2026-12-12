@@ -154,28 +154,16 @@
    "display": "Block of Bronze",
    "shape": "cube",
    "texture": "gregtech:iconsets/BLOCK_BRONZE"
+  },
+  "glow": {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "display": "Glowstone",
+   "shape": "cube",
+   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    0,
-    30,
-    60,
-    90,
-    120,
-    150,
-    180,
-    210,
-    240,
-    270,
-    300,
-    330
-   ],
-   "radius": 6
-  },
   {
    "type": "sconce",
    "mat": "lightAccent",
@@ -188,6 +176,103 @@
     330
    ],
    "y": 4
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 5
+  },
+  {
+   "type": "floorInset",
+   "mat": "lightAccent",
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    90,
+    180,
+    270
+   ],
+   "radius": 4
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "radius": 5
   }
  ],
  "patterns": {
@@ -205,7 +290,7 @@
   "ceiling": {
    "mode": "ringsWithStars",
    "field": "ceiling",
-   "accent": "ceilingAccent",
+   "accent": "light",
    "accentRadii": [
     [
      5.51,
@@ -240,20 +325,29 @@
  "centreKeepClear": {
   "discRadius": 3,
   "cells": 29,
-  "accentDisc": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4
+  "discMaterial": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "display": "Seared Stone",
+   "shape": "cube",
+   "texture": "tinker:searedstone"
   },
-  "elevator": {
-   "reg": "OpenBlocks:elevator",
-   "meta": 0
-  }
+  "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
  },
+ "elevatorDye": "purple",
+ "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
+ "lightingAudit": {
+  "minLightAnyAir": 8,
+  "minLightSpawnable": 9,
+  "spawnableDarkCells": 0,
+  "darkSample": [],
+  "verdict": "OK: no spawnable cell below light 8"
+ },
+ "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
  "progression": {
   "tier": "Early Thaumcraft (amber) pushed a little + TConstruct smeltery + LV GT bronze trim blocks (sparingly)",
-  "notes": "Amber Block/Bricks are Thaumcraft cosmetic blocks from amber (early-mid Thaumcraft). Seared bricks/stone are basic smeltery. Bronze blocks are LV GT metal blocks but 9 ingots each - trim/pilasters only, microblock substitute noted.",
+  "notes": "Amber Block/Bricks are Thaumcraft cosmetic blocks from amber (early-mid Thaumcraft). Seared bricks/stone are basic smeltery. Bronze blocks are LV GT metal blocks but 9 ingots each - trim/pilasters only, microblock substitute noted. User confirmed (2026-12-12): advanced Thaumcraft research and good alchemy setup; Glowing Amber is fine (no infusion, modest vis). Ceiling ring is now fully Glowing Amber.",
   "pushes": [
-   "Automagy Glowing Amber (Automagy:blockTranslucent@0) as the ceiling light ring: Automagy is a Thaumcraft addon beyond early Thaumcraft - FLAGGED PUSH. Fallback if Automagy is rejected: Thaumcraft Amber Block ring (verified, non-emissive) + more Arcane Lamps (increase sconces to 8).",
    "Amber economy: amber gems/ore are finite; walls of Amber Bricks are the main material cost of this room - flagged as design-critical spend.",
    "Block of Bronze trim: expensive per block; restrict to y3 band microblocks + pilaster caps, full blocks only at jambs."
   ]
@@ -266,10 +360,14 @@
  "validation": {
   "ok": true,
   "errors": [],
-  "warnings": []
+  "warnings": [
+   "sconce at 180deg on opening - skipped",
+   "sconce at 112deg on opening - skipped",
+   "sconce at 247deg on opening - skipped"
+  ]
  },
  "counts": {
-  "blocks": 864,
+  "blocks": 865,
   "microblockParts": 39,
   "openings": [
    {
@@ -320,5 +418,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, pit60 (exactly 60 from tunnel; no balcony), windows 120/180/240 (each >=60 from pit, >=120 from tunnel). Window120-pit60 separation is 60. NO balcony and NO balcony spoke. Glowing Amber icon in dump (thaumcraft:amberblock) verified present; its emissiveness is an Automagy in-game property - if the pack treats it as non-emissive, use the stated Arcane-Lamp fallback (both verified)."
+ "notes": "Angular check: tunnel0, pit60 (exactly 60 from tunnel; no balcony), windows 120/180/240 (each >=60 from pit, >=120 from tunnel). Window120-pit60 separation is 60. NO balcony and NO balcony spoke. Glowing Amber icon in dump (thaumcraft:amberblock) verified present; its emissiveness is an Automagy in-game property - if the pack treats it as non-emissive, use the stated Arcane-Lamp fallback (both verified). R2: ceiling seal ring is now solid Glowing Amber (reads far better than alternating amber/glowing segments). Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
 }

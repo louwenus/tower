@@ -79,21 +79,27 @@ function buildScene(plan){
   const amb=new THREE.AmbientLight(0xfff2dd,0.18); s.add(amb);
   const root=new THREE.Group(); s.add(root);
   const hideCeil = view==='top';
+  const cutaway = view==='cutaway';
+  const inCut = e => cutaway && e.x>=0 && e.z>=0 && e.y>=1;
   const openSet=new Set();
   for(const o of (plan.openings||[])){} // openings recorded; bark shell excludes only cells absent from plan near ring -- handled below by plan absence check
   const planKeys=new Set(plan.blocks.map(b=>b.x+','+b.y+','+b.z));
   const entries=[];
   for(const b of plan.blocks){
     if(hideCeil&&b.y>=6)continue;
+    if(inCut(b))continue;
     entries.push(b);
   }
-  if(view==='orbit'){
-    for(const [x,y,z] of barkCells(new Set(), plan.openings)) if(!planKeys.has(x+','+y+','+z))
-      entries.push({x,y,z,reg:'minecraft:log',meta:0,role:'barkContext',shape:'cube'});
+  if(view==='orbit'||cutaway){
+    for(const [x,y,z] of barkCells(new Set(), plan.openings)) if(!planKeys.has(x+','+y+','+z)){
+      const e={x,y,z,reg:'minecraft:log',meta:0,role:'barkContext',shape:'cube'};
+      if(!inCut(e)) entries.push(e);
+    }
   }
   const buckets=new Map();
   const addInst=(reg,meta,shape,rot,item,matReg,matMeta)=>{
-    const k=reg+'@'+meta+'|'+shape+'|'+rot+'|'+(matReg||'');
+    const upTag=(item&&item.part&&item.part.face&&item.part.face.up)?'|up':'';
+    const k=reg+'@'+meta+'|'+shape+'|'+rot+'|'+(matReg||'')+upTag;
     let bk=buckets.get(k); if(!bk){bk={reg:matReg||reg,meta:matMeta!=null?matMeta:meta,shape,rot,arr:[]};buckets.set(k,bk);}
     bk.arr.push(item);
   };
@@ -107,19 +113,23 @@ function buildScene(plan){
   }
   for(const mc of (plan.microblocks||[])){
     if(hideCeil&&mc.y>=6)continue;
+    if(inCut(mc))continue;
     const f=mc.part&&mc.part.face?mc.part.face:{dx:0,dz:1};
-    addInst(mc.reg,mc.meta,'microCover',Math.atan2(f.dx,f.dz),mc,mc.reg,mc.meta);
+    addInst(mc.reg,mc.meta,'microCover',f.up?0:Math.atan2(f.dx||0,f.dz||0),mc,mc.reg,mc.meta);
   }
   const mat4=new THREE.Matrix4(),quat=new THREE.Quaternion(),eul=new THREE.Euler(),pos=new THREE.Vector3(),scl=new THREE.Vector3(1,1,1);
   for(const bk of buckets.values()){
-    const geom=bk.shape==='microCover'?new THREE.BoxGeometry(1,1,2/8):shapeGeom(bk.shape);
+    const isUp = bk.arr[0] && bk.arr[0].part && bk.arr[0].part.face && bk.arr[0].part.face.up;
+    const geom=bk.shape==='microCover'?(isUp?new THREE.BoxGeometry(1,2/8,1):new THREE.BoxGeometry(1,1,2/8)):shapeGeom(bk.shape);
     const mesh=new THREE.InstancedMesh(geom,material(bk.reg,bk.meta,''),bk.arr.length);
     mesh.frustumCulled=false;
     bk.arr.forEach((e,i)=>{
       let px=e.x+0.5,py=e.y+yOff(bk.shape),pz=e.z+0.5;
       if(bk.shape==='microCover'&&e.part&&e.part.face){
-        // panel hugs the wall face of this cell (toward `against`)
-        px+= (e.part.face.dx||0)*0.5; pz+= (e.part.face.dz||0)*0.5; py=e.y+0.5;
+        if(e.part.face.up){ py=e.y+(2/8)/2; }
+        else { // panel hugs the wall face of this cell (toward `against`)
+          px+= (e.part.face.dx||0)*0.5; pz+= (e.part.face.dz||0)*0.5; py=e.y+0.5;
+        }
       }
       eul.set(0,bk.rot||0,0); quat.setFromEuler(eul);
       pos.set(px,py,pz); mat4.compose(pos,quat,scl); mesh.setMatrixAt(i,mat4);
@@ -141,6 +151,7 @@ function cameraFor(plan){
     c.position.set(Math.cos(a)*1.8,3.1,Math.sin(a)*1.8);
     c.lookAt(Math.cos(a)*12,2.3,Math.sin(a)*12);
   }
+  else if(view==='cutaway'){c.position.set(21,17,21);c.lookAt(0,2.5,0);}
   else {c.position.set(21,17,21);c.lookAt(0,3,0);}
   return c;
 }

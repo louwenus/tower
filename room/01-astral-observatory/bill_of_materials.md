@@ -1,16 +1,17 @@
 # Bill of material — 01-astral-observatory (Astral Observatory)
 
-Total plan blocks: **887** · microblock trim parts: **76**
+Total plan blocks: **888** · microblock trim parts: **76**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 315 | 5 |  |
-| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 314 | 5 |  |
-| `minecraft:quartz_block@0` | Block of Quartz | 210 | 4 |  |
+| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 297 | 5 |  |
+| `minecraft:quartz_block@0` | Block of Quartz | 219 | 4 |  |
+| `Ztones:tile.crayBlock@9` | Cray ⑨ | 207 | 4 |  |
+| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 80 | 2 |  |
 | `ForgeMicroblock:gregtech_gt.blockmetal1@15` | ForgeMicroblock:gregtech_gt.blockmetal1 | 76 | 2 | microblock cover x2/8 material gregtech:gt.blockmetal1@15 |
+| `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 33 | 1 |  |
+| `minecraft:glowstone@0` | Glowstone | 30 | 1 |  |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 18 | 1 |  |
-| `minecraft:glowstone@0` | Glowstone | 18 | 1 |  |
-| `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 8 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 2 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@4 |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies minecraft:quartz_block@0 |
 | `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |

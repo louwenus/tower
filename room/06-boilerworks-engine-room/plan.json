@@ -18,7 +18,8 @@
    "meta": 0
   },
   "accentColour": "purple (single colour for whole build, centre/elevator zones)",
-  "accentColourNote": "Purple: Thaumium Block disc (renders true muted purple). Rejected on visual check: Purple Terracotta (salmon-pink), Purple Wool (vivid magenta), Ztones Cray@10 (pink under scene lighting)."
+  "accentColourNote": "The one-colour requirement applies to the dyed OpenBlocks elevators (purple, every elevator in the tower). Centre disc material varies per room (spec.discMat).",
+  "elevatorDye": "purple"
  },
  "openings": [
   {
@@ -291,9 +292,9 @@
    "x": 0,
    "y": 0,
    "z": -7,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -381,17 +382,17 @@
    "x": -2,
    "y": 0,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -413,8 +414,8 @@
    "x": 1,
    "y": 0,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -422,9 +423,9 @@
    "x": 2,
    "y": 0,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -485,8 +486,8 @@
    "x": -5,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:lit_furnace",
-   "meta": 2,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "role": "floorInsetLight",
    "shape": "cube"
   },
@@ -494,8 +495,8 @@
    "x": -4,
    "y": 0,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -503,9 +504,9 @@
    "x": -3,
    "y": 0,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -557,17 +558,17 @@
    "x": 3,
    "y": 0,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -575,8 +576,8 @@
    "x": 5,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:lit_furnace",
-   "meta": 2,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "role": "floorInsetLight",
    "shape": "cube"
   },
@@ -620,8 +621,8 @@
    "x": -5,
    "y": 0,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -629,9 +630,9 @@
    "x": -4,
    "y": 0,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -665,9 +666,9 @@
    "x": 0,
    "y": 0,
    "z": -4,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -701,17 +702,17 @@
    "x": 4,
    "y": 0,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -764,9 +765,9 @@
    "x": -5,
    "y": 0,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -809,8 +810,8 @@
    "x": 0,
    "y": 0,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -854,9 +855,9 @@
    "x": 5,
    "y": 0,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -908,9 +909,9 @@
    "x": -6,
    "y": 0,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -944,8 +945,8 @@
    "x": -2,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -953,8 +954,8 @@
    "x": -1,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -962,8 +963,8 @@
    "x": 0,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -971,8 +972,8 @@
    "x": 1,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -980,8 +981,8 @@
    "x": 2,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1016,9 +1017,9 @@
    "x": 6,
    "y": 0,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1070,8 +1071,8 @@
    "x": -6,
    "y": 0,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -1106,8 +1107,8 @@
    "x": -2,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1115,8 +1116,8 @@
    "x": -1,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1124,8 +1125,8 @@
    "x": 0,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1133,8 +1134,8 @@
    "x": 1,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1142,8 +1143,8 @@
    "x": 2,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1178,8 +1179,8 @@
    "x": 6,
    "y": 0,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -1313,18 +1314,18 @@
    "x": -7,
    "y": 0,
    "z": 0,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 0,
    "z": 0,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1340,17 +1341,17 @@
    "x": -4,
    "y": 0,
    "z": 0,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1358,8 +1359,8 @@
    "x": -2,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1367,8 +1368,8 @@
    "x": -1,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1379,14 +1380,15 @@
    "reg": "OpenBlocks:elevator",
    "meta": 0,
    "role": "elevator",
-   "shape": "cube"
+   "shape": "cube",
+   "dye": "purple"
   },
   {
    "x": 1,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1394,8 +1396,8 @@
    "x": 2,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1403,8 +1405,8 @@
    "x": 3,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1412,9 +1414,9 @@
    "x": 4,
    "y": 0,
    "z": 0,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -1430,18 +1432,18 @@
    "x": 6,
    "y": 0,
    "z": 0,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 0,
    "z": 0,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -1574,8 +1576,8 @@
    "x": -6,
    "y": 0,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -1610,8 +1612,8 @@
    "x": -2,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1619,8 +1621,8 @@
    "x": -1,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1628,8 +1630,8 @@
    "x": 0,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1637,8 +1639,8 @@
    "x": 1,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1646,8 +1648,8 @@
    "x": 2,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1682,8 +1684,8 @@
    "x": 6,
    "y": 0,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -1736,9 +1738,9 @@
    "x": -6,
    "y": 0,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1772,8 +1774,8 @@
    "x": -2,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1781,8 +1783,8 @@
    "x": -1,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1790,8 +1792,8 @@
    "x": 0,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1799,8 +1801,8 @@
    "x": 1,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1808,8 +1810,8 @@
    "x": 2,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1844,9 +1846,9 @@
    "x": 6,
    "y": 0,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1898,9 +1900,9 @@
    "x": -5,
    "y": 0,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1943,8 +1945,8 @@
    "x": 0,
    "y": 0,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1988,9 +1990,9 @@
    "x": 5,
    "y": 0,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2042,8 +2044,8 @@
    "x": -5,
    "y": 0,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -2051,9 +2053,9 @@
    "x": -4,
    "y": 0,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2087,9 +2089,9 @@
    "x": 0,
    "y": 0,
    "z": 4,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -2123,17 +2125,17 @@
    "x": 4,
    "y": 0,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -2177,17 +2179,17 @@
    "x": -5,
    "y": 0,
    "z": 5,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 0,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -2195,9 +2197,9 @@
    "x": -3,
    "y": 0,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2249,17 +2251,17 @@
    "x": 3,
    "y": 0,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -2267,8 +2269,8 @@
    "x": 5,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:lit_furnace",
-   "meta": 2,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "role": "floorInsetLight",
    "shape": "cube"
   },
@@ -2330,17 +2332,17 @@
    "x": -2,
    "y": 0,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -2348,17 +2350,17 @@
    "x": 0,
    "y": 0,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
    "role": "floor",
    "shape": "cube"
   },
@@ -2366,9 +2368,9 @@
    "x": 2,
    "y": 0,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "floor",
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2456,9 +2458,9 @@
    "x": 0,
    "y": 0,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -2636,8 +2638,8 @@
    "x": 1,
    "y": 1,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
@@ -2654,8 +2656,8 @@
    "x": -2,
    "y": 1,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
@@ -2906,8 +2908,8 @@
    "x": -9,
    "y": 1,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -2915,8 +2917,8 @@
    "x": -8,
    "y": 1,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -2942,8 +2944,8 @@
    "x": -8,
    "y": 1,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3257,8 +3259,8 @@
    "x": 1,
    "y": 2,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
@@ -3275,8 +3277,8 @@
    "x": -2,
    "y": 2,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
@@ -3527,8 +3529,8 @@
    "x": -9,
    "y": 2,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3536,8 +3538,8 @@
    "x": -8,
    "y": 2,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3563,8 +3565,8 @@
    "x": -8,
    "y": 2,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3842,8 +3844,8 @@
    "x": -1,
    "y": 3,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3851,17 +3853,17 @@
    "x": 0,
    "y": 3,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 3,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3869,17 +3871,17 @@
    "x": -3,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3887,26 +3889,26 @@
    "x": -1,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3914,17 +3916,17 @@
    "x": 3,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3932,17 +3934,17 @@
    "x": -4,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3950,8 +3952,8 @@
    "x": 3,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3959,17 +3961,17 @@
    "x": 4,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3977,8 +3979,8 @@
    "x": -6,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3986,26 +3988,26 @@
    "x": -5,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4013,8 +4015,8 @@
    "x": -7,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4022,26 +4024,26 @@
    "x": -6,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4049,35 +4051,35 @@
    "x": -7,
    "y": 3,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4085,8 +4087,8 @@
    "x": 7,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4094,17 +4096,17 @@
    "x": 8,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 3,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4112,8 +4114,8 @@
    "x": 8,
    "y": 3,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4121,8 +4123,8 @@
    "x": -9,
    "y": 3,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4130,9 +4132,9 @@
    "x": -8,
    "y": 3,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4157,8 +4159,8 @@
    "x": -9,
    "y": 3,
    "z": 0,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -4175,8 +4177,8 @@
    "x": -9,
    "y": 3,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -4184,8 +4186,8 @@
    "x": -8,
    "y": 3,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -4193,17 +4195,17 @@
    "x": 8,
    "y": 3,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 3,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4211,8 +4213,8 @@
    "x": -8,
    "y": 3,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4220,8 +4222,8 @@
    "x": 8,
    "y": 3,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4229,17 +4231,17 @@
    "x": -8,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4247,8 +4249,8 @@
    "x": 7,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4256,27 +4258,27 @@
    "x": 8,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 3,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4301,17 +4303,17 @@
    "x": 6,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4337,17 +4339,17 @@
    "x": 5,
    "y": 3,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 3,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4373,8 +4375,8 @@
    "x": -3,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4382,8 +4384,8 @@
    "x": 3,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4391,17 +4393,17 @@
    "x": 4,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4409,17 +4411,17 @@
    "x": -3,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4454,9 +4456,9 @@
    "x": 3,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
-   "role": "wallTrim",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -4499,9 +4501,9 @@
    "x": 0,
    "y": 4,
    "z": -9,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "wallPilaster",
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4517,9 +4519,9 @@
    "x": -3,
    "y": 4,
    "z": -8,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "wallUpper",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4562,9 +4564,9 @@
    "x": 3,
    "y": 4,
    "z": -8,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "wallUpper",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4715,9 +4717,9 @@
    "x": -8,
    "y": 4,
    "z": -3,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "wallUpper",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4742,9 +4744,9 @@
    "x": 8,
    "y": 4,
    "z": -3,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "wallUpper",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4805,18 +4807,18 @@
    "x": -9,
    "y": 4,
    "z": 0,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "wallPilaster",
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "role": "light",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 4,
    "z": 0,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "wallPilaster",
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4877,9 +4879,9 @@
    "x": -8,
    "y": 4,
    "z": 3,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "wallUpper",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4904,9 +4906,9 @@
    "x": 8,
    "y": 4,
    "z": 3,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "wallUpper",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -5057,9 +5059,9 @@
    "x": -3,
    "y": 4,
    "z": 8,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "wallUpper",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -5102,9 +5104,9 @@
    "x": 3,
    "y": 4,
    "z": 8,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "wallUpper",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -5459,6 +5461,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 5,
+   "z": 0,
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "role": "chandelier",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 5,
    "z": 0,
@@ -6137,9 +6148,9 @@
    "x": -2,
    "y": 6,
    "z": -5,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6155,9 +6166,9 @@
    "x": 0,
    "y": 6,
    "z": -5,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6173,9 +6184,9 @@
    "x": 2,
    "y": 6,
    "z": -5,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6254,9 +6265,9 @@
    "x": -4,
    "y": 6,
    "z": -4,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "ceiling",
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6326,9 +6337,9 @@
    "x": 4,
    "y": 6,
    "z": -4,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "ceiling",
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6542,9 +6553,9 @@
    "x": -5,
    "y": 6,
    "z": -2,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6632,9 +6643,9 @@
    "x": 5,
    "y": 6,
    "z": -2,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6875,9 +6886,9 @@
    "x": -5,
    "y": 6,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6920,9 +6931,9 @@
    "x": 0,
    "y": 6,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "chandelierMount",
    "shape": "cube"
   },
   {
@@ -6965,9 +6976,9 @@
    "x": 5,
    "y": 6,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7208,9 +7219,9 @@
    "x": -5,
    "y": 6,
    "z": 2,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7298,9 +7309,9 @@
    "x": 5,
    "y": 6,
    "z": 2,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7514,9 +7525,9 @@
    "x": -4,
    "y": 6,
    "z": 4,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "ceiling",
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7586,9 +7597,9 @@
    "x": 4,
    "y": 6,
    "z": 4,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "ceiling",
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7667,9 +7678,9 @@
    "x": -2,
    "y": 6,
    "z": 5,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7685,9 +7696,9 @@
    "x": 0,
    "y": 6,
    "z": 5,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7703,9 +7714,9 @@
    "x": 2,
    "y": 6,
    "z": 5,
-   "reg": "TConstruct:Smeltery",
+   "reg": "Railcraft:lantern.metal",
    "meta": 2,
-   "role": "ceiling",
+   "role": "light",
    "shape": "cube"
   },
   {

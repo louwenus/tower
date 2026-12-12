@@ -146,6 +146,13 @@
    "display": "Obsidian Tile",
    "shape": "cube",
    "texture": "thaumcraft:obsidiantile"
+  },
+  "glow": {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "display": "Glowstone",
+   "shape": "cube",
+   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
@@ -178,6 +185,103 @@
     315
    ],
    "y": 3
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 5
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    90,
+    180,
+    270
+   ],
+   "radius": 4
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "radius": 5
   }
  ],
  "patterns": {
@@ -230,15 +334,25 @@
  "centreKeepClear": {
   "discRadius": 3,
   "cells": 29,
-  "accentDisc": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4
+  "discMaterial": {
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 0,
+   "display": "Red Nether Bricks",
+   "shape": "cube",
+   "texture": "minecraft:red_nether_bricks"
   },
-  "elevator": {
-   "reg": "OpenBlocks:elevator",
-   "meta": 0
-  }
+  "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
  },
+ "elevatorDye": "purple",
+ "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
+ "lightingAudit": {
+  "minLightAnyAir": 8,
+  "minLightSpawnable": 9,
+  "spawnableDarkCells": 0,
+  "darkSample": [],
+  "verdict": "OK: no spawnable cell below light 8"
+ },
+ "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
  "progression": {
   "tier": "Nether access (vanilla nether brick, glowstone) + early Thaumcraft obsidian tile (mild push) + etfuturum red nether brick (backport, low cost)",
   "notes": "Nether Bricks and Glowstone are plain Nether. Purple Stained Glass is vanilla sand+dye. Obsidian Tile is a Thaumcraft cosmetic (research-gated, early Thaumcraft - mild push). Red Nether Bricks here are etfuturum:red_netherbrick (1.7.10 pack backport of the 1.10 block) - name verified in dump.",
@@ -256,10 +370,13 @@
  "validation": {
   "ok": true,
   "errors": [],
-  "warnings": []
+  "warnings": [
+   "sconce at 90deg on opening - skipped",
+   "sconce at 270deg on opening - skipped"
+  ]
  },
  "counts": {
-  "blocks": 864,
+  "blocks": 865,
   "microblockParts": 42,
   "openings": [
    {
@@ -302,5 +419,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, pit180 (opposite tunnel, 180 separation), windows 90/270 (90 from both tunnel and pit). NO balcony/spoke. EXCLUDED candidate (documented, not used): ExtraUtilities:color_lightgem@10 Purple - gtnh_meta icon is null, absent from GTNH_TEXTURES; fallback is the purple stained glass + obsidian tile already specified (both verified). Tunnel lining = Nether Bricks at rel0."
+ "notes": "Angular check: tunnel0, pit180 (opposite tunnel, 180 separation), windows 90/270 (90 from both tunnel and pit). NO balcony/spoke. EXCLUDED candidate (documented, not used): ExtraUtilities:color_lightgem@10 Purple - gtnh_meta icon is null, absent from GTNH_TEXTURES; fallback is the purple stained glass + obsidian tile already specified (both verified). Tunnel lining = Nether Bricks at rel0. Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
 }

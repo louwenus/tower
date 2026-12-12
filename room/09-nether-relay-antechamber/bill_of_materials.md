@@ -1,15 +1,14 @@
 # Bill of material — 09-nether-relay-antechamber (Nether Relay Antechamber)
 
-Total plan blocks: **864** · microblock trim parts: **42**
+Total plan blocks: **865** · microblock trim parts: **42**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `minecraft:nether_brick@0` | Nether Bricks | 515 | 9 |  |
-| `etfuturum:red_netherbrick@0` | Red Nether Bricks | 204 | 4 |  |
+| `minecraft:nether_brick@0` | Nether Bricks | 490 | 8 |  |
+| `etfuturum:red_netherbrick@0` | Red Nether Bricks | 214 | 4 |  |
 | `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 81 | 2 |  |
+| `minecraft:glowstone@0` | Glowstone | 60 | 1 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 42 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 28 | 1 |  |
-| `minecraft:glowstone@0` | Glowstone | 16 | 1 |  |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 12 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies etfuturum:red_netherbrick@0 |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies minecraft:nether_brick@0 |

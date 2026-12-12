@@ -1,15 +1,14 @@
 # Bill of material — 04-eldritch-archive (Eldritch Archive)
 
-Total plan blocks: **864** · microblock trim parts: **5**
+Total plan blocks: **865** · microblock trim parts: **5**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockCosmeticSolid@11` | Ancient Stone | 299 | 5 |  |
-| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 278 | 5 |  |
-| `Thaumcraft:blockCosmeticSolid@12` | Ancient Rock | 181 | 3 |  |
+| `Thaumcraft:blockCosmeticSolid@11` | Ancient Stone | 308 | 5 |  |
+| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 272 | 5 |  |
+| `Thaumcraft:blockCosmeticSolid@12` | Ancient Rock | 168 | 3 |  |
 | `Thaumcraft:blockCosmeticOpaque@2` | Warded Glass | 65 | 2 |  |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 28 | 1 |  |
-| `minecraft:glowstone@0` | Glowstone | 5 | 1 |  |
+| `minecraft:glowstone@0` | Glowstone | 44 | 1 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticOpaque@2` | ForgeMicroblock:Thaumcraft_blockCosmeticOpaque | 5 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticOpaque@2 |
 | `Thaumcraft:blockCrystal@2` | Water Crystal Cluster | 4 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 2 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@1 |

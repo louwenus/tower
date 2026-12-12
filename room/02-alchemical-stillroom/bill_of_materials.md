@@ -1,22 +1,22 @@
 # Bill of material — 02-alchemical-stillroom (Alchemical Stillroom)
 
-Total plan blocks: **864** · microblock trim parts: **42**
+Total plan blocks: **865** · microblock trim parts: **42**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `TConstruct:MetalBlock@3` | Block of Copper | 229 | 4 |  |
-| `minecraft:planks@5` | Dark Oak Planks | 177 | 3 |  |
-| `Forestry:resourceStorage@3` | Block of Bronze | 125 | 2 |  |
-| `Thaumcraft:blockCosmeticSolid@5` | Tallow Block | 114 | 2 |  |
-| `Thaumcraft:blockWoodenDevice@6` | Greatwood Planks | 87 | 2 |  |
-| `Thaumcraft:blockCosmeticOpaque@1` | Amber Bricks | 56 | 1 |  |
+| `minecraft:planks@5` | Dark Oak Planks | 164 | 3 |  |
+| `Thaumcraft:blockWoodenDevice@6` | Greatwood Planks | 163 | 3 |  |
+| `Thaumcraft:blockCosmeticSolid@5` | Tallow Block | 134 | 3 |  |
+| `chisel:copperblock@5` | Block of Copper | 90 | 2 |  |
+| `Thaumcraft:blockCosmeticOpaque@1` | Amber Bricks | 84 | 2 |  |
+| `TConstruct:MetalBlock@3` | Block of Copper | 77 | 2 |  |
+| `chisel:bronzeblock@5` | Block of Bronze | 65 | 2 |  |
 | `ForgeMicroblock:TConstruct_MetalBlock@3` | ForgeMicroblock:TConstruct_MetalBlock | 42 | 1 | microblock cover x2/8 material TConstruct:MetalBlock@3 |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 28 | 1 |  |
+| `Ztones:lampf@0` | Flat Lamp | 40 | 1 |  |
 | `minecraft:nether_brick@0` | Nether Bricks | 16 | 1 |  |
+| `minecraft:glowstone@0` | Glowstone | 12 | 1 |  |
 | `minecraft:stained_glass@1` | Orange Stained Glass | 12 | 1 |  |
-| `Ztones:lampf@0` | Flat Lamp | 8 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies TConstruct:MetalBlock@3 |
-| `Thaumcraft:blockCandle@0` | White Tallow Candle | 4 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies Thaumcraft:blockWoodenDevice@6 |
 | `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |
 

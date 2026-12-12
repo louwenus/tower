@@ -8,7 +8,7 @@ const ROOMDIR = path.join(__dirname, '..');
 const port = 8937;
 const only = process.argv[2] && !process.argv[2].startsWith('-') ? process.argv[2] : null;
 const views = process.argv.slice(only ? 3 : 2).filter(a => !a.startsWith('-'));
-const useViews = views.length ? views : ['orbit', 'interior', 'top', 'detail'];
+const useViews = views.length ? views : ['cutaway', 'interior', 'top', 'detail'];
 const rooms = fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d) && fs.existsSync(path.join(ROOMDIR, d, 'plan.json')))
   .filter(d => !only || d === only).sort();
 const srv = cp.spawn('python3', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { cwd: ROOT, stdio: 'ignore' });

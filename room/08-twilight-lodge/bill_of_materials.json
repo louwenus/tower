@@ -1,29 +1,29 @@
 {
  "room": "08-twilight-lodge",
- "totalBlocks": 880,
+ "totalBlocks": 881,
  "microblockParts": 39,
  "items": [
+  {
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "material": null,
+   "count": 232,
+   "stacks": 4,
+   "display": "Etched Nagastone"
+  },
   {
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
    "material": null,
-   "count": 231,
+   "count": 219,
    "stacks": 4,
    "display": "Darkwood Planks"
-  },
-  {
-   "reg": "TwilightForest:tile.TFMazestone",
-   "meta": 1,
-   "material": null,
-   "count": 212,
-   "stacks": 4,
-   "display": "Mazestone Brick"
   },
   {
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 6,
    "material": null,
-   "count": 209,
+   "count": 200,
    "stacks": 4,
    "display": "Minewood Planks"
   },
@@ -52,20 +52,20 @@
    "display": "ForgeMicroblock:TwilightForest_tile.TFPlank"
   },
   {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Railcraft:lantern.metal",
+   "meta": 0,
    "material": null,
-   "count": 28,
+   "count": 32,
    "stacks": 1,
-   "display": "Thaumium Block"
+   "display": "Iron Lantern"
   },
   {
-   "reg": "TwilightForest:tile.TFMazestone",
-   "meta": 5,
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
+   "meta": 0,
    "material": null,
-   "count": 22,
+   "count": 19,
    "stacks": 1,
-   "display": "Mossy Mazestone Brick"
+   "display": "Mossy Etched Nagastone"
   },
   {
    "reg": "minecraft:glass",
@@ -79,7 +79,7 @@
    "reg": "minecraft:glowstone",
    "meta": 0,
    "material": null,
-   "count": 8,
+   "count": 12,
    "stacks": 1,
    "display": "Glowstone"
   },
@@ -90,14 +90,6 @@
    "count": 6,
    "stacks": 1,
    "display": "Carpenter's Door"
-  },
-  {
-   "reg": "Railcraft:lantern.metal",
-   "meta": 0,
-   "material": null,
-   "count": 3,
-   "stacks": 1,
-   "display": "Iron Lantern"
   },
   {
    "reg": "OpenBlocks:elevator",

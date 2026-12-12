@@ -1,13 +1,13 @@
 {
  "room": "04-eldritch-archive",
- "totalBlocks": 864,
+ "totalBlocks": 865,
  "microblockParts": 5,
  "items": [
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 11,
    "material": null,
-   "count": 299,
+   "count": 308,
    "stacks": 5,
    "display": "Ancient Stone"
   },
@@ -15,7 +15,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 1,
    "material": null,
-   "count": 278,
+   "count": 272,
    "stacks": 5,
    "display": "Obsidian Tile"
   },
@@ -23,7 +23,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 12,
    "material": null,
-   "count": 181,
+   "count": 168,
    "stacks": 3,
    "display": "Ancient Rock"
   },
@@ -36,18 +36,10 @@
    "display": "Warded Glass"
   },
   {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "material": null,
-   "count": 28,
-   "stacks": 1,
-   "display": "Thaumium Block"
-  },
-  {
    "reg": "minecraft:glowstone",
    "meta": 0,
    "material": null,
-   "count": 5,
+   "count": 44,
    "stacks": 1,
    "display": "Glowstone"
   },

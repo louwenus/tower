@@ -18,7 +18,8 @@
    "meta": 0
   },
   "accentColour": "purple (single colour for whole build, centre/elevator zones)",
-  "accentColourNote": "Purple: Thaumium Block disc (renders true muted purple). Rejected on visual check: Purple Terracotta (salmon-pink), Purple Wool (vivid magenta), Ztones Cray@10 (pink under scene lighting)."
+  "accentColourNote": "The one-colour requirement applies to the dyed OpenBlocks elevators (purple, every elevator in the tower). Centre disc material varies per room (spec.discMat).",
+  "elevatorDye": "purple"
  },
  "openings": [
   {
@@ -212,7 +213,7 @@
    "z": -8,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -275,7 +276,7 @@
    "z": -7,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -284,16 +285,16 @@
    "z": -7,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -302,7 +303,7 @@
    "z": -7,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -311,7 +312,7 @@
    "z": -7,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -365,7 +366,7 @@
    "z": -6,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -437,7 +438,7 @@
    "z": -6,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -480,9 +481,9 @@
    "x": -5,
    "y": 0,
    "z": -5,
-   "reg": "Botania:livingrock",
+   "reg": "minecraft:glowstone",
    "meta": 0,
-   "role": "floor",
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -527,7 +528,7 @@
    "z": -5,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -570,8 +571,8 @@
    "x": 5,
    "y": 0,
    "z": -5,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "role": "floorInsetLight",
    "shape": "cube"
   },
@@ -608,7 +609,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -640,7 +641,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -649,7 +650,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -658,16 +659,16 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -676,7 +677,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -685,7 +686,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -694,7 +695,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -721,7 +722,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -775,7 +776,7 @@
    "z": -3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -784,7 +785,7 @@
    "z": -3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -809,8 +810,8 @@
    "x": 0,
    "y": 0,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -838,7 +839,7 @@
    "z": -3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -847,7 +848,7 @@
    "z": -3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -901,7 +902,7 @@
    "z": -2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -928,7 +929,7 @@
    "z": -2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -944,8 +945,8 @@
    "x": -2,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -953,8 +954,8 @@
    "x": -1,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -962,8 +963,8 @@
    "x": 0,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -971,8 +972,8 @@
    "x": 1,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -980,8 +981,8 @@
    "x": 2,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1000,7 +1001,7 @@
    "z": -2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1027,7 +1028,7 @@
    "z": -2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1063,7 +1064,7 @@
    "z": -1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1090,7 +1091,7 @@
    "z": -1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1106,8 +1107,8 @@
    "x": -2,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1115,8 +1116,8 @@
    "x": -1,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1124,8 +1125,8 @@
    "x": 0,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1133,8 +1134,8 @@
    "x": 1,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1142,8 +1143,8 @@
    "x": 2,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1162,7 +1163,7 @@
    "z": -1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1189,7 +1190,7 @@
    "z": -1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1243,15 +1244,15 @@
    "z": 0,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "role": "floorInsetLight",
    "shape": "cube"
   },
@@ -1270,24 +1271,24 @@
    "z": 0,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1295,8 +1296,8 @@
    "x": -2,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1304,8 +1305,8 @@
    "x": -1,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1316,14 +1317,15 @@
    "reg": "OpenBlocks:elevator",
    "meta": 0,
    "role": "elevator",
-   "shape": "cube"
+   "shape": "cube",
+   "dye": "purple"
   },
   {
    "x": 1,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1331,8 +1333,8 @@
    "x": 2,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1340,8 +1342,8 @@
    "x": 3,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1349,9 +1351,9 @@
    "x": 4,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -1360,7 +1362,7 @@
    "z": 0,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1376,9 +1378,9 @@
    "x": 7,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -1387,7 +1389,7 @@
    "z": 0,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1441,7 +1443,7 @@
    "z": 1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1468,7 +1470,7 @@
    "z": 1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1484,8 +1486,8 @@
    "x": -2,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1493,8 +1495,8 @@
    "x": -1,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1502,8 +1504,8 @@
    "x": 0,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1511,8 +1513,8 @@
    "x": 1,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1520,8 +1522,8 @@
    "x": 2,
    "y": 0,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1540,7 +1542,7 @@
    "z": 1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1567,7 +1569,7 @@
    "z": 1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1603,7 +1605,7 @@
    "z": 2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1630,7 +1632,7 @@
    "z": 2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1646,8 +1648,8 @@
    "x": -2,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1655,8 +1657,8 @@
    "x": -1,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1664,8 +1666,8 @@
    "x": 0,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1673,8 +1675,8 @@
    "x": 1,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1682,8 +1684,8 @@
    "x": 2,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1702,7 +1704,7 @@
    "z": 2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1729,7 +1731,7 @@
    "z": 2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1783,7 +1785,7 @@
    "z": 3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1792,7 +1794,7 @@
    "z": 3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1817,8 +1819,8 @@
    "x": 0,
    "y": 0,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Botania:livingrock",
+   "meta": 0,
    "role": "centreDisc",
    "shape": "cube"
   },
@@ -1846,7 +1848,7 @@
    "z": 3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1855,7 +1857,7 @@
    "z": 3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1909,7 +1911,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1936,7 +1938,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1945,7 +1947,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1954,16 +1956,16 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -1972,7 +1974,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1981,7 +1983,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1990,7 +1992,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2017,7 +2019,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2051,9 +2053,9 @@
    "x": -5,
    "y": 0,
    "z": 5,
-   "reg": "Botania:livingrock",
+   "reg": "minecraft:glowstone",
    "meta": 0,
-   "role": "floor",
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -2098,7 +2100,7 @@
    "z": 5,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2141,9 +2143,9 @@
    "x": 5,
    "y": 0,
    "z": 5,
-   "reg": "Botania:livingrock",
+   "reg": "minecraft:glowstone",
    "meta": 0,
-   "role": "floor",
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -2188,7 +2190,7 @@
    "z": 6,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2260,7 +2262,7 @@
    "z": 6,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2314,7 +2316,7 @@
    "z": 7,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2323,16 +2325,16 @@
    "z": 7,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -2341,7 +2343,7 @@
    "z": 7,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2350,7 +2352,7 @@
    "z": 7,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2413,7 +2415,7 @@
    "z": 8,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -4463,9 +4465,9 @@
    "x": 0,
    "y": 4,
    "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4481,9 +4483,9 @@
    "x": -3,
    "y": 4,
    "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4526,9 +4528,9 @@
    "x": 3,
    "y": 4,
    "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4589,9 +4591,9 @@
    "x": -6,
    "y": 4,
    "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4679,9 +4681,9 @@
    "x": -8,
    "y": 4,
    "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4706,9 +4708,9 @@
    "x": 8,
    "y": 4,
    "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4778,9 +4780,9 @@
    "x": 9,
    "y": 4,
    "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4841,9 +4843,9 @@
    "x": -8,
    "y": 4,
    "z": 3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4868,9 +4870,9 @@
    "x": 8,
    "y": 4,
    "z": 3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4931,9 +4933,9 @@
    "x": -6,
    "y": 4,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -4958,9 +4960,9 @@
    "x": 6,
    "y": 4,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -5021,9 +5023,9 @@
    "x": -3,
    "y": 4,
    "z": 8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -5066,9 +5068,9 @@
    "x": 3,
    "y": 4,
    "z": 8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -5084,9 +5086,9 @@
    "x": 0,
    "y": 4,
    "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -5150,6 +5152,15 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
    "shape": "cube"
   },
   {
@@ -5204,6 +5215,51 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "hangingRingStar",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -7,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
    "shape": "cube"
   },
   {
@@ -5252,749 +5308,1235 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 5,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": -4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": -2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": -2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": -1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": -1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": -1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": -1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": 1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
    "x": -4,
    "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": 9,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 5,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": 9,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 6,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
    "z": -6,
    "reg": "Botania:livingwood",
    "meta": 5,
+   "role": "hangingRingStar",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "hangingRingStar",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "hangingRingStar",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "chandelier",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "hangingRingStar",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "hangingRingStar",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6002,8 +6544,8 @@
    "x": 1,
    "y": 6,
    "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6011,8 +6553,8 @@
    "x": 2,
    "y": 6,
    "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6020,8 +6562,8 @@
    "x": 3,
    "y": 6,
    "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6029,8 +6571,8 @@
    "x": 4,
    "y": 6,
    "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6038,8 +6580,8 @@
    "x": 5,
    "y": 6,
    "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6047,8 +6589,8 @@
    "x": 6,
    "y": 6,
    "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6065,8 +6607,8 @@
    "x": -6,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6074,8 +6616,8 @@
    "x": -5,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6083,8 +6625,8 @@
    "x": -4,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6101,9 +6643,9 @@
    "x": -2,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6119,17 +6661,17 @@
    "x": 0,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 6,
    "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6137,9 +6679,9 @@
    "x": 2,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6155,8 +6697,8 @@
    "x": 4,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6164,8 +6706,8 @@
    "x": 5,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6173,8 +6715,8 @@
    "x": 6,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6191,8 +6733,8 @@
    "x": -7,
    "y": 6,
    "z": -4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6200,8 +6742,8 @@
    "x": -6,
    "y": 6,
    "z": -4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6209,8 +6751,8 @@
    "x": -5,
    "y": 6,
    "z": -4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6299,8 +6841,8 @@
    "x": 5,
    "y": 6,
    "z": -4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6308,8 +6850,8 @@
    "x": 6,
    "y": 6,
    "z": -4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6317,8 +6859,8 @@
    "x": 7,
    "y": 6,
    "z": -4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6335,8 +6877,8 @@
    "x": -7,
    "y": 6,
    "z": -3,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6344,8 +6886,8 @@
    "x": -6,
    "y": 6,
    "z": -3,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6452,8 +6994,8 @@
    "x": 6,
    "y": 6,
    "z": -3,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6461,8 +7003,8 @@
    "x": 7,
    "y": 6,
    "z": -3,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6479,8 +7021,8 @@
    "x": -8,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6488,8 +7030,8 @@
    "x": -7,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6497,8 +7039,8 @@
    "x": -6,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6506,9 +7048,9 @@
    "x": -5,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6596,17 +7138,17 @@
    "x": 5,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6614,8 +7156,8 @@
    "x": 7,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6623,8 +7165,8 @@
    "x": 8,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6641,8 +7183,8 @@
    "x": -8,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6650,8 +7192,8 @@
    "x": -7,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6659,8 +7201,8 @@
    "x": -6,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6758,8 +7300,8 @@
    "x": 5,
    "y": 6,
    "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6767,8 +7309,8 @@
    "x": 6,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6776,8 +7318,8 @@
    "x": 7,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6785,8 +7327,8 @@
    "x": 8,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6812,8 +7354,8 @@
    "x": -8,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6821,8 +7363,8 @@
    "x": -7,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6830,8 +7372,8 @@
    "x": -6,
    "y": 6,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6839,9 +7381,9 @@
    "x": -5,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -6884,9 +7426,9 @@
    "x": 0,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "chandelierMount",
    "shape": "cube"
   },
   {
@@ -6929,17 +7471,17 @@
    "x": 5,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 6,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6947,8 +7489,8 @@
    "x": 7,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6956,8 +7498,8 @@
    "x": 8,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6983,8 +7525,8 @@
    "x": -8,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -6992,8 +7534,8 @@
    "x": -7,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7001,8 +7543,8 @@
    "x": -6,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7010,8 +7552,8 @@
    "x": -5,
    "y": 6,
    "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7109,8 +7651,8 @@
    "x": 6,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7118,8 +7660,8 @@
    "x": 7,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7127,8 +7669,8 @@
    "x": 8,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7145,8 +7687,8 @@
    "x": -8,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7154,8 +7696,8 @@
    "x": -7,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7163,8 +7705,8 @@
    "x": -6,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7172,9 +7714,9 @@
    "x": -5,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7262,17 +7804,17 @@
    "x": 5,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7280,8 +7822,8 @@
    "x": 7,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7289,8 +7831,8 @@
    "x": 8,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7307,8 +7849,8 @@
    "x": -7,
    "y": 6,
    "z": 3,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7316,8 +7858,8 @@
    "x": -6,
    "y": 6,
    "z": 3,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7424,8 +7966,8 @@
    "x": 6,
    "y": 6,
    "z": 3,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7433,8 +7975,8 @@
    "x": 7,
    "y": 6,
    "z": 3,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7451,8 +7993,8 @@
    "x": -7,
    "y": 6,
    "z": 4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7460,8 +8002,8 @@
    "x": -6,
    "y": 6,
    "z": 4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7469,8 +8011,8 @@
    "x": -5,
    "y": 6,
    "z": 4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7559,8 +8101,8 @@
    "x": 5,
    "y": 6,
    "z": 4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7568,8 +8110,8 @@
    "x": 6,
    "y": 6,
    "z": 4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7577,8 +8119,8 @@
    "x": 7,
    "y": 6,
    "z": 4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7595,8 +8137,8 @@
    "x": -6,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7604,8 +8146,8 @@
    "x": -5,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7613,8 +8155,8 @@
    "x": -4,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7631,17 +8173,17 @@
    "x": -2,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 6,
    "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7649,9 +8191,9 @@
    "x": 0,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7667,9 +8209,9 @@
    "x": 2,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -7685,8 +8227,8 @@
    "x": 4,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7694,8 +8236,8 @@
    "x": 5,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7703,8 +8245,8 @@
    "x": 6,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7721,8 +8263,8 @@
    "x": -6,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7730,8 +8272,8 @@
    "x": -5,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7739,8 +8281,8 @@
    "x": -4,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7748,8 +8290,8 @@
    "x": -3,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7757,8 +8299,8 @@
    "x": -2,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7766,8 +8308,8 @@
    "x": -1,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7775,8 +8317,8 @@
    "x": 0,
    "y": 6,
    "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7784,8 +8326,8 @@
    "x": 1,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7793,8 +8335,8 @@
    "x": 2,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7802,8 +8344,8 @@
    "x": 3,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7811,8 +8353,8 @@
    "x": 4,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7820,8 +8362,8 @@
    "x": 5,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7829,8 +8371,8 @@
    "x": 6,
    "y": 6,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7847,8 +8389,8 @@
    "x": -4,
    "y": 6,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7856,8 +8398,8 @@
    "x": -3,
    "y": 6,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7865,8 +8407,8 @@
    "x": -2,
    "y": 6,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7874,8 +8416,8 @@
    "x": -1,
    "y": 6,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7883,8 +8425,8 @@
    "x": 0,
    "y": 6,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7892,8 +8434,8 @@
    "x": 1,
    "y": 6,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7901,8 +8443,8 @@
    "x": 2,
    "y": 6,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7910,8 +8452,8 @@
    "x": 3,
    "y": 6,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7919,8 +8461,8 @@
    "x": 4,
    "y": 6,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7946,8 +8488,8 @@
    "x": -2,
    "y": 6,
    "z": 8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7955,8 +8497,8 @@
    "x": -1,
    "y": 6,
    "z": 8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7964,8 +8506,8 @@
    "x": 0,
    "y": 6,
    "z": 8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7973,8 +8515,8 @@
    "x": 1,
    "y": 6,
    "z": 8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },
@@ -7982,8 +8524,8 @@
    "x": 2,
    "y": 6,
    "z": 8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
    "role": "ceiling",
    "shape": "cube"
   },

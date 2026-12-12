@@ -54,11 +54,11 @@
    "texture": "gregtech:iconsets/MACHINE_BRONZEPLATEDBRICKS"
   },
   "floorAccent": {
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "display": "Block of Copper",
    "shape": "cube",
-   "texture": "gregtech:iconsets/BLOCK_COPPER"
+   "texture": "chisel:metals/copper/bolted"
   },
   "ceiling": {
    "reg": "TConstruct:Smeltery",
@@ -96,11 +96,11 @@
    "texture": "tinker:searedbrick"
   },
   "wallTrim": {
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "display": "Block of Copper",
    "shape": "cube",
-   "texture": "gregtech:iconsets/BLOCK_COPPER"
+   "texture": "chisel:metals/copper/bolted"
   },
   "windowGlass": {
    "reg": "minecraft:stained_glass",
@@ -159,11 +159,11 @@
    "texture": "railcraft:cube.copper"
   },
   "lightAccent": {
-   "reg": "minecraft:lit_furnace",
-   "meta": 2,
-   "display": "Furnace",
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "display": "Glowstone",
    "shape": "cube",
-   "texture": "minecraft:furnace_front_on"
+   "texture": "minecraft:glowstone"
   },
   "microTrim": {
    "reg": "chisel:iron_block",
@@ -171,6 +171,13 @@
    "display": "Iron Block",
    "shape": "cube",
    "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "glow": {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "display": "Glowstone",
+   "shape": "cube",
+   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
@@ -193,6 +200,103 @@
     315
    ],
    "radius": 7
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 5
+  },
+  {
+   "type": "floorInset",
+   "mat": "lightAccent",
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    90,
+    180,
+    270
+   ],
+   "radius": 4
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "radius": 5
   }
  ],
  "patterns": {
@@ -205,7 +309,8 @@
      5.51,
      6.5
     ]
-   ]
+   ],
+   "segmented": true
   },
   "ceiling": {
    "mode": "ringsWithStars",
@@ -227,7 +332,8 @@
     3
    ],
    "pilaster": "windowFrame",
-   "pilasterEveryDeg": 45
+   "pilasterEveryDeg": 45,
+   "trimSegmented": true
   }
  },
  "noBuildSpokes": [
@@ -250,15 +356,25 @@
  "centreKeepClear": {
   "discRadius": 3,
   "cells": 29,
-  "accentDisc": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4
+  "discMaterial": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "display": "Seared Bricks",
+   "shape": "cube",
+   "texture": "tinker:searedbrick"
   },
-  "elevator": {
-   "reg": "OpenBlocks:elevator",
-   "meta": 0
-  }
+  "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
  },
+ "elevatorDye": "purple",
+ "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
+ "lightingAudit": {
+  "minLightAnyAir": 8,
+  "minLightSpawnable": 9,
+  "spawnableDarkCells": 0,
+  "darkSample": [],
+  "verdict": "OK: no spawnable cell below light 8"
+ },
+ "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
  "progression": {
   "tier": "LV-MV GregTech bronze era + early TConstruct smeltery + Railcraft lanterns",
   "notes": "Bronze Plated Bricks and Bronze Firebox Casing are GT bronze-tier casings (LV, within late-MV limit). TConstruct seared bricks are smeltery-basic. No steel/HV+ blocks used.",
@@ -276,10 +392,13 @@
  "validation": {
   "ok": true,
   "errors": [],
-  "warnings": []
+  "warnings": [
+   "sconce at 90deg on opening - skipped",
+   "sconce at 135deg on opening - skipped"
+  ]
  },
  "counts": {
-  "blocks": 880,
+  "blocks": 881,
   "microblockParts": 39,
   "openings": [
    {
@@ -330,5 +449,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check (circular): tunnel0, balcony180, pit270 (>=60 from tunnel+balcony), windows 90/135 (>=45 from tunnel/balcony/pit; 135 is exactly 45 from balcony180). Tunnel lining = Bronze Plated Bricks jambs at rel0. Lit furnace meta2 in dump is the lit-front icon; placement facing must be set by builder, otherwise it reads as a plain furnace side - fallback if facing is unsupported: replace 3 floor insets with Copper Lanterns on y1 wall-base cells at same angles (still verified). Carpenters door/hatch copy materials above (verified); their own dump icon is placeholder, textureViaMaterial=true."
+ "notes": "Angular check (circular): tunnel0, balcony180, pit270 (>=60 from tunnel+balcony), windows 90/135 (>=45 from tunnel/balcony/pit; 135 is exactly 45 from balcony180). Tunnel lining = Bronze Plated Bricks jambs at rel0. Lit furnace meta2 in dump is the lit-front icon; placement facing must be set by builder, otherwise it reads as a plain furnace side - fallback if facing is unsupported: replace 3 floor insets with Copper Lanterns on y1 wall-base cells at same angles (still verified). Carpenters door/hatch copy materials above (verified); their own dump icon is placeholder, textureViaMaterial=true. R2: copper ring/trim now segmented bolted-Chisel copper pieces. Lit-furnace floor insets REMOVED (a furnace facing up in the floor is unplaceable/meaningless) - replaced by flush glowstone grate insets at the same cells (hot-grate read, no facing needed). Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
 }

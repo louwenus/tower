@@ -48,16 +48,24 @@ The designer does **NOT** choose:
   **late MV** (GregTech), **early Thaumcraft** (may push a bit if needed — flag it),
   access to the **Nether** and the **Twilight Forest**, **extremely early Botania**
   if needed (flag anything beyond livingwood/livingrock level).
+  **Update (2026-12-12, round 2):** the user is **advanced in Thaumcraft research
+  with a good alchemy setup** — Glowing Amber etc. are fine. What is lacking:
+  **anything requiring infusion, or large vis cost** (thaumium is expensive per
+  block; economise with Ztones equivalents or microblock-cover skins), **prismarine
+  access** (no Sea Lanterns), and **mazestone** (Labyrinth/Minoshroom tier — one
+  boss past the Lich; Naga-zone Nagastone is available instead). Managlass is fine.
 - Rooms are destined to be filled with not-yet-defined things. The design must stay
   **pretty with and without contents** (finished-empty architecture + lighting).
 - The room centre (with the elevator) and a **few blocks' radius** around it stay
   free, along with the access to the balcony. Any additional no-build zone to stay
   pretty must be **thin & radial** (a 2-wide spoke), leaving large space fillable.
-- **One accent colour for the whole build** around the centre/elevator: choose
-  PURPLE, black, or white (this batch: **purple** — `Thaumcraft:blockCosmeticSolid@4`
-  Thaumium Block disc, muted purple + `OpenBlocks:elevator@0`; same in every room.
-  Purple Terracotta, Purple Wool and Ztones Cray@10 were tried first and rejected
-  on renders: they read salmon-pink, vivid magenta and pink respectively.)
+- **One accent colour for the whole build = the dyed elevators.** The required
+  OpenBlocks elevator block can be dyed in-game; dye **every** elevator in the
+  tower the SAME colour (this batch: **purple**). The disc/floor *around* the
+  elevator may vary per room at will (`spec.discMat` per room). Note: the current
+  three.js viewer does not handle in-game light/saturation — colours (e.g. purple
+  vs pink) are judged provisionally until the real-Minecraft renderer lands;
+  don't reject materials on render saturation alone.
 
 ## Deliverables (per room)
 
@@ -72,13 +80,43 @@ Each room is a **folder in `./room`** (i.e. `room/<NN>-<slug>/`) containing:
 3. **Constraints & metadata** — `metadata.json` (theme, balcony yes/no, all relative
    angles, progression tier, texture-verification result, no-build zones,
    integration notes for the tower generator).
-4. **A few renderings** — `renders/*.png` (orbit exterior, interior, top/cutaway,
-   detail of balcony or windows), produced by `tools/render_room.html`.
+4. **A few renderings** — `renders/*.png` (**cutaway** exterior with the SE quadrant
+   removed so the interior shows — a plain orbit view is just bark — interior,
+   top, detail of balcony or windows), produced by `tools/render_room.html`.
+5. **Real-renderer export** — `room.schematic` + `cameras.json` (camera position/
+   target/yaw/pitch relative to the schematic, per view), produced by
+   `tools/export_schematics.js`, which **reuses the tower's own `buildSchematic`**
+   (`view.html` core) instead of duplicating export code, so fixes land in one place.
+   Microblock covers on air cells export as FMP corner parts; floor-skin covers and
+   Carpenter materials/facings are listed as overrides in `cameras.json` pending
+   in-game refinement of the exact method.
 
-10 room ideas to begin with (this batch): 01 Astral Observatory, 02 Alchemical
-Stillroom, 03 Silverwood Conservatory, 04 Eldritch Archive, 05 Thaumium Workshop,
+11 room ideas (this batch): 01 Astral Observatory, 02 Alchemical Stillroom,
+03 Silverwood Conservatory, 04 Eldritch Archive, 05 Thaumium Workshop,
 06 Boilerworks Engine Room, 07 Amber Foundry Hall, 08 Twilight Lodge,
-09 Nether Relay Antechamber, 10 Mana Glasshouse.
+09 Nether Relay Antechamber, 10 Mana Glasshouse, 11 Essentia Relay (mixed
+magic+steampunk, shell for a Thaumcraft essentia setup).
+
+## Design rules learned (round 2)
+
+- **Mob-spawn-proof lighting is mandatory.** The builder runs a light-propagation
+  audit (`metadata.lightingAudit`): every spawnable cell (solid below, 2 air above)
+  must be ≥ light 8. Every room carries a centre **chandelier** (mount at ceiling
+  centre (0,6,0), lamp body at (0,5,0) — the one disc exception, 4 blocks of
+  headroom) plus ring fixtures. A chandelier wholly in the plenum *above* the solid
+  ceiling does not light the room; hang it through the ceiling layer.
+- **Continuous metal panels look bad side by side.** Use segmented pieces instead:
+  Chisel bolted metal variants (`chisel:copperblock@5`, `chisel:bronzeblock@5`,
+  `chisel:iron_block@6` rivets) in segmented bands/rings over a contrasting backing,
+  or metal only as trim/pilasters/microblock pieces between stone/wood fields.
+- **Expensive full-block materials** (thaumium, brass, bronze): substitute Ztones
+  colour-equivalents for large fields, and/or skin cheap blocks with microblock
+  covers (2/8 plates ≈ ¼ material per cell; a cover lives in the air cell above/
+  beside the host block — never in the host's own cell).
+- **Leaves can't be microblock-sliced** and are partly see-through: put leaf
+  canopies one block *below* a plain ceiling instead of in it.
+- Magical rooms should carry **rune-like carving** (segmented glyph rings/ticks in
+  floor and ceiling patterns), not just plain rings/checkers.
 
 ## Process constraints
 
@@ -116,7 +154,8 @@ Ring map (BFS from trunk disc `(R+0.5)²` as in `generate_v2.js` §4):
 RG0 outer bark (88 cells/layer), RG1 cable cavity (80), RG2 inner wall (72),
 RG≥3 interior (181 cells/layer). Openings (tunnel/balcony/windows) punch RG0..RG2;
 the cable pit punches RG2 only (RG0 bark stays, RG1 cavity is the pit).
-Keep-clear centre disc: Euclidean `dist ≤ 3` (29 cells) — floor disc is purple
-accent, `(0,0,0)` is the elevator block, no blocks at y1..y5 inside it.
+Keep-clear centre disc: Euclidean `dist ≤ 3` (29 cells) — floor disc material
+varies per room, `(0,0,0)` is the (purple-dyed) elevator block, no blocks at
+y1..y5 inside it except the chandelier lamp body at (0,5,0).
 No-build spokes (2 cells wide, y1..y5, RG≥3): tunnel spoke (mandatory), balcony
 spoke (if balcony), service spoke (pit door + underfloor trapdoor aligned).

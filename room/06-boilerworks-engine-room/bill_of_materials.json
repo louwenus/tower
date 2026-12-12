@@ -1,13 +1,13 @@
 {
  "room": "06-boilerworks-engine-room",
- "totalBlocks": 880,
+ "totalBlocks": 881,
  "microblockParts": 39,
  "items": [
   {
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "material": null,
-   "count": 327,
+   "count": 360,
    "stacks": 6,
    "display": "Seared Bricks"
   },
@@ -15,33 +15,25 @@
    "reg": "gregtech:gt.blockcasings",
    "meta": 10,
    "material": null,
-   "count": 277,
+   "count": 284,
    "stacks": 5,
    "display": "Bronze Plated Bricks"
   },
   {
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 7,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "material": null,
-   "count": 116,
-   "stacks": 2,
+   "count": 64,
+   "stacks": 1,
    "display": "Block of Copper"
   },
   {
    "reg": "chisel:iron_block",
    "meta": 6,
    "material": null,
-   "count": 60,
+   "count": 57,
    "stacks": 1,
    "display": "Iron Block"
-  },
-  {
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "material": null,
-   "count": 40,
-   "stacks": 1,
-   "display": "Bronze Firebox Casing"
   },
   {
    "reg": "ForgeMicroblock:chisel_iron_block",
@@ -52,12 +44,20 @@
    "display": "ForgeMicroblock:chisel_iron_block"
   },
   {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
    "material": null,
-   "count": 28,
+   "count": 36,
    "stacks": 1,
-   "display": "Thaumium Block"
+   "display": "Bronze Firebox Casing"
+  },
+  {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "material": null,
+   "count": 32,
+   "stacks": 1,
+   "display": "Copper Lantern"
   },
   {
    "reg": "minecraft:stained_glass",
@@ -68,28 +68,28 @@
    "display": "Yellow Stained Glass"
   },
   {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "count": 12,
+   "stacks": 1,
+   "display": "Glowstone"
+  },
+  {
+   "reg": "gregtech:gt.blockmetal2",
+   "meta": 7,
+   "material": null,
+   "count": 10,
+   "stacks": 1,
+   "display": "Block of Copper"
+  },
+  {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
    "meta": 0,
    "material": "cablePitDoor copies gregtech:gt.blockmetal2@7",
    "count": 6,
    "stacks": 1,
    "display": "Carpenter's Garage Door"
-  },
-  {
-   "reg": "minecraft:lit_furnace",
-   "meta": 2,
-   "material": null,
-   "count": 3,
-   "stacks": 1,
-   "display": "Furnace"
-  },
-  {
-   "reg": "Railcraft:lantern.metal",
-   "meta": 2,
-   "material": null,
-   "count": 3,
-   "stacks": 1,
-   "display": "Copper Lantern"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",

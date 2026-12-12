@@ -1,47 +1,55 @@
 {
  "room": "05-thaumium-workshop",
- "totalBlocks": 888,
- "microblockParts": 41,
+ "totalBlocks": 889,
+ "microblockParts": 121,
  "items": [
-  {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "material": null,
-   "count": 328,
-   "stacks": 6,
-   "display": "Thaumium Block"
-  },
   {
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
    "material": null,
-   "count": 306,
-   "stacks": 5,
+   "count": 335,
+   "stacks": 6,
    "display": "Greatwood Planks"
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "material": null,
-   "count": 165,
-   "stacks": 3,
+   "count": 311,
+   "stacks": 5,
    "display": "Arcane Stone Bricks"
+  },
+  {
+   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "meta": 4,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
+   "count": 121,
+   "stacks": 2,
+   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid"
+  },
+  {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "material": null,
+   "count": 97,
+   "stacks": 2,
+   "display": "Thaumium Block"
   },
   {
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "material": null,
-   "count": 53,
-   "stacks": 1,
+   "count": 76,
+   "stacks": 2,
    "display": "Amber Block"
   },
   {
-   "reg": "ForgeMicroblock:gregtech_gt.blockmetal1",
-   "meta": 15,
-   "material": "microblock cover x2/8 material gregtech:gt.blockmetal1@15",
-   "count": 41,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "material": null,
+   "count": 32,
    "stacks": 1,
-   "display": "ForgeMicroblock:gregtech_gt.blockmetal1"
+   "display": "Arcane Lamp"
   },
   {
    "reg": "minecraft:stained_glass",
@@ -52,12 +60,12 @@
    "display": "Yellow Stained Glass"
   },
   {
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 7,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "material": null,
-   "count": 7,
+   "count": 12,
    "stacks": 1,
-   "display": "Arcane Lamp"
+   "display": "Glowstone"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
@@ -66,14 +74,6 @@
    "count": 6,
    "stacks": 1,
    "display": "Carpenter's Garage Door"
-  },
-  {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "material": null,
-   "count": 3,
-   "stacks": 1,
-   "display": "Glowstone"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",

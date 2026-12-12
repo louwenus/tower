@@ -1,13 +1,13 @@
 {
  "room": "10-mana-glasshouse",
- "totalBlocks": 880,
+ "totalBlocks": 881,
  "microblockParts": 30,
  "items": [
   {
    "reg": "Botania:livingrock",
    "meta": 0,
    "material": null,
-   "count": 239,
+   "count": 226,
    "stacks": 4,
    "display": "Livingrock"
   },
@@ -15,15 +15,15 @@
    "reg": "Botania:livingrock",
    "meta": 1,
    "material": null,
-   "count": 190,
-   "stacks": 3,
+   "count": 218,
+   "stacks": 4,
    "display": "Livingrock Brick"
   },
   {
    "reg": "minecraft:quartz_block",
    "meta": 0,
    "material": null,
-   "count": 187,
+   "count": 169,
    "stacks": 3,
    "display": "Block of Quartz"
   },
@@ -47,9 +47,17 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "material": null,
-   "count": 59,
+   "count": 56,
    "stacks": 1,
    "display": "Livingwood"
+  },
+  {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "count": 47,
+   "stacks": 1,
+   "display": "Glowstone"
   },
   {
    "reg": "ForgeMicroblock:Botania_livingwood",
@@ -60,36 +68,12 @@
    "display": "ForgeMicroblock:Botania_livingwood"
   },
   {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "material": null,
-   "count": 28,
-   "stacks": 1,
-   "display": "Thaumium Block"
-  },
-  {
-   "reg": "Botania:seaLamp",
-   "meta": 0,
-   "material": null,
-   "count": 10,
-   "stacks": 1,
-   "display": "Sea Lantern"
-  },
-  {
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "material": "cablePitDoor copies Botania:livingwood@1",
    "count": 6,
    "stacks": 1,
    "display": "Carpenter's Door"
-  },
-  {
-   "reg": "Botania:blazeBlock",
-   "meta": 0,
-   "material": null,
-   "count": 2,
-   "stacks": 1,
-   "display": "Blaze Lamp"
   },
   {
    "reg": "OpenBlocks:elevator",

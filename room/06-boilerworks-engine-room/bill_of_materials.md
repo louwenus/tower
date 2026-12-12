@@ -1,20 +1,20 @@
 # Bill of material — 06-boilerworks-engine-room (Boilerworks Engine Room)
 
-Total plan blocks: **880** · microblock trim parts: **39**
+Total plan blocks: **881** · microblock trim parts: **39**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `TConstruct:Smeltery@2` | Seared Bricks | 327 | 6 |  |
-| `gregtech:gt.blockcasings@10` | Bronze Plated Bricks | 277 | 5 |  |
-| `gregtech:gt.blockmetal2@7` | Block of Copper | 116 | 2 |  |
-| `chisel:iron_block@6` | Iron Block | 60 | 1 |  |
-| `gregtech:gt.blockcasings3@13` | Bronze Firebox Casing | 40 | 1 |  |
+| `TConstruct:Smeltery@2` | Seared Bricks | 360 | 6 |  |
+| `gregtech:gt.blockcasings@10` | Bronze Plated Bricks | 284 | 5 |  |
+| `chisel:copperblock@5` | Block of Copper | 64 | 1 |  |
+| `chisel:iron_block@6` | Iron Block | 57 | 1 |  |
 | `ForgeMicroblock:chisel_iron_block@6` | ForgeMicroblock:chisel_iron_block | 39 | 1 | microblock cover x2/8 material chisel:iron_block@6 |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 28 | 1 |  |
+| `gregtech:gt.blockcasings3@13` | Bronze Firebox Casing | 36 | 1 |  |
+| `Railcraft:lantern.metal@2` | Copper Lantern | 32 | 1 |  |
 | `minecraft:stained_glass@4` | Yellow Stained Glass | 18 | 1 |  |
+| `minecraft:glowstone@0` | Glowstone | 12 | 1 |  |
+| `gregtech:gt.blockmetal2@7` | Block of Copper | 10 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies gregtech:gt.blockmetal2@7 |
-| `minecraft:lit_furnace@2` | Furnace | 3 | 1 |  |
-| `Railcraft:lantern.metal@2` | Copper Lantern | 3 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies chisel:iron_block@6 |
 | `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |
 

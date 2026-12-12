@@ -1,55 +1,63 @@
 {
  "room": "02-alchemical-stillroom",
- "totalBlocks": 864,
+ "totalBlocks": 865,
  "microblockParts": 42,
  "items": [
-  {
-   "reg": "TConstruct:MetalBlock",
-   "meta": 3,
-   "material": null,
-   "count": 229,
-   "stacks": 4,
-   "display": "Block of Copper"
-  },
   {
    "reg": "minecraft:planks",
    "meta": 5,
    "material": null,
-   "count": 177,
+   "count": 164,
    "stacks": 3,
    "display": "Dark Oak Planks"
-  },
-  {
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
-   "material": null,
-   "count": 125,
-   "stacks": 2,
-   "display": "Block of Bronze"
-  },
-  {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "material": null,
-   "count": 114,
-   "stacks": 2,
-   "display": "Tallow Block"
   },
   {
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
    "material": null,
-   "count": 87,
-   "stacks": 2,
+   "count": 163,
+   "stacks": 3,
    "display": "Greatwood Planks"
+  },
+  {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 5,
+   "material": null,
+   "count": 134,
+   "stacks": 3,
+   "display": "Tallow Block"
+  },
+  {
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "material": null,
+   "count": 90,
+   "stacks": 2,
+   "display": "Block of Copper"
   },
   {
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 1,
    "material": null,
-   "count": 56,
-   "stacks": 1,
+   "count": 84,
+   "stacks": 2,
    "display": "Amber Bricks"
+  },
+  {
+   "reg": "TConstruct:MetalBlock",
+   "meta": 3,
+   "material": null,
+   "count": 77,
+   "stacks": 2,
+   "display": "Block of Copper"
+  },
+  {
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "material": null,
+   "count": 65,
+   "stacks": 2,
+   "display": "Block of Bronze"
   },
   {
    "reg": "ForgeMicroblock:TConstruct_MetalBlock",
@@ -60,12 +68,12 @@
    "display": "ForgeMicroblock:TConstruct_MetalBlock"
   },
   {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "reg": "Ztones:lampf",
+   "meta": 0,
    "material": null,
-   "count": 28,
+   "count": 40,
    "stacks": 1,
-   "display": "Thaumium Block"
+   "display": "Flat Lamp"
   },
   {
    "reg": "minecraft:nether_brick",
@@ -76,6 +84,14 @@
    "display": "Nether Bricks"
   },
   {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "count": 12,
+   "stacks": 1,
+   "display": "Glowstone"
+  },
+  {
    "reg": "minecraft:stained_glass",
    "meta": 1,
    "material": null,
@@ -84,28 +100,12 @@
    "display": "Orange Stained Glass"
   },
   {
-   "reg": "Ztones:lampf",
-   "meta": 0,
-   "material": null,
-   "count": 8,
-   "stacks": 1,
-   "display": "Flat Lamp"
-  },
-  {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
    "meta": 0,
    "material": "cablePitDoor copies TConstruct:MetalBlock@3",
    "count": 6,
    "stacks": 1,
    "display": "Carpenter's Garage Door"
-  },
-  {
-   "reg": "Thaumcraft:blockCandle",
-   "meta": 0,
-   "material": null,
-   "count": 4,
-   "stacks": 1,
-   "display": "White Tallow Candle"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",

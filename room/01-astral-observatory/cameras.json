@@ -1,0 +1,280 @@
+{
+ "room": "01-astral-observatory",
+ "schematic": "room.schematic",
+ "exportedBy": "room/tools/export_schematics.js reusing tower buildSchematic (view.html core) - single code path",
+ "coordinateConvention": {
+  "schematic": "classic .schematic, Width=37 Height=8 Length=37; block index (i,j,k) centre at (i+0.5, j+0.5, k+0.5) in schematic space",
+  "planToSchematic": "plan cell (x,y,z) -> schematic block (x+18, y+1, z+18); plan y in [-1..6], x/z in [-18..18]",
+  "cameraPositions": "given in schematic space (block-centre convention above); renderer world pos + (18,1,18)",
+  "yawPitch": "Minecraft convention: yawDeg = atan2(-dx, dz) (0 = +Z/south, -90 = +X/east, 180 = -Z/north); pitchDeg = atan2(-dy, hypot(dx,dz)) (positive = looking down). direction[] is authoritative if ambiguous."
+ },
+ "elevatorCellPlan": [
+  0,
+  0,
+  0
+ ],
+ "elevatorDye": "purple (dye every elevator in the tower)",
+ "cameras": [
+  {
+   "name": "cutaway",
+   "position": [
+    39,
+    18,
+    39
+   ],
+   "target": [
+    18,
+    3.5,
+    18
+   ],
+   "direction": [
+    -0.6354,
+    -0.4387,
+    -0.6354
+   ],
+   "yawDeg": 135,
+   "pitchDeg": 26.02
+  },
+  {
+   "name": "interior",
+   "position": [
+    15.4,
+    4.4,
+    22.2
+   ],
+   "target": [
+    27,
+    2.9,
+    16.8
+   ],
+   "direction": [
+    0.9004,
+    -0.1164,
+    -0.4192
+   ],
+   "yawDeg": -114.96,
+   "pitchDeg": 6.69
+  },
+  {
+   "name": "top",
+   "position": [
+    18,
+    35,
+    18.02
+   ],
+   "target": [
+    18,
+    1,
+    18
+   ],
+   "direction": [
+    0,
+    -1,
+    -0.0006
+   ],
+   "yawDeg": -180,
+   "pitchDeg": 89.97
+  },
+  {
+   "name": "detail",
+   "position": [
+    16.44,
+    4.1,
+    18.9
+   ],
+   "target": [
+    7.61,
+    3.3,
+    24
+   ],
+   "direction": [
+    -0.8634,
+    -0.0782,
+    0.4985
+   ],
+   "yawDeg": 60,
+   "pitchDeg": 4.48
+  }
+ ],
+ "overrides": {
+  "carpenterCells": [
+   {
+    "x": -3,
+    "y": 0,
+    "z": -5,
+    "reg": "CarpentersBlocks:blockCarpentersHatch",
+    "meta": 0,
+    "role": "underfloorTrapdoor",
+    "material": {
+     "reg": "minecraft:quartz_block",
+     "meta": 0
+    },
+    "facing": null,
+    "planCell": [
+     15,
+     1,
+     13
+    ]
+   },
+   {
+    "x": -5,
+    "y": 1,
+    "z": -7,
+    "reg": "CarpentersBlocks:blockCarpentersDoor",
+    "meta": 0,
+    "role": "cablePitDoor",
+    "material": {
+     "reg": "Thaumcraft:blockCosmeticSolid",
+     "meta": 4
+    },
+    "facing": {
+     "dx": 0,
+     "dz": 1
+    },
+    "planCell": [
+     13,
+     2,
+     11
+    ]
+   },
+   {
+    "x": -5,
+    "y": 2,
+    "z": -7,
+    "reg": "CarpentersBlocks:blockCarpentersDoor",
+    "meta": 0,
+    "role": "cablePitDoor",
+    "material": {
+     "reg": "Thaumcraft:blockCosmeticSolid",
+     "meta": 4
+    },
+    "facing": {
+     "dx": 0,
+     "dz": 1
+    },
+    "planCell": [
+     13,
+     3,
+     11
+    ]
+   }
+  ],
+  "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
+  "floorSkinCount": 21,
+  "floorSkinSample": [
+   {
+    "x": 0,
+    "y": 2,
+    "z": -8,
+    "material": "gregtech:gt.blockmetal1@15",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": -1,
+      "dz": 0
+     },
+     "against": [
+      -1,
+      2,
+      -8
+     ]
+    }
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "z": -8,
+    "material": "gregtech:gt.blockmetal1@15",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": 1,
+      "dz": 0
+     },
+     "against": [
+      1,
+      2,
+      -8
+     ]
+    }
+   },
+   {
+    "x": -2,
+    "y": 2,
+    "z": -7,
+    "material": "gregtech:gt.blockmetal1@15",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": -1,
+      "dz": 0
+     },
+     "against": [
+      -3,
+      2,
+      -7
+     ]
+    }
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "z": -7,
+    "material": "gregtech:gt.blockmetal1@15",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": 1,
+      "dz": 0
+     },
+     "against": [
+      3,
+      2,
+      -7
+     ]
+    }
+   },
+   {
+    "x": -4,
+    "y": 2,
+    "z": 6,
+    "material": "gregtech:gt.blockmetal1@15",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": 0,
+      "dz": 1
+     },
+     "against": [
+      -4,
+      2,
+      7
+     ]
+    }
+   }
+  ],
+  "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
+  "microExportedAsCorners": 55,
+  "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
+ },
+ "boundsPlanCoords": {
+  "x": [
+   -18,
+   18
+  ],
+  "y": [
+   -1,
+   6
+  ],
+  "z": [
+   -18,
+   18
+  ]
+ },
+ "note": "Room slice only (no bark shell; tower generator provides bark/stairs/plenum). Balcony deck stub outside RG0 is included."
+}

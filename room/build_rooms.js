@@ -88,7 +88,19 @@ function patternMat(pat, mats, x, z, kind) {
   const accent = pat.accent ? mats[pat.accent] : null;
   if (!pat.mode || pat.mode === 'field') return field;
   const d = Math.hypot(x, z);
+  const tickNear = (x, z, n, w) => {
+    let a = Math.atan2(z, x) / D2R; if (a < 0) a += 360;
+    const m = a % (360 / n); return m < w || m > 360 / n - w;
+  };
+  if (pat.mode === 'rune') {
+    if (pat.borderR != null && d > pat.borderR) return accent || field;
+    for (const [lo, hi] of (pat.runeRadii || []))
+      if (d >= lo && d <= hi && tickNear(x, z, pat.runeSpokes || 12, pat.tickDeg || 8)) return accent || field;
+    return field;
+  }
   if (pat.mode === 'rings' || pat.mode === 'ringsWithStars') {
+    if (pat.rune) for (const [lo, hi] of (pat.rune.radii || []))
+      if (d >= lo && d <= hi && tickNear(x, z, pat.rune.spokes || 12, pat.rune.tickDeg || 8)) return mats[pat.rune.mat];
     if (pat.mode === 'ringsWithStars' && pat.starMat && pat.starMod) {
       const [slo, shi] = pat.starR || [0, 99];
       const v = pat.starMod.a * x + pat.starMod.b * z;
@@ -99,7 +111,10 @@ function patternMat(pat, mats, x, z, kind) {
       const [px, pz] = polar(aDeg, pat.accentRadius || 4);
       if (Math.hypot(x - px, z - pz) < 0.75) return mats[pat.accent2 || pat.accent];
     }
-    for (const [lo, hi] of (pat.accentRadii || [])) if (d >= lo && d <= hi) return accent || field;
+    for (const [lo, hi] of (pat.accentRadii || [])) if (d >= lo && d <= hi) {
+      if (pat.segmented && (((x + z) % 2) + 2) % 2 === 1) return field;
+      return accent || field;
+    }
     return field;
   }
   if (pat.mode === 'checkerRing') {
@@ -146,7 +161,10 @@ function buildRoom(spec, tower) {
     return { reg: m.reg, meta: m.meta | 0, role, shape: shapeOf(m.reg, m.meta) };
   };
 
-  const discMat = tower.accentDisc, elevMat = tower.elevator;
+  // centre disc material varies per room (spec.discMat -> materials key, default floorAccent);
+  // the SAME-COLOUR requirement applies to the dyed elevators only (see metadata.elevatorDye).
+  const discMatKey = spec.discMat || (spec.floorPattern && spec.floorPattern.accent) || 'floorAccent';
+  const discMat = mats[discMatKey] || tower.accentDisc, elevMat = tower.elevator;
   const spokes = [{ type: 'tunnel', relAngleDeg: 0, widthCells: 2 }];
   if (spec.balcony && spec.balcony.present) spokes.push({ type: 'balcony', relAngleDeg: spec.balcony.relAngleDeg, widthCells: 2 });
   if (spec.cablePit) spokes.push({ type: 'service', relAngleDeg: spec.cablePit.relAngleDeg, widthCells: 2 });
@@ -159,12 +177,14 @@ function buildRoom(spec, tower) {
     let e = null;
     if (rg >= 3) {
       const pm = patternMat(spec.floorPattern, mats, x, z, 'floor');
-      e = pm ? { reg: pm.reg, meta: pm.meta, role: d <= 3 ? 'centreDisc' : 'floor', shape: shapeOf(pm.reg, pm.meta) } : null;
+      const fieldMat = mats[(spec.floorPattern && spec.floorPattern.field) || 'floor'];
+      const isAccent = pm && fieldMat && (pm.reg !== fieldMat.reg || pm.meta !== fieldMat.meta);
+      e = pm ? { reg: pm.reg, meta: pm.meta, role: d <= 3 ? 'centreDisc' : (isAccent ? 'floorAccent' : 'floor'), shape: shapeOf(pm.reg, pm.meta) } : null;
       if (d <= 3) e = { reg: discMat.reg, meta: discMat.meta, role: 'centreDisc', shape: shapeOf(discMat.reg, discMat.meta) };
     } else if (rg === 2) e = matEntry(wp.lower || 'wallLower', 'wallBase');
     if (e) set(x, 0, z, e);
   }
-  set(0, 0, 0, { reg: elevMat.reg, meta: elevMat.meta, role: 'elevator', shape: shapeOf(elevMat.reg, elevMat.meta) });
+  set(0, 0, 0, { reg: elevMat.reg, meta: elevMat.meta, role: 'elevator', shape: shapeOf(elevMat.reg, elevMat.meta), dye: tower.elevatorDye || 'purple' });
 
   /* ceiling y6 */
   for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
@@ -185,8 +205,14 @@ function buildRoom(spec, tower) {
     if (RG(x, z) !== 2) continue;
     let mk = y <= (wp.lowerH || 2) ? (wp.lower || 'wallLower') : (wp.upper || 'wallUpper');
     let role = y <= (wp.lowerH || 2) ? 'wallLower' : 'wallUpper';
+    const parity = (((x + z) % 2) + 2) % 2;
+    if (wp.segmentedLower && wp.segmentedLower.rows.includes(y) && parity === 1) { mk = wp.segmentedLower.backing; role = 'wallLowerBacking'; }
+    else if (wp.segmentedLower && wp.segmentedLower.rows.includes(y)) { mk = wp.segmentedLower.mat; role = 'wallLowerPanel'; }
     if (pilasterCells.has(x + ',' + z) && !trimRows.has(y) && wp.pilaster) { mk = wp.pilaster; role = 'wallPilaster'; }
-    if (trimRows.has(y) && wp.trim) { mk = wp.trim; role = 'wallTrim'; }
+    if (trimRows.has(y) && wp.trim) {
+      if (wp.trimSegmented && parity === 1) { mk = wp.upper || 'wallUpper'; role = 'wallUpper'; }
+      else { mk = wp.trim; role = 'wallTrim'; }
+    }
     const e = matEntry(mk, role); if (e) set(x, y, z, e);
   }
 
@@ -293,6 +319,41 @@ function buildRoom(spec, tower) {
     }
   }
 
+  /* floor skin: expensive material as microblock covers over cheap floor field (only on field cells) */
+  if (spec.floorSkin) {
+    const mm = mats[spec.floorSkin.mat]; if (!mm) errors.push('floorSkin material missing');
+    else {
+      const fieldMat = mats[(spec.floorPattern && spec.floorPattern.field) || 'floor'];
+      for (const e of [...grid.values()]) {
+        if (e.y !== 0 || e.role !== 'floor') continue;
+        if (!fieldMat || e.reg !== fieldMat.reg || e.meta !== fieldMat.meta) continue;
+        if (inSpoke(e.x, e.z)) continue;   // raised tiles would step the walkway corridors; corridors keep plain field
+        // a cover on top of the floor block lives in the air cell ABOVE it (y1, bottom 2/8)
+        micro.push({ x: e.x, y: 1, z: e.z, reg: mm.reg, meta: mm.meta, role: 'floorSkinMicro',
+          part: { type: 'cover', thicknessEighths: spec.floorSkin.thicknessEighths || 2, face: { up: true }, against: [e.x, 0, e.z] } });
+      }
+    }
+  }
+
+  /* hanging ring (e.g. leaf canopy one block below a plain ceiling): empty cells only */
+  if (spec.hangingRing) {
+    const hr = spec.hangingRing, mm = mats[hr.mat];
+    if (!mm) errors.push('hangingRing material missing');
+    else for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
+      if (RG(x, z) < (hr.rgMin ?? 3)) continue;
+      const d = Math.hypot(x, z);
+      if (d < hr.rMin || d > hr.rMax || Math.hypot(x, z) <= 3) continue;
+      if (inSpoke(x, z)) continue;
+      if (get(x, hr.y, z)) continue;
+      let e = { reg: mm.reg, meta: mm.meta, role: 'hangingRing', shape: shapeOf(mm.reg, mm.meta) };
+      if (hr.starMat && hr.starMod) {
+        const v = hr.starMod.a * x + hr.starMod.b * z;
+        if ((((v % hr.starMod.m) + hr.starMod.m) % hr.starMod.m) === 0) { const sm = mats[hr.starMat]; e = { reg: sm.reg, meta: sm.meta, role: 'hangingRingStar', shape: shapeOf(sm.reg, sm.meta) }; }
+      }
+      set(x, hr.y, z, e);
+    }
+  }
+
   /* lighting fixtures */
   for (const fx of (spec.lighting || [])) {
     const e0 = matEntry(fx.mat || 'light', 'light'); if (!e0) continue;
@@ -310,7 +371,7 @@ function buildRoom(spec, tower) {
       }
     } else if (fx.type === 'floorInset') {
       for (const a of fx.relAnglesDeg) {
-        const c = nearestCellAt(a, fx.radius || 6, 3); if (!c) continue;
+        const c = nearestCellAt(a, fx.radius || 6, null); if (!c || RG(c[0], c[1]) < 3) continue;
         if (Math.hypot(c[0], c[1]) <= 3) { warnings.push('floorInset inside disc skipped'); continue; }
         const cur2 = get(c[0], 0, c[1]);
         if (cur2 && cur2.role === 'underfloorTrapdoor') { warnings.push('floorInset would cover trapdoor - skipped'); continue; }
@@ -324,6 +385,16 @@ function buildRoom(spec, tower) {
           set(x, fx.y || 4, z, e0);
       }
     }
+  }
+
+  /* central chandelier: mount replaces ceiling centre (0,6,0), lamp body hangs at (0,5,0).
+     The single disc exception (top centre, 4 blocks of headroom) - mob-spawn-proofing anchor. */
+  if (spec.chandelier !== false) {
+    const cm = mats[(spec.chandelier && spec.chandelier.mat) || 'light'];
+    if (cm) {
+      set(0, 6, 0, { reg: cm.reg, meta: cm.meta, role: 'chandelierMount', shape: shapeOf(cm.reg, cm.meta) });
+      set(0, 5, 0, { reg: cm.reg, meta: cm.meta, role: 'chandelier', shape: shapeOf(cm.reg, cm.meta) });
+    } else errors.push('chandelier material missing');
   }
 
   /* microblock trim panels (cover on interior face of a wall cell; part lives in the interior neighbour cell) */
@@ -359,6 +430,62 @@ function buildRoom(spec, tower) {
     }
   }
 
+  /* ---------- mob-spawn light audit (BFS light propagation) ---------- */
+  const EMISSIVE = {
+    'minecraft:glowstone|0': 14, 'Thaumcraft:blockMetalDevice|7': 14, 'Thaumcraft:blockMetalDevice|8': 14,
+    'Railcraft:lantern.metal|*': 15, 'Ztones:lampf|0': 12, 'Ztones:lampt|0': 12, 'Ztones:lampb|0': 12,
+    'Thaumcraft:blockCandle|0': 10, 'Automagy:blockTranslucent|0': 14, 'Botania:blazeBlock|0': 11,
+    'minecraft:lit_furnace|*': 13, 'Thaumcraft:blockCrystal|2': 8,
+  };
+  function emissiveOf(e) {
+    const k = e.reg + '|' + e.meta, kw = e.reg + '|*';
+    if (EMISSIVE[k] != null) return EMISSIVE[k];
+    if (EMISSIVE[kw] != null) return EMISSIVE[kw];
+    if (['light', 'floorInsetLight', 'hangingRingStar', 'chandelier'].includes(e.role)) return 11;
+    return 0;
+  }
+  const lightAudit = (() => {
+    const X0 = -18, X1 = 18, Y0 = -1, Y1 = 6, Z0 = -18, Z1 = 18;
+    const solid = new Set(), light = new Map();
+    const isGlass = e => e.role === 'windowGlass' || /glass|pane/i.test(e.reg) && e.role !== 'light';
+    for (const e of grid.values()) {
+      if (!isGlass(e)) solid.add(key(e.x, e.y, e.z));
+      const lv = emissiveOf(e); if (lv) light.set(key(e.x, e.y, e.z), Math.max(light.get(key(e.x, e.y, e.z)) || 0, lv));
+    }
+    let q = [...light.entries()];
+    const dirs = [[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]];
+    while (q.length) {
+      const nq = [];
+      for (const [k, lv] of q) {
+        if (lv <= 1) continue;
+        const [x, y, z] = k.split(',').map(Number);
+        for (const [dx, dy, dz] of dirs) {
+          const nx = x + dx, ny = y + dy, nz = z + dz;
+          if (nx < X0 || nx > X1 || ny < Y0 || ny > Y1 || nz < Z0 || nz > Z1) continue;
+          const nk = nx + ',' + ny + ',' + nz;
+          if (solid.has(nk)) continue;
+          const cost = (grid.get(nk) && isGlass(grid.get(nk))) ? 2 : 1;
+          const nv = lv - cost;
+          if (nv > (light.get(nk) || 0)) { light.set(nk, nv); nq.push([nk, nv]); }
+        }
+      }
+      q = nq;
+    }
+    let minAll = 15, minSpawn = 15; const darkSpawn = [];
+    for (let y = 1; y <= 5; y++) for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
+      if (RG(x, z) < 3 || grid.has(key(x, y, z))) continue;
+      const lv = light.get(key(x, y, z)) || 0;
+      if (lv < minAll) minAll = lv;
+      const below = grid.get(key(x, y - 1, z)), above = grid.get(key(x, y + 1, z));
+      const spawnable = below && !isGlass(below) && !above;
+      if (spawnable) { if (lv < minSpawn) minSpawn = lv; if (lv < 8) darkSpawn.push([x, y, z, lv]); }
+    }
+    return { minLightAnyAir: minAll, minLightSpawnable: minSpawn, spawnableDarkCells: darkSpawn.length,
+             darkSample: darkSpawn.slice(0, 12),
+             verdict: darkSpawn.length ? 'DARK POCKETS: mob spawns possible - add sconces or hang a chandelier through the ceiling (see metadata note)' : 'OK: no spawnable cell below light 8' };
+  })();
+  if (lightAudit.spawnableDarkCells) warnings.push('mob-spawn light: ' + lightAudit.spawnableDarkCells + ' spawnable cells below light 8 (min ' + lightAudit.minLightSpawnable + '); see lightingAudit');
+
   /* ---------- validation ---------- */
   const texMissing = new Map();
   const checkMat = (reg, meta, where) => {
@@ -371,12 +498,12 @@ function buildRoom(spec, tower) {
   checkMat(tower.elevator.reg, tower.elevator.meta, 'tower.elevator');
   for (const e of grid.values()) {
     if (e.textureViaMaterial) { if (e.material) checkMat(e.material.reg, e.material.meta, e.role + ' material'); }
-    if (e.y >= 1 && e.y <= 5 && Math.hypot(e.x, e.z) <= 3) errors.push('block in centre disc at ' + e.x + ',' + e.y + ',' + e.z);
+    if (e.y >= 1 && e.y <= 5 && Math.hypot(e.x, e.z) <= 3 && !(e.role === 'chandelier' && e.x === 0 && e.z === 0 && e.y === 5)) errors.push('block in centre disc at ' + e.x + ',' + e.y + ',' + e.z);
     if (e.y >= 1 && e.y <= 5 && RG(e.x, e.z) >= 3 && inSpoke(e.x, e.z)) errors.push('block in no-build spoke at ' + e.x + ',' + e.y + ',' + e.z);
   }
   for (const mc of micro) {
     if (mc.y >= 1 && mc.y <= 5 && Math.hypot(mc.x, mc.z) <= 3) errors.push('micro in centre disc');
-    if (inSpoke(mc.x, mc.z)) errors.push('micro in no-build spoke');
+    if (mc.y >= 1 && inSpoke(mc.x, mc.z)) errors.push('micro in no-build spoke');
   }
   // angular separation report (features vs tunnel=0)
   const feats = [{ n: 'tunnel', a: 0 }];
@@ -390,7 +517,7 @@ function buildRoom(spec, tower) {
   }
 
   const blocks = [...grid.values()].sort((a, b) => a.y - b.y || a.z - b.z || a.x - b.x);
-  return { spec, blocks, micro, openings, spokes, errors, warnings,
+  return { spec, blocks, micro, openings, spokes, errors, warnings, lightAudit,
            texMissing: [...texMissing.keys()] };
 }
 
@@ -464,7 +591,14 @@ for (const spec of specFile.rooms) {
     materials: matSummary, lighting: spec.lighting || [],
     patterns: { floor: spec.floorPattern, ceiling: spec.ceilingPattern, wall: spec.wallPattern },
     noBuildSpokes: room.spokes,
-    centreKeepClear: { discRadius: 3, cells: 29, accentDisc: tower.accentDisc, elevator: tower.elevator },
+    centreKeepClear: { discRadius: 3, cells: 29, discMaterial: matSummary[spec.discMat || (spec.floorPattern && spec.floorPattern.accent) || 'floorAccent'] || null,
+      note: 'disc colour/material varies per room by design; only the elevator dye is tower-wide' },
+    elevatorDye: tower.elevatorDye || 'purple',
+    elevatorNote: 'OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.',
+    lightingAudit: room.lightAudit,
+    mobSpawnNote: room.lightAudit.spawnableDarkCells
+      ? 'Audit found spawnable cells below light 8. Fix in-game: hang a chandelier through the ceiling centre cell (0,6,0) (mount in the plenum above, body in y5) or add the sconces implied by darkSample. A chandelier placed wholly in the plenum ABOVE the solid ceiling will not light the room.'
+      : 'Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.',
     progression: spec.progression || {},
     textureCheck: { ok: !room.texMissing.length, missing: room.texMissing,
       note: 'CarpentersBlocks verify via copied material (placeholder icon in dump).' },

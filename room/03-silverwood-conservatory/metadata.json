@@ -171,6 +171,13 @@
    "display": "Framed Livingwood",
    "shape": "cube",
    "texture": "botania:livingwood3"
+  },
+  "glow": {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "display": "Glowstone",
+   "shape": "cube",
+   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
@@ -193,6 +200,103 @@
     315
    ],
    "radius": 7
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 5
+  },
+  {
+   "type": "floorInset",
+   "mat": "lightAccent",
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    90,
+    180,
+    270
+   ],
+   "radius": 4
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "radius": 5
   }
  ],
  "patterns": {
@@ -212,25 +316,8 @@
    ]
   },
   "ceiling": {
-   "mode": "ringsWithStars",
-   "field": "ceiling",
-   "accent": "ceilingAccent",
-   "accentRadii": [
-    [
-     6.01,
-     8.5
-    ]
-   ],
-   "starMat": "lightAccent",
-   "starMod": {
-    "a": 1,
-    "b": -1,
-    "m": 6
-   },
-   "starR": [
-    5,
-    7
-   ]
+   "mode": "field",
+   "field": "ceiling"
   },
   "wall": {
    "lowerH": 2,
@@ -264,15 +351,25 @@
  "centreKeepClear": {
   "discRadius": 3,
   "cells": 29,
-  "accentDisc": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4
+  "discMaterial": {
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "display": "Livingrock",
+   "shape": "cube",
+   "texture": "botania:livingrock0"
   },
-  "elevator": {
-   "reg": "OpenBlocks:elevator",
-   "meta": 0
-  }
+  "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
  },
+ "elevatorDye": "purple",
+ "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
+ "lightingAudit": {
+  "minLightAnyAir": 8,
+  "minLightSpawnable": 9,
+  "spawnableDarkCells": 0,
+  "darkSample": [],
+  "verdict": "OK: no spawnable cell below light 8"
+ },
+ "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
  "progression": {
   "tier": "late MV / early Thaumcraft + extremely-early Botania (flagged)",
   "notes": "Silverwood planks/logs/leaves need silverwood trees (TC exploration). Botania livingwood/livingrock only (no higher Botania blocks). Lamp of Growth is TC alchemy-tier.",
@@ -289,11 +386,13 @@
   "ok": true,
   "errors": [],
   "warnings": [
-   "cablePit width-1 interval voxelised empty; used nearest RG2 cell -6,-6"
+   "cablePit width-1 interval voxelised empty; used nearest RG2 cell -6,-6",
+   "sconce at 180deg on opening - skipped",
+   "sconce at 315deg on opening - skipped"
   ]
  },
  "counts": {
-  "blocks": 880,
+  "blocks": 940,
   "microblockParts": 39,
   "openings": [
    {
@@ -344,5 +443,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean."
+ "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
 }

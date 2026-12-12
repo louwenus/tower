@@ -50,11 +50,11 @@
    "texture": "thaumcraft:planks_greatwood"
   },
   "floorAccent": {
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "display": "Block of Bronze",
    "shape": "cube",
-   "texture": "forestry:storage/bronze"
+   "texture": "chisel:metals/bronze/bolted"
   },
   "ceiling": {
    "reg": "minecraft:planks",
@@ -92,11 +92,11 @@
    "texture": "thaumcraft:tallowblock"
   },
   "wallTrim": {
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "display": "Block of Bronze",
    "shape": "cube",
-   "texture": "forestry:storage/bronze"
+   "texture": "chisel:metals/bronze/bolted"
   },
   "windowGlass": {
    "reg": "minecraft:stained_glass",
@@ -106,11 +106,11 @@
    "texture": "minecraft:glass_orange"
   },
   "windowFrame": {
-   "reg": "TConstruct:MetalBlock",
-   "meta": 3,
+   "reg": "chisel:copperblock",
+   "meta": 5,
    "display": "Block of Copper",
    "shape": "cube",
-   "texture": "tinker:compressed_copper"
+   "texture": "chisel:metals/copper/bolted"
   },
   "stairWall": {
    "reg": "minecraft:nether_brick",
@@ -153,6 +153,27 @@
    "display": "Block of Copper",
    "shape": "cube",
    "texture": "tinker:compressed_copper"
+  },
+  "wallLowerPanel": {
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "display": "Block of Copper",
+   "shape": "cube",
+   "texture": "chisel:metals/copper/bolted"
+  },
+  "wallLowerBacking": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "display": "Greatwood Planks",
+   "shape": "cube",
+   "texture": "thaumcraft:planks_greatwood"
+  },
+  "glow": {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "display": "Glowstone",
+   "shape": "cube",
+   "texture": "minecraft:glowstone"
   }
  },
  "lighting": [
@@ -181,6 +202,103 @@
     315
    ],
    "y": 4
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 5
+  },
+  {
+   "type": "floorInset",
+   "mat": "lightAccent",
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+   ],
+   "radius": 7
+  },
+  {
+   "type": "floorInset",
+   "mat": "glow",
+   "relAnglesDeg": [
+    0,
+    90,
+    180,
+    270
+   ],
+   "radius": 4
+  },
+  {
+   "type": "sconce",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "y": 4
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    157,
+    202,
+    247,
+    292,
+    337
+   ],
+   "radius": 5
   }
  ],
  "patterns": {
@@ -197,7 +315,8 @@
      7.01,
      99
     ]
-   ]
+   ],
+   "segmented": true
   },
   "ceiling": {
    "mode": "ringsWithStars",
@@ -230,8 +349,17 @@
    "trimRows": [
     3
    ],
-   "pilaster": "wallLower",
-   "pilasterEveryDeg": 45
+   "pilaster": "wallLowerPanel",
+   "pilasterEveryDeg": 45,
+   "segmentedLower": {
+    "rows": [
+     1,
+     2
+    ],
+    "mat": "wallLowerPanel",
+    "backing": "wallLowerBacking"
+   },
+   "trimSegmented": true
   }
  },
  "noBuildSpokes": [
@@ -249,15 +377,25 @@
  "centreKeepClear": {
   "discRadius": 3,
   "cells": 29,
-  "accentDisc": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4
+  "discMaterial": {
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "display": "Amber Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:amberbrick"
   },
-  "elevator": {
-   "reg": "OpenBlocks:elevator",
-   "meta": 0
-  }
+  "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
  },
+ "elevatorDye": "purple",
+ "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
+ "lightingAudit": {
+  "minLightAnyAir": 7,
+  "minLightSpawnable": 9,
+  "spawnableDarkCells": 0,
+  "darkSample": [],
+  "verdict": "OK: no spawnable cell below light 8"
+ },
+ "mobSpawnNote": "Audit: all spawnable cells at light >= 8 under assumed emissive levels (see build_rooms.js EMISSIVE table); re-check in-game at notchian view.",
  "progression": {
   "tier": "late MV (GregTech) / early-mid Thaumcraft (alembic tier)",
   "notes": "Copper/bronze are base metals (TConstruct/Forestry blocks used sparingly as wall band/rings); tallow candles are early TC; Ztones flat lamps are cheap stone lamps. No Botania push.",
@@ -273,10 +411,13 @@
  "validation": {
   "ok": true,
   "errors": [],
-  "warnings": []
+  "warnings": [
+   "sconce at 90deg on opening - skipped",
+   "sconce at 270deg on opening - skipped"
+  ]
  },
  "counts": {
-  "blocks": 864,
+  "blocks": 865,
   "microblockParts": 42,
   "openings": [
    {
@@ -319,5 +460,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0, windows90/270 (90deg from tunnel and pit180), pit180 opposite tunnel. No balcony spoke. Carpenter garage/hatch texture via copied copper/greatwood (verified). Fallback if Ztones lamp emissive is too low in-game: swap ceiling ring cells to minecraft:glowstone (verified) without pattern change."
+ "notes": "Separations: tunnel0, windows90/270 (90deg from tunnel and pit180), pit180 opposite tunnel. No balcony spoke. Carpenter garage/hatch texture via copied copper/greatwood (verified). Fallback if Ztones lamp emissive is too low in-game: swap ceiling ring cells to minecraft:glowstone (verified) without pattern change. R2: continuous metal panels replaced by bolted Chisel copper/bronze pieces (segmented floor rings, segmented copper wainscot plates over greatwood backing, segmented trim band) - pieces read far better side by side and cost less. Lighting densified for mob-spawn-proofing (audit-driven): 8-way sconce/ceiling/floor-inset rings + centre chandelier; see metadata.lightingAudit. R2b: offset sconce/ceiling rings + 8-way floor insets + disc-edge inlay lights added to close audit dark pockets (window sectors, north rim, disc edge)."
 }
