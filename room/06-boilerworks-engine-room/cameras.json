@@ -1,6 +1,10 @@
 {
  "room": "06-boilerworks-engine-room",
  "schematic": "room.schematic",
+ "cutSchematic": "room-cut.schematic",
+ "cutSchematicNote": "SE-quadrant-cut copy (plan x>=0,z>=0,y>=1 removed) for the exterior view; submit THIS schematic for the exterior camera, the full one for all other views.",
+ "planSchematic": "room-plan.schematic",
+ "planSchematicNote": "Ceiling+plenum removed (plan y>=6) for the floorplan view from above. NOTE: the ScreenshotJob effective eye sits ~1.6 blocks above the requested y (observed in-game), so interior cameras just under the ceiling must stay ~2 blocks clear of it; the floorplan eye is far above the cut anyway.",
  "exportedBy": "room/tools/export_schematics.js reusing tower buildSchematic (view.html core) - single code path",
  "coordinateConvention": {
   "schematic": "classic .schematic, Width=37 Height=10 Length=37 (includes plenum chandelier layer); block index (i,j,k) centre at (i+0.5, j+0.5, k+0.5) in schematic space",
@@ -16,7 +20,7 @@
  "elevatorDye": "purple (dye every elevator in the tower)",
  "cameras": [
   {
-   "name": "cutaway",
+   "name": "exterior",
    "position": [
     39,
     18,
@@ -33,7 +37,8 @@
     -0.6354
    ],
    "yawDeg": 135,
-   "pitchDeg": 26.02
+   "pitchDeg": 26.02,
+   "fov": 55
   },
   {
    "name": "interior",
@@ -53,27 +58,50 @@
     -0.4192
    ],
    "yawDeg": -114.96,
-   "pitchDeg": 6.69
+   "pitchDeg": 6.69,
+   "fov": 70
   },
   {
-   "name": "top",
+   "name": "floorplan",
    "position": [
-    18,
-    35,
-    18.02
+    18.5,
+    27,
+    18.5
    ],
    "target": [
-    18,
-    1,
-    18
+    18.5,
+    1.5,
+    18.6
    ],
    "direction": [
     0,
     -1,
-    -0.0006
+    0.0039
    ],
-   "yawDeg": -180,
-   "pitchDeg": 89.97
+   "yawDeg": 0,
+   "pitchDeg": 90,
+   "fov": 60
+  },
+  {
+   "name": "ceiling",
+   "position": [
+    18.5,
+    35,
+    18.02
+   ],
+   "target": [
+    18.5,
+    8,
+    18.5
+   ],
+   "direction": [
+    0,
+    -0.9998,
+    0.0178
+   ],
+   "yawDeg": 0,
+   "pitchDeg": 88.98,
+   "fov": 55
   },
   {
    "name": "detail",
@@ -93,7 +121,8 @@
     0
    ],
    "yawDeg": 90,
-   "pitchDeg": 4.48
+   "pitchDeg": 4.48,
+   "fov": 60
   }
  ],
  "overrides": {

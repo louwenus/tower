@@ -87,6 +87,26 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   const gz = zlib.gzipSync(Buffer.from(build.nbt));
   const outPath = path.join(ROOMDIR, roomId, 'room.schematic');
   fs.writeFileSync(outPath, gz);
+  // cut schematic: SE quadrant (plan x>=0, z>=0) removed above the floor, for the exterior view
+  const voxCut = vox.slice(), metCut = met.slice(), microCut = new Map();
+  for (let j = 0; j < H; j++) for (let k = 0; k < L; k++) for (let i = 0; i < W; i++) {
+    const px = i + X0, py = j + Y0, pz = k + Z0;
+    if (px >= 0 && pz >= 0 && py >= 1) { const ii = idx(px, py, pz); voxCut[ii] = 0; metCut[ii] = 255; }
+  }
+  for (const [ii, arr] of microMaterials) {
+    const x = (ii % W) + X0, z = (Math.floor(ii / W) % L) + Z0, y = Math.floor(ii / (W * L)) + Y0;
+    if (!(x >= 0 && z >= 0 && y >= 1)) microCut.set(ii, arr);
+  }
+  const gzCut = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxCut, met: metCut, microMaterials: microCut }, pal).nbt));
+  fs.writeFileSync(path.join(ROOMDIR, roomId, 'room-cut.schematic'), gzCut);
+  // plan schematic: ceiling+plenum removed (plan y>=6), for the in-game floorplan view from above
+  const voxPlan = vox.slice(), metPlan = met.slice();
+  for (let j = 0; j < H; j++) {
+    if (j + Y0 < 6) continue;
+    for (let k = 0; k < L; k++) for (let i = 0; i < W; i++) { const ii = j * L * W + k * W + i; voxPlan[ii] = 0; metPlan[ii] = 255; }
+  }
+  const gzPlan = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxPlan, met: metPlan, microMaterials }, pal).nbt));
+  fs.writeFileSync(path.join(ROOMDIR, roomId, 'room-plan.schematic'), gzPlan);
   // roundtrip validation with the tower's own parser
   const root = T.parseNBT(new Uint8Array(zlib.gunzipSync(gz)));
   const tiles = (root.TileEntities || []).length;
@@ -95,12 +115,17 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   if (!ok) { failures++; console.log('FAIL', roomId, { w: root.Width, h: root.Height, l: root.Length, nonAir, expect: occupied.size }); }
   const detailOp = (plan.openings || []).find(o => o.name === 'balcony') || (plan.openings || []).find(o => o.name.startsWith('window')) || (plan.openings || [])[0];
   const da = (detailOp ? detailOp.relAngleDeg : 0) * Math.PI / 180;
+  // In-game views (ScreenshotJob): camera eye = position, relative to schematic min corner.
+  // No quadrant cut exists in-game, so 'exterior' shows the room slice from outside
+  // (walls/windows/balcony stub); 'floorplan' is an interior top-down under the ceiling.
   const cameras = [
-    camPair('cutaway', [21, 17, 21], [0, 2.5, 0]),
-    camPair('interior', [-2.6, 3.4, 4.2], [9, 1.9, -1.2]),
-    camPair('top', [0, 34, 0.02], [0, 0, 0]),
-    camPair('detail', [Math.cos(da) * 1.8, 3.1, Math.sin(da) * 1.8], [Math.cos(da) * 12, 2.3, Math.sin(da) * 12]),
+    Object.assign(camPair('exterior', [21, 17, 21], [0, 2.5, 0]), { fov: 55 }),
+    Object.assign(camPair('interior', [-2.6, 3.4, 4.2], [9, 1.9, -1.2]), { fov: 70 }),
+    Object.assign(camPair('floorplan', [0.5, 26, 0.5], [0.5, 0.5, 0.6]), { fov: 60 }),
+    Object.assign(camPair('ceiling', [0.5, 34, 0.02], [0.5, 7, 0.5]), { fov: 55 }),
+    Object.assign(camPair('detail', [Math.cos(da) * 1.8, 3.1, Math.sin(da) * 1.8], [Math.cos(da) * 12, 2.3, Math.sin(da) * 12]), { fov: 60 }),
   ];
+  cameras[2].yawDeg = 0; cameras[2].pitchDeg = 90;   // straight-down gimbal: yaw irrelevant, pin it
   const carpenterCells = plan.blocks.filter(b => b.textureViaMaterial).map(b => ({
     x: b.x, y: b.y, z: b.z, reg: b.reg, meta: b.meta, role: b.role,
     material: b.material, facing: b.facing || null,
@@ -109,6 +134,10 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   const cams = {
     room: roomId,
     schematic: 'room.schematic',
+    cutSchematic: 'room-cut.schematic',
+    cutSchematicNote: 'SE-quadrant-cut copy (plan x>=0,z>=0,y>=1 removed) for the exterior view; submit THIS schematic for the exterior camera, the full one for all other views.',
+    planSchematic: 'room-plan.schematic',
+    planSchematicNote: 'Ceiling+plenum removed (plan y>=6) for the floorplan view from above. NOTE: the ScreenshotJob effective eye sits ~1.6 blocks above the requested y (observed in-game), so interior cameras just under the ceiling must stay ~2 blocks clear of it; the floorplan eye is far above the cut anyway.',
     exportedBy: 'room/tools/export_schematics.js reusing tower buildSchematic (view.html core) - single code path',
     coordinateConvention: {
       schematic: 'classic .schematic, Width=37 Height=10 Length=37 (includes plenum chandelier layer); block index (i,j,k) centre at (i+0.5, j+0.5, k+0.5) in schematic space',
