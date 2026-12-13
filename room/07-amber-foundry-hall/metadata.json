@@ -173,21 +173,30 @@
  ],
  "patterns": {
   "floor": {
-   "mode": "rings",
-   "field": "floor",
-   "accent": "floorAccent",
-   "accentRadii": [
-    [
-     5.51,
-     6.5
-    ]
-   ],
-   "accent2": "ceilingAccent",
-   "accentRadii2": [
-    [
-     6.51,
-     99
-    ]
+   "mode": "triMix",
+   "bands": [
+    {
+     "maxR": 5.5,
+     "mats": [
+      "floor",
+      "ceilingAccent",
+      "light"
+     ]
+    },
+    {
+     "maxR": 6.5,
+     "mats": [
+      "floorAccent"
+     ]
+    },
+    {
+     "maxR": 99,
+     "mats": [
+      "ceilingAccent",
+      "floor",
+      "light"
+     ]
+    }
    ]
   },
   "ceiling": {
@@ -199,7 +208,8 @@
      5.51,
      6.5
     ]
-   ]
+   ],
+   "segmented": true
   },
   "wall": {
    "lowerH": 2,
@@ -210,7 +220,18 @@
     3
    ],
    "pilaster": "wallTrim",
-   "pilasterEveryDeg": 45
+   "pilasterEveryDeg": 45,
+   "mixRows": {
+    "rows": [
+     4,
+     5
+    ],
+    "mats": [
+     "wallUpper",
+     "floor",
+     "light"
+    ]
+   }
   }
  },
  "noBuildSpokes": [
@@ -240,83 +261,10 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 3,
-  "minLightSpawnable": 3,
-  "spawnableDarkCells": 71,
-  "darkSample": [
-   [
-    -2,
-    1,
-    -4,
-    7
-   ],
-   [
-    -1,
-    1,
-    -4,
-    7
-   ],
-   [
-    0,
-    1,
-    -4,
-    7
-   ],
-   [
-    1,
-    1,
-    -4,
-    7
-   ],
-   [
-    2,
-    1,
-    -4,
-    7
-   ],
-   [
-    -3,
-    1,
-    -3,
-    7
-   ],
-   [
-    -2,
-    1,
-    -3,
-    6
-   ],
-   [
-    -1,
-    1,
-    -3,
-    6
-   ],
-   [
-    0,
-    1,
-    -3,
-    6
-   ],
-   [
-    1,
-    1,
-    -3,
-    6
-   ],
-   [
-    2,
-    1,
-    -3,
-    6
-   ],
-   [
-    3,
-    1,
-    -3,
-    7
-   ]
-  ],
+  "minLightAnyAir": 6,
+  "minLightSpawnable": 9,
+  "spawnableDarkCells": 0,
+  "darkSample": [],
   "chandelier": {
    "cell": [
     0,
@@ -401,5 +349,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, pit60 (exactly 60 from tunnel; no balcony), windows 120/180/240 (each >=60 from pit, >=120 from tunnel). Window120-pit60 separation is 60. NO balcony and NO balcony spoke. Glowing Amber icon in dump (thaumcraft:amberblock) verified present; its emissiveness is an Automagy in-game property - if the pack treats it as non-emissive, use the stated Arcane-Lamp fallback (both verified). R2: ceiling seal ring is now solid Glowing Amber (reads far better than alternating amber/glowing segments). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R7: amber rebalanced - regular Amber Block now forms the outer floor ring and the upper walls (Amber Bricks kept for the inner floor field only); GT bronze (poor striped texture) replaced everywhere by Chisel bolted-bronze (bronzeblock@5) trim/pilasters/frames/micro."
+ "notes": "Angular check: tunnel0, pit60 (exactly 60 from tunnel; no balcony), windows 120/180/240 (each >=60 from pit, >=120 from tunnel). Window120-pit60 separation is 60. NO balcony and NO balcony spoke. Glowing Amber icon in dump (thaumcraft:amberblock) verified present; its emissiveness is an Automagy in-game property - if the pack treats it as non-emissive, use the stated Arcane-Lamp fallback (both verified). R2: ceiling seal ring is now solid Glowing Amber (reads far better than alternating amber/glowing segments). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R7: amber rebalanced - regular Amber Block now forms the outer floor ring and the upper walls (Amber Bricks kept for the inner floor field only); GT bronze (poor striped texture) replaced everywhere by Chisel bolted-bronze (bronzeblock@5) trim/pilasters/frames/micro. R8: bands tri-mixed (glowing amber / amber bricks / regular amber woven per-cell in inner+outer floor bands and upper walls; ceiling glow ring dashed_segmented) to cut the uniform glow. Chisel amber checked: exists in dump but has no texture, not used."
 }

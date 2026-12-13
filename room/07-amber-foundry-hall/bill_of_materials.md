@@ -4,14 +4,14 @@ Total plan blocks: **865** · microblock trim parts: **39**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `TConstruct:Smeltery@2` | Seared Bricks | 229 | 4 |  |
+| `TConstruct:Smeltery@2` | Seared Bricks | 245 | 4 |  |
 | `TConstruct:Smeltery@9` | Fancy Seared Bricks | 147 | 3 |  |
-| `Thaumcraft:blockCosmeticOpaque@0` | Amber Block | 136 | 3 |  |
 | `chisel:bronzeblock@5` | Block of Bronze | 118 | 2 |  |
+| `Automagy:blockTranslucent@0` | Glowing Amber | 92 | 2 |  |
 | `Thaumcraft:blockCosmeticOpaque@1` | Amber Bricks | 68 | 2 |  |
+| `Thaumcraft:blockCosmeticOpaque@0` | Amber Block | 68 | 2 |  |
 | `TConstruct:Smeltery@4` | Seared Stone | 67 | 2 |  |
 | `minecraft:stained_glass@4` | Yellow Stained Glass | 45 | 1 |  |
-| `Automagy:blockTranslucent@0` | Glowing Amber | 40 | 1 |  |
 | `ForgeMicroblock:chisel_bronzeblock@5` | ForgeMicroblock:chisel_bronzeblock | 39 | 1 | microblock cover x2/8 material chisel:bronzeblock@5 |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 6 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticOpaque@0 |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 6 | 1 |  |

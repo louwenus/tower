@@ -7,7 +7,7 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "material": null,
-   "count": 229,
+   "count": 245,
    "stacks": 4,
    "display": "Seared Bricks"
   },
@@ -20,14 +20,6 @@
    "display": "Fancy Seared Bricks"
   },
   {
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "material": null,
-   "count": 136,
-   "stacks": 3,
-   "display": "Amber Block"
-  },
-  {
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "material": null,
@@ -36,12 +28,28 @@
    "display": "Block of Bronze"
   },
   {
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "material": null,
+   "count": 92,
+   "stacks": 2,
+   "display": "Glowing Amber"
+  },
+  {
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 1,
    "material": null,
    "count": 68,
    "stacks": 2,
    "display": "Amber Bricks"
+  },
+  {
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "material": null,
+   "count": 68,
+   "stacks": 2,
+   "display": "Amber Block"
   },
   {
    "reg": "TConstruct:Smeltery",
@@ -58,14 +66,6 @@
    "count": 45,
    "stacks": 1,
    "display": "Yellow Stained Glass"
-  },
-  {
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "material": null,
-   "count": 40,
-   "stacks": 1,
-   "display": "Glowing Amber"
   },
   {
    "reg": "ForgeMicroblock:chisel_bronzeblock",

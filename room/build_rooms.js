@@ -92,6 +92,16 @@ function patternMat(pat, mats, x, z, kind) {
     let a = Math.atan2(z, x) / D2R; if (a < 0) a += 360;
     const m = a % (360 / n); return m < w || m > 360 / n - w;
   };
+  if (pat.mode === 'triMix') {
+    for (const band of (pat.bands || [])) {
+      if (d <= band.maxR) {
+        if (!band.mats || band.mats.length === 1) return mats[band.mats[0]] || field;
+        const idx = (((x * 3 + z * 5) % band.mats.length) + band.mats.length) % band.mats.length;
+        return mats[band.mats[idx]] || field;
+      }
+    }
+    return field;
+  }
   if (pat.mode === 'rune') {
     if (pat.borderR != null && d > pat.borderR) return accent || field;
     for (const [lo, hi] of (pat.runeRadii || []))
@@ -206,6 +216,10 @@ function buildRoom(spec, tower) {
     let mk = y <= (wp.lowerH || 2) ? (wp.lower || 'wallLower') : (wp.upper || 'wallUpper');
     let role = y <= (wp.lowerH || 2) ? 'wallLower' : 'wallUpper';
     const parity = (((x + z) % 2) + 2) % 2;
+    if (wp.mixRows && wp.mixRows.rows.includes(y) && !trimRows.has(y) && !pilasterCells.has(x + ',' + z)) {
+      const mx = wp.mixRows.mats, mi = (((x * 3 + z * 5) % mx.length) + mx.length) % mx.length;
+      mk = mx[mi]; role = 'wallMix';
+    }
     if (wp.segmentedLower && wp.segmentedLower.rows.includes(y) && parity === 1) { mk = wp.segmentedLower.backing; role = 'wallLowerBacking'; }
     else if (wp.segmentedLower && wp.segmentedLower.rows.includes(y)) { mk = wp.segmentedLower.mat; role = 'wallLowerPanel'; }
     if (pilasterCells.has(x + ',' + z) && !trimRows.has(y) && wp.pilaster) { mk = wp.pilaster; role = 'wallPilaster'; }
