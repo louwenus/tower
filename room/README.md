@@ -48,6 +48,10 @@ chunk lag. Exterior/ceiling shots in the current batch were taken at night — t
 them in daylight: `/time set day` (optionally `/gamerule doDaylightCycle false`), window
 unminimized near spawn, then:
 `python3 room/tools/render_game.py --origin -411,2,34`
+
+**Gallery:** `python3 room/tools/build_gallery.py` regenerates `index.html` (interior-card
+grid → per-room all-pictures + facts page). `room/tools/sync_rooms.sh` tar-syncs the whole
+`room/` tree to vm.mwaaa.fr:/data/www/rooms — live at https://vm.mwaaa.fr/rooms/
 (mod ≥1.0.5 waits for builds and teleports safely, so no settle/warm-up workarounds;
 origin y=2 keeps the build at platform level).
 

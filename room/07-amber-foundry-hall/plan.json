@@ -134,7 +134,7 @@
    "x": 0,
    "y": 0,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -198,8 +198,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -207,8 +207,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -216,8 +216,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -225,8 +225,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -234,8 +234,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -404,9 +404,9 @@
    "x": -5,
    "y": 0,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -431,8 +431,8 @@
    "x": -2,
    "y": 0,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -440,8 +440,8 @@
    "x": -1,
    "y": 0,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -449,27 +449,27 @@
    "x": 0,
    "y": 0,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -494,7 +494,7 @@
    "x": 5,
    "y": 0,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -557,8 +557,8 @@
    "x": -3,
    "y": 0,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -566,8 +566,8 @@
    "x": -2,
    "y": 0,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -575,8 +575,8 @@
    "x": -1,
    "y": 0,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -584,8 +584,8 @@
    "x": 0,
    "y": 0,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -593,8 +593,8 @@
    "x": 1,
    "y": 0,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -603,8 +603,8 @@
    "y": 0,
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "floorAccent",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -612,8 +612,8 @@
    "y": 0,
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "floorAccent",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -638,9 +638,9 @@
    "x": 6,
    "y": 0,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -675,8 +675,8 @@
    "y": 0,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "floorAccent",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -692,36 +692,36 @@
    "x": -4,
    "y": 0,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -737,9 +737,9 @@
    "x": 1,
    "y": 0,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -782,8 +782,8 @@
    "x": 6,
    "y": 0,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -818,9 +818,9 @@
    "x": -7,
    "y": 0,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -836,8 +836,8 @@
    "x": -5,
    "y": 0,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -845,8 +845,8 @@
    "x": -4,
    "y": 0,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -854,8 +854,8 @@
    "x": -3,
    "y": 0,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -908,27 +908,27 @@
    "x": 3,
    "y": 0,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -944,8 +944,8 @@
    "x": 7,
    "y": 0,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -998,8 +998,8 @@
    "x": -5,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -1007,7 +1007,7 @@
    "x": -4,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1016,7 +1016,7 @@
    "x": -3,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1071,8 +1071,8 @@
    "y": 0,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "floorAccent",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1080,8 +1080,8 @@
    "y": 0,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "floorAccent",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1089,8 +1089,8 @@
    "y": 0,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "floorAccent",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1106,9 +1106,9 @@
    "x": 7,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1161,8 +1161,8 @@
    "y": 0,
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "floorAccent",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1170,8 +1170,8 @@
    "y": 0,
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "floorAccent",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1187,18 +1187,18 @@
    "x": -5,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1279,8 +1279,8 @@
    "y": 0,
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1296,8 +1296,8 @@
    "x": 7,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -1305,8 +1305,8 @@
    "x": 8,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -1359,9 +1359,9 @@
    "x": -7,
    "y": 0,
    "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1449,25 +1449,25 @@
    "x": 3,
    "y": 0,
    "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": 1,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1485,8 +1485,8 @@
    "x": 7,
    "y": 0,
    "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -1539,7 +1539,7 @@
    "x": -5,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1548,7 +1548,7 @@
    "x": -4,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1557,7 +1557,7 @@
    "x": -3,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1647,9 +1647,9 @@
    "x": 7,
    "y": 0,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1684,8 +1684,8 @@
    "y": 0,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "floorAccent",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1701,27 +1701,27 @@
    "x": -4,
    "y": 0,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1729,8 +1729,8 @@
    "y": 0,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1747,8 +1747,8 @@
    "y": 0,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1756,8 +1756,8 @@
    "y": 0,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1765,8 +1765,8 @@
    "y": 0,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1774,8 +1774,8 @@
    "y": 0,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1791,8 +1791,8 @@
    "x": 6,
    "y": 0,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -1827,9 +1827,9 @@
    "x": -6,
    "y": 0,
    "z": 4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "floorAccent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1872,7 +1872,7 @@
    "x": -1,
    "y": 0,
    "z": 4,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1881,7 +1881,7 @@
    "x": 0,
    "y": 0,
    "z": 4,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1890,7 +1890,7 @@
    "x": 1,
    "y": 0,
    "z": 4,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1899,7 +1899,7 @@
    "x": 2,
    "y": 0,
    "z": 4,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1908,7 +1908,7 @@
    "x": 3,
    "y": 0,
    "z": 4,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -1935,8 +1935,8 @@
    "x": 6,
    "y": 0,
    "z": 4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -1971,9 +1971,9 @@
    "x": -5,
    "y": 0,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1998,7 +1998,7 @@
    "x": -2,
    "y": 0,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -2007,7 +2007,7 @@
    "x": -1,
    "y": 0,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -2016,7 +2016,7 @@
    "x": 0,
    "y": 0,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "floorAccent",
    "shape": "cube"
@@ -2066,9 +2066,9 @@
    "x": 5,
    "y": 0,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2111,8 +2111,8 @@
    "x": -4,
    "y": 0,
    "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -2120,8 +2120,8 @@
    "x": -3,
    "y": 0,
    "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -2174,8 +2174,8 @@
    "x": 3,
    "y": 0,
    "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -2183,8 +2183,8 @@
    "x": 4,
    "y": 0,
    "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -2237,8 +2237,8 @@
    "x": -2,
    "y": 0,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -2246,8 +2246,8 @@
    "x": -1,
    "y": 0,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -2255,8 +2255,8 @@
    "x": 0,
    "y": 0,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -2264,8 +2264,8 @@
    "x": 1,
    "y": 0,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -2273,8 +2273,8 @@
    "x": 2,
    "y": 0,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "floorAccent",
    "shape": "cube"
   },
@@ -2336,9 +2336,9 @@
    "x": 0,
    "y": 0,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "floor",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -4388,7 +4388,7 @@
    "x": -1,
    "y": 4,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -4397,7 +4397,7 @@
    "x": 1,
    "y": 4,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -4406,7 +4406,7 @@
    "x": 2,
    "y": 4,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -4415,7 +4415,7 @@
    "x": 3,
    "y": 4,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -4452,7 +4452,7 @@
    "y": 4,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4461,7 +4461,7 @@
    "y": 4,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4470,7 +4470,7 @@
    "y": 4,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4532,7 +4532,7 @@
    "x": 6,
    "y": 4,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -4550,8 +4550,8 @@
    "x": -7,
    "y": 4,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4559,8 +4559,8 @@
    "x": 7,
    "y": 4,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4568,7 +4568,7 @@
    "x": -8,
    "y": 4,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -4577,7 +4577,7 @@
    "x": -7,
    "y": 4,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -4586,8 +4586,8 @@
    "x": 7,
    "y": 4,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4595,8 +4595,8 @@
    "x": 8,
    "y": 4,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4613,8 +4613,8 @@
    "x": 8,
    "y": 4,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4640,8 +4640,8 @@
    "x": 8,
    "y": 4,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4649,8 +4649,8 @@
    "x": 9,
    "y": 4,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4694,8 +4694,8 @@
    "x": 8,
    "y": 4,
    "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4703,8 +4703,8 @@
    "x": 9,
    "y": 4,
    "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4721,8 +4721,8 @@
    "x": 8,
    "y": 4,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4730,7 +4730,7 @@
    "x": -8,
    "y": 4,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -4739,7 +4739,7 @@
    "x": -7,
    "y": 4,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -4748,8 +4748,8 @@
    "x": 7,
    "y": 4,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4757,8 +4757,8 @@
    "x": 8,
    "y": 4,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4802,8 +4802,8 @@
    "x": 6,
    "y": 4,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4811,8 +4811,8 @@
    "x": 7,
    "y": 4,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4838,8 +4838,8 @@
    "x": 5,
    "y": 4,
    "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4883,8 +4883,8 @@
    "x": 3,
    "y": 4,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4892,8 +4892,8 @@
    "x": 4,
    "y": 4,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4901,8 +4901,8 @@
    "x": 5,
    "y": 4,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4965,7 +4965,7 @@
    "y": 4,
    "z": 9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -4983,7 +4983,7 @@
    "y": 4,
    "z": 9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5027,7 +5027,7 @@
    "x": -2,
    "y": 5,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5036,7 +5036,7 @@
    "x": -1,
    "y": 5,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5045,7 +5045,7 @@
    "x": 1,
    "y": 5,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5054,7 +5054,7 @@
    "x": 2,
    "y": 5,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5063,7 +5063,7 @@
    "x": 3,
    "y": 5,
    "z": -8,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5100,7 +5100,7 @@
    "y": 5,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5109,7 +5109,7 @@
    "y": 5,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5117,8 +5117,8 @@
    "x": 5,
    "y": 5,
    "z": -7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5144,8 +5144,8 @@
    "x": 5,
    "y": 5,
    "z": -6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5162,7 +5162,7 @@
    "x": -7,
    "y": 5,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5171,7 +5171,7 @@
    "x": -6,
    "y": 5,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5180,8 +5180,8 @@
    "x": 6,
    "y": 5,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5189,6 +5189,33 @@
    "x": 7,
    "y": 5,
    "z": -5,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -4,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -4,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -3,
    "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "wallMix",
@@ -5197,35 +5224,8 @@
   {
    "x": -7,
    "y": 5,
-   "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5234,8 +5234,8 @@
    "x": 7,
    "y": 5,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5243,8 +5243,8 @@
    "x": 8,
    "y": 5,
    "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5261,8 +5261,8 @@
    "x": 8,
    "y": 5,
    "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5288,8 +5288,8 @@
    "x": 8,
    "y": 5,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5297,8 +5297,8 @@
    "x": 9,
    "y": 5,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5342,8 +5342,8 @@
    "x": 8,
    "y": 5,
    "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5351,8 +5351,8 @@
    "x": 9,
    "y": 5,
    "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5360,8 +5360,8 @@
    "x": -8,
    "y": 5,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5369,8 +5369,8 @@
    "x": 8,
    "y": 5,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5378,7 +5378,7 @@
    "x": -8,
    "y": 5,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5387,7 +5387,7 @@
    "x": -7,
    "y": 5,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "role": "wallMix",
    "shape": "cube"
@@ -5396,8 +5396,8 @@
    "x": 7,
    "y": 5,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5405,8 +5405,8 @@
    "x": 8,
    "y": 5,
    "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5423,8 +5423,8 @@
    "x": 7,
    "y": 5,
    "z": 4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5432,8 +5432,8 @@
    "x": -7,
    "y": 5,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5441,8 +5441,8 @@
    "x": -6,
    "y": 5,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5487,7 +5487,7 @@
    "y": 5,
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5531,8 +5531,8 @@
    "x": 3,
    "y": 5,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5540,8 +5540,8 @@
    "x": 4,
    "y": 5,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5549,8 +5549,8 @@
    "x": 5,
    "y": 5,
    "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5613,7 +5613,7 @@
    "y": 5,
    "z": 9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },
@@ -5631,7 +5631,7 @@
    "y": 5,
    "z": 9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "meta": 1,
    "role": "wallMix",
    "shape": "cube"
   },

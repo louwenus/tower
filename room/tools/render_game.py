@@ -54,8 +54,8 @@ def main():
         os.makedirs(os.path.dirname(views_path), exist_ok=True)
         outdir = os.path.join(rdir, "renders", "game_raw")
         # exterior -> cut schematic; floorplan -> plan schematic; rest -> full.
-        # (ScreenshotJob >=1.0.5 waits for the build to finish before screening
-        # and teleports safely, so no warm-up job is needed any more.)
+        # (Mod >=1.0.8 fixed the high-view drift; the earlier first-shot lag was
+        # the client being paused on another display - keep the window active.)
         jobs = [("room.schematic", [v for v in views if v["name"] not in ("exterior", "floorplan")]),
                 ("room-cut.schematic", [v for v in views if v["name"] == "exterior"]),
                 ("room-plan.schematic", [v for v in views if v["name"] == "floorplan"])]

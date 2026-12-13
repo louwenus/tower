@@ -96,7 +96,12 @@ function patternMat(pat, mats, x, z, kind) {
     for (const band of (pat.bands || [])) {
       if (d <= band.maxR) {
         if (!band.mats || band.mats.length === 1) return mats[band.mats[0]] || field;
-        const idx = (((x * 3 + z * 5) % band.mats.length) + band.mats.length) % band.mats.length;
+        const n = band.mats.length;
+        let idx;
+        if (band.selector === 'spiral') {
+          let deg = Math.atan2(z, x) / D2R; if (deg < 0) deg += 360;
+          idx = Math.floor((((deg + d * (band.spin || 18)) % 360) + 360) % 360 / (360 / n));
+        } else idx = (((x * 3 + z * 5) % n) + n) % n;
         return mats[band.mats[idx]] || field;
       }
     }
@@ -217,7 +222,12 @@ function buildRoom(spec, tower) {
     let role = y <= (wp.lowerH || 2) ? 'wallLower' : 'wallUpper';
     const parity = (((x + z) % 2) + 2) % 2;
     if (wp.mixRows && wp.mixRows.rows.includes(y) && !trimRows.has(y) && !pilasterCells.has(x + ',' + z)) {
-      const mx = wp.mixRows.mats, mi = (((x * 3 + z * 5) % mx.length) + mx.length) % mx.length;
+      const mx = wp.mixRows.mats;
+      let mi;
+      if (wp.mixRows.selector === 'sector') {
+        let deg = Math.atan2(z, x) / D2R; if (deg < 0) deg += 360;
+        mi = Math.floor((((deg + y * (wp.mixRows.yShift || 30)) % 360) + 360) % 360 / (360 / mx.length));
+      } else mi = (((x * 3 + z * 5) % mx.length) + mx.length) % mx.length;
       mk = mx[mi]; role = 'wallMix';
     }
     if (wp.segmentedLower && wp.segmentedLower.rows.includes(y) && parity === 1) { mk = wp.segmentedLower.backing; role = 'wallLowerBacking'; }
