@@ -15,7 +15,7 @@ Total plan blocks: **881** · microblock trim parts: **39**
 | `minecraft:glowstone@0` | Glowstone | 8 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 6 | 1 | cablePitDoor copies TwilightForest:tile.TFPlank@3 |
 | `Railcraft:lantern.metal@0` | Iron Lantern | 3 | 1 |  |
-| `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |
+| `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies TwilightForest:tile.TFPlank@6 |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 

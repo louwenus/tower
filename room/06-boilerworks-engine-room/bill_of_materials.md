@@ -16,7 +16,7 @@ Total plan blocks: **881** · microblock trim parts: **39**
 | `minecraft:glowstone@0` | Glowstone | 3 | 1 |  |
 | `Railcraft:lantern.metal@2` | Copper Lantern | 3 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies chisel:iron_block@6 |
-| `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |
+| `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 
 Carpenter's blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.

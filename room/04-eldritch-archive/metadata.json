@@ -267,7 +267,7 @@
   },
   "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
  },
- "elevatorDye": "purple",
+ "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
   "minLightAnyAir": 1,

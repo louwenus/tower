@@ -135,8 +135,8 @@
     "meta": 0,
     "role": "underfloorTrapdoor",
     "material": {
-     "reg": "gregtech:gt.blockmetal2",
-     "meta": 0
+     "reg": "chisel:bronzeblock",
+     "meta": 5
     },
     "facing": null,
     "planCell": [
@@ -279,7 +279,7 @@
     "x": 0,
     "y": 3,
     "z": -8,
-    "material": "gregtech:gt.blockmetal2@0",
+    "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
      "thicknessEighths": 2,
@@ -298,7 +298,7 @@
     "x": 0,
     "y": 3,
     "z": -8,
-    "material": "gregtech:gt.blockmetal2@0",
+    "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
      "thicknessEighths": 2,
@@ -317,7 +317,7 @@
     "x": 2,
     "y": 3,
     "z": -7,
-    "material": "gregtech:gt.blockmetal2@0",
+    "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
      "thicknessEighths": 2,
@@ -336,7 +336,7 @@
     "x": 4,
     "y": 3,
     "z": -6,
-    "material": "gregtech:gt.blockmetal2@0",
+    "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
      "thicknessEighths": 2,
@@ -355,7 +355,7 @@
     "x": 0,
     "y": 3,
     "z": 8,
-    "material": "gregtech:gt.blockmetal2@0",
+    "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
      "thicknessEighths": 2,

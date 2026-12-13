@@ -12,7 +12,7 @@ Total plan blocks: **865** · microblock trim parts: **42**
 | `minecraft:stained_glass@10` | Purple Stained Glass | 12 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies etfuturum:red_netherbrick@0 |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies minecraft:nether_brick@0 |
-| `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |
+| `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 
 Carpenter's blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.

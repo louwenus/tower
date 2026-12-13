@@ -18,7 +18,7 @@ Total plan blocks: **940** · microblock trim parts: **39**
 | `Botania:livingwood@5` | Glimmering Livingwood | 6 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 2 | 1 | cablePitDoor copies Botania:livingwood@1 |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies Botania:livingwood@1 |
-| `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |
+| `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 
 Carpenter's blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.

@@ -15,11 +15,11 @@
   },
   "elevator": {
    "reg": "OpenBlocks:elevator",
-   "meta": 0
+   "meta": 10
   },
   "accentColour": "purple (single colour for whole build, centre/elevator zones)",
   "accentColourNote": "The one-colour requirement applies to the dyed OpenBlocks elevators (purple, every elevator in the tower). Centre disc material varies per room (spec.discMat).",
-  "elevatorDye": "purple"
+  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)"
  },
  "openings": [
   {
@@ -135,8 +135,8 @@
    "y": 0,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -198,8 +198,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -207,8 +207,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -216,8 +216,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -225,8 +225,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -234,8 +234,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -288,8 +288,8 @@
    "y": 0,
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -297,8 +297,8 @@
    "y": 0,
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -351,8 +351,8 @@
    "y": 0,
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -360,8 +360,8 @@
    "y": 0,
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -405,8 +405,8 @@
    "y": 0,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -495,8 +495,8 @@
    "y": 0,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -531,8 +531,8 @@
    "y": 0,
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -639,8 +639,8 @@
    "y": 0,
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -675,8 +675,8 @@
    "y": 0,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -783,8 +783,8 @@
    "y": 0,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -819,8 +819,8 @@
    "y": 0,
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -945,8 +945,8 @@
    "y": 0,
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -981,8 +981,8 @@
    "y": 0,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1107,8 +1107,8 @@
    "y": 0,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1161,8 +1161,8 @@
    "y": 0,
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1170,8 +1170,8 @@
    "y": 0,
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1233,10 +1233,10 @@
    "y": 0,
    "z": 0,
    "reg": "OpenBlocks:elevator",
-   "meta": 0,
+   "meta": 10,
    "role": "elevator",
    "shape": "cube",
-   "dye": "purple"
+   "dye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)"
   },
   {
    "x": 1,
@@ -1297,8 +1297,8 @@
    "y": 0,
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1306,8 +1306,8 @@
    "y": 0,
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1360,8 +1360,8 @@
    "y": 0,
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1486,8 +1486,8 @@
    "y": 0,
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1522,8 +1522,8 @@
    "y": 0,
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1648,8 +1648,8 @@
    "y": 0,
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1684,8 +1684,8 @@
    "y": 0,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1792,8 +1792,8 @@
    "y": 0,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1828,8 +1828,8 @@
    "y": 0,
    "z": 4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1936,8 +1936,8 @@
    "y": 0,
    "z": 4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1972,8 +1972,8 @@
    "y": 0,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2049,8 +2049,8 @@
    "shape": "flat",
    "textureViaMaterial": true,
    "material": {
-    "reg": "gregtech:gt.blockmetal2",
-    "meta": 0
+    "reg": "chisel:bronzeblock",
+    "meta": 5
    }
   },
   {
@@ -2067,8 +2067,8 @@
    "y": 0,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2112,8 +2112,8 @@
    "y": 0,
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2121,8 +2121,8 @@
    "y": 0,
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2175,8 +2175,8 @@
    "y": 0,
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2184,8 +2184,8 @@
    "y": 0,
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2238,8 +2238,8 @@
    "y": 0,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2247,8 +2247,8 @@
    "y": 0,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2256,8 +2256,8 @@
    "y": 0,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2265,8 +2265,8 @@
    "y": 0,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2274,8 +2274,8 @@
    "y": 0,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2337,8 +2337,8 @@
    "y": 0,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "floor",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2408,8 +2408,8 @@
    "x": 0,
    "y": 1,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -2426,8 +2426,8 @@
    "x": -3,
    "y": 1,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2480,8 +2480,8 @@
    "x": -5,
    "y": 1,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2489,8 +2489,8 @@
    "x": -4,
    "y": 1,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2498,8 +2498,8 @@
    "x": -3,
    "y": 1,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2534,8 +2534,8 @@
    "x": -6,
    "y": 1,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -2543,8 +2543,8 @@
    "x": -5,
    "y": 1,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2561,8 +2561,8 @@
    "x": 6,
    "y": 1,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -2678,8 +2678,8 @@
    "x": -9,
    "y": 1,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2687,8 +2687,8 @@
    "x": -8,
    "y": 1,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2696,8 +2696,8 @@
    "x": -9,
    "y": 1,
    "z": 0,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2705,8 +2705,8 @@
    "x": -9,
    "y": 1,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2714,8 +2714,8 @@
    "x": -8,
    "y": 1,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2849,8 +2849,8 @@
    "x": -6,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -2858,8 +2858,8 @@
    "x": -5,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2885,8 +2885,8 @@
    "x": 6,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
@@ -2894,8 +2894,8 @@
    "x": -5,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2903,8 +2903,8 @@
    "x": -4,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2912,8 +2912,8 @@
    "x": -3,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -2921,8 +2921,8 @@
    "x": 3,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
@@ -2966,8 +2966,8 @@
    "x": -3,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "sill",
    "shape": "cube"
   },
@@ -3029,8 +3029,8 @@
    "x": 0,
    "y": 1,
    "z": 9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -3056,8 +3056,8 @@
    "x": 0,
    "y": 2,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -3083,8 +3083,8 @@
    "x": -2,
    "y": 2,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3182,8 +3182,8 @@
    "x": -6,
    "y": 2,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3209,8 +3209,8 @@
    "x": 6,
    "y": 2,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -3308,8 +3308,8 @@
    "x": -8,
    "y": 2,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3389,8 +3389,8 @@
    "x": -8,
    "y": 2,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3497,8 +3497,8 @@
    "x": -6,
    "y": 2,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3533,8 +3533,8 @@
    "x": 6,
    "y": 2,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
@@ -3569,8 +3569,8 @@
    "x": 3,
    "y": 2,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
@@ -3623,8 +3623,8 @@
    "x": -2,
    "y": 2,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3677,8 +3677,8 @@
    "x": 0,
    "y": 2,
    "z": 9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -3695,8 +3695,8 @@
    "x": -1,
    "y": 3,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3704,8 +3704,8 @@
    "x": 0,
    "y": 3,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3713,8 +3713,8 @@
    "x": 1,
    "y": 3,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3731,8 +3731,8 @@
    "x": -2,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3740,8 +3740,8 @@
    "x": -1,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3749,8 +3749,8 @@
    "x": 1,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3758,8 +3758,8 @@
    "x": 2,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3767,8 +3767,8 @@
    "x": 3,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3803,8 +3803,8 @@
    "x": 3,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3812,8 +3812,8 @@
    "x": 4,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3821,8 +3821,8 @@
    "x": 5,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3830,8 +3830,8 @@
    "x": -6,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3848,8 +3848,8 @@
    "x": 5,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3857,8 +3857,8 @@
    "x": 6,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3866,8 +3866,8 @@
    "x": -7,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3875,8 +3875,8 @@
    "x": -6,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3884,8 +3884,8 @@
    "x": 6,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3893,8 +3893,8 @@
    "x": 7,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3902,8 +3902,8 @@
    "x": -7,
    "y": 3,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3911,8 +3911,8 @@
    "x": 7,
    "y": 3,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3920,8 +3920,8 @@
    "x": -8,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3929,8 +3929,8 @@
    "x": -7,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3938,8 +3938,8 @@
    "x": 7,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3947,8 +3947,8 @@
    "x": 8,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -3956,8 +3956,8 @@
    "x": -8,
    "y": 3,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -3965,8 +3965,8 @@
    "x": 8,
    "y": 3,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4046,8 +4046,8 @@
    "x": 8,
    "y": 3,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4055,8 +4055,8 @@
    "x": 9,
    "y": 3,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4064,8 +4064,8 @@
    "x": -8,
    "y": 3,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -4073,8 +4073,8 @@
    "x": 8,
    "y": 3,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4082,8 +4082,8 @@
    "x": -8,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4091,8 +4091,8 @@
    "x": -7,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4100,8 +4100,8 @@
    "x": 7,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4109,8 +4109,8 @@
    "x": 8,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4118,8 +4118,8 @@
    "x": -7,
    "y": 3,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4127,8 +4127,8 @@
    "x": 7,
    "y": 3,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4136,8 +4136,8 @@
    "x": -7,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4145,8 +4145,8 @@
    "x": -6,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4154,8 +4154,8 @@
    "x": 6,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4163,8 +4163,8 @@
    "x": 7,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4172,8 +4172,8 @@
    "x": -6,
    "y": 3,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -4190,8 +4190,8 @@
    "x": 5,
    "y": 3,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4199,8 +4199,8 @@
    "x": 6,
    "y": 3,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4235,8 +4235,8 @@
    "x": 3,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4244,8 +4244,8 @@
    "x": 4,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4253,8 +4253,8 @@
    "x": 5,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4271,8 +4271,8 @@
    "x": -2,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -4280,8 +4280,8 @@
    "x": -1,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4289,8 +4289,8 @@
    "x": 1,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4298,8 +4298,8 @@
    "x": 2,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4307,8 +4307,8 @@
    "x": 3,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4316,8 +4316,8 @@
    "x": -1,
    "y": 3,
    "z": 9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4325,8 +4325,8 @@
    "x": 0,
    "y": 3,
    "z": 9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4334,8 +4334,8 @@
    "x": 1,
    "y": 3,
    "z": 9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallTrim",
    "shape": "cube"
   },
@@ -4344,7 +4344,7 @@
    "y": 4,
    "z": -9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4362,7 +4362,7 @@
    "y": 4,
    "z": -9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4379,8 +4379,8 @@
    "x": -2,
    "y": 4,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -4389,7 +4389,7 @@
    "y": 4,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4398,7 +4398,7 @@
    "y": 4,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4407,7 +4407,7 @@
    "y": 4,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4416,7 +4416,7 @@
    "y": 4,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4452,7 +4452,7 @@
    "y": 4,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4461,7 +4461,7 @@
    "y": 4,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4470,7 +4470,7 @@
    "y": 4,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4478,8 +4478,8 @@
    "x": -6,
    "y": 4,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -4497,7 +4497,7 @@
    "y": 4,
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4505,8 +4505,8 @@
    "x": 6,
    "y": 4,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -4524,7 +4524,7 @@
    "y": 4,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4533,7 +4533,7 @@
    "y": 4,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4551,7 +4551,7 @@
    "y": 4,
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4560,7 +4560,7 @@
    "y": 4,
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4569,7 +4569,7 @@
    "y": 4,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4578,7 +4578,7 @@
    "y": 4,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4587,7 +4587,7 @@
    "y": 4,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4596,7 +4596,7 @@
    "y": 4,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4604,8 +4604,8 @@
    "x": -8,
    "y": 4,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -4614,7 +4614,7 @@
    "y": 4,
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4641,7 +4641,7 @@
    "y": 4,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4650,7 +4650,7 @@
    "y": 4,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4667,8 +4667,8 @@
    "x": 9,
    "y": 4,
    "z": 0,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -4695,7 +4695,7 @@
    "y": 4,
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4704,7 +4704,7 @@
    "y": 4,
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4712,8 +4712,8 @@
    "x": -8,
    "y": 4,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -4722,7 +4722,7 @@
    "y": 4,
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4731,7 +4731,7 @@
    "y": 4,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4740,7 +4740,7 @@
    "y": 4,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4749,7 +4749,7 @@
    "y": 4,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4758,7 +4758,7 @@
    "y": 4,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4785,7 +4785,7 @@
    "y": 4,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4794,7 +4794,7 @@
    "y": 4,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4803,7 +4803,7 @@
    "y": 4,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4812,7 +4812,7 @@
    "y": 4,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4820,8 +4820,8 @@
    "x": -6,
    "y": 4,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -4839,7 +4839,7 @@
    "y": 4,
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4847,8 +4847,8 @@
    "x": 6,
    "y": 4,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -4884,7 +4884,7 @@
    "y": 4,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4893,7 +4893,7 @@
    "y": 4,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4902,7 +4902,7 @@
    "y": 4,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4919,8 +4919,8 @@
    "x": -2,
    "y": 4,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
@@ -4929,7 +4929,7 @@
    "y": 4,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4938,7 +4938,7 @@
    "y": 4,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4947,7 +4947,7 @@
    "y": 4,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4956,7 +4956,7 @@
    "y": 4,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4965,7 +4965,7 @@
    "y": 4,
    "z": 9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4983,7 +4983,7 @@
    "y": 4,
    "z": 9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -4992,7 +4992,7 @@
    "y": 5,
    "z": -9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5000,8 +5000,8 @@
    "x": 0,
    "y": 5,
    "z": -9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -5010,7 +5010,7 @@
    "y": 5,
    "z": -9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5018,8 +5018,8 @@
    "x": -3,
    "y": 5,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5028,7 +5028,7 @@
    "y": 5,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5037,7 +5037,7 @@
    "y": 5,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5046,7 +5046,7 @@
    "y": 5,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5055,7 +5055,7 @@
    "y": 5,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5064,7 +5064,7 @@
    "y": 5,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5072,8 +5072,8 @@
    "x": -5,
    "y": 5,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5081,8 +5081,8 @@
    "x": -4,
    "y": 5,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5090,8 +5090,8 @@
    "x": -3,
    "y": 5,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5100,7 +5100,7 @@
    "y": 5,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5109,7 +5109,7 @@
    "y": 5,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5118,7 +5118,7 @@
    "y": 5,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5126,8 +5126,8 @@
    "x": -6,
    "y": 5,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -5135,8 +5135,8 @@
    "x": -5,
    "y": 5,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5145,7 +5145,7 @@
    "y": 5,
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5153,8 +5153,8 @@
    "x": 6,
    "y": 5,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -5163,7 +5163,7 @@
    "y": 5,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5172,7 +5172,7 @@
    "y": 5,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5181,7 +5181,7 @@
    "y": 5,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5190,7 +5190,7 @@
    "y": 5,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5199,7 +5199,7 @@
    "y": 5,
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5208,7 +5208,7 @@
    "y": 5,
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5217,7 +5217,7 @@
    "y": 5,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5226,7 +5226,7 @@
    "y": 5,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5235,7 +5235,7 @@
    "y": 5,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5244,7 +5244,7 @@
    "y": 5,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5253,7 +5253,7 @@
    "y": 5,
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5262,7 +5262,7 @@
    "y": 5,
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5270,8 +5270,8 @@
    "x": -9,
    "y": 5,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5279,8 +5279,8 @@
    "x": -8,
    "y": 5,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5289,7 +5289,7 @@
    "y": 5,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5298,7 +5298,7 @@
    "y": 5,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5306,8 +5306,8 @@
    "x": -9,
    "y": 5,
    "z": 0,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5315,8 +5315,8 @@
    "x": 9,
    "y": 5,
    "z": 0,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -5324,8 +5324,8 @@
    "x": -9,
    "y": 5,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5333,8 +5333,8 @@
    "x": -8,
    "y": 5,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5343,7 +5343,7 @@
    "y": 5,
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5352,7 +5352,7 @@
    "y": 5,
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5361,7 +5361,7 @@
    "y": 5,
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5370,7 +5370,7 @@
    "y": 5,
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5379,7 +5379,7 @@
    "y": 5,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5388,7 +5388,7 @@
    "y": 5,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5397,7 +5397,7 @@
    "y": 5,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5406,7 +5406,7 @@
    "y": 5,
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5415,7 +5415,7 @@
    "y": 5,
    "z": 4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5424,7 +5424,7 @@
    "y": 5,
    "z": 4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5433,7 +5433,7 @@
    "y": 5,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5442,7 +5442,7 @@
    "y": 5,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5451,7 +5451,7 @@
    "y": 5,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5460,7 +5460,7 @@
    "y": 5,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5468,8 +5468,8 @@
    "x": -6,
    "y": 5,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -5477,8 +5477,8 @@
    "x": -5,
    "y": 5,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5487,7 +5487,7 @@
    "y": 5,
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5495,8 +5495,8 @@
    "x": 6,
    "y": 5,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -5504,8 +5504,8 @@
    "x": -5,
    "y": 5,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5513,8 +5513,8 @@
    "x": -4,
    "y": 5,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5522,8 +5522,8 @@
    "x": -3,
    "y": 5,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5532,7 +5532,7 @@
    "y": 5,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5541,7 +5541,7 @@
    "y": 5,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5550,7 +5550,7 @@
    "y": 5,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5558,8 +5558,8 @@
    "x": -3,
    "y": 5,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "lintel",
    "shape": "cube"
   },
@@ -5568,7 +5568,7 @@
    "y": 5,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5577,7 +5577,7 @@
    "y": 5,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5586,7 +5586,7 @@
    "y": 5,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5595,7 +5595,7 @@
    "y": 5,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5604,7 +5604,7 @@
    "y": 5,
    "z": 8,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5613,7 +5613,7 @@
    "y": 5,
    "z": 9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -5621,8 +5621,8 @@
    "x": 0,
    "y": 5,
    "z": 9,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "wallPilaster",
    "shape": "cube"
   },
@@ -5631,7 +5631,7 @@
    "y": 5,
    "z": 9,
    "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
+   "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
   },
@@ -7927,8 +7927,8 @@
    "x": 0,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -7948,8 +7948,8 @@
    "x": -2,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -7969,8 +7969,8 @@
    "x": 0,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -7990,8 +7990,8 @@
    "x": 0,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8011,8 +8011,8 @@
    "x": 2,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8032,8 +8032,8 @@
    "x": 2,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8053,8 +8053,8 @@
    "x": 4,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8074,8 +8074,8 @@
    "x": 4,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8095,8 +8095,8 @@
    "x": -5,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8116,8 +8116,8 @@
    "x": 5,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8137,8 +8137,8 @@
    "x": -6,
    "y": 3,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8158,8 +8158,8 @@
    "x": 6,
    "y": 3,
    "z": -4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8179,8 +8179,8 @@
    "x": -6,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8200,8 +8200,8 @@
    "x": 6,
    "y": 3,
    "z": -3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8221,8 +8221,8 @@
    "x": -7,
    "y": 3,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8242,8 +8242,8 @@
    "x": 7,
    "y": 3,
    "z": -2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8263,8 +8263,8 @@
    "x": 7,
    "y": 3,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8284,8 +8284,8 @@
    "x": -7,
    "y": 3,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8305,8 +8305,8 @@
    "x": 7,
    "y": 3,
    "z": 2,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8326,8 +8326,8 @@
    "x": -6,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8347,8 +8347,8 @@
    "x": 6,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8368,8 +8368,8 @@
    "x": -6,
    "y": 3,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8389,8 +8389,8 @@
    "x": 6,
    "y": 3,
    "z": 4,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8410,8 +8410,8 @@
    "x": -5,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8431,8 +8431,8 @@
    "x": 5,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8452,8 +8452,8 @@
    "x": 2,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8473,8 +8473,8 @@
    "x": -2,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8494,8 +8494,8 @@
    "x": 0,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8515,8 +8515,8 @@
    "x": 0,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8536,8 +8536,8 @@
    "x": 2,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8557,8 +8557,8 @@
    "x": 0,
    "y": 3,
    "z": 8,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8578,8 +8578,8 @@
    "x": -4,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8599,8 +8599,8 @@
    "x": -4,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8620,8 +8620,8 @@
    "x": -2,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8641,8 +8641,8 @@
    "x": -7,
    "y": 1,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8662,8 +8662,8 @@
    "x": -8,
    "y": 1,
    "z": 0,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8683,8 +8683,8 @@
    "x": -7,
    "y": 1,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8704,8 +8704,8 @@
    "x": -4,
    "y": 1,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",
@@ -8725,8 +8725,8 @@
    "x": -4,
    "y": 1,
    "z": -6,
-   "reg": "gregtech:gt.blockmetal2",
-   "meta": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "role": "microTrim",
    "part": {
     "type": "cover",

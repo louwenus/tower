@@ -15,11 +15,11 @@
   },
   "elevator": {
    "reg": "OpenBlocks:elevator",
-   "meta": 0
+   "meta": 10
   },
   "accentColour": "purple (single colour for whole build, centre/elevator zones)",
   "accentColourNote": "The one-colour requirement applies to the dyed OpenBlocks elevators (purple, every elevator in the tower). Centre disc material varies per room (spec.discMat).",
-  "elevatorDye": "purple"
+  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)"
  },
  "openings": [
   {
@@ -1315,10 +1315,10 @@
    "y": 0,
    "z": 0,
    "reg": "OpenBlocks:elevator",
-   "meta": 0,
+   "meta": 10,
    "role": "elevator",
    "shape": "cube",
-   "dye": "purple"
+   "dye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)"
   },
   {
    "x": 1,

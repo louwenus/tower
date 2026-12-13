@@ -14,7 +14,7 @@ Total plan blocks: **881** · microblock trim parts: **30**
 | `minecraft:glowstone@0` | Glowstone | 10 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 6 | 1 | cablePitDoor copies Botania:livingwood@1 |
 | `Botania:blazeBlock@0` | Blaze Lamp | 2 | 1 |  |
-| `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |
+| `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies Botania:livingrock@1 |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 

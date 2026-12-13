@@ -14,7 +14,7 @@ Total plan blocks: **865** · microblock trim parts: **42**
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 4 | 1 |  |
 | `minecraft:glowstone@0` | Glowstone | 4 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies Thaumcraft:blockCosmeticSolid@4 |
-| `OpenBlocks:elevator@0` | Elevator | 1 | 1 |  |
+| `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 
 Carpenter's blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.
