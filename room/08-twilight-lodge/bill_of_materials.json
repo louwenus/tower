@@ -44,12 +44,12 @@
    "display": "Canopy Tree Planks"
   },
   {
-   "reg": "minecraft:glass",
-   "meta": 0,
+   "reg": "EnderIO:blockFusedQuartz",
+   "meta": 1,
    "material": null,
    "count": 47,
    "stacks": 1,
-   "display": "Glass"
+   "display": "Quite Clear Glass"
   },
   {
    "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",

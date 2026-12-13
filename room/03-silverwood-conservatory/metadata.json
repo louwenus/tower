@@ -116,11 +116,11 @@
    "texture": "botania:livingwood3"
   },
   "windowGlass": {
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "display": "White Stained Glass",
+   "reg": "EnderIO:blockFusedQuartz",
+   "meta": 1,
+   "display": "Quite Clear Glass",
    "shape": "cube",
-   "texture": "minecraft:glass_white"
+   "texture": "enderio:fusedGlass"
   },
   "windowFrame": {
    "reg": "Botania:livingwood",
@@ -464,5 +464,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Forestry bronze (livingwood is not FMP-registered in this client; bronze renders). Thaumium-family micro keys fixed in tower exporter (tile.*). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 310deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
+ "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Forestry bronze (livingwood is not FMP-registered in this client; bronze renders). Thaumium-family micro keys fixed in tower exporter (tile.*). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 310deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. Glass updated to non-vanilla clear/tinted variant (see materials.windowGlass)."
 }

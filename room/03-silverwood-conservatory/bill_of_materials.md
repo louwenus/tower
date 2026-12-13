@@ -12,7 +12,7 @@ Total plan blocks: **1774** · microblock trim parts: **36**
 | `Botania:livingwood@1` | Livingwood Planks | 86 | 2 |  |
 | `Thaumcraft:blockMagicalLog@1` | Silverwood Log | 61 | 1 |  |
 | `Thaumcraft:blockMagicalLeaves@1` | Silverwood Leaves | 54 | 1 |  |
-| `minecraft:stained_glass@0` | White Stained Glass | 44 | 1 |  |
+| `EnderIO:blockFusedQuartz@1` | Quite Clear Glass | 44 | 1 |  |
 | `ForgeMicroblock:Forestry_resourceStorage@3` | ForgeMicroblock:Forestry_resourceStorage | 36 | 1 | microblock cover x2/8 material Forestry:resourceStorage@3 |
 | `Botania:livingwood@5` | Glimmering Livingwood | 23 | 1 |  |
 | `Thaumcraft:blockMetalDevice@8` | Lamp of Growth | 6 | 1 |  |

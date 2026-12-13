@@ -9,7 +9,7 @@ Total plan blocks: **1702** · microblock trim parts: **38**
 | `TwilightForest:tile.TFPlank@3` | Darkwood Planks | 223 | 4 |  |
 | `TwilightForest:tile.TFPlank@6` | Minewood Planks | 205 | 4 |  |
 | `TwilightForest:tile.TFPlank@1` | Canopy Tree Planks | 113 | 2 |  |
-| `minecraft:glass@0` | Glass | 47 | 1 |  |
+| `EnderIO:blockFusedQuartz@1` | Quite Clear Glass | 47 | 1 |  |
 | `TwilightForest:tile.TFNagastoneEtchedMossy@0` | Mossy Etched Nagastone | 46 | 1 |  |
 | `ForgeMicroblock:minecraft_planks@5` | ForgeMicroblock:minecraft_planks | 38 | 1 | microblock cover x2/8 material minecraft:planks@5 |
 | `minecraft:glowstone@0` | Glowstone | 8 | 1 |  |

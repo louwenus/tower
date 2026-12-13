@@ -9,7 +9,7 @@ Total plan blocks: **1681** · microblock trim parts: **36**
 | `etfuturum:red_netherbrick@0` | Red Nether Bricks | 245 | 4 |  |
 | `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 185 | 3 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 36 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
-| `minecraft:stained_glass@10` | Purple Stained Glass | 31 | 1 |  |
+| `Ztones:tile.glaxx@8` | Tinted Glass ⑧ | 31 | 1 |  |
 | `minecraft:glowstone@0` | Glowstone | 16 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies etfuturum:red_netherbrick@0 |
 | `minecraft:leaves@0` | Oak Leaves | 2 | 1 |  |

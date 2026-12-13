@@ -112,11 +112,11 @@
    "texture": "thaumcraft:obsidiantile"
   },
   "windowGlass": {
-   "reg": "minecraft:stained_glass",
-   "meta": 10,
-   "display": "Purple Stained Glass",
+   "reg": "Ztones:tile.glaxx",
+   "meta": 8,
+   "display": "Tinted Glass ⑧",
    "shape": "cube",
-   "texture": "minecraft:glass_purple"
+   "texture": "ztones:sets/glaxx/glaxx_ (8)"
   },
   "windowFrame": {
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -432,5 +432,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, pit180 (opposite tunnel, 180 separation), windows 90/270 (90 from both tunnel and pit). NO balcony/spoke. EXCLUDED candidate (documented, not used): ExtraUtilities:color_lightgem@10 Purple - gtnh_meta icon is null, absent from GTNH_TEXTURES; fallback is the purple stained glass + obsidian tile already specified (both verified). Tunnel lining = Nether Bricks at rel0. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (minecraft:log2@1), openings framed through bark depth. R10 fixed-position rework: tunnel at 110deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
+ "notes": "Angular check: tunnel0, pit180 (opposite tunnel, 180 separation), windows 90/270 (90 from both tunnel and pit). NO balcony/spoke. EXCLUDED candidate (documented, not used): ExtraUtilities:color_lightgem@10 Purple - gtnh_meta icon is null, absent from GTNH_TEXTURES; fallback is the purple stained glass + obsidian tile already specified (both verified). Tunnel lining = Nether Bricks at rel0. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (minecraft:log2@1), openings framed through bark depth. R10 fixed-position rework: tunnel at 110deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. Glass updated to non-vanilla clear/tinted variant (see materials.windowGlass)."
 }

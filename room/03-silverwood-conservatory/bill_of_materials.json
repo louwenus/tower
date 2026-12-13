@@ -68,12 +68,12 @@
    "display": "Silverwood Leaves"
   },
   {
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
+   "reg": "EnderIO:blockFusedQuartz",
+   "meta": 1,
    "material": null,
    "count": 44,
    "stacks": 1,
-   "display": "White Stained Glass"
+   "display": "Quite Clear Glass"
   },
   {
    "reg": "ForgeMicroblock:Forestry_resourceStorage",
