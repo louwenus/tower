@@ -41,6 +41,48 @@
    "fov": 55
   },
   {
+   "name": "exterior-window",
+   "position": [
+    30.02,
+    4.5,
+    30.02
+   ],
+   "target": [
+    25.07,
+    4,
+    25.07
+   ],
+   "direction": [
+    -0.7053,
+    -0.0712,
+    -0.7053
+   ],
+   "yawDeg": 135,
+   "pitchDeg": 4.09,
+   "fov": 50
+  },
+  {
+   "name": "window-closeup",
+   "position": [
+    31.42,
+    4.9,
+    26.71
+   ],
+   "target": [
+    25.07,
+    4.2,
+    25.07
+   ],
+   "direction": [
+    -0.9629,
+    -0.1061,
+    -0.2479
+   ],
+   "yawDeg": 104.44,
+   "pitchDeg": 6.09,
+   "fov": 50
+  },
+  {
    "name": "interior",
    "position": [
     15.4,

@@ -4,7 +4,8 @@ Run after build_rooms.js. Sync to vm.mwaaa.fr with tools/sync_rooms.sh."""
 import json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VIEWS = [("exterior", "Exterior (cut)"), ("interior", "Interior"), ("floorplan", "Floorplan"),
+VIEWS = [("exterior", "Exterior (cut)"), ("exterior-window", "Window from outside"),
+         ("window-closeup", "Window close-up"), ("interior", "Interior"), ("floorplan", "Floorplan"),
          ("ceiling", "Ceiling"), ("detail", "Detail")]
 rooms = []
 for d in sorted(os.listdir(ROOT)):

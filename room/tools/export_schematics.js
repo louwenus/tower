@@ -118,14 +118,20 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   // In-game views (ScreenshotJob): camera eye = position, relative to schematic min corner.
   // No quadrant cut exists in-game, so 'exterior' shows the room slice from outside
   // (walls/windows/balcony stub); 'floorplan' is an interior top-down under the ceiling.
+  const winOp = (plan.openings || []).find(o => o.name.startsWith('window'));
+  const wRad = (winOp ? winOp.relAngleDeg : 90) * Math.PI / 180;
+  const wMidY = winOp ? (winOp.yLo + winOp.yHi) / 2 + 0.5 : 3;
   const cameras = [
     Object.assign(camPair('exterior', [21, 17, 21], [0, 2.5, 0]), { fov: 55 }),
+    Object.assign(camPair('exterior-window', [Math.cos(wRad) * 17, wMidY, Math.sin(wRad) * 17], [Math.cos(wRad) * 10, wMidY - 0.5, Math.sin(wRad) * 10]), { fov: 50 }),
+    Object.assign(camPair('window-closeup', [Math.cos(wRad - 0.21) * 16, wMidY + 0.4, Math.sin(wRad - 0.21) * 16], [Math.cos(wRad) * 10, wMidY - 0.3, Math.sin(wRad) * 10]), { fov: 50 }),
     Object.assign(camPair('interior', [-2.6, 3.4, 4.2], [9, 1.9, -1.2]), { fov: 70 }),
     Object.assign(camPair('floorplan', [0.5, 26, 0.5], [0.5, 0.5, 0.6]), { fov: 60 }),
     Object.assign(camPair('ceiling', [0.5, 34, 0.02], [0.5, 7, 0.5]), { fov: 55 }),
     Object.assign(camPair('detail', [Math.cos(da) * 1.8, 3.1, Math.sin(da) * 1.8], [Math.cos(da) * 12, 2.3, Math.sin(da) * 12]), { fov: 60 }),
   ];
-  cameras[2].yawDeg = 0; cameras[2].pitchDeg = 90;   // straight-down gimbal: yaw irrelevant, pin it
+  const fpCam = cameras.find(c => c.name === 'floorplan');
+  if (fpCam) { fpCam.yawDeg = 0; fpCam.pitchDeg = 90; }   // straight-down gimbal: yaw irrelevant, pin it
   const carpenterCells = plan.blocks.filter(b => b.textureViaMaterial).map(b => ({
     x: b.x, y: b.y, z: b.z, reg: b.reg, meta: b.meta, role: b.role,
     material: b.material, facing: b.facing || null,
