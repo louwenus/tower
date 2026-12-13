@@ -6,18 +6,18 @@ Total plan blocks: **1774** · microblock trim parts: **36**
 |---|---|---:|---:|---|
 | `Botania:livingwood@0` | Livingwood | 751 | 12 |  |
 | `Thaumcraft:blockWoodenDevice@7` | Silverwood Planks | 352 | 6 |  |
-| `Botania:livingrock@1` | Livingrock Brick | 147 | 3 |  |
+| `Botania:livingrock@1` | Livingrock Brick | 143 | 3 |  |
 | `Botania:livingrock@0` | Livingrock | 134 | 3 |  |
-| `Botania:livingwood@3` | Framed Livingwood | 103 | 2 |  |
+| `Botania:livingwood@3` | Framed Livingwood | 107 | 2 |  |
 | `Botania:livingwood@1` | Livingwood Planks | 86 | 2 |  |
-| `Thaumcraft:blockMagicalLog@1` | Silverwood Log | 61 | 1 |  |
-| `Thaumcraft:blockMagicalLeaves@1` | Silverwood Leaves | 54 | 1 |  |
+| `Thaumcraft:blockMagicalLog@1` | Silverwood Log | 72 | 2 |  |
+| `Thaumcraft:blockMagicalLeaves@0` | Greatwood Leaves | 54 | 1 |  |
 | `EnderIO:blockFusedQuartz@1` | Quite Clear Glass | 44 | 1 |  |
 | `ForgeMicroblock:Forestry_resourceStorage@3` | ForgeMicroblock:Forestry_resourceStorage | 36 | 1 | microblock cover x2/8 material Forestry:resourceStorage@3 |
-| `Botania:livingwood@5` | Glimmering Livingwood | 23 | 1 |  |
+| `Botania:livingwood@5` | Glimmering Livingwood | 10 | 1 |  |
 | `Thaumcraft:blockMetalDevice@8` | Lamp of Growth | 6 | 1 |  |
+| `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 4 | 1 | cablePitDoor copies Botania:livingwood@1 |
 | `minecraft:leaves@0` | Oak Leaves | 4 | 1 |  |
-| `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 2 | 1 | cablePitDoor copies Botania:livingwood@1 |
 | `minecraft:dirt@0` | Dirt | 2 | 1 |  |
 | `minecraft:iron_bars@0` | Iron Bars | 2 | 1 |  |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |

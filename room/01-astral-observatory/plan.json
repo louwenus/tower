@@ -827,6 +827,10 @@
    "material": {
     "reg": "minecraft:quartz_block",
     "meta": 0
+   },
+   "facing": {
+    "dx": 0,
+    "dz": 1
    }
   },
   {
@@ -3777,9 +3781,9 @@
    "x": -4,
    "y": 1,
    "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "wallLower",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "pitFrame",
    "shape": "cube"
   },
   {
@@ -3870,15 +3874,6 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -5246,7 +5241,7 @@
    "z": -7,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "wallTrim",
+   "role": "pitFrame",
    "shape": "cube"
   },
   {
@@ -5332,15 +5327,6 @@
   },
   {
    "x": -6,
-   "y": 2,
-   "z": -6,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
    "y": 2,
    "z": -6,
    "reg": "Ztones:tile.crayBlock",

@@ -41,6 +41,27 @@
    "fov": 55
   },
   {
+   "name": "balcony",
+   "position": [
+    34.09,
+    6,
+    31.5
+   ],
+   "target": [
+    26.43,
+    2.8,
+    25.07
+   ],
+   "direction": [
+    -0.7296,
+    -0.3048,
+    -0.6122
+   ],
+   "yawDeg": 130,
+   "pitchDeg": 17.74,
+   "fov": 55
+  },
+  {
    "name": "exterior-window",
    "position": [
     7.07,
@@ -180,7 +201,10 @@
      "reg": "Botania:livingwood",
      "meta": 1
     },
-    "facing": null,
+    "facing": {
+     "dx": 1,
+     "dz": 0
+    },
     "planCell": [
      12,
      1,
@@ -209,6 +233,27 @@
     ]
    },
    {
+    "x": -8,
+    "y": 1,
+    "z": 1,
+    "reg": "CarpentersBlocks:blockCarpentersDoor",
+    "meta": 0,
+    "role": "cablePitDoor",
+    "material": {
+     "reg": "Botania:livingwood",
+     "meta": 1
+    },
+    "facing": {
+     "dx": 1,
+     "dz": 0
+    },
+    "planCell": [
+     10,
+     2,
+     19
+    ]
+   },
+   {
     "x": -9,
     "y": 2,
     "z": 1,
@@ -225,6 +270,27 @@
     },
     "planCell": [
      9,
+     3,
+     19
+    ]
+   },
+   {
+    "x": -8,
+    "y": 2,
+    "z": 1,
+    "reg": "CarpentersBlocks:blockCarpentersDoor",
+    "meta": 0,
+    "role": "cablePitDoor",
+    "material": {
+     "reg": "Botania:livingwood",
+     "meta": 1
+    },
+    "facing": {
+     "dx": 1,
+     "dz": 0
+    },
+    "planCell": [
+     10,
      3,
      19
     ]

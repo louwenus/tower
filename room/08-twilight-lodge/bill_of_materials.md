@@ -1,19 +1,19 @@
 # Bill of material — 08-twilight-lodge (Twilight Lodge)
 
-Total plan blocks: **1702** · microblock trim parts: **38**
+Total plan blocks: **1700** · microblock trim parts: **38**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
 | `TwilightForest:tile.TFLog@3` | Darkwood Wood | 799 | 13 |  |
 | `TwilightForest:tile.TFNagastoneEtched@0` | Etched Nagastone | 242 | 4 |  |
 | `TwilightForest:tile.TFPlank@3` | Darkwood Planks | 223 | 4 |  |
-| `TwilightForest:tile.TFPlank@6` | Minewood Planks | 205 | 4 |  |
+| `TwilightForest:tile.TFPlank@0` | Twilight Oak Planks | 205 | 4 |  |
 | `TwilightForest:tile.TFPlank@1` | Canopy Tree Planks | 113 | 2 |  |
 | `EnderIO:blockFusedQuartz@1` | Quite Clear Glass | 47 | 1 |  |
 | `TwilightForest:tile.TFNagastoneEtchedMossy@0` | Mossy Etched Nagastone | 46 | 1 |  |
 | `ForgeMicroblock:minecraft_planks@5` | ForgeMicroblock:minecraft_planks | 38 | 1 | microblock cover x2/8 material minecraft:planks@5 |
 | `minecraft:glowstone@0` | Glowstone | 8 | 1 |  |
-| `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 6 | 1 | cablePitDoor copies TwilightForest:tile.TFPlank@3 |
+| `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 4 | 1 | cablePitDoor copies TwilightForest:tile.TFPlank@3 |
 | `minecraft:iron_bars@0` | Iron Bars | 4 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 3 | 1 |  |
 | `Railcraft:lantern.metal@0` | Iron Lantern | 2 | 1 |  |

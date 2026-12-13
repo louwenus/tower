@@ -180,7 +180,10 @@
      "reg": "Thaumcraft:blockCosmeticSolid",
      "meta": 11
     },
-    "facing": null,
+    "facing": {
+     "dx": -1,
+     "dz": 0
+    },
     "planCell": [
      24,
      1,

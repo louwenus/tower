@@ -1043,6 +1043,10 @@
    "material": {
     "reg": "chisel:iron_block",
     "meta": 6
+   },
+   "facing": {
+    "dx": 0,
+    "dz": 1
    }
   },
   {

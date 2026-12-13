@@ -23,7 +23,7 @@
    "reg": "Botania:livingrock",
    "meta": 1,
    "material": null,
-   "count": 147,
+   "count": 143,
    "stacks": 3,
    "display": "Livingrock Brick"
   },
@@ -39,7 +39,7 @@
    "reg": "Botania:livingwood",
    "meta": 3,
    "material": null,
-   "count": 103,
+   "count": 107,
    "stacks": 2,
    "display": "Framed Livingwood"
   },
@@ -55,17 +55,17 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "material": null,
-   "count": 61,
-   "stacks": 1,
+   "count": 72,
+   "stacks": 2,
    "display": "Silverwood Log"
   },
   {
    "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
+   "meta": 0,
    "material": null,
    "count": 54,
    "stacks": 1,
-   "display": "Silverwood Leaves"
+   "display": "Greatwood Leaves"
   },
   {
    "reg": "EnderIO:blockFusedQuartz",
@@ -87,7 +87,7 @@
    "reg": "Botania:livingwood",
    "meta": 5,
    "material": null,
-   "count": 23,
+   "count": 10,
    "stacks": 1,
    "display": "Glimmering Livingwood"
   },
@@ -100,20 +100,20 @@
    "display": "Lamp of Growth"
   },
   {
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "material": "cablePitDoor copies Botania:livingwood@1",
+   "count": 4,
+   "stacks": 1,
+   "display": "Carpenter's Door"
+  },
+  {
    "reg": "minecraft:leaves",
    "meta": 0,
    "material": null,
    "count": 4,
    "stacks": 1,
    "display": "Oak Leaves"
-  },
-  {
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "material": "cablePitDoor copies Botania:livingwood@1",
-   "count": 2,
-   "stacks": 1,
-   "display": "Carpenter's Door"
   },
   {
    "reg": "minecraft:dirt",

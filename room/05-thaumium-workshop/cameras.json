@@ -41,6 +41,27 @@
    "fov": 55
   },
   {
+   "name": "balcony",
+   "position": [
+    34.09,
+    6,
+    31.5
+   ],
+   "target": [
+    26.43,
+    2.8,
+    25.07
+   ],
+   "direction": [
+    -0.7296,
+    -0.3048,
+    -0.6122
+   ],
+   "yawDeg": 130,
+   "pitchDeg": 17.74,
+   "fov": 55
+  },
+  {
    "name": "exterior-window",
    "position": [
     32.72,
@@ -180,32 +201,14 @@
      "reg": "Thaumcraft:blockWoodenDevice",
      "meta": 6
     },
-    "facing": null,
-    "planCell": [
-     14,
-     1,
-     23
-    ]
-   },
-   {
-    "x": -5,
-    "y": 1,
-    "z": 6,
-    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "Thaumcraft:blockCosmeticSolid",
-     "meta": 4
-    },
     "facing": {
      "dx": 0,
      "dz": -1
     },
     "planCell": [
-     13,
-     2,
-     24
+     14,
+     1,
+     23
     ]
    },
    {
@@ -248,27 +251,6 @@
      14,
      2,
      25
-    ]
-   },
-   {
-    "x": -5,
-    "y": 2,
-    "z": 6,
-    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "Thaumcraft:blockCosmeticSolid",
-     "meta": 4
-    },
-    "facing": {
-     "dx": 0,
-     "dz": -1
-    },
-    "planCell": [
-     13,
-     3,
-     24
     ]
    },
    {

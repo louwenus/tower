@@ -2610,6 +2610,10 @@
    "material": {
     "reg": "Thaumcraft:blockWoodenDevice",
     "meta": 6
+   },
+   "facing": {
+    "dx": 0,
+    "dz": -1
    }
   },
   {
@@ -4465,24 +4469,6 @@
    "meta": 4,
    "role": "pitFrame",
    "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 6,
-   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "Thaumcraft:blockCosmeticSolid",
-    "meta": 4
-   },
-   "facing": {
-    "dx": 0,
-    "dz": -1
-   }
   },
   {
    "x": 5,
@@ -5932,24 +5918,6 @@
    "meta": 4,
    "role": "pitFrame",
    "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": 6,
-   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "Thaumcraft:blockCosmeticSolid",
-    "meta": 4
-   },
-   "facing": {
-    "dx": 0,
-    "dz": -1
-   }
   },
   {
    "x": 5,

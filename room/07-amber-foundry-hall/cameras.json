@@ -180,7 +180,10 @@
      "reg": "chisel:bronzeblock",
      "meta": 5
     },
-    "facing": null,
+    "facing": {
+     "dx": 0,
+     "dz": 1
+    },
     "planCell": [
      16,
      1,

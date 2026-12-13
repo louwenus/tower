@@ -180,7 +180,10 @@
      "reg": "minecraft:nether_brick",
      "meta": 0
     },
-    "facing": null,
+    "facing": {
+     "dx": 0,
+     "dz": 1
+    },
     "planCell": [
      20,
      1,

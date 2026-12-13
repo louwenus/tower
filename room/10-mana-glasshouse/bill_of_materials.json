@@ -1,6 +1,6 @@
 {
  "room": "10-mana-glasshouse",
- "totalBlocks": 1710,
+ "totalBlocks": 1708,
  "microblockParts": 36,
  "items": [
   {
@@ -71,7 +71,7 @@
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "material": "cablePitDoor copies Botania:livingwood@1",
-   "count": 6,
+   "count": 4,
    "stacks": 1,
    "display": "Carpenter's Door"
   },

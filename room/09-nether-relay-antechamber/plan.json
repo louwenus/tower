@@ -759,6 +759,10 @@
    "material": {
     "reg": "minecraft:nether_brick",
     "meta": 0
+   },
+   "facing": {
+    "dx": 0,
+    "dz": 1
    }
   },
   {

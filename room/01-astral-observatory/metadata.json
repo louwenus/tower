@@ -429,12 +429,10 @@
  "validation": {
   "ok": true,
   "errors": [],
-  "warnings": [
-   "cablePit width-1 interval voxelised empty; used nearest RG2 cell -5,-7"
-  ]
+  "warnings": []
  },
  "counts": {
-  "blocks": 1713,
+  "blocks": 1711,
   "microblockParts": 75,
   "openings": [
    {

@@ -60,9 +60,10 @@ def main():
         # Window views each get their own job: as later views in a multi-view job
         # their eye drifted into the wall (anchor = previous view); first-view
         # shots are always correctly placed.
-        jobs = [("room.schematic", [v for v in views if v["name"] not in ("exterior", "floorplan", "exterior-window", "window-closeup")]),
+        jobs = [("room.schematic", [v for v in views if v["name"] not in ("exterior", "floorplan", "exterior-window", "window-closeup", "balcony")]),
                 ("room.schematic", [v for v in views if v["name"] == "exterior-window"]),
                 ("room.schematic", [v for v in views if v["name"] == "window-closeup"]),
+                ("room.schematic", [v for v in views if v["name"] == "balcony"]),
                 ("room-cut.schematic", [v for v in views if v["name"] == "exterior"]),
                 ("room-plan.schematic", [v for v in views if v["name"] == "floorplan"])]
         for schematic_name, job_views in jobs:

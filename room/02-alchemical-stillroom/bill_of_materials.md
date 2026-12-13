@@ -1,6 +1,6 @@
 # Bill of material — 02-alchemical-stillroom (Alchemical Stillroom)
 
-Total plan blocks: **1680** · microblock trim parts: **38**
+Total plan blocks: **1678** · microblock trim parts: **38**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
@@ -16,7 +16,7 @@ Total plan blocks: **1680** · microblock trim parts: **38**
 | `minecraft:stained_glass@1` | Orange Stained Glass | 26 | 1 |  |
 | `minecraft:nether_brick@0` | Nether Bricks | 24 | 1 |  |
 | `Ztones:lampf@0` | Flat Lamp | 8 | 1 |  |
-| `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies TConstruct:MetalBlock@3 |
+| `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 4 | 1 | cablePitDoor copies TConstruct:MetalBlock@3 |
 | `Thaumcraft:blockCandle@0` | White Tallow Candle | 4 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 2 | 1 |  |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |

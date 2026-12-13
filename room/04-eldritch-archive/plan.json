@@ -56,7 +56,7 @@
    "widthCells": 1,
    "yLo": 1,
    "yHi": 2,
-   "cells": 2
+   "cells": 4
   },
   {
    "name": "niche",
@@ -1308,6 +1308,10 @@
    "material": {
     "reg": "Thaumcraft:blockCosmeticSolid",
     "meta": 11
+   },
+   "facing": {
+    "dx": -1,
+    "dz": 0
    }
   },
   {
@@ -3709,9 +3713,9 @@
    "x": 7,
    "y": 1,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallLower",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "pitFrame",
    "shape": "cube"
   },
   {
@@ -3752,15 +3756,6 @@
   },
   {
    "x": -7,
-   "y": 1,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
    "y": 1,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -3826,9 +3821,9 @@
    "x": 8,
    "y": 1,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallLower",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "pitFrame",
    "shape": "cube"
   },
   {
@@ -5149,9 +5144,9 @@
    "x": 7,
    "y": 2,
    "z": -4,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallLower",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "pitFrame",
    "shape": "cube"
   },
   {
@@ -5192,15 +5187,6 @@
   },
   {
    "x": -7,
-   "y": 2,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
    "y": 2,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -5266,9 +5252,9 @@
    "x": 8,
    "y": 2,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallLower",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "pitFrame",
    "shape": "cube"
   },
   {

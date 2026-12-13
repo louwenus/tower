@@ -1,6 +1,6 @@
 # Bill of material — 05-thaumium-workshop (Thaumium Workshop)
 
-Total plan blocks: **1714** · microblock trim parts: **107**
+Total plan blocks: **1712** · microblock trim parts: **107**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
@@ -11,8 +11,8 @@ Total plan blocks: **1714** · microblock trim parts: **107**
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 107 | 2 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
 | `Thaumcraft:blockCosmeticOpaque@0` | Amber Block | 97 | 2 |  |
 | `minecraft:stained_glass@4` | Yellow Stained Glass | 31 | 1 |  |
-| `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@4 |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 6 | 1 |  |
+| `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 4 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@4 |
 | `minecraft:leaves@0` | Oak Leaves | 4 | 1 |  |
 | `minecraft:glowstone@0` | Glowstone | 3 | 1 |  |
 | `minecraft:dirt@0` | Dirt | 2 | 1 |  |

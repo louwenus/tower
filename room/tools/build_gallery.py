@@ -5,8 +5,8 @@ import json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VIEWS = [("exterior", "Exterior (cut)"), ("exterior-window", "Window from outside"),
-         ("window-closeup", "Window close-up"), ("interior", "Interior"), ("floorplan", "Floorplan"),
-         ("ceiling", "Ceiling"), ("detail", "Detail")]
+         ("window-closeup", "Window close-up"), ("balcony", "Balcony"), ("interior", "Interior"),
+         ("floorplan", "Floorplan"), ("ceiling", "Ceiling"), ("detail", "Detail")]
 rooms = []
 for d in sorted(os.listdir(ROOT)):
     mp = os.path.join(ROOT, d, "metadata.json")

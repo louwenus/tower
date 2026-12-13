@@ -180,7 +180,10 @@
      "reg": "Thaumcraft:blockWoodenDevice",
      "meta": 6
     },
-    "facing": null,
+    "facing": {
+     "dx": -1,
+     "dz": 0
+    },
     "planCell": [
      24,
      1,
@@ -209,27 +212,6 @@
     ]
    },
    {
-    "x": 7,
-    "y": 1,
-    "z": 3,
-    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "TConstruct:MetalBlock",
-     "meta": 3
-    },
-    "facing": {
-     "dx": -1,
-     "dz": 0
-    },
-    "planCell": [
-     25,
-     2,
-     21
-    ]
-   },
-   {
     "x": 8,
     "y": 1,
     "z": 3,
@@ -269,27 +251,6 @@
      26,
      3,
      20
-    ]
-   },
-   {
-    "x": 7,
-    "y": 2,
-    "z": 3,
-    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "TConstruct:MetalBlock",
-     "meta": 3
-    },
-    "facing": {
-     "dx": -1,
-     "dz": 0
-    },
-    "planCell": [
-     25,
-     3,
-     21
     ]
    },
    {

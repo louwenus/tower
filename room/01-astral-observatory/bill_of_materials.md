@@ -1,11 +1,11 @@
 # Bill of material — 01-astral-observatory (Astral Observatory)
 
-Total plan blocks: **1713** · microblock trim parts: **75**
+Total plan blocks: **1711** · microblock trim parts: **75**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
 | `Thaumcraft:blockMagicalLog@1` | Silverwood Log | 696 | 11 |  |
-| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 299 | 5 |  |
+| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 297 | 5 |  |
 | `Ztones:tile.crayBlock@9` | Cray ⑨ | 271 | 5 |  |
 | `minecraft:quartz_block@0` | Block of Quartz | 225 | 4 |  |
 | `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 147 | 3 |  |

@@ -41,6 +41,27 @@
    "fov": 55
   },
   {
+   "name": "balcony",
+   "position": [
+    -0.19,
+    6,
+    28.5
+   ],
+   "target": [
+    8.47,
+    2.8,
+    23.5
+   ],
+   "direction": [
+    0.8248,
+    -0.3048,
+    -0.4762
+   ],
+   "yawDeg": -120,
+   "pitchDeg": 17.74,
+   "fov": 55
+  },
+  {
    "name": "exterior-window",
    "position": [
     23.81,
@@ -180,7 +201,10 @@
      "reg": "minecraft:quartz_block",
      "meta": 0
     },
-    "facing": null,
+    "facing": {
+     "dx": 0,
+     "dz": 1
+    },
     "planCell": [
      15,
      1,

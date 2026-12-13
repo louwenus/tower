@@ -397,13 +397,12 @@
   "ok": true,
   "errors": [],
   "warnings": [
-   "cablePit width-1 interval voxelised empty; used nearest RG2 cell 8,-3",
    "sconce at 275deg lands on opening/air - skipped",
    "angle crowding: tunnel@0 vs cablePit@340 = 20deg (< 45)"
   ]
  },
  "counts": {
-  "blocks": 1673,
+  "blocks": 1671,
   "microblockParts": 1,
   "openings": [
    {
@@ -440,7 +439,7 @@
     "widthCells": 1,
     "yLo": 1,
     "yHi": 2,
-    "cells": 2
+    "cells": 4
    },
    {
     "name": "niche",

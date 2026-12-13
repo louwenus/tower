@@ -1,6 +1,6 @@
 {
  "room": "02-alchemical-stillroom",
- "totalBlocks": 1680,
+ "totalBlocks": 1678,
  "microblockParts": 38,
  "items": [
   {
@@ -103,7 +103,7 @@
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
    "meta": 0,
    "material": "cablePitDoor copies TConstruct:MetalBlock@3",
-   "count": 6,
+   "count": 4,
    "stacks": 1,
    "display": "Carpenter's Garage Door"
   },

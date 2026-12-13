@@ -69,9 +69,43 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   const vox = new Uint8Array(W * H * L), met = new Uint8Array(W * H * L).fill(255);
   const microMaterials = new Map();
   const occupied = new Set();
+  const isDoor = b => b.reg === 'CarpentersBlocks:blockCarpentersDoor';
+  const isGarage = b => b.reg === 'CarpentersBlocks:blockCarpentersGarageDoor';
+  const isHatch = b => b.reg === 'CarpentersBlocks:blockCarpentersHatch';
   for (const b of plan.blocks) {
+    if (isDoor(b) || isGarage(b) || isHatch(b)) continue;   // placed via Carpenter tile helpers below
     const i = idx(b.x, b.y, b.z);
     vox[i] = slotOf.get(b.reg + '@' + b.meta); met[i] = 255; occupied.add(i);
+  }
+  // Carpenter blocks: real TEBase tiles (material cover 6 + cbMetadata), via the tower exporter helpers.
+  const res0 = { W, H, L, vox, met, microMaterials };
+  const dirName = f => !f ? 'north' : (f.dx > 0 ? 'east' : f.dx < 0 ? 'west' : f.dz > 0 ? 'south' : 'north');
+  // Plan materials are {reg,meta}; tower microMaterialSpec accepts {name,meta} or {reg,meta} (merged helper).
+  const doorCols = new Map();
+  for (const b of plan.blocks) {
+    const sx = b.x - X0, sy = b.y - Y0, sz = b.z - Z0;
+    if (isHatch(b)) {
+      T.setCarpenterHatch(res0, sx, sy, sz, { material: b.material, type: 'panel', facing: dirName(b.facing) });
+      occupied.add(idx(b.x, b.y, b.z));
+    } else if (isDoor(b)) {
+      const k = b.x + ',' + b.z;
+      if (!doorCols.has(k) || b.y < doorCols.get(k).y) doorCols.set(k, b);
+    } else if (isGarage(b)) {
+      const i = idx(b.x, b.y, b.z);
+      vox[i] = slotOf.get(b.reg + '@' + b.meta); met[i] = 255; occupied.add(i);
+      const f = b.facing || { dx: 0, dz: -1 };
+      const ord = f.dx > 0 ? 5 : f.dx < 0 ? 4 : f.dz > 0 ? 3 : 2;
+      if (!res0.tileEntities) res0.tileEntities = new Map();
+      if (!res0.blockOverrides) res0.blockOverrides = new Map();
+      const gm = b.material;
+      res0.tileEntities.set(i, { id: 'TileEntityCarpentersGarageDoor', kind: 'garage', block: b.reg, meta: 0,
+        data: ord << 4, opts: { material: gm, covers: { 0: gm, 1: gm, 2: gm, 3: gm, 4: gm, 5: gm, 6: gm } } });
+      res0.blockOverrides.set(i, { name: b.reg, meta: 0 });
+    }
+  }
+  for (const b of doorCols.values()) {
+    T.setCarpenterDoor(res0, b.x - X0, b.y - Y0, b.z - Z0, { material: b.material, type: 'panels', facing: dirName(b.facing) });
+    occupied.add(idx(b.x, b.y, b.z)); occupied.add(idx(b.x, b.y + 1, b.z));
   }
   const floorSkin = [], microExported = [];
   for (const mc of (plan.microblocks || [])) {
@@ -89,7 +123,7 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
     microMaterials.set(i, arr);
     microExported.push(mc);
   }
-  const res = { W, H, L, vox, met, microMaterials };
+  const res = res0;   // carries tileEntities/blockOverrides from the Carpenter helpers
   const build = T.buildSchematic(res, pal);
   const gz = zlib.gzipSync(Buffer.from(build.nbt));
   const outPath = path.join(ROOMDIR, roomId, 'room.schematic');
@@ -128,8 +162,11 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   const winOp = (plan.openings || []).find(o => o.name.startsWith('window'));
   const wRad = (winOp ? (winOp.angleDeg ?? winOp.relAngleDeg) : 90) * Math.PI / 180;
   const wMidY = winOp ? (winOp.yLo + winOp.yHi) / 2 + 0.5 : 3;
+  const balOp = (plan.openings || []).find(o => o.name === 'balcony');
+  const bRad = (balOp ? (balOp.angleDeg ?? balOp.relAngleDeg) : 0) * Math.PI / 180;
   const cameras = [
     Object.assign(camPair('exterior', [21, 17, 21], [0, 2.5, 0]), { fov: 55 }),
+    ...(balOp ? [Object.assign(camPair('balcony', [Math.cos(bRad) * 21, 5, Math.sin(bRad) * 21], [Math.cos(bRad) * 11, 1.8, Math.sin(bRad) * 11]), { fov: 55 })] : []),
     Object.assign(camPair('exterior-window', [Math.cos(wRad) * 17, wMidY, Math.sin(wRad) * 17], [Math.cos(wRad) * 10, wMidY - 0.5, Math.sin(wRad) * 10]), { fov: 50 }),
     Object.assign(camPair('window-closeup', [Math.cos(wRad - 0.21) * 16, wMidY + 0.4, Math.sin(wRad - 0.21) * 16], [Math.cos(wRad) * 10, wMidY - 0.3, Math.sin(wRad) * 10]), { fov: 50 }),
     Object.assign(camPair('interior', [-2.6, 3.4, 4.2], [9, 1.9, -1.2]), { fov: 70 }),

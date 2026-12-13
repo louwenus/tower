@@ -1,6 +1,6 @@
 {
  "room": "05-thaumium-workshop",
- "totalBlocks": 1714,
+ "totalBlocks": 1712,
  "microblockParts": 107,
  "items": [
   {
@@ -60,20 +60,20 @@
    "display": "Yellow Stained Glass"
   },
   {
-   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-   "meta": 0,
-   "material": "cablePitDoor copies Thaumcraft:blockCosmeticSolid@4",
-   "count": 6,
-   "stacks": 1,
-   "display": "Carpenter's Garage Door"
-  },
-  {
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 7,
    "material": null,
    "count": 6,
    "stacks": 1,
    "display": "Arcane Lamp"
+  },
+  {
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "material": "cablePitDoor copies Thaumcraft:blockCosmeticSolid@4",
+   "count": 4,
+   "stacks": 1,
+   "display": "Carpenter's Garage Door"
   },
   {
    "reg": "minecraft:leaves",

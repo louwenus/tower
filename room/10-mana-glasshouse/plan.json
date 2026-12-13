@@ -1088,6 +1088,10 @@
    "material": {
     "reg": "Botania:livingrock",
     "meta": 1
+   },
+   "facing": {
+    "dx": -1,
+    "dz": 0
    }
   },
   {
@@ -3819,24 +3823,6 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 1,
-   "z": -6,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "Botania:livingwood",
-    "meta": 1
-   },
-   "facing": {
-    "dx": 0,
-    "dz": 1
-   }
-  },
-  {
    "x": 6,
    "y": 1,
    "z": -6,
@@ -5284,24 +5270,6 @@
    "meta": 1,
    "role": "cableEdgeIsolation",
    "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -6,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "Botania:livingwood",
-    "meta": 1
-   },
-   "facing": {
-    "dx": 0,
-    "dz": 1
-   }
   },
   {
    "x": 6,

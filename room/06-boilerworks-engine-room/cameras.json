@@ -41,6 +41,27 @@
    "fov": 55
   },
   {
+   "name": "balcony",
+   "position": [
+    1.91,
+    6,
+    4.5
+   ],
+   "target": [
+    9.57,
+    2.8,
+    10.93
+   ],
+   "direction": [
+    0.7296,
+    -0.3048,
+    0.6122
+   ],
+   "yawDeg": -50,
+   "pitchDeg": 17.74,
+   "fov": 55
+  },
+  {
    "name": "exterior-window",
    "position": [
     7.07,
@@ -180,7 +201,10 @@
      "reg": "chisel:iron_block",
      "meta": 6
     },
-    "facing": null,
+    "facing": {
+     "dx": 0,
+     "dz": 1
+    },
     "planCell": [
      22,
      1,

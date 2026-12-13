@@ -383,7 +383,7 @@ function buildRoom(spec, tower) {
     for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
       if (RG(x, z) !== 2) continue;
       const { pr, pt } = ptPr(x, z, p.relAngleDeg);
-      const inSpan = pt >= (w === 1 ? -1 : -1.5) && pt <= (w === 1 ? 0 : 0.5) + (w - 2);
+      const inSpan = pt >= (w === 1 ? -1 : -1.5) && pt <= (w === 1 ? 0 : 0.5 + (w - 2));
       if (pr <= 0 || !inSpan) continue;
       // inward facing = toward centre (cardinal dominant)
       const dx = Math.abs(x) >= Math.abs(z) ? -Math.sign(x) : 0, dz = dx ? 0 : -Math.sign(z);
@@ -395,7 +395,11 @@ function buildRoom(spec, tower) {
         set(x, y, z, { reg: p.door, meta: 0, role: 'cablePitDoor', shape: 'thin', textureViaMaterial: true,
           material: mm ? { reg: mm.reg, meta: mm.meta } : null, facing: { dx, dz } });
       }
+      // front cell (facing direction) must be open: at diagonal wall positions it is also RG2
+      // and the wall loop filled it, which would hide the door leaf entirely.
+      for (let y = yLo; y <= yHi; y++) { const fx = x + dx, fz = z + dz; if (RG(fx, fz) === 2) del(fx, y, fz); }
       if (p.frame) for (let y = yLo; y <= yHi; y++) for (const [ox, oz] of [[1,0],[-1,0],[0,1],[0,-1]]) {
+        if (ox === dx && oz === dz) continue;
         const fx = x + ox, fz = z + oz;
         if (RG(fx, fz) === 2 && !claimed.has(key(fx, y, fz))) { const e = matEntry(p.frame, 'pitFrame'); if (e) set(fx, y, fz, e); }
       }
@@ -406,6 +410,12 @@ function buildRoom(spec, tower) {
       const dx = Math.abs(c[0]) >= Math.abs(c[1]) ? -Math.sign(c[0]) : 0, dz = dx ? 0 : -Math.sign(c[1]);
       for (let y = yLo; y <= yHi; y++) set(c[0], y, c[1], { reg: p.door, meta: 0, role: 'cablePitDoor', shape: 'thin',
         textureViaMaterial: true, material: mm ? { reg: mm.reg, meta: mm.meta } : null, facing: { dx, dz } });
+      for (let y = yLo; y <= yHi; y++) { const fx = c[0] + dx, fz = c[1] + dz; if (RG(fx, fz) === 2) del(fx, y, fz); }
+      if (p.frame) for (let y = yLo; y <= yHi; y++) for (const [ox, oz] of [[1,0],[-1,0],[0,1],[0,-1]]) {
+        if (ox === dx && oz === dz) continue;
+        const fx = c[0] + ox, fz = c[1] + oz;
+        if (RG(fx, fz) === 2 && !claimed.has(key(fx, y, fz))) { const e = matEntry(p.frame, 'pitFrame'); if (e) set(fx, y, fz, e); }
+      }
       warnings.push('cablePit width-1 interval voxelised empty; used nearest RG2 cell ' + c);
       n = yHi - yLo + 1;
     }
@@ -470,8 +480,9 @@ function buildRoom(spec, tower) {
     else if (Math.hypot(c[0], c[1]) <= 3) errors.push('trapdoor inside centre disc');
     else {
       const mm = mats[t.material || 'trapdoorMaterial'] || mats.trapdoorMaterial;
+      const hdx = Math.abs(c[0]) >= Math.abs(c[1]) ? -Math.sign(c[0]) : 0, hdz = hdx ? 0 : -Math.sign(c[1]);
       set(c[0], 0, c[1], { reg: 'CarpentersBlocks:blockCarpentersHatch', meta: 0, role: 'underfloorTrapdoor',
-        shape: 'flat', textureViaMaterial: true, material: mm ? { reg: mm.reg, meta: mm.meta } : null });
+        shape: 'flat', textureViaMaterial: true, material: mm ? { reg: mm.reg, meta: mm.meta } : null, facing: { dx: hdx, dz: hdz } });
       void tx; void tz;
     }
   }

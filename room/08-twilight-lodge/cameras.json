@@ -41,6 +41,27 @@
    "fov": 55
   },
   {
+   "name": "balcony",
+   "position": [
+    1.91,
+    6,
+    31.5
+   ],
+   "target": [
+    9.57,
+    2.8,
+    25.07
+   ],
+   "direction": [
+    0.7296,
+    -0.3048,
+    -0.6122
+   ],
+   "yawDeg": -130,
+   "pitchDeg": 17.74,
+   "fov": 55
+  },
+  {
    "name": "exterior-window",
    "position": [
     34.94,
@@ -180,7 +201,10 @@
      "reg": "TwilightForest:tile.TFPlank",
      "meta": 6
     },
-    "facing": null,
+    "facing": {
+     "dx": 0,
+     "dz": -1
+    },
     "planCell": [
      22,
      1,
@@ -209,27 +233,6 @@
     ]
    },
    {
-    "x": 5,
-    "y": 1,
-    "z": 6,
-    "reg": "CarpentersBlocks:blockCarpentersDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "TwilightForest:tile.TFPlank",
-     "meta": 3
-    },
-    "facing": {
-     "dx": 0,
-     "dz": -1
-    },
-    "planCell": [
-     23,
-     2,
-     24
-    ]
-   },
-   {
     "x": 6,
     "y": 1,
     "z": 6,
@@ -269,27 +272,6 @@
      24,
      3,
      23
-    ]
-   },
-   {
-    "x": 5,
-    "y": 2,
-    "z": 6,
-    "reg": "CarpentersBlocks:blockCarpentersDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "TwilightForest:tile.TFPlank",
-     "meta": 3
-    },
-    "facing": {
-     "dx": 0,
-     "dz": -1
-    },
-    "planCell": [
-     23,
-     3,
-     24
     ]
    },
    {

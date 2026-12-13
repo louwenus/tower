@@ -1,6 +1,6 @@
 {
  "room": "08-twilight-lodge",
- "totalBlocks": 1702,
+ "totalBlocks": 1700,
  "microblockParts": 38,
  "items": [
   {
@@ -29,11 +29,11 @@
   },
   {
    "reg": "TwilightForest:tile.TFPlank",
-   "meta": 6,
+   "meta": 0,
    "material": null,
    "count": 205,
    "stacks": 4,
-   "display": "Minewood Planks"
+   "display": "Twilight Oak Planks"
   },
   {
    "reg": "TwilightForest:tile.TFPlank",
@@ -79,7 +79,7 @@
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "material": "cablePitDoor copies TwilightForest:tile.TFPlank@3",
-   "count": 6,
+   "count": 4,
    "stacks": 1,
    "display": "Carpenter's Door"
   },
