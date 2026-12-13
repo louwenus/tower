@@ -29,7 +29,7 @@ intentionally dark rooms included (audit in each `metadata.json`: max dist 10.6 
 * informational darkness level only — spawn-proofing is the plenum chandelier, not light ≥ 8.
 
 Per room: `plan.json` (block 3D plan + microblock trims + openings, incl. plenum chandelier at y8),
-`bill_of_materials.json/.md`, `metadata.json`, `renders/{cutaway,interior,top,detail}.png`,
+`bill_of_materials.json/.md`, `metadata.json`, `renders/game-{exterior,interior,floorplan,ceiling,detail}.png`,
 `room.schematic` + `room-cut.schematic` (SE-quadrant cut, exterior view) +
 `room-plan.schematic` (ceiling removed, floorplan view) + `cameras.json`
 (real-renderer export; conventions documented inside `cameras.json`).
@@ -51,12 +51,10 @@ unminimized near spawn, then:
 (mod ≥1.0.5 waits for builds and teleports safely, so no settle/warm-up workarounds;
 origin y=2 keeps the build at platform level).
 
-**Known mod issue (1.0.7):** pitch≥80 views (ceiling/floorplan) drift after the first
-~3 rooms — the effective eye ends up offset ~9-18 blocks from the requested position
-(build renders at frame edge over the mesa west of the build), while exterior/interior/
-detail views stay correct. Centred ceiling/floorplan renders are kept for 01-03 only;
-for other rooms use the three.js `renders/top.png`/`cutaway.png` for those angles.
-Repro: batch-render rooms in order and compare `game-floorplan.png` of room 03 vs 07.
+The pitch≥80 camera drift from mod 1.0.7 is fixed in 1.0.8 (verified: all 11 rooms'
+ceiling/floorplan renders centred). `renders/` contains only the current in-game
+`game-*.png` set (55 shots); the three.js renderer remains in `tools/` for plan-checks
+but its PNGs are no longer kept.
 
 Texture rule: every reg:meta verified against `../gtnh_blocks.js` + `../gtnh_meta.js` icons +
 `../gtnh_textures.js`; Carpenters blocks verify via their copied material. Build: **11/11 OK,
