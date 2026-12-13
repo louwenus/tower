@@ -1,12 +1,13 @@
 # Bill of material — 09-nether-relay-antechamber (Nether Relay Antechamber)
 
-Total plan blocks: **865** · microblock trim parts: **42**
+Total plan blocks: **1643** · microblock trim parts: **42**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `minecraft:nether_brick@0` | Nether Bricks | 515 | 9 |  |
+| `minecraft:log2@1` | Dark Oak Log | 727 | 12 |  |
+| `minecraft:nether_brick@0` | Nether Bricks | 521 | 9 |  |
 | `etfuturum:red_netherbrick@0` | Red Nether Bricks | 232 | 4 |  |
-| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 81 | 2 |  |
+| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 126 | 2 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 42 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
 | `minecraft:glowstone@0` | Glowstone | 16 | 1 |  |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 12 | 1 |  |

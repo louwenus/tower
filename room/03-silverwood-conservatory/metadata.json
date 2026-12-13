@@ -34,6 +34,17 @@
   "radius": 6,
   "material": "trapdoorMaterial"
  },
+ "bark": {
+  "material": {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "display": "Livingwood",
+   "shape": "cube",
+   "texture": "botania:livingwood0"
+  },
+  "accent": "beam",
+  "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
+ },
  "tunnel": {
   "relAngleDeg": 0,
   "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
@@ -171,6 +182,13 @@
    "display": "Block of Bronze",
    "shape": "cube",
    "texture": "forestry:storage/bronze"
+  },
+  "bark": {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "display": "Livingwood",
+   "shape": "cube",
+   "texture": "botania:livingwood0"
   }
  },
  "lighting": [
@@ -370,7 +388,7 @@
   ]
  },
  "counts": {
-  "blocks": 940,
+  "blocks": 1705,
   "microblockParts": 39,
   "openings": [
    {
@@ -418,8 +436,9 @@
  "integration": [
   "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
   "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.",
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Forestry bronze (livingwood is not FMP-registered in this client; bronze renders). Thaumium-family micro keys fixed in tower exporter (tile.*)."
+ "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Forestry bronze (livingwood is not FMP-registered in this client; bronze renders). Thaumium-family micro keys fixed in tower exporter (tile.*). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth."
 }

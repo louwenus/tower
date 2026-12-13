@@ -30,6 +30,17 @@
   "radius": 6,
   "material": "trapdoorMaterial"
  },
+ "bark": {
+  "material": {
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "display": "Darkwood Wood",
+   "shape": "cube",
+   "texture": "twilightforest:darkwood_side"
+  },
+  "accent": "wallLower",
+  "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
+ },
  "tunnel": {
   "relAngleDeg": 0,
   "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
@@ -153,6 +164,13 @@
    "display": "Obsidian Tile",
    "shape": "cube",
    "texture": "thaumcraft:obsidiantile"
+  },
+  "bark": {
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "display": "Darkwood Wood",
+   "shape": "cube",
+   "texture": "twilightforest:darkwood_side"
   }
  },
  "lighting": [
@@ -381,7 +399,7 @@
   ]
  },
  "counts": {
-  "blocks": 865,
+  "blocks": 1643,
   "microblockParts": 5,
   "openings": [
    {
@@ -421,8 +439,9 @@
  "integration": [
   "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
   "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.",
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed warded glass -> obsidian tile (warded-glass micro not registered; obsidian renders via tile.* key). R5: warded glass REMOVED entirely (requires nether star + infusion; micro also unavailable) - trim band now Ztones Cray@10 purple tile, window glass purple stained glass."
+ "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed warded glass -> obsidian tile (warded-glass micro not registered; obsidian renders via tile.* key). R5: warded glass REMOVED entirely (requires nether star + infusion; micro also unavailable) - trim band now Ztones Cray@10 purple tile, window glass purple stained glass. Bark: RG0 shell in plan (TwilightForest:tile.TFLog@3), openings framed through bark depth."
 }

@@ -1,13 +1,21 @@
 {
  "room": "10-mana-glasshouse",
- "totalBlocks": 881,
+ "totalBlocks": 1609,
  "microblockParts": 30,
  "items": [
+  {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "material": null,
+   "count": 775,
+   "stacks": 13,
+   "display": "Livingwood"
+  },
   {
    "reg": "Botania:livingrock",
    "meta": 0,
    "material": null,
-   "count": 239,
+   "count": 245,
    "stacks": 4,
    "display": "Livingrock"
   },
@@ -31,7 +39,7 @@
    "reg": "Botania:livingwood",
    "meta": 1,
    "material": null,
-   "count": 97,
+   "count": 103,
    "stacks": 2,
    "display": "Livingwood Planks"
   },
@@ -42,14 +50,6 @@
    "count": 60,
    "stacks": 1,
    "display": "Managlass"
-  },
-  {
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "material": null,
-   "count": 59,
-   "stacks": 1,
-   "display": "Livingwood"
   },
   {
    "reg": "ForgeMicroblock:chisel_copperblock",

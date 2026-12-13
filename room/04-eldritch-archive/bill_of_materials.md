@@ -1,12 +1,13 @@
 # Bill of material — 04-eldritch-archive (Eldritch Archive)
 
-Total plan blocks: **865** · microblock trim parts: **5**
+Total plan blocks: **1643** · microblock trim parts: **5**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockCosmeticSolid@11` | Ancient Stone | 323 | 6 |  |
-| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 294 | 5 |  |
-| `Thaumcraft:blockCosmeticSolid@12` | Ancient Rock | 169 | 3 |  |
+| `TwilightForest:tile.TFLog@3` | Darkwood Wood | 721 | 12 |  |
+| `Thaumcraft:blockCosmeticSolid@11` | Ancient Stone | 356 | 6 |  |
+| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 312 | 5 |  |
+| `Thaumcraft:blockCosmeticSolid@12` | Ancient Rock | 175 | 3 |  |
 | `Ztones:tile.crayBlock@10` | Cray ⑩ | 53 | 1 |  |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 12 | 1 |  |
 | `minecraft:glowstone@0` | Glowstone | 5 | 1 |  |

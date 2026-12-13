@@ -30,6 +30,17 @@
   "radius": 6,
   "material": "trapdoorMaterial"
  },
+ "bark": {
+  "material": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "display": "Greatwood Log",
+   "shape": "cube",
+   "texture": "thaumcraft:greatwoodside"
+  },
+  "accent": "wallTrim",
+  "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
+ },
  "tunnel": {
   "relAngleDeg": 0,
   "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
@@ -153,6 +164,13 @@
    "display": "Block of Copper",
    "shape": "cube",
    "texture": "chisel:metals/copper/bolted"
+  },
+  "bark": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "display": "Greatwood Log",
+   "shape": "cube",
+   "texture": "thaumcraft:greatwoodside"
   }
  },
  "lighting": [
@@ -351,7 +369,7 @@
   "warnings": []
  },
  "counts": {
-  "blocks": 865,
+  "blocks": 1639,
   "microblockParts": 42,
   "openings": [
    {
@@ -391,8 +409,9 @@
  "integration": [
   "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
   "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.",
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Mixed-theme room for the essentia setup itself: segment of copper pipe-inlay rings in the floor (8 spokes = pipe drops/relays), thaumium trim/pilasters, greatwood beam ceiling. Centre disc + service spoke + tunnel spoke stay free for alembic arrays and pipe runs; garage-door pit (copper copy) is the essentia pipe feed-through from the cable cavity. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again."
+ "notes": "Mixed-theme room for the essentia setup itself: segment of copper pipe-inlay rings in the floor (8 spokes = pipe drops/relays), thaumium trim/pilasters, greatwood beam ceiling. Centre disc + service spoke + tunnel spoke stay free for alembic arrays and pipe runs; garage-door pit (copper copy) is the essentia pipe feed-through from the cable cavity. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (Thaumcraft:blockMagicalLog@0), openings framed through bark depth."
 }

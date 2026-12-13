@@ -1,13 +1,14 @@
 # Bill of material — 06-boilerworks-engine-room (Boilerworks Engine Room)
 
-Total plan blocks: **881** · microblock trim parts: **39**
+Total plan blocks: **1646** · microblock trim parts: **39**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
+| `minecraft:log2@1` | Dark Oak Log | 704 | 11 |  |
 | `TConstruct:Smeltery@2` | Seared Bricks | 381 | 6 |  |
-| `gregtech:gt.blockcasings@10` | Bronze Plated Bricks | 293 | 5 |  |
-| `chisel:copperblock@5` | Block of Copper | 64 | 1 |  |
-| `chisel:iron_block@6` | Iron Block | 60 | 1 |  |
+| `gregtech:gt.blockcasings@10` | Bronze Plated Bricks | 299 | 5 |  |
+| `chisel:copperblock@5` | Block of Copper | 94 | 2 |  |
+| `chisel:iron_block@6` | Iron Block | 85 | 2 |  |
 | `gregtech:gt.blockcasings3@13` | Bronze Firebox Casing | 40 | 1 |  |
 | `ForgeMicroblock:chisel_iron_block@6` | ForgeMicroblock:chisel_iron_block | 39 | 1 | microblock cover x2/8 material chisel:iron_block@6 |
 | `minecraft:stained_glass@4` | Yellow Stained Glass | 18 | 1 |  |

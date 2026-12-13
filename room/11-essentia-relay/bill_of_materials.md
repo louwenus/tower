@@ -1,13 +1,14 @@
 # Bill of material — 11-essentia-relay (Essentia Relay)
 
-Total plan blocks: **865** · microblock trim parts: **42**
+Total plan blocks: **1639** · microblock trim parts: **42**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
+| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 721 | 12 |  |
 | `Thaumcraft:blockWoodenDevice@6` | Greatwood Planks | 304 | 5 |  |
-| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 249 | 4 |  |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 164 | 3 |  |
-| `chisel:copperblock@5` | Block of Copper | 113 | 2 |  |
+| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 255 | 4 |  |
+| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 191 | 3 |  |
+| `chisel:copperblock@5` | Block of Copper | 133 | 3 |  |
 | `ForgeMicroblock:chisel_copperblock@5` | ForgeMicroblock:chisel_copperblock | 42 | 1 | microblock cover x2/8 material chisel:copperblock@5 |
 | `minecraft:stained_glass@4` | Yellow Stained Glass | 18 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies TConstruct:MetalBlock@3 |

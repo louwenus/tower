@@ -1,15 +1,15 @@
 # Bill of material — 10-mana-glasshouse (Mana Glasshouse)
 
-Total plan blocks: **881** · microblock trim parts: **30**
+Total plan blocks: **1609** · microblock trim parts: **30**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Botania:livingrock@0` | Livingrock | 239 | 4 |  |
+| `Botania:livingwood@0` | Livingwood | 775 | 13 |  |
+| `Botania:livingrock@0` | Livingrock | 245 | 4 |  |
 | `Botania:livingrock@1` | Livingrock Brick | 218 | 4 |  |
 | `minecraft:quartz_block@0` | Block of Quartz | 187 | 3 |  |
-| `Botania:livingwood@1` | Livingwood Planks | 97 | 2 |  |
+| `Botania:livingwood@1` | Livingwood Planks | 103 | 2 |  |
 | `Botania:manaGlass@0` | Managlass | 60 | 1 |  |
-| `Botania:livingwood@0` | Livingwood | 59 | 1 |  |
 | `ForgeMicroblock:chisel_copperblock@5` | ForgeMicroblock:chisel_copperblock | 30 | 1 | microblock cover x2/8 material chisel:copperblock@5 |
 | `minecraft:glowstone@0` | Glowstone | 10 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 6 | 1 | cablePitDoor copies Botania:livingwood@1 |

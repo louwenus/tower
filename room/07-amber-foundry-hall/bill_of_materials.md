@@ -1,12 +1,13 @@
 # Bill of material — 07-amber-foundry-hall (Amber Foundry Hall)
 
-Total plan blocks: **865** · microblock trim parts: **39**
+Total plan blocks: **1624** · microblock trim parts: **39**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `TConstruct:Smeltery@2` | Seared Bricks | 245 | 4 |  |
+| `minecraft:log2@0` | Acacia Log | 673 | 11 |  |
+| `TConstruct:Smeltery@2` | Seared Bricks | 251 | 4 |  |
+| `chisel:bronzeblock@5` | Block of Bronze | 198 | 4 |  |
 | `TConstruct:Smeltery@9` | Fancy Seared Bricks | 147 | 3 |  |
-| `chisel:bronzeblock@5` | Block of Bronze | 118 | 2 |  |
 | `TConstruct:Smeltery@4` | Seared Stone | 67 | 2 |  |
 | `BiomesOPlenty:gemOre@15` | Block of Amber | 59 | 1 |  |
 | `Automagy:blockTranslucent@0` | Glowing Amber | 57 | 1 |  |

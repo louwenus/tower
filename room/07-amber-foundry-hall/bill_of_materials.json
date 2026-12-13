@@ -1,15 +1,31 @@
 {
  "room": "07-amber-foundry-hall",
- "totalBlocks": 865,
+ "totalBlocks": 1624,
  "microblockParts": 39,
  "items": [
+  {
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "material": null,
+   "count": 673,
+   "stacks": 11,
+   "display": "Acacia Log"
+  },
   {
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "material": null,
-   "count": 245,
+   "count": 251,
    "stacks": 4,
    "display": "Seared Bricks"
+  },
+  {
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "material": null,
+   "count": 198,
+   "stacks": 4,
+   "display": "Block of Bronze"
   },
   {
    "reg": "TConstruct:Smeltery",
@@ -18,14 +34,6 @@
    "count": 147,
    "stacks": 3,
    "display": "Fancy Seared Bricks"
-  },
-  {
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "material": null,
-   "count": 118,
-   "stacks": 2,
-   "display": "Block of Bronze"
   },
   {
    "reg": "TConstruct:Smeltery",

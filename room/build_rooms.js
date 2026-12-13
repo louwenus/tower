@@ -240,6 +240,22 @@ function buildRoom(spec, tower) {
     const e = matEntry(mk, role); if (e) set(x, y, z, e);
   }
 
+  /* bark shell (RG0, y0..y8 incl. plenum): themed log material, accent stripes at pilaster angles.
+     Interior rooms sit inside it; the tower generator's noisy bark outside RG0 remains generator-side. */
+  if (spec.bark && spec.bark.mat) {
+    const barkAccentCells = new Set();
+    if (wp.pilasterEveryDeg) for (let a = 0; a < 360; a += wp.pilasterEveryDeg) {
+      const c = nearestCellAt(a, R, 0); if (c) barkAccentCells.add(c[0] + ',' + c[1]);
+    }
+    const accentKey = spec.bark.accent || wp.pilaster || 'wallTrim';
+    for (let y = 0; y <= 8; y++) for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+      if (RG(x, z) !== 0) continue;
+      const useAccent = spec.bark.accentEveryDeg !== 0 && barkAccentCells.has(x + ',' + z) && y >= 1 && y <= 5;
+      const e = matEntry(useAccent ? accentKey : spec.bark.mat, useAccent ? 'barkAccent' : 'bark');
+      if (e) set(x, y, z, e);
+    }
+  }
+
   /* openings: tunnel / balcony / windows punch RG0..RG2 */
   const openings = [];
   function punch(name, aDeg, width, yLo, yHi, jambMatKey, floorMatKey, glassMatKey) {
@@ -259,9 +275,10 @@ function buildRoom(spec, tower) {
       if (glassMatKey && RG(x, z) === 2) { const e = matEntry(glassMatKey, 'windowGlass'); if (e) set(x, y, z, e); }
       else del(x, y, z);
     }
-    // jambs + lintel + sill (RG2 cells just outside the interval / rows above+below)
+    // jambs + lintel + sill (RG2 inner wall AND RG0 bark depth, just outside the interval / rows above+below)
     for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
-      if (RG(x, z) !== 2) continue;
+      const rgCell = RG(x, z);
+      if (rgCell !== 2 && rgCell !== 0) continue;
       const { pr, pt } = ptPr(x, z, aDeg); if (pr <= 0) continue;
       const side = (pt > (width === 1 ? 0 : 0.5) + (width - 2) && pt <= (width === 1 ? 1 : 1.5) + (width - 2)) ||
                    (pt < (width === 1 ? -1 : -1.5) && pt >= (width === 1 ? -2 : -2.5));
@@ -627,6 +644,8 @@ for (const spec of specFile.rooms) {
     id: spec.id, name: spec.name, theme: spec.theme, mood: spec.mood || null,
     balcony: spec.balcony && spec.balcony.present ? { present: true, relAngleDeg: spec.balcony.relAngleDeg, widthCells: spec.balcony.widthCells || 2, heightCells: 2, passageLook: spec.balcony.passage || null } : { present: false },
     windows: win0(spec), cablePit: spec.cablePit || null, underfloorTrapdoor: spec.trapdoor || null,
+    bark: spec.bark ? { material: matSummary.bark, accent: spec.bark.accent || null,
+      note: 'RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring.' } : null,
     tunnel: { relAngleDeg: 0, note: 'generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement', stairWall: matSummary.stairWall },
     materials: matSummary, lighting: spec.lighting || [],
     patterns: { floor: spec.floorPattern, ceiling: spec.ceilingPattern, wall: spec.wallPattern },
@@ -645,6 +664,7 @@ for (const spec of specFile.rooms) {
     integration: [
       'Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.',
       'Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.',
+      'Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.',
       'Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).',
       'Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side.',
     ],

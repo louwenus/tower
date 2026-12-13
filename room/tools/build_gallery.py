@@ -30,6 +30,7 @@ for rid, m in rooms:
         ("Floor", dm("floor")), ("Ceiling", dm("ceiling")),
         ("Walls", f"{dm('wallLower')} / {dm('wallUpper')}"),
         ("Light", dm("light")), ("Stair lining", dm("stairWall")),
+        ("Bark", (m.get("bark") or {}).get("material", {}).get("display", "—") if isinstance((m.get("bark") or {}).get("material"), dict) else "—"),
         ("Blocks", f"{m['counts']['blocks']} (+{m['counts']['microblockParts']} micro parts)"),
     ]
     cards.append(f'''<a class="card" href="#{esc(rid)}">

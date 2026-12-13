@@ -34,6 +34,17 @@
   "radius": 6,
   "material": "trapdoorMaterial"
  },
+ "bark": {
+  "material": {
+   "reg": "minecraft:log2",
+   "meta": 1,
+   "display": "Dark Oak Log",
+   "shape": "cube",
+   "texture": "minecraft:log_big_oak"
+  },
+  "accent": "wallTrim",
+  "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
+ },
  "tunnel": {
   "relAngleDeg": 0,
   "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
@@ -171,6 +182,13 @@
    "display": "Iron Block",
    "shape": "cube",
    "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "bark": {
+   "reg": "minecraft:log2",
+   "meta": 1,
+   "display": "Dark Oak Log",
+   "shape": "cube",
+   "texture": "minecraft:log_big_oak"
   }
  },
  "lighting": [
@@ -375,7 +393,7 @@
   "warnings": []
  },
  "counts": {
-  "blocks": 881,
+  "blocks": 1646,
   "microblockParts": 39,
   "openings": [
    {
@@ -423,8 +441,9 @@
  "integration": [
   "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
   "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.",
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check (circular): tunnel0, balcony180, pit270 (>=60 from tunnel+balcony), windows 90/135 (>=45 from tunnel/balcony/pit; 135 is exactly 45 from balcony180). Tunnel lining = Bronze Plated Bricks jambs at rel0. Lit furnace meta2 in dump is the lit-front icon; placement facing must be set by builder, otherwise it reads as a plain furnace side - fallback if facing is unsupported: replace 3 floor insets with Copper Lanterns on y1 wall-base cells at same angles (still verified). Carpenters door/hatch copy materials above (verified); their own dump icon is placeholder, textureViaMaterial=true. R2: copper ring/trim now segmented bolted-Chisel copper pieces. Lit-furnace floor insets REMOVED (a furnace facing up in the floor is unplaceable/meaningless) - replaced by flush glowstone grate insets at the same cells (hot-grate read, no facing needed). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again."
+ "notes": "Angular check (circular): tunnel0, balcony180, pit270 (>=60 from tunnel+balcony), windows 90/135 (>=45 from tunnel/balcony/pit; 135 is exactly 45 from balcony180). Tunnel lining = Bronze Plated Bricks jambs at rel0. Lit furnace meta2 in dump is the lit-front icon; placement facing must be set by builder, otherwise it reads as a plain furnace side - fallback if facing is unsupported: replace 3 floor insets with Copper Lanterns on y1 wall-base cells at same angles (still verified). Carpenters door/hatch copy materials above (verified); their own dump icon is placeholder, textureViaMaterial=true. R2: copper ring/trim now segmented bolted-Chisel copper pieces. Lit-furnace floor insets REMOVED (a furnace facing up in the floor is unplaceable/meaningless) - replaced by flush glowstone grate insets at the same cells (hot-grate read, no facing needed). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (minecraft:log2@1), openings framed through bark depth."
 }

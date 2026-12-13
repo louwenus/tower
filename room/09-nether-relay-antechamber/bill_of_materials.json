@@ -1,13 +1,21 @@
 {
  "room": "09-nether-relay-antechamber",
- "totalBlocks": 865,
+ "totalBlocks": 1643,
  "microblockParts": 42,
  "items": [
+  {
+   "reg": "minecraft:log2",
+   "meta": 1,
+   "material": null,
+   "count": 727,
+   "stacks": 12,
+   "display": "Dark Oak Log"
+  },
   {
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "material": null,
-   "count": 515,
+   "count": 521,
    "stacks": 9,
    "display": "Nether Bricks"
   },
@@ -23,7 +31,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 1,
    "material": null,
-   "count": 81,
+   "count": 126,
    "stacks": 2,
    "display": "Obsidian Tile"
   },

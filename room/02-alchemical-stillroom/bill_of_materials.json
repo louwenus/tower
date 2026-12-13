@@ -1,8 +1,16 @@
 {
  "room": "02-alchemical-stillroom",
- "totalBlocks": 865,
+ "totalBlocks": 1643,
  "microblockParts": 42,
  "items": [
+  {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "material": null,
+   "count": 727,
+   "stacks": 12,
+   "display": "Greatwood Log"
+  },
   {
    "reg": "minecraft:planks",
    "meta": 5,
@@ -31,9 +39,17 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "material": null,
-   "count": 92,
+   "count": 108,
    "stacks": 2,
    "display": "Block of Copper"
+  },
+  {
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "material": null,
+   "count": 98,
+   "stacks": 2,
+   "display": "Block of Bronze"
   },
   {
    "reg": "Thaumcraft:blockCosmeticOpaque",
@@ -52,14 +68,6 @@
    "display": "Block of Copper"
   },
   {
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "material": null,
-   "count": 69,
-   "stacks": 2,
-   "display": "Block of Bronze"
-  },
-  {
    "reg": "ForgeMicroblock:TConstruct_MetalBlock",
    "meta": 3,
    "material": "microblock cover x2/8 material TConstruct:MetalBlock@3",
@@ -71,7 +79,7 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "material": null,
-   "count": 16,
+   "count": 22,
    "stacks": 1,
    "display": "Nether Bricks"
   },

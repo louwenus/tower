@@ -1,8 +1,16 @@
 {
  "room": "06-boilerworks-engine-room",
- "totalBlocks": 881,
+ "totalBlocks": 1646,
  "microblockParts": 39,
  "items": [
+  {
+   "reg": "minecraft:log2",
+   "meta": 1,
+   "material": null,
+   "count": 704,
+   "stacks": 11,
+   "display": "Dark Oak Log"
+  },
   {
    "reg": "TConstruct:Smeltery",
    "meta": 2,
@@ -15,7 +23,7 @@
    "reg": "gregtech:gt.blockcasings",
    "meta": 10,
    "material": null,
-   "count": 293,
+   "count": 299,
    "stacks": 5,
    "display": "Bronze Plated Bricks"
   },
@@ -23,16 +31,16 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "material": null,
-   "count": 64,
-   "stacks": 1,
+   "count": 94,
+   "stacks": 2,
    "display": "Block of Copper"
   },
   {
    "reg": "chisel:iron_block",
    "meta": 6,
    "material": null,
-   "count": 60,
-   "stacks": 1,
+   "count": 85,
+   "stacks": 2,
    "display": "Iron Block"
   },
   {

@@ -1,8 +1,16 @@
 {
  "room": "11-essentia-relay",
- "totalBlocks": 865,
+ "totalBlocks": 1639,
  "microblockParts": 42,
  "items": [
+  {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "material": null,
+   "count": 721,
+   "stacks": 12,
+   "display": "Greatwood Log"
+  },
   {
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
@@ -15,7 +23,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "material": null,
-   "count": 249,
+   "count": 255,
    "stacks": 4,
    "display": "Arcane Stone Bricks"
   },
@@ -23,7 +31,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "material": null,
-   "count": 164,
+   "count": 191,
    "stacks": 3,
    "display": "Thaumium Block"
   },
@@ -31,8 +39,8 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "material": null,
-   "count": 113,
-   "stacks": 2,
+   "count": 133,
+   "stacks": 3,
    "display": "Block of Copper"
   },
   {

@@ -1,13 +1,21 @@
 {
  "room": "04-eldritch-archive",
- "totalBlocks": 865,
+ "totalBlocks": 1643,
  "microblockParts": 5,
  "items": [
+  {
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "material": null,
+   "count": 721,
+   "stacks": 12,
+   "display": "Darkwood Wood"
+  },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 11,
    "material": null,
-   "count": 323,
+   "count": 356,
    "stacks": 6,
    "display": "Ancient Stone"
   },
@@ -15,7 +23,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 1,
    "material": null,
-   "count": 294,
+   "count": 312,
    "stacks": 5,
    "display": "Obsidian Tile"
   },
@@ -23,7 +31,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 12,
    "material": null,
-   "count": 169,
+   "count": 175,
    "stacks": 3,
    "display": "Ancient Rock"
   },

@@ -1,13 +1,14 @@
 # Bill of material — 05-thaumium-workshop (Thaumium Workshop)
 
-Total plan blocks: **889** · microblock trim parts: **121**
+Total plan blocks: **1654** · microblock trim parts: **121**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
+| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 690 | 11 |  |
 | `Thaumcraft:blockWoodenDevice@6` | Greatwood Planks | 354 | 6 |  |
-| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 319 | 5 |  |
+| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 325 | 6 |  |
+| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 171 | 3 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 121 | 2 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 102 | 2 |  |
 | `Thaumcraft:blockCosmeticOpaque@0` | Amber Block | 77 | 2 |  |
 | `minecraft:stained_glass@4` | Yellow Stained Glass | 18 | 1 |  |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 7 | 1 |  |

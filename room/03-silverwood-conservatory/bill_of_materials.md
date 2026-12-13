@@ -1,18 +1,18 @@
 # Bill of material — 03-silverwood-conservatory (Silverwood Conservatory)
 
-Total plan blocks: **940** · microblock trim parts: **39**
+Total plan blocks: **1705** · microblock trim parts: **39**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
+| `Botania:livingwood@0` | Livingwood | 759 | 12 |  |
 | `Thaumcraft:blockWoodenDevice@7` | Silverwood Planks | 373 | 6 |  |
 | `Botania:livingrock@1` | Livingrock Brick | 160 | 3 |  |
-| `Botania:livingrock@0` | Livingrock | 114 | 2 |  |
+| `Botania:livingrock@0` | Livingrock | 120 | 2 |  |
 | `Botania:livingwood@1` | Livingwood Planks | 86 | 2 |  |
-| `Botania:livingwood@3` | Framed Livingwood | 63 | 1 |  |
+| `Botania:livingwood@3` | Framed Livingwood | 69 | 2 |  |
 | `Thaumcraft:blockMagicalLeaves@1` | Silverwood Leaves | 53 | 1 |  |
+| `Thaumcraft:blockMagicalLog@1` | Silverwood Log | 50 | 1 |  |
 | `ForgeMicroblock:Forestry_resourceStorage@3` | ForgeMicroblock:Forestry_resourceStorage | 39 | 1 | microblock cover x2/8 material Forestry:resourceStorage@3 |
-| `Botania:livingwood@0` | Livingwood | 30 | 1 |  |
-| `Thaumcraft:blockMagicalLog@1` | Silverwood Log | 26 | 1 |  |
 | `minecraft:stained_glass@0` | White Stained Glass | 18 | 1 |  |
 | `Thaumcraft:blockMetalDevice@8` | Lamp of Growth | 6 | 1 |  |
 | `Botania:livingwood@5` | Glimmering Livingwood | 6 | 1 |  |
