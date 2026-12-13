@@ -47,7 +47,16 @@ for this reason), and each room job is preceded by a warm-up build to absorb fir
 chunk lag. Exterior/ceiling shots in the current batch were taken at night — to refresh
 them in daylight: `/time set day` (optionally `/gamerule doDaylightCycle false`), window
 unminimized near spawn, then:
-`python3 room/tools/render_game.py --origin -411,12,34 --settle 60 --view-settle 20`
+`python3 room/tools/render_game.py --origin -411,2,34`
+(mod ≥1.0.5 waits for builds and teleports safely, so no settle/warm-up workarounds;
+origin y=2 keeps the build at platform level).
+
+**Known mod issue (1.0.7):** pitch≥80 views (ceiling/floorplan) drift after the first
+~3 rooms — the effective eye ends up offset ~9-18 blocks from the requested position
+(build renders at frame edge over the mesa west of the build), while exterior/interior/
+detail views stay correct. Centred ceiling/floorplan renders are kept for 01-03 only;
+for other rooms use the three.js `renders/top.png`/`cutaway.png` for those angles.
+Repro: batch-render rooms in order and compare `game-floorplan.png` of room 03 vs 07.
 
 Texture rule: every reg:meta verified against `../gtnh_blocks.js` + `../gtnh_meta.js` icons +
 `../gtnh_textures.js`; Carpenters blocks verify via their copied material. Build: **11/11 OK,

@@ -54,20 +54,11 @@ def main():
         os.makedirs(os.path.dirname(views_path), exist_ok=True)
         outdir = os.path.join(rdir, "renders", "game_raw")
         # exterior -> cut schematic; floorplan -> plan schematic; rest -> full.
-        # Warm-up job first (full schematic, interior view, discarded): when the
-        # world still shows the previous room's cut build, the first real views
-        # can catch stale client chunks - the warm-up absorbs that lag.
+        # (ScreenshotJob >=1.0.5 waits for the build to finish before screening
+        # and teleports safely, so no warm-up job is needed any more.)
         jobs = [("room.schematic", [v for v in views if v["name"] not in ("exterior", "floorplan")]),
                 ("room-cut.schematic", [v for v in views if v["name"] == "exterior"]),
                 ("room-plan.schematic", [v for v in views if v["name"] == "floorplan"])]
-        warm = [v for v in views if v["name"] == "interior"][:1]
-        if warm:
-            json.dump(warm, open(views_path, "w"), indent=1)
-            subprocess.run([sys.executable, os.path.join(TOWER, "render_schematic.py"),
-                            "--schematic", os.path.join(rdir, "room.schematic"),
-                            "--origin", args.origin, "--views", views_path, "--output", outdir,
-                            "--settle", str(args.settle), "--view-settle", str(args.view_settle)],
-                           capture_output=True, text=True)
         for schematic_name, job_views in jobs:
             if not job_views:
                 continue

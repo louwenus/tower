@@ -44,12 +44,12 @@
    "display": "Canopy Tree Planks"
   },
   {
-   "reg": "ForgeMicroblock:TwilightForest_tile.TFPlank",
-   "meta": 3,
-   "material": "microblock cover x2/8 material TwilightForest:tile.TFPlank@3",
+   "reg": "ForgeMicroblock:minecraft_planks",
+   "meta": 5,
+   "material": "microblock cover x2/8 material minecraft:planks@5",
    "count": 39,
    "stacks": 1,
-   "display": "ForgeMicroblock:TwilightForest_tile.TFPlank"
+   "display": "ForgeMicroblock:minecraft_planks"
   },
   {
    "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
