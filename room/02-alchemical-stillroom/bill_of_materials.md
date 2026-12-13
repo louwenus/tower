@@ -1,13 +1,13 @@
 # Bill of material — 02-alchemical-stillroom (Alchemical Stillroom)
 
-Total plan blocks: **1654** · microblock trim parts: **64**
+Total plan blocks: **1680** · microblock trim parts: **38**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
 | `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 702 | 11 |  |
 | `minecraft:planks@5` | Dark Oak Planks | 169 | 3 |  |
+| `chisel:bronzeblock@5` | Block of Bronze | 157 | 3 |  |
 | `Thaumcraft:blockWoodenDevice@6` | Greatwood Planks | 152 | 3 |  |
-| `chisel:bronzeblock@5` | Block of Bronze | 131 | 3 |  |
 | `Thaumcraft:blockCosmeticSolid@5` | Tallow Block | 131 | 3 |  |
 | `chisel:copperblock@5` | Block of Copper | 123 | 2 |  |
 | `Thaumcraft:blockCosmeticOpaque@1` | Amber Bricks | 92 | 2 |  |
@@ -15,9 +15,7 @@ Total plan blocks: **1654** · microblock trim parts: **64**
 | `ForgeMicroblock:TConstruct_MetalBlock@3` | ForgeMicroblock:TConstruct_MetalBlock | 38 | 1 | microblock cover x2/8 material TConstruct:MetalBlock@3 |
 | `minecraft:stained_glass@1` | Orange Stained Glass | 26 | 1 |  |
 | `minecraft:nether_brick@0` | Nether Bricks | 24 | 1 |  |
-| `ForgeMicroblock:chisel_bronzeblock@5` | ForgeMicroblock:chisel_bronzeblock | 18 | 1 | microblock cover x2/8 material chisel:bronzeblock@5 |
 | `Ztones:lampf@0` | Flat Lamp | 8 | 1 |  |
-| `ForgeMicroblock:minecraft_stained_glass@1` | ForgeMicroblock:minecraft_stained_glass | 8 | 1 | microblock cover x2/8 material minecraft:stained_glass@1 |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies TConstruct:MetalBlock@3 |
 | `Thaumcraft:blockCandle@0` | White Tallow Candle | 4 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 2 | 1 |  |

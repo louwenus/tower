@@ -3630,6 +3630,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 1,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 1,
    "z": -8,
@@ -3798,6 +3807,15 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -4071,6 +4089,15 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -9,
    "y": 1,
    "z": -1,
@@ -4122,6 +4149,15 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -4458,6 +4494,15 @@
    "shape": "cube"
   },
   {
+   "x": 7,
+   "y": 1,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 1,
    "z": 6,
@@ -4473,6 +4518,15 @@
    "reg": "Botania:manaGlass",
    "meta": 0,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -4611,6 +4665,15 @@
    "shape": "cube"
   },
   {
+   "x": 6,
+   "y": 1,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 1,
    "z": 9,
@@ -4743,6 +4806,15 @@
    "reg": "Botania:manaGlass",
    "meta": 0,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5025,6 +5097,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 2,
    "z": -8,
@@ -5193,6 +5274,15 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5556,6 +5646,15 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 2,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -9,
    "y": 2,
    "z": 1,
@@ -5844,6 +5943,15 @@
    "shape": "cube"
   },
   {
+   "x": 7,
+   "y": 2,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 2,
    "z": 6,
@@ -5859,6 +5967,15 @@
    "reg": "Botania:manaGlass",
    "meta": 0,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5997,6 +6114,15 @@
    "shape": "cube"
   },
   {
+   "x": 6,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 2,
    "z": 9,
@@ -6129,6 +6255,15 @@
    "reg": "Botania:manaGlass",
    "meta": 0,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -6525,6 +6660,24 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -6978,6 +7131,15 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 3,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -9,
    "y": 3,
    "z": 1,
@@ -7311,6 +7473,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 3,
    "z": 7,
@@ -7362,6 +7533,24 @@
    "reg": "Botania:livingwood",
    "meta": 1,
    "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -7605,6 +7794,15 @@
    "reg": "Botania:manaGlass",
    "meta": 0,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -8436,6 +8634,15 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 4,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -9,
    "y": 4,
    "z": 1,
@@ -8769,6 +8976,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 4,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 4,
    "z": 7,
@@ -9063,6 +9279,15 @@
    "reg": "Botania:manaGlass",
    "meta": 0,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -9795,6 +10020,15 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 5,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -9,
    "y": 5,
    "z": -1,
@@ -9846,6 +10080,15 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 5,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -10092,6 +10335,15 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 5,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 5,
    "z": 5,
@@ -10155,6 +10407,24 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 5,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -6,
    "y": 5,
    "z": 6,
@@ -10215,6 +10485,15 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -10407,6 +10686,15 @@
    "shape": "cube"
   },
   {
+   "x": -2,
+   "y": 5,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -1,
    "y": 5,
    "z": 9,
@@ -10485,6 +10773,33 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -15241,869 +15556,6 @@
   }
  ],
  "microblocks": [
-  {
-   "x": -2,
-   "y": 5,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 10,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": 10,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": 10,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": 10,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 7,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": 7,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": 7,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": -10,
-   "y": 5,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": -10,
-   "y": 5,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": 1,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 1,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 1,
-   "reg": "Botania:manaGlass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:manaGlass",
-      "meta": 0
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     },
-     {
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": -1
-    }
-   }
-  },
   {
    "x": 0,
    "y": 3,

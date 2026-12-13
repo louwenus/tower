@@ -1,7 +1,7 @@
 {
  "room": "11-essentia-relay",
- "totalBlocks": 1659,
- "microblockParts": 61,
+ "totalBlocks": 1680,
+ "microblockParts": 40,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -21,19 +21,19 @@
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "material": null,
+   "count": 253,
+   "stacks": 4,
+   "display": "Thaumium Block"
+  },
+  {
+   "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "material": null,
    "count": 242,
    "stacks": 4,
    "display": "Arcane Stone Bricks"
-  },
-  {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "material": null,
-   "count": 232,
-   "stacks": 4,
-   "display": "Thaumium Block"
   },
   {
    "reg": "chisel:copperblock",
@@ -58,22 +58,6 @@
    "count": 38,
    "stacks": 1,
    "display": "Yellow Stained Glass"
-  },
-  {
-   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "meta": 4,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
-   "count": 15,
-   "stacks": 1,
-   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid"
-  },
-  {
-   "reg": "ForgeMicroblock:minecraft_stained_glass",
-   "meta": 4,
-   "material": "microblock cover x2/8 material minecraft:stained_glass@4",
-   "count": 6,
-   "stacks": 1,
-   "display": "ForgeMicroblock:minecraft_stained_glass"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",

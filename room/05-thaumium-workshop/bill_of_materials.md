@@ -1,17 +1,16 @@
 # Bill of material — 05-thaumium-workshop (Thaumium Workshop)
 
-Total plan blocks: **1682** · microblock trim parts: **139**
+Total plan blocks: **1714** · microblock trim parts: **107**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
 | `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 689 | 11 |  |
 | `Thaumcraft:blockWoodenDevice@6` | Greatwood Planks | 349 | 6 |  |
 | `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 299 | 5 |  |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 191 | 3 |  |
-| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 129 | 3 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
+| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 223 | 4 |  |
+| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 107 | 2 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
 | `Thaumcraft:blockCosmeticOpaque@0` | Amber Block | 97 | 2 |  |
 | `minecraft:stained_glass@4` | Yellow Stained Glass | 31 | 1 |  |
-| `ForgeMicroblock:minecraft_stained_glass@4` | ForgeMicroblock:minecraft_stained_glass | 10 | 1 | microblock cover x2/8 material minecraft:stained_glass@4 |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@4 |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 6 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 4 | 1 |  |

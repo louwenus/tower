@@ -354,28 +354,17 @@ function buildRoom(spec, tower) {
         if (inSpan && glassMat) {
           const e = { reg: glassMat.reg, meta: glassMat.meta, role: 'windowGlassCavity', shape: shapeOf(glassMat.reg, glassMat.meta) };
           set(x, y, z, e);
-        } else if (edge && glassMat) {
-          const corners = [];
-          for (let b = 0; b < 8; b++) {
-            const dxc = (b & 1) ? 0.5 : -0.5, dzc = (b & 4) ? 0.5 : -0.5;
-            const cpt = pt + perpx * dxc + perpz * dzc;
-            corners.push(cpt >= lo && cpt <= hi ? { reg: glassMat.reg, meta: glassMat.meta } : { reg: isoMat.reg, meta: isoMat.meta });
-          }
-          micro.push({ x, y, z, reg: glassMat.reg, meta: glassMat.meta, role: 'windowEdgeSplit',
-            part: { type: 'corners', corners } });
         } else if (edge) {
-          const sgn = pt > hi ? -1 : 1;
-          let fdx = Math.round(perpx * sgn), fdz = Math.round(perpz * sgn);
-          if (!fdx && !fdz) { fdx = Math.abs(perpx) > Math.abs(perpz) ? Math.sign(perpx * sgn) : 0; fdz = fdx ? 0 : Math.sign(perpz * sgn); }
-          micro.push({ x, y, z, reg: isoMat.reg, meta: isoMat.meta, role: 'cableIsolationPanel',
-            part: { type: 'cover', thicknessEighths: 2, face: { dx: fdx, dz: fdz } } });
+          // Full isolation block at the edge cell: glass microblocks checker in-game
+          // for several glass mats (white/mana glass), full blocks always render.
+          const e = { reg: isoMat.reg, meta: isoMat.meta, role: 'cableEdgeIsolation', shape: shapeOf(isoMat.reg, isoMat.meta) };
+          set(x, y, z, e);
         }
       }
       if (inSpan) {
-        if (yLo - 1 >= 1) micro.push({ x, y: yLo - 1, z, reg: isoMat.reg, meta: isoMat.meta, role: 'cableIsolationPanel',
-          part: { type: 'cover', thicknessEighths: 2, face: { dy: 1 } } });
-        if (yHi + 1 <= 5) micro.push({ x, y: yHi + 1, z, reg: isoMat.reg, meta: isoMat.meta, role: 'cableIsolationPanel',
-          part: { type: 'cover', thicknessEighths: 2, face: { dy: -1 } } });
+        const isoE = role => ({ reg: isoMat.reg, meta: isoMat.meta, role, shape: shapeOf(isoMat.reg, isoMat.meta) });
+        if (yLo - 1 >= 1) set(x, yLo - 1, z, isoE('cableIsolation'));
+        if (yHi + 1 <= 5) set(x, yHi + 1, z, isoE('cableIsolation'));
       }
     }
   }

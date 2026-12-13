@@ -3346,6 +3346,33 @@
    "shape": "cube"
   },
   {
+   "x": 2,
+   "y": 1,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 1,
    "z": -9,
@@ -3442,6 +3469,15 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -3679,6 +3715,15 @@
    "shape": "cube"
   },
   {
+   "x": -9,
+   "y": 1,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 1,
    "z": -4,
@@ -3748,6 +3793,15 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -4669,6 +4723,15 @@
    "shape": "cube"
   },
   {
+   "x": 2,
+   "y": 2,
+   "z": -10,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 2,
    "z": -9,
@@ -4855,6 +4918,15 @@
    "reg": "minecraft:stained_glass",
    "meta": 1,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5092,6 +5164,15 @@
    "shape": "cube"
   },
   {
+   "x": -9,
+   "y": 2,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 2,
    "z": -4,
@@ -5161,6 +5242,15 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5839,6 +5929,24 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 2,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -1,
    "y": 2,
    "z": 9,
@@ -6091,6 +6199,15 @@
    "shape": "cube"
   },
   {
+   "x": 2,
+   "y": 3,
+   "z": -10,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 3,
    "z": -9,
@@ -6277,6 +6394,15 @@
    "reg": "minecraft:stained_glass",
    "meta": 1,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -6577,6 +6703,15 @@
    "shape": "cube"
   },
   {
+   "x": -9,
+   "y": 3,
+   "z": -3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -8,
    "y": 3,
    "z": -3,
@@ -6637,6 +6772,15 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -7297,6 +7441,15 @@
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 3,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 3,
    "z": 9,
@@ -7375,6 +7528,15 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 10,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -7630,6 +7792,33 @@
    "shape": "cube"
   },
   {
+   "x": 2,
+   "y": 4,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 4,
    "z": -9,
@@ -7726,6 +7915,15 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -8746,6 +8944,15 @@
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 4,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 4,
    "z": 9,
@@ -8824,6 +9031,15 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 10,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -10183,6 +10399,24 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -15029,640 +15263,6 @@
   }
  ],
  "microblocks": [
-  {
-   "x": 2,
-   "y": 2,
-   "z": -10,
-   "reg": "minecraft:stained_glass",
-   "meta": 1,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": -10,
-   "reg": "minecraft:stained_glass",
-   "meta": 1,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 2,
-   "y": 4,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 4,
-   "y": 4,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 4,
-   "y": 4,
-   "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -8,
-   "reg": "minecraft:stained_glass",
-   "meta": 1,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -8,
-   "reg": "minecraft:stained_glass",
-   "meta": 1,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": 9,
-   "reg": "minecraft:stained_glass",
-   "meta": 1,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 4,
-   "z": 9,
-   "reg": "minecraft:stained_glass",
-   "meta": 1,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": 10,
-   "reg": "minecraft:stained_glass",
-   "meta": 1,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 4,
-   "z": 10,
-   "reg": "minecraft:stained_glass",
-   "meta": 1,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 1
-     },
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": -4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
   {
    "x": 0,
    "y": 3,

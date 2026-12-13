@@ -1,20 +1,18 @@
 # Bill of material — 01-astral-observatory (Astral Observatory)
 
-Total plan blocks: **1680** · microblock trim parts: **108**
+Total plan blocks: **1713** · microblock trim parts: **75**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
 | `Thaumcraft:blockMagicalLog@1` | Silverwood Log | 696 | 11 |  |
 | `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 299 | 5 |  |
-| `Ztones:tile.crayBlock@9` | Cray ⑨ | 238 | 4 |  |
+| `Ztones:tile.crayBlock@9` | Cray ⑨ | 271 | 5 |  |
 | `minecraft:quartz_block@0` | Block of Quartz | 225 | 4 |  |
 | `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 147 | 3 |  |
 | `ForgeMicroblock:gregtech_gt.blockmetal1@15` | ForgeMicroblock:gregtech_gt.blockmetal1 | 75 | 2 | microblock cover x2/8 material gregtech:gt.blockmetal1@15 |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 36 | 1 |  |
-| `ForgeMicroblock:Ztones_tile.crayBlock@9` | ForgeMicroblock:Ztones_tile.crayBlock | 28 | 1 | microblock cover x2/8 material Ztones:tile.crayBlock@9 |
 | `minecraft:glowstone@0` | Glowstone | 18 | 1 |  |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 8 | 1 |  |
-| `ForgeMicroblock:minecraft_stained_glass@10` | ForgeMicroblock:minecraft_stained_glass | 5 | 1 | microblock cover x2/8 material minecraft:stained_glass@10 |
 | `minecraft:leaves@0` | Oak Leaves | 4 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 2 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@4 |
 | `minecraft:dirt@0` | Dirt | 2 | 1 |  |

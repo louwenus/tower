@@ -1,7 +1,7 @@
 {
  "room": "09-nether-relay-antechamber",
- "totalBlocks": 1653,
- "microblockParts": 64,
+ "totalBlocks": 1681,
+ "microblockParts": 36,
  "items": [
   {
    "reg": "minecraft:log2",
@@ -31,7 +31,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 1,
    "material": null,
-   "count": 157,
+   "count": 185,
    "stacks": 3,
    "display": "Obsidian Tile"
   },
@@ -39,7 +39,7 @@
    "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
    "meta": 1,
    "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1",
-   "count": 54,
+   "count": 36,
    "stacks": 1,
    "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid"
   },
@@ -58,14 +58,6 @@
    "count": 16,
    "stacks": 1,
    "display": "Glowstone"
-  },
-  {
-   "reg": "ForgeMicroblock:minecraft_stained_glass",
-   "meta": 10,
-   "material": "microblock cover x2/8 material minecraft:stained_glass@10",
-   "count": 10,
-   "stacks": 1,
-   "display": "ForgeMicroblock:minecraft_stained_glass"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",

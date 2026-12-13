@@ -1,6 +1,6 @@
 # Bill of material — 08-twilight-lodge (Twilight Lodge)
 
-Total plan blocks: **1672** · microblock trim parts: **68**
+Total plan blocks: **1702** · microblock trim parts: **38**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
@@ -8,12 +8,10 @@ Total plan blocks: **1672** · microblock trim parts: **68**
 | `TwilightForest:tile.TFNagastoneEtched@0` | Etched Nagastone | 242 | 4 |  |
 | `TwilightForest:tile.TFPlank@3` | Darkwood Planks | 223 | 4 |  |
 | `TwilightForest:tile.TFPlank@6` | Minewood Planks | 205 | 4 |  |
-| `TwilightForest:tile.TFPlank@1` | Canopy Tree Planks | 83 | 2 |  |
+| `TwilightForest:tile.TFPlank@1` | Canopy Tree Planks | 113 | 2 |  |
 | `minecraft:glass@0` | Glass | 47 | 1 |  |
 | `TwilightForest:tile.TFNagastoneEtchedMossy@0` | Mossy Etched Nagastone | 46 | 1 |  |
 | `ForgeMicroblock:minecraft_planks@5` | ForgeMicroblock:minecraft_planks | 38 | 1 | microblock cover x2/8 material minecraft:planks@5 |
-| `ForgeMicroblock:TwilightForest_tile.TFPlank@1` | ForgeMicroblock:TwilightForest_tile.TFPlank | 20 | 1 | microblock cover x2/8 material TwilightForest:tile.TFPlank@1 |
-| `ForgeMicroblock:minecraft_glass@0` | ForgeMicroblock:minecraft_glass | 10 | 1 | microblock cover x2/8 material minecraft:glass@0 |
 | `minecraft:glowstone@0` | Glowstone | 8 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 6 | 1 | cablePitDoor copies TwilightForest:tile.TFPlank@3 |
 | `minecraft:iron_bars@0` | Iron Bars | 4 | 1 |  |

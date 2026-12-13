@@ -409,19 +409,15 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": false,
-  "errors": [
-   "micro in no-build spoke",
-   "micro in no-build spoke",
-   "micro in no-build spoke"
-  ],
+  "ok": true,
+  "errors": [],
   "warnings": [
    "angle crowding: tunnel@0 vs window@10 = 10deg (< 45)"
   ]
  },
  "counts": {
-  "blocks": 1661,
-  "microblockParts": 80,
+  "blocks": 1698,
+  "microblockParts": 43,
   "openings": [
    {
     "name": "stairTunnel",

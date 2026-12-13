@@ -3702,6 +3702,24 @@
    "shape": "cube"
   },
   {
+   "x": 5,
+   "y": 1,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 1,
    "z": -8,
@@ -3798,6 +3816,24 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -4077,6 +4113,24 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -4179,6 +4233,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 1,
+   "z": 1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 1,
    "z": 1,
@@ -4305,6 +4368,15 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 1,
+   "z": 4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 1,
    "z": 4,
@@ -4365,6 +4437,15 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -4584,6 +4665,15 @@
    "shape": "cube"
   },
   {
+   "x": 4,
+   "y": 1,
+   "z": 8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 1,
    "z": 8,
@@ -4671,6 +4761,24 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -5259,6 +5367,15 @@
    "shape": "cube"
   },
   {
+   "x": 7,
+   "y": 2,
+   "z": -6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 2,
    "z": -6,
@@ -5484,6 +5601,24 @@
    "shape": "cube"
   },
   {
+   "x": 9,
+   "y": 2,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 2,
    "z": -2,
@@ -5562,6 +5697,15 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5691,6 +5835,15 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 2,
+   "z": 4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 2,
    "z": 4,
@@ -5751,6 +5904,15 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5976,6 +6138,15 @@
    "reg": "minecraft:stained_glass",
    "meta": 10,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -6654,6 +6825,15 @@
    "shape": "cube"
   },
   {
+   "x": 7,
+   "y": 3,
+   "z": -6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 3,
    "z": -6,
@@ -6915,6 +7095,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 3,
+   "z": -1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 3,
    "z": -1,
@@ -6951,6 +7140,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 3,
+   "z": 0,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 3,
    "z": 0,
@@ -7173,6 +7371,15 @@
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
    "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -7236,6 +7443,15 @@
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
    "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -7452,6 +7668,15 @@
    "reg": "minecraft:stained_glass",
    "meta": 10,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -7950,6 +8175,24 @@
    "shape": "cube"
   },
   {
+   "x": 5,
+   "y": 4,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 4,
    "z": -8,
@@ -8037,6 +8280,24 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -8901,6 +9162,15 @@
    "reg": "minecraft:stained_glass",
    "meta": 10,
    "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -10353,6 +10623,15 @@
    "shape": "cube"
   },
   {
+   "x": 4,
+   "y": 5,
+   "z": 8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 5,
    "z": 8,
@@ -10422,6 +10701,24 @@
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
    "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -15241,661 +15538,6 @@
   }
  ],
  "microblocks": [
-  {
-   "x": 4,
-   "y": 1,
-   "z": 8,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 4,
-   "y": 5,
-   "z": 8,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": 8,
-   "reg": "minecraft:stained_glass",
-   "meta": 10,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 8,
-   "reg": "minecraft:stained_glass",
-   "meta": 10,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": 8,
-   "reg": "minecraft:stained_glass",
-   "meta": 10,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 9,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 9,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 9,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 4,
-   "y": 5,
-   "z": 9,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -8,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": -8,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -8,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": -8,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -7,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": -7,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -7,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": -7,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 10,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 10,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 10
-     },
-     {
-      "reg": "Ztones:tile.crayBlock",
-      "meta": 9
-     }
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": -2,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": -2,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -2,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": -2,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": -1,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 0,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 1,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": 1,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 4,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 4,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 5,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 6,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 6,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": 6,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    }
-   }
-  },
   {
    "x": 0,
    "y": 2,

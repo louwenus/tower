@@ -3931,6 +3931,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 1,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 1,
    "z": 0,
@@ -4531,6 +4540,15 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 10,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5344,6 +5362,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 2,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 2,
    "z": 0,
@@ -5416,6 +5443,24 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 2,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -8,
    "y": 2,
    "z": 2,
@@ -5458,6 +5503,15 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -5953,6 +6007,15 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 10,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -6757,6 +6820,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 3,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 3,
    "z": 0,
@@ -6772,6 +6844,15 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -7333,6 +7414,24 @@
    "shape": "cube"
   },
   {
+   "x": 2,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 3,
    "z": 9,
@@ -7384,6 +7483,15 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 10,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -8224,6 +8332,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 4,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 4,
    "z": 0,
@@ -8239,6 +8356,15 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 4,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -9547,6 +9673,15 @@
    "shape": "cube"
   },
   {
+   "x": 9,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 10,
    "y": 5,
    "z": -3,
@@ -9592,6 +9727,24 @@
    "shape": "cube"
   },
   {
+   "x": 9,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 5,
    "z": -2,
@@ -9646,6 +9799,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 5,
    "z": -1,
@@ -9754,6 +9916,24 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -8,
    "y": 5,
    "z": 2,
@@ -9796,6 +9976,15 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -15056,503 +15245,6 @@
   }
  ],
  "microblocks": [
-  {
-   "x": -10,
-   "y": 3,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": -10,
-   "y": 5,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 5,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 5,
-   "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 0,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": 0,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 0,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": 0,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "minecraft:stained_glass",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 10,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": 10,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": 10,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
   {
    "x": 0,
    "y": 3,

@@ -3729,6 +3729,24 @@
    "shape": "cube"
   },
   {
+   "x": -7,
+   "y": 1,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 1,
    "z": -7,
@@ -3783,6 +3801,15 @@
    "shape": "cube"
   },
   {
+   "x": 6,
+   "y": 1,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -9,
    "y": 1,
    "z": -6,
@@ -3810,6 +3837,15 @@
    "shape": "cube"
   },
   {
+   "x": 8,
+   "y": 1,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 1,
    "z": -6,
@@ -4068,6 +4104,15 @@
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -4404,6 +4449,15 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 1,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 1,
    "z": 6,
@@ -4446,6 +4500,15 @@
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5016,6 +5079,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 2,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 2,
    "z": -8,
@@ -5160,12 +5232,30 @@
    "shape": "cube"
   },
   {
+   "x": 6,
+   "y": 2,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -9,
    "y": 2,
    "z": -6,
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5187,6 +5277,15 @@
    "shape": "cube"
   },
   {
+   "x": 8,
+   "y": 2,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 2,
    "z": -6,
@@ -5445,6 +5544,15 @@
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -5781,6 +5889,15 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 2,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 2,
    "z": 6,
@@ -5823,6 +5940,15 @@
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -6393,6 +6519,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 3,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 3,
    "z": -8,
@@ -6546,6 +6681,15 @@
    "shape": "cube"
   },
   {
+   "x": 7,
+   "y": 3,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 3,
    "z": -7,
@@ -6570,6 +6714,15 @@
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -6609,6 +6762,15 @@
    "shape": "cube"
   },
   {
+   "x": 7,
+   "y": 3,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 3,
    "z": -6,
@@ -6876,6 +7038,15 @@
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -7212,6 +7383,15 @@
    "shape": "cube"
   },
   {
+   "x": -7,
+   "y": 3,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -6,
    "y": 3,
    "z": 6,
@@ -7272,6 +7452,15 @@
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 1,
    "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -7833,6 +8022,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 4,
+   "z": -8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 4,
    "z": -8,
@@ -8010,6 +8208,15 @@
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -8325,6 +8532,15 @@
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": -1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
    "shape": "cube"
   },
   {
@@ -9399,6 +9615,24 @@
    "shape": "cube"
   },
   {
+   "x": -7,
+   "y": 5,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 5,
    "z": -7,
@@ -9831,6 +10065,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 5,
+   "z": 0,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 5,
    "z": 0,
@@ -9885,6 +10128,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 5,
+   "z": 1,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 5,
    "z": 1,
@@ -9918,6 +10170,24 @@
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 2,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableIsolation",
    "shape": "cube"
   },
   {
@@ -15205,764 +15475,6 @@
   }
  ],
  "microblocks": [
-  {
-   "x": 10,
-   "y": 1,
-   "z": -1,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": -1,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": -1,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": -1,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 5,
-   "z": 0,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 5,
-   "z": 1,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 10,
-   "y": 5,
-   "z": 2,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": -8,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": -8,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": -8,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": 1
-    }
-   }
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -6,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -6,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": -6,
-   "reg": "minecraft:glass",
-   "meta": 0,
-   "role": "windowEdgeSplit",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     },
-     {
-      "reg": "TwilightForest:tile.TFPlank",
-      "meta": 1
-     },
-     {
-      "reg": "minecraft:glass",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": -6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dy": -1
-    }
-   }
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableIsolationPanel",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": -1
-    }
-   }
-  },
   {
    "x": 0,
    "y": 3,

@@ -54,8 +54,9 @@ def main():
         os.makedirs(os.path.dirname(views_path), exist_ok=True)
         outdir = os.path.join(rdir, "renders", "game_raw")
         # exterior -> cut schematic; floorplan -> plan schematic; rest -> full.
-        # (Mod >=1.0.8 fixed the high-view drift; the earlier first-shot lag was
-        # the client being paused on another display - keep the window active.)
+        # Warm-up shot before every job (discarded): the FIRST screenshot of a
+        # job can show the previous build (client chunk/render lag).
+        # (Mod >=1.0.8 fixed the high-view drift; keep the client window active.)
         # Window views each get their own job: as later views in a multi-view job
         # their eye drifted into the wall (anchor = previous view); first-view
         # shots are always correctly placed.
@@ -67,6 +68,12 @@ def main():
         for schematic_name, job_views in jobs:
             if not job_views:
                 continue
+            json.dump(job_views[:1], open(views_path, "w"), indent=1)
+            subprocess.run([sys.executable, os.path.join(TOWER, "render_schematic.py"),
+                            "--schematic", os.path.join(rdir, schematic_name),
+                            "--origin", args.origin, "--views", views_path, "--output", outdir,
+                            "--settle", str(args.settle), "--view-settle", str(args.view_settle)],
+                           capture_output=True, text=True)
             json.dump(job_views, open(views_path, "w"), indent=1)
             cmd = [sys.executable, os.path.join(TOWER, "render_schematic.py"),
                    "--schematic", os.path.join(rdir, schematic_name),
