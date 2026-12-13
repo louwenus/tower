@@ -1,21 +1,21 @@
 {
  "room": "04-eldritch-archive",
- "totalBlocks": 1643,
- "microblockParts": 5,
+ "totalBlocks": 1650,
+ "microblockParts": 24,
  "items": [
   {
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
    "material": null,
-   "count": 721,
-   "stacks": 12,
+   "count": 691,
+   "stacks": 11,
    "display": "Darkwood Wood"
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 11,
    "material": null,
-   "count": 356,
+   "count": 344,
    "stacks": 6,
    "display": "Ancient Stone"
   },
@@ -31,7 +31,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 12,
    "material": null,
-   "count": 175,
+   "count": 174,
    "stacks": 3,
    "display": "Ancient Rock"
   },
@@ -39,7 +39,7 @@
    "reg": "Ztones:tile.crayBlock",
    "meta": 10,
    "material": null,
-   "count": 53,
+   "count": 63,
    "stacks": 1,
    "display": "Cray ⑩"
   },
@@ -47,9 +47,25 @@
    "reg": "minecraft:stained_glass",
    "meta": 10,
    "material": null,
-   "count": 12,
+   "count": 51,
    "stacks": 1,
    "display": "Purple Stained Glass"
+  },
+  {
+   "reg": "ForgeMicroblock:Ztones_tile.crayBlock",
+   "meta": 10,
+   "material": "microblock cover x2/8 material Ztones:tile.crayBlock@10",
+   "count": 16,
+   "stacks": 1,
+   "display": "ForgeMicroblock:Ztones_tile.crayBlock"
+  },
+  {
+   "reg": "ForgeMicroblock:minecraft_stained_glass",
+   "meta": 10,
+   "material": "microblock cover x2/8 material minecraft:stained_glass@10",
+   "count": 7,
+   "stacks": 1,
+   "display": "ForgeMicroblock:minecraft_stained_glass"
   },
   {
    "reg": "minecraft:glowstone",
@@ -60,18 +76,10 @@
    "display": "Glowstone"
   },
   {
-   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "meta": 1,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1",
-   "count": 5,
-   "stacks": 1,
-   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid"
-  },
-  {
    "reg": "Thaumcraft:blockCrystal",
    "meta": 2,
    "material": null,
-   "count": 4,
+   "count": 3,
    "stacks": 1,
    "display": "Water Crystal Cluster"
   },
@@ -82,6 +90,14 @@
    "count": 2,
    "stacks": 1,
    "display": "Carpenter's Door"
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 2,
+   "stacks": 1,
+   "display": "Oak Leaves"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",
@@ -106,6 +122,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Chandelier"
+  },
+  {
+   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "meta": 1,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1",
+   "count": 1,
+   "stacks": 1,
+   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid"
   }
  ]
 }

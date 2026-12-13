@@ -5,7 +5,7 @@
  "mood": "Bright, pale, daylight-drenched conservatory shell. Empty-room finished by checker quartz floor, livingwood beams and sea-lantern insets; no plants/furniture (architecture only).",
  "balcony": {
   "present": true,
-  "relAngleDeg": 180,
+  "relAngleDeg": 50,
   "widthCells": 2,
   "heightCells": 2,
   "passageLook": "Garden terrace: livingrock deck through RG0-RG2, livingwood-plank threshold, livingwood trim at y3 over lintel. 2-wide radial keep-clear spoke. Balcony at 180 sits between the 225 window (45deg) and pit quadrant - checked below."
@@ -13,16 +13,16 @@
  "windows": {
   "count": 3,
   "relAnglesDeg": [
-   225,
-   270,
-   315
+   95,
+   140,
+   185
   ],
   "widthCells": 3,
   "heightCells": 4,
   "sillY": 1
  },
  "cablePit": {
-  "relAngleDeg": 90,
+  "relAngleDeg": 320,
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 1,
@@ -31,7 +31,7 @@
   "frame": "wallTrim"
  },
  "underfloorTrapdoor": {
-  "relAngleDeg": 90,
+  "relAngleDeg": 320,
   "radius": 6,
   "material": "trapdoorMaterial"
  },
@@ -47,15 +47,17 @@
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
+  "angleDeg": 230,
   "relAngleDeg": 0,
-  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
    "reg": "Botania:livingrock",
    "meta": 0,
    "display": "Livingrock",
    "shape": "cube",
    "texture": "botania:livingrock0"
-  }
+  },
+  "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
@@ -190,6 +192,13 @@
    "display": "Livingwood",
    "shape": "cube",
    "texture": "botania:livingwood0"
+  },
+  "railMat": {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "display": "Iron Bars",
+   "shape": "pane",
+   "texture": "minecraft:iron_bars"
   }
  },
  "lighting": [
@@ -197,14 +206,14 @@
    "type": "ceilingInset",
    "mat": "light",
    "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
+    230,
+    275,
+    320,
+    5,
+    50,
+    95,
+    140,
+    185
    ],
    "radius": 6
   },
@@ -212,8 +221,8 @@
    "type": "floorInset",
    "mat": "light",
    "relAnglesDeg": [
-    45,
-    135
+    275,
+    5
    ],
    "radius": 7
   },
@@ -221,8 +230,8 @@
    "type": "sconce",
    "mat": "lightAccent",
    "relAnglesDeg": [
-    45,
-    135
+    275,
+    5
    ],
    "y": 4
   }
@@ -260,17 +269,17 @@
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 230,
    "widthCells": 2
   },
   {
    "type": "balcony",
-   "relAngleDeg": 180,
+   "relAngleDeg": 50,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 90,
+   "relAngleDeg": 320,
    "widthCells": 2
   }
  ],
@@ -289,80 +298,80 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 3,
-  "minLightSpawnable": 3,
-  "spawnableDarkCells": 97,
+  "minLightAnyAir": 4,
+  "minLightSpawnable": 4,
+  "spawnableDarkCells": 91,
   "darkSample": [
    [
-    0,
-    1,
-    -8,
-    7
-   ],
-   [
-    -2,
-    1,
-    -7,
-    6
-   ],
-   [
-    -1,
-    1,
-    -7,
-    7
-   ],
-   [
-    1,
-    1,
-    -7,
-    7
-   ],
-   [
-    2,
-    1,
-    -7,
-    6
-   ],
-   [
-    -4,
-    1,
     -6,
+    1,
+    -4,
+    6
+   ],
+   [
+    -5,
+    1,
+    -4,
     7
    ],
    [
     -3,
     1,
+    -4,
+    7
+   ],
+   [
+    -2,
+    1,
+    -4,
+    7
+   ],
+   [
     -6,
+    1,
+    -3,
+    7
+   ],
+   [
+    -5,
+    1,
+    -3,
+    6
+   ],
+   [
+    -4,
+    1,
+    -3,
+    7
+   ],
+   [
+    -3,
+    1,
+    -3,
     6
    ],
    [
     -2,
     1,
-    -6,
-    7
+    -3,
+    6
    ],
    [
-    2,
+    -1,
     1,
-    -6,
+    -3,
     7
    ],
    [
     3,
     1,
-    -6,
-    6
+    -3,
+    7
    ],
    [
     4,
     1,
-    -6,
-    7
-   ],
-   [
-    -5,
-    1,
-    -5,
+    -3,
     7
    ]
   ],
@@ -393,61 +402,84 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": true,
-  "errors": [],
-  "warnings": []
+  "ok": false,
+  "errors": [
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke"
+  ],
+  "warnings": [
+   "sconce at 5deg lands on opening/air - skipped",
+   "angle crowding: tunnel@0 vs cablePit@320 = 40deg (< 45)"
+  ]
  },
  "counts": {
-  "blocks": 1609,
-  "microblockParts": 30,
+  "blocks": 1675,
+  "microblockParts": 71,
   "openings": [
    {
     "name": "stairTunnel",
-    "relAngleDeg": 0,
+    "relAngleDeg": 230,
+    "angleDeg": 230,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 8
    },
    {
     "name": "balcony",
-    "relAngleDeg": 180,
+    "relAngleDeg": 50,
+    "angleDeg": 50,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 8
    },
    {
-    "name": "window225",
-    "relAngleDeg": 225,
-    "widthCells": 3,
-    "yLo": 1,
-    "yHi": 4,
-    "cells": 15
-   },
-   {
-    "name": "window270",
-    "relAngleDeg": 270,
+    "name": "window95",
+    "relAngleDeg": 95,
+    "angleDeg": 95,
     "widthCells": 3,
     "yLo": 1,
     "yHi": 4,
     "cells": 11
    },
    {
-    "name": "window315",
-    "relAngleDeg": 315,
+    "name": "window140",
+    "relAngleDeg": 140,
+    "angleDeg": 140,
     "widthCells": 3,
     "yLo": 1,
     "yHi": 4,
-    "cells": 15
+    "cells": 13
+   },
+   {
+    "name": "window185",
+    "relAngleDeg": 185,
+    "angleDeg": 185,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 7
    },
    {
     "name": "cablePit",
-    "relAngleDeg": 90,
+    "relAngleDeg": 320,
+    "angleDeg": 320,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
     "cells": 6
+   },
+   {
+    "name": "niche",
+    "relAngleDeg": 5,
+    "angleDeg": 5,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 9
    }
   ]
  },
@@ -458,5 +490,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 225 (45 from balcony), 270 (90 from all), 315 (45 from tunnel). Tunnel lining = Livingrock jambs at rel0. GLOWFLOWER VERDICT: Botania:specialFlower@0 exists in dump with verified icon (botania:flower16) but that is the generic/species-NBT block - no Daybloom/glowflower species is selectable by reg:meta in gtnh_blocks.js/meta dump, so glowflowers are NOT specified (unverifiable species = would violate the verify-everything rule); sea lamps carry the light instead. Commons: Blaze Lamp (lightAccent) is the same beyond-extremely-early Botania tier as sea lamp - keep only 2 sconces; drop to null if Botania is capped strictly at livingrock/livingwood. R2: sea-lantern insets replaced by glowstone (no prismarine). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Chisel copper (livingwood not FMP-registered; copper renders, greenhouse-frame read). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth."
+ "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 225 (45 from balcony), 270 (90 from all), 315 (45 from tunnel). Tunnel lining = Livingrock jambs at rel0. GLOWFLOWER VERDICT: Botania:specialFlower@0 exists in dump with verified icon (botania:flower16) but that is the generic/species-NBT block - no Daybloom/glowflower species is selectable by reg:meta in gtnh_blocks.js/meta dump, so glowflowers are NOT specified (unverifiable species = would violate the verify-everything rule); sea lamps carry the light instead. Commons: Blaze Lamp (lightAccent) is the same beyond-extremely-early Botania tier as sea lamp - keep only 2 sconces; drop to null if Botania is capped strictly at livingrock/livingwood. R2: sea-lantern insets replaced by glowstone (no prismarine). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Chisel copper (livingwood not FMP-registered; copper renders, greenhouse-frame read). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 230deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
 }

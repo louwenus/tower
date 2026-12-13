@@ -5,7 +5,7 @@
  "mood": "Industrious arcane forge-lab; dark metal and warm wood with amber points",
  "balcony": {
   "present": true,
-  "relAngleDeg": 140,
+  "relAngleDeg": 40,
   "widthCells": 2,
   "heightCells": 2,
   "passageLook": "Open 2x2 (y1-y2) with thaumium threshold, greatwood deck outside, brass microblock lintel strip. Radial 2-wide keep-clear."
@@ -13,15 +13,15 @@
  "windows": {
   "count": 2,
   "relAnglesDeg": [
-   70,
-   300
+   330,
+   200
   ],
   "widthCells": 2,
   "heightCells": 3,
   "sillY": 2
  },
  "cablePit": {
-  "relAngleDeg": 230,
+  "relAngleDeg": 130,
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 1,
@@ -30,7 +30,7 @@
   "frame": "wallTrim"
  },
  "underfloorTrapdoor": {
-  "relAngleDeg": 230,
+  "relAngleDeg": 130,
   "radius": 6,
   "material": "trapdoorMaterial"
  },
@@ -46,15 +46,17 @@
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
+  "angleDeg": 260,
   "relAngleDeg": 0,
-  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "display": "Arcane Stone Bricks",
    "shape": "cube",
    "texture": "thaumcraft:arcane_stone"
-  }
+  },
+  "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
@@ -203,6 +205,13 @@
    "display": "Greatwood Log",
    "shape": "cube",
    "texture": "thaumcraft:greatwoodside"
+  },
+  "railMat": {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "display": "Iron Bars",
+   "shape": "pane",
+   "texture": "minecraft:iron_bars"
   }
  },
  "lighting": [
@@ -210,10 +219,10 @@
    "type": "ceilingInset",
    "mat": "light",
    "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
+    305,
+    35,
+    125,
+    215
    ],
    "radius": 5
   },
@@ -221,9 +230,9 @@
    "type": "sconce",
    "mat": "light",
    "relAnglesDeg": [
-    90,
-    180,
-    270
+    350,
+    80,
+    170
    ],
    "y": 4
   },
@@ -231,9 +240,9 @@
    "type": "floorInset",
    "mat": "lightAccent",
    "relAnglesDeg": [
-    45,
-    135,
-    315
+    305,
+    35,
+    215
    ],
    "radius": 7
   }
@@ -284,17 +293,17 @@
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 260,
    "widthCells": 2
   },
   {
    "type": "balcony",
-   "relAngleDeg": 140,
+   "relAngleDeg": 40,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 230,
+   "relAngleDeg": 130,
    "widthCells": 2
   }
  ],
@@ -315,79 +324,79 @@
  "lightingAudit": {
   "minLightAnyAir": 3,
   "minLightSpawnable": 3,
-  "spawnableDarkCells": 70,
+  "spawnableDarkCells": 86,
   "darkSample": [
    [
+    0,
+    1,
+    -8,
+    7
+   ],
+   [
     -2,
+    1,
+    -7,
+    6
+   ],
+   [
+    -1,
     1,
     -7,
     7
    ],
    [
-    -4,
+    -2,
     1,
     -6,
     7
    ],
    [
+    -1,
+    1,
+    -5,
+    7
+   ],
+   [
+    0,
+    1,
+    -4,
+    7
+   ],
+   [
+    -1,
+    1,
     -3,
-    1,
-    -6,
-    6
-   ],
-   [
-    -2,
-    1,
-    -6,
-    6
-   ],
-   [
-    -1,
-    1,
-    -6,
     7
    ],
    [
-    -5,
+    0,
     1,
-    -5,
-    7
-   ],
-   [
     -3,
+    6
+   ],
+   [
     1,
-    -5,
+    1,
+    -3,
     7
    ],
    [
     -2,
     1,
-    -5,
-    6
-   ],
-   [
-    -1,
-    1,
-    -5,
-    7
-   ],
-   [
-    -6,
-    1,
-    -4,
-    7
-   ],
-   [
     -2,
-    1,
-    -4,
     7
    ],
    [
     -1,
     1,
-    -4,
+    -2,
     6
+   ],
+   [
+    0,
+    1,
+    -2,
+    5
    ]
   ],
   "chandelier": {
@@ -417,53 +426,78 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": true,
-  "errors": [],
-  "warnings": []
+  "ok": false,
+  "errors": [
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke"
+  ],
+  "warnings": [
+   "sconce at 80deg lands on opening/air - skipped",
+   "angle crowding: tunnel@0 vs window@330 = 30deg (< 45)",
+   "angle crowding: tunnel@0 vs balcony@40 = 40deg (< 45)"
+  ]
  },
  "counts": {
-  "blocks": 1654,
-  "microblockParts": 121,
+  "blocks": 1682,
+  "microblockParts": 139,
   "openings": [
    {
     "name": "stairTunnel",
-    "relAngleDeg": 0,
+    "relAngleDeg": 260,
+    "angleDeg": 260,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 8
    },
    {
     "name": "balcony",
-    "relAngleDeg": 140,
+    "relAngleDeg": 40,
+    "angleDeg": 40,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 8
+    "cells": 9
    },
    {
-    "name": "window70",
-    "relAngleDeg": 70,
+    "name": "window330",
+    "relAngleDeg": 330,
+    "angleDeg": 330,
     "widthCells": 2,
     "yLo": 2,
     "yHi": 4,
-    "cells": 8
+    "cells": 7
    },
    {
-    "name": "window300",
-    "relAngleDeg": 300,
-    "widthCells": 2,
+    "name": "window200",
+    "relAngleDeg": 200,
+    "angleDeg": 200,
+    "widthCells": 3,
     "yLo": 2,
-    "yHi": 4,
-    "cells": 8
+    "yHi": 3,
+    "cells": 12
    },
    {
     "name": "cablePit",
-    "relAngleDeg": 230,
+    "relAngleDeg": 130,
+    "angleDeg": 130,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
     "cells": 6
+   },
+   {
+    "name": "niche",
+    "relAngleDeg": 85,
+    "angleDeg": 85,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 9
    }
   ]
  },
@@ -474,5 +508,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; windows70/300 (70/60deg from tunnel, 70/160deg from balcony140, 160/70deg from pit230); balcony140 to pit230 =90deg. Carpenter textures via copied thaumium/greatwood (verified). R2: thaumium cost slashed - floor is now arcane bricks with a thaumium microblock-cover skin (2/8 plates, ~1/4 material per cell); wall trim band likewise arcane with thaumium micro covers; ceiling thaumium rings segmented. Full thaumium only for pilasters/threshold/frames. Amber floor checker replaced by a rune glyph ring. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (Thaumcraft:blockMagicalLog@0), openings framed through bark depth."
+ "notes": "Separations: tunnel0; windows70/300 (70/60deg from tunnel, 70/160deg from balcony140, 160/70deg from pit230); balcony140 to pit230 =90deg. Carpenter textures via copied thaumium/greatwood (verified). R2: thaumium cost slashed - floor is now arcane bricks with a thaumium microblock-cover skin (2/8 plates, ~1/4 material per cell); wall trim band likewise arcane with thaumium micro covers; ceiling thaumium rings segmented. Full thaumium only for pilasters/threshold/frames. Amber floor checker replaced by a rune glyph ring. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (Thaumcraft:blockMagicalLog@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 260deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
 }

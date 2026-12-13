@@ -24,130 +24,171 @@
  "openings": [
   {
    "name": "stairTunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 310,
+   "angleDeg": 310,
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
-   "cells": 7
+   "cells": 9
   },
   {
    "name": "balcony",
-   "relAngleDeg": 90,
+   "relAngleDeg": 40,
+   "angleDeg": 40,
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
-   "cells": 7
+   "cells": 9
   },
   {
-   "name": "window180",
-   "relAngleDeg": 180,
+   "name": "window130",
+   "relAngleDeg": 130,
+   "angleDeg": 130,
    "widthCells": 2,
-   "yLo": 2,
-   "yHi": 4,
-   "cells": 7
-  },
-  {
-   "name": "window315",
-   "relAngleDeg": 315,
-   "widthCells": 2,
-   "yLo": 2,
+   "yLo": 3,
    "yHi": 4,
    "cells": 9
   },
   {
+   "name": "window265",
+   "relAngleDeg": 265,
+   "angleDeg": 265,
+   "widthCells": 3,
+   "yLo": 1,
+   "yHi": 4,
+   "cells": 11
+  },
+  {
    "name": "cablePit",
-   "relAngleDeg": 225,
+   "relAngleDeg": 175,
+   "angleDeg": 175,
    "widthCells": 1,
    "yLo": 1,
    "yHi": 2,
    "cells": 2
+  },
+  {
+   "name": "niche",
+   "relAngleDeg": 220,
+   "angleDeg": 220,
+   "widthCells": 2,
+   "yLo": 2,
+   "yHi": 4,
+   "cells": 9
   }
  ],
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 310,
    "widthCells": 2
   },
   {
    "type": "balcony",
-   "relAngleDeg": 90,
+   "relAngleDeg": 40,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 225,
+   "relAngleDeg": 175,
    "widthCells": 2
   }
  ],
  "blocks": [
   {
-   "x": 0,
+   "x": 11,
    "y": -1,
-   "z": 13,
+   "z": 8,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "balconyCorbel",
    "shape": "cube"
   },
   {
-   "x": 1,
+   "x": 10,
    "y": -1,
-   "z": 13,
+   "z": 9,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "balconyCorbel",
    "shape": "cube"
   },
   {
-   "x": 0,
+   "x": 11,
    "y": -1,
-   "z": 14,
+   "z": 9,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "balconyCorbel",
    "shape": "cube"
   },
   {
-   "x": 1,
+   "x": 12,
    "y": -1,
-   "z": 14,
+   "z": 9,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "balconyCorbel",
    "shape": "cube"
   },
   {
-   "x": 0,
+   "x": 13,
    "y": -1,
-   "z": 15,
+   "z": 9,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "balconyCorbel",
    "shape": "cube"
   },
   {
-   "x": 1,
+   "x": 12,
    "y": -1,
-   "z": 15,
+   "z": 10,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "balconyCorbel",
    "shape": "cube"
   },
   {
-   "x": 0,
+   "x": 13,
    "y": -1,
-   "z": 16,
+   "z": 10,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "balconyCorbel",
    "shape": "cube"
   },
   {
-   "x": 1,
+   "x": 14,
    "y": -1,
-   "z": 16,
+   "z": 10,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": 11,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": 11,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "balconyCorbel",
+   "shape": "cube"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": 12,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "balconyCorbel",
@@ -337,18 +378,18 @@
    "x": 6,
    "y": 0,
    "z": -9,
-   "reg": "Botania:livingwood",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "bark",
+   "role": "threshold",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 0,
    "z": -9,
-   "reg": "Botania:livingwood",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "bark",
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -430,15 +471,33 @@
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "threshold",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 0,
    "z": -8,
-   "reg": "Botania:livingwood",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "bark",
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -508,354 +567,363 @@
    "x": -1,
    "y": 0,
    "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 0,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 0,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 0,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -5,
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 8,
    "role": "floorInsetLight",
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
+   "shape": "cube"
+  },
+  {
    "x": 6,
    "y": 0,
    "z": -5,
@@ -931,15 +999,10 @@
    "x": -4,
    "y": 0,
    "z": -4,
-   "reg": "CarpentersBlocks:blockCarpentersHatch",
-   "meta": 0,
-   "role": "underfloorTrapdoor",
-   "shape": "flat",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "Botania:livingwood",
-    "meta": 1
-   }
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
+   "shape": "cube"
   },
   {
    "x": -3,
@@ -1576,8 +1639,8 @@
    "y": 0,
    "z": -1,
    "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
+   "meta": 1,
+   "role": "wallBase",
    "shape": "cube"
   },
   {
@@ -1585,26 +1648,17 @@
    "y": 0,
    "z": -1,
    "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
+   "meta": 1,
+   "role": "wallBase",
    "shape": "cube"
   },
   {
    "x": 11,
    "y": 0,
    "z": -1,
-   "reg": "Botania:livingrock",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "threshold",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -1638,9 +1692,9 @@
    "x": -7,
    "y": 0,
    "z": 0,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
-   "role": "floorInsetLight",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1784,26 +1838,17 @@
    "y": 0,
    "z": 0,
    "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
+   "meta": 1,
+   "role": "wallBase",
    "shape": "cube"
   },
   {
    "x": 11,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "threshold",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -1846,10 +1891,15 @@
    "x": -6,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
-   "shape": "cube"
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "meta": 0,
+   "role": "underfloorTrapdoor",
+   "shape": "flat",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Botania:livingwood",
+    "meta": 1
+   }
   },
   {
    "x": -5,
@@ -2495,8 +2545,8 @@
    "y": 0,
    "z": 4,
    "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
+   "meta": 0,
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -2557,9 +2607,9 @@
    "x": -4,
    "y": 0,
    "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floor",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -2648,8 +2698,8 @@
    "y": 0,
    "z": 5,
    "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
+   "meta": 0,
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -2657,8 +2707,17 @@
    "y": 0,
    "z": 5,
    "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallBase",
+   "meta": 0,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 5,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -2806,12 +2865,30 @@
    "shape": "cube"
   },
   {
+   "x": 7,
+   "y": 0,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 0,
    "z": 6,
-   "reg": "Botania:livingwood",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "bark",
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -2935,18 +3012,27 @@
    "x": 8,
    "y": 0,
    "z": 7,
-   "reg": "Botania:livingwood",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "bark",
+   "role": "threshold",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 0,
    "z": 7,
-   "reg": "Botania:livingwood",
+   "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "bark",
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
    "shape": "cube"
   },
   {
@@ -3008,8 +3094,8 @@
    "y": 0,
    "z": 8,
    "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
+   "meta": 1,
+   "role": "wallBase",
    "shape": "cube"
   },
   {
@@ -3046,6 +3132,33 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
    "shape": "cube"
   },
   {
@@ -3089,8 +3202,8 @@
    "y": 0,
    "z": 9,
    "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
+   "meta": 1,
+   "role": "wallBase",
    "shape": "cube"
   },
   {
@@ -3098,8 +3211,8 @@
    "y": 0,
    "z": 9,
    "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
+   "meta": 1,
+   "role": "wallBase",
    "shape": "cube"
   },
   {
@@ -3130,6 +3243,42 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 0,
    "z": 10,
@@ -3157,24 +3306,6 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 0,
-   "z": 10,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 10,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "threshold",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 0,
    "z": 10,
@@ -3199,6 +3330,33 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
    "shape": "cube"
   },
   {
@@ -3232,18 +3390,18 @@
    "x": 0,
    "y": 0,
    "z": 11,
-   "reg": "Botania:livingrock",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "threshold",
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 11,
-   "reg": "Botania:livingrock",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "threshold",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -3265,7 +3423,25 @@
    "shape": "cube"
   },
   {
-   "x": 0,
+   "x": 13,
+   "y": 0,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balconyDeckStub",
+   "shape": "cube"
+  },
+  {
+   "x": 14,
    "y": 0,
    "z": 12,
    "reg": "Thaumcraft:blockWoodenDevice",
@@ -3274,90 +3450,144 @@
    "shape": "cube"
   },
   {
-   "x": 1,
-   "y": 0,
-   "z": 12,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "balconyDeckStub",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 13,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "balconyDeckStub",
+   "x": -3,
+   "y": 1,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 1,
-   "y": 0,
-   "z": 13,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "balconyDeckStub",
+   "y": 1,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 0,
-   "z": 14,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "balconyDeckStub",
+   "x": 2,
+   "y": 1,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
-   "x": 1,
-   "y": 0,
-   "z": 14,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "balconyDeckStub",
+   "x": 3,
+   "y": 1,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 0,
-   "z": 15,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "balconyDeckStub",
+   "x": -5,
+   "y": 1,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
-   "x": 1,
-   "y": 0,
-   "z": 15,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "balconyDeckStub",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 16,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "balconyDeckStub",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 16,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "balconyDeckStub",
+   "x": -4,
+   "y": 1,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 1,
-   "z": -11,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -9,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -3366,70 +3596,61 @@
   {
    "x": -2,
    "y": 1,
-   "z": -11,
-   "reg": "Botania:livingwood",
+   "z": -9,
+   "reg": "minecraft:stained_glass",
    "meta": 0,
-   "role": "bark",
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 1,
-   "z": -11,
-   "reg": "Botania:livingwood",
+   "z": -9,
+   "reg": "minecraft:stained_glass",
    "meta": 0,
-   "role": "bark",
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 1,
-   "z": -11,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -9,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -8,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "barkAccent",
    "shape": "cube"
   },
   {
-   "x": 1,
+   "x": -7,
    "y": 1,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": -10,
+   "z": -8,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -3438,52 +3659,79 @@
   {
    "x": -3,
    "y": 1,
-   "z": -10,
+   "z": -8,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
-   "z": -10,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": -7,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
    "shape": "cube"
   },
   {
-   "x": 4,
+   "x": -8,
    "y": 1,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -9,
+   "z": -7,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -3492,241 +3740,412 @@
   {
    "x": -5,
    "y": 1,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": -9,
+   "z": -7,
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
    "shape": "cube"
   },
   {
-   "x": 0,
+   "x": -4,
    "y": 1,
-   "z": -9,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -6,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "wallPilaster",
    "shape": "cube"
   },
   {
-   "x": 1,
+   "x": -5,
    "y": 1,
-   "z": -9,
+   "z": -6,
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
    "shape": "cube"
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 1,
-   "z": -9,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -6,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheSill",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheSill",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 1,
-   "z": -9,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -5,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
    "shape": "cube"
   },
   {
-   "x": 7,
+   "x": 10,
    "y": 1,
-   "z": -9,
+   "z": -5,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "sill",
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheSill",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 1,
-   "z": -8,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 0,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "barkAccent",
    "shape": "cube"
   },
   {
-   "x": -7,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
    "x": -9,
    "y": 1,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingrock",
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 1,
-   "z": -7,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 1,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -3735,16 +4154,7 @@
   {
    "x": -9,
    "y": 1,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -6,
+   "z": 1,
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "role": "cablePitDoor",
@@ -3760,90 +4170,18 @@
    }
   },
   {
-   "x": -5,
+   "x": -8,
    "y": 1,
-   "z": -6,
+   "z": 1,
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
    "shape": "cube"
   },
   {
-   "x": 5,
+   "x": 8,
    "y": 1,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -5,
+   "z": 1,
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
@@ -3852,262 +4190,19 @@
   {
    "x": 9,
    "y": 1,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -4,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -4,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
    "z": 1,
    "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "jamb",
+   "meta": 1,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": 11,
    "y": 1,
    "z": 1,
-   "reg": "Botania:livingrock",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -4186,9 +4281,9 @@
    "x": 7,
    "y": 1,
    "z": 3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -4229,15 +4324,6 @@
   },
   {
    "x": -7,
-   "y": 1,
-   "z": 4,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
    "y": 1,
    "z": 4,
    "reg": "Botania:livingrock",
@@ -4291,30 +4377,12 @@
    "shape": "cube"
   },
   {
-   "x": 6,
-   "y": 1,
-   "z": 5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
    "x": 9,
    "y": 1,
    "z": 5,
    "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -4357,27 +4425,18 @@
    "x": 5,
    "y": 1,
    "z": 6,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 1,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 6,
    "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -4453,24 +4512,6 @@
    "shape": "cube"
   },
   {
-   "x": 8,
-   "y": 1,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 1,
    "z": 8,
@@ -4510,330 +4551,60 @@
    "x": -1,
    "y": 1,
    "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 8,
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
    "shape": "cube"
   },
   {
    "x": 1,
-   "y": 2,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
+   "y": 1,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": 2,
-   "y": 2,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
+   "y": 1,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": 3,
-   "y": 2,
-   "z": -11,
+   "y": 1,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 8,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 2,
-   "z": -10,
+   "x": 8,
+   "y": 1,
+   "z": 8,
    "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": -7,
-   "y": 2,
-   "z": -9,
+   "y": 1,
+   "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -4841,8 +4612,8 @@
   },
   {
    "x": -6,
-   "y": 2,
-   "z": -9,
+   "y": 1,
+   "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -4850,8 +4621,8 @@
   },
   {
    "x": -5,
-   "y": 2,
-   "z": -9,
+   "y": 1,
+   "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -4859,8 +4630,8 @@
   },
   {
    "x": -1,
-   "y": 2,
-   "z": -9,
+   "y": 1,
+   "z": 9,
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
@@ -4868,8 +4639,8 @@
   },
   {
    "x": 0,
-   "y": 2,
-   "z": -9,
+   "y": 1,
+   "z": 9,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "wallPilaster",
@@ -4877,8 +4648,8 @@
   },
   {
    "x": 1,
-   "y": 2,
-   "z": -9,
+   "y": 1,
+   "z": 9,
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
@@ -4886,8 +4657,8 @@
   },
   {
    "x": 5,
-   "y": 2,
-   "z": -9,
+   "y": 1,
+   "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -4895,26 +4666,44 @@
   },
   {
    "x": 6,
-   "y": 2,
-   "z": -9,
+   "y": 1,
+   "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
    "shape": "cube"
   },
   {
-   "x": -8,
-   "y": 2,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
+   "x": 7,
+   "y": 1,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
-   "x": -7,
-   "y": 2,
-   "z": -8,
+   "x": 13,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "planterSoil",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 10,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -4922,71 +4711,170 @@
   },
   {
    "x": -3,
-   "y": 2,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -8,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": -7,
+   "y": 1,
+   "z": 10,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
    "shape": "cube"
   },
   {
-   "x": -8,
+   "x": 3,
+   "y": 1,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "balconyPost",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 11,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "planterSoil",
+   "shape": "cube"
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "balconyRail",
+   "shape": "pane"
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "z": 12,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "balconyPost",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
    "y": 2,
-   "z": -7,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -11,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
@@ -4995,59 +4883,275 @@
   {
    "x": -5,
    "y": 2,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 2,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 2,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": -7,
+   "z": -10,
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "jamb",
    "shape": "cube"
   },
   {
+   "x": -2,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 2,
-   "z": -7,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -9,
    "reg": "minecraft:stained_glass",
    "meta": 0,
    "role": "windowGlass",
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 2,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -9,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
    "x": 8,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
    "y": 2,
    "z": -7,
    "reg": "Botania:livingwood",
@@ -5056,12 +5160,30 @@
    "shape": "cube"
   },
   {
+   "x": 3,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 2,
    "z": -7,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -5074,9 +5196,360 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
    "x": -6,
    "y": 2,
    "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 1,
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "role": "cablePitDoor",
@@ -5092,189 +5565,9 @@
    }
   },
   {
-   "x": -5,
-   "y": 2,
-   "z": -6,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -4,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -4,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 2,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 2,
-   "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -3,
+   "z": 1,
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
@@ -5283,127 +5576,10 @@
   {
    "x": 8,
    "y": 2,
-   "z": -3,
+   "z": 1,
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 2,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 2,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 2,
-   "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 2,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": 0,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -5411,17 +5587,17 @@
    "y": 2,
    "z": 1,
    "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "jamb",
+   "meta": 1,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": 11,
    "y": 2,
    "z": 1,
-   "reg": "Botania:livingrock",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -5430,16 +5606,16 @@
    "z": 2,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 2,
    "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -5500,9 +5676,9 @@
    "x": 7,
    "y": 2,
    "z": 3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -5543,15 +5719,6 @@
   },
   {
    "x": -7,
-   "y": 2,
-   "z": 4,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
    "y": 2,
    "z": 4,
    "reg": "Botania:livingrock",
@@ -5605,30 +5772,12 @@
    "shape": "cube"
   },
   {
-   "x": 6,
-   "y": 2,
-   "z": 5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": 5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
    "x": 9,
    "y": 2,
    "z": 5,
    "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -5662,36 +5811,27 @@
    "x": -5,
    "y": 2,
    "z": 6,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "sill",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 2,
    "z": 6,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 2,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": 6,
    "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -5716,18 +5856,18 @@
    "x": -5,
    "y": 2,
    "z": 7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "sill",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 2,
    "z": 7,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -5764,24 +5904,6 @@
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -5799,7 +5921,7 @@
    "z": 8,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -5824,18 +5946,27 @@
    "x": -1,
    "y": 2,
    "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 2,
    "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -5860,9 +5991,9 @@
    "x": 8,
    "y": 2,
    "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -5871,7 +6002,7 @@
    "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -5880,7 +6011,7 @@
    "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -5896,1689 +6027,15 @@
    "x": -1,
    "y": 2,
    "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": 0,
-   "y": 3,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 0,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
+   "y": 2,
    "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 3,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 4,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 4,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": -11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 4,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 4,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": -9,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": -9,
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "wallPilaster",
@@ -7586,11 +6043,1838 @@
   },
   {
    "x": 1,
+   "y": 2,
+   "z": 9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "planterLeaves",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "balconyPost",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 11,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "z": 11,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "planterLeaves",
+   "shape": "cube"
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "z": 11,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "balconyRail",
+   "shape": "pane"
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "z": 12,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "balconyPost",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -9,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -9,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -8,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -8,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "branchStub",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": 2,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 2,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 2,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": 3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": 3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 3,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 3,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 3,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 3,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 3,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 6,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 11,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -11,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
    "y": 4,
    "z": -9,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -7608,7 +7892,16 @@
    "z": -9,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7633,36 +7926,36 @@
    "x": -3,
    "y": 4,
    "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 4,
    "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 4,
    "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 4,
    "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -7681,6 +7974,24 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -8,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
    "shape": "cube"
   },
   {
@@ -7723,9 +8034,9 @@
    "x": -3,
    "y": 4,
    "z": -7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -7741,18 +8052,18 @@
    "x": 4,
    "y": 4,
    "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -7761,7 +8072,7 @@
    "z": -7,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7770,7 +8081,7 @@
    "z": -7,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7783,7 +8094,52 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 4,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
    "x": -6,
+   "y": 4,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
    "y": 4,
    "z": -6,
    "reg": "Thaumcraft:blockMagicalLog",
@@ -7792,33 +8148,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 4,
-   "z": -6,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
    "x": 9,
    "y": 4,
    "z": -6,
@@ -7846,39 +8175,30 @@
    "shape": "cube"
   },
   {
-   "x": -7,
+   "x": -8,
    "y": 4,
    "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 4,
    "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 4,
    "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -7906,15 +8226,6 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": -4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -7966,9 +8277,9 @@
    "x": -7,
    "y": 4,
    "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
@@ -8049,25 +8360,25 @@
    "z": -1,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -9,
    "y": 4,
    "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 4,
    "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -8095,15 +8406,33 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": -1,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "branchLeaves",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 4,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
    "shape": "cube"
   },
   {
    "x": -9,
    "y": 4,
    "z": 0,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -8125,21 +8454,30 @@
    "shape": "cube"
   },
   {
+   "x": -11,
+   "y": 4,
+   "z": 1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
    "x": -9,
    "y": 4,
    "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 4,
    "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 0,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -8175,16 +8513,16 @@
    "z": 2,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 4,
    "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -8344,9 +8682,9 @@
    "x": -6,
    "y": 4,
    "z": 5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -8398,18 +8736,18 @@
    "x": -6,
    "y": 4,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 4,
    "z": 6,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
@@ -8458,30 +8796,39 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 4,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 4,
    "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 4,
    "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 4,
    "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -8533,18 +8880,27 @@
    "x": -8,
    "y": 4,
    "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "jamb",
    "shape": "cube"
   },
   {
-   "x": -7,
+   "x": -6,
    "y": 4,
    "z": 8,
-   "reg": "Botania:livingwood",
+   "reg": "minecraft:stained_glass",
    "meta": 0,
-   "role": "bark",
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
@@ -8620,30 +8976,12 @@
    "shape": "cube"
   },
   {
-   "x": -7,
-   "y": 4,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -5,
    "y": 4,
    "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -8818,6 +9156,15 @@
    "shape": "cube"
   },
   {
+   "x": 1,
+   "y": 4,
+   "z": 12,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "branchStub",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 5,
    "z": -11,
@@ -8832,7 +9179,7 @@
    "z": -11,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -8841,16 +9188,16 @@
    "z": -11,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 5,
    "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "barkAccent",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -8963,51 +9310,6 @@
   },
   {
    "x": -1,
-   "y": 5,
-   "z": -9,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": -9,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
    "y": 5,
    "z": -9,
    "reg": "Botania:livingwood",
@@ -9016,6 +9318,51 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 5,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
    "x": -8,
    "y": 5,
    "z": -8,
@@ -9046,18 +9393,18 @@
    "x": -2,
    "y": 5,
    "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 5,
    "z": -8,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -9102,16 +9449,16 @@
    "z": -8,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "lintel",
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 5,
    "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
    "shape": "cube"
   },
   {
@@ -9226,9 +9573,9 @@
    "x": 5,
    "y": 5,
    "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -9349,30 +9696,21 @@
    "shape": "cube"
   },
   {
-   "x": 4,
-   "y": 5,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
    "x": 5,
    "y": 5,
    "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 5,
    "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -9406,31 +9744,31 @@
    "x": -7,
    "y": 5,
    "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheLintel",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 5,
    "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheLintel",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "hangingRingStar",
    "shape": "cube"
   },
   {
    "x": -4,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
    "y": 5,
    "z": -5,
    "reg": "Thaumcraft:blockMagicalLeaves",
@@ -9496,9 +9834,27 @@
    "x": -7,
    "y": 5,
    "z": -4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "nicheLintel",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
    "shape": "cube"
   },
   {
@@ -9745,6 +10101,24 @@
    "shape": "cube"
   },
   {
+   "x": 6,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 5,
    "z": -1,
@@ -9775,18 +10149,18 @@
    "x": -11,
    "y": 5,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "barkAccent",
    "shape": "cube"
   },
   {
    "x": -9,
    "y": 5,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -9817,6 +10191,33 @@
    "shape": "cube"
   },
   {
+   "x": 6,
+   "y": 5,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "hangingRingStar",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 5,
    "z": 0,
@@ -9840,43 +10241,25 @@
    "z": 1,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "lintel",
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -9,
    "y": 5,
    "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 5,
    "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -9940,24 +10323,6 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
    "shape": "cube"
   },
   {
@@ -10115,24 +10480,6 @@
   },
   {
    "x": -5,
-   "y": 5,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
    "y": 5,
    "z": 4,
    "reg": "Thaumcraft:blockMagicalLeaves",
@@ -10288,9 +10635,9 @@
    "x": -5,
    "y": 5,
    "z": 6,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -10322,6 +10669,24 @@
   },
   {
    "x": -1,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "hangingRingStar",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
    "y": 5,
    "z": 6,
    "reg": "Thaumcraft:blockMagicalLeaves",
@@ -10405,18 +10770,18 @@
    "x": -5,
    "y": 5,
    "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 5,
    "z": 7,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "wallUpper",
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -10444,6 +10809,24 @@
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
    "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "hangingRingStar",
    "shape": "cube"
   },
   {
@@ -10515,7 +10898,7 @@
    "z": 8,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -10543,6 +10926,15 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "hangingRing",
    "shape": "cube"
   },
   {
@@ -10596,7 +10988,7 @@
    "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -10605,7 +10997,7 @@
    "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "bark",
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -10786,6 +11178,15 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 13,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "branchLeaves",
    "shape": "cube"
   },
   {
@@ -11440,138 +11841,138 @@
    "x": 0,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 6,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 6,
-   "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 6,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 6,
-   "z": -4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 6,
-   "z": -4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": -4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": -4,
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 8,
    "role": "light",
    "shape": "cube"
   },
   {
+   "x": 1,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 6,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 6,
    "z": -4,
@@ -11638,9 +12039,9 @@
    "x": 4,
    "y": 6,
    "z": -4,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
-   "role": "light",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -11953,9 +12354,9 @@
    "x": 0,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -12124,27 +12525,27 @@
    "x": -1,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -12277,9 +12678,9 @@
    "x": -5,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -12304,45 +12705,45 @@
    "x": -2,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -12367,9 +12768,9 @@
    "x": 5,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -12502,27 +12903,27 @@
    "x": -1,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -12691,9 +13092,9 @@
    "x": 0,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -13006,9 +13407,9 @@
    "x": -4,
    "y": 6,
    "z": 4,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
-   "role": "light",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13078,9 +13479,9 @@
    "x": 4,
    "y": 6,
    "z": 4,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
-   "role": "light",
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13204,9 +13605,9 @@
    "x": 0,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -15453,66 +15854,577 @@
  ],
  "microblocks": [
   {
-   "x": 0,
+   "x": -7,
    "y": 3,
-   "z": -8,
-   "reg": "Forestry:resourceStorage",
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingwood",
    "meta": 3,
-   "role": "microTrim",
+   "role": "cableIsolationPanel",
    "part": {
     "type": "cover",
     "thicknessEighths": 2,
     "face": {
-     "dx": 0,
-     "dz": -1
-    },
-    "against": [
-     0,
-     3,
-     -9
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -10,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -10,
+   "reg": "minecraft:stained_glass",
+   "meta": 0,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 0
+     },
+     {
+      "reg": "Botania:livingwood",
+      "meta": 3
+     }
     ]
    }
   },
   {
    "x": -2,
-   "y": 3,
-   "z": -7,
-   "reg": "Forestry:resourceStorage",
+   "y": 5,
+   "z": -9,
+   "reg": "Botania:livingwood",
    "meta": 3,
-   "role": "microTrim",
+   "role": "cableIsolationPanel",
    "part": {
     "type": "cover",
     "thicknessEighths": 2,
     "face": {
-     "dx": 0,
-     "dz": -1
-    },
-    "against": [
-     -2,
-     3,
-     -8
-    ]
+     "dy": -1
+    }
    }
   },
   {
-   "x": 0,
+   "x": 5,
    "y": 3,
    "z": -8,
-   "reg": "Forestry:resourceStorage",
+   "reg": "Botania:livingwood",
    "meta": 3,
-   "role": "microTrim",
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -8,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
    "part": {
     "type": "cover",
     "thicknessEighths": 2,
     "face": {
      "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -1,
-     3,
-     -8
-    ]
+     "dz": -1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": -1
+    }
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": -1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": -1
+    }
    }
   },
   {
@@ -15621,27 +16533,6 @@
    }
   },
   {
-   "x": 4,
-   "y": 3,
-   "z": -6,
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    },
-    "against": [
-     4,
-     3,
-     -7
-    ]
-   }
-  },
-  {
    "x": -4,
    "y": 3,
    "z": -6,
@@ -15663,6 +16554,27 @@
    }
   },
   {
+   "x": -5,
+   "y": 3,
+   "z": -5,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -6,
+     3,
+     -5
+    ]
+   }
+  },
+  {
    "x": 5,
    "y": 3,
    "z": -5,
@@ -15680,6 +16592,27 @@
      6,
      3,
      -5
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -4,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -7,
+     3,
+     -4
     ]
    }
   },
@@ -15812,6 +16745,69 @@
   {
    "x": 7,
    "y": 3,
+   "z": -1,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     8,
+     3,
+     -1
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 0,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -9,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 0,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     9,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
    "z": 1,
    "reg": "Forestry:resourceStorage",
    "meta": 3,
@@ -15827,27 +16823,6 @@
      8,
      3,
      1
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 2,
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -8,
-     3,
-     2
     ]
    }
   },
@@ -15936,27 +16911,6 @@
    }
   },
   {
-   "x": 6,
-   "y": 3,
-   "z": 4,
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    },
-    "against": [
-     7,
-     3,
-     4
-    ]
-   }
-  },
-  {
    "x": -5,
    "y": 3,
    "z": 5,
@@ -15999,27 +16953,6 @@
    }
   },
   {
-   "x": -4,
-   "y": 3,
-   "z": 6,
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -5,
-     3,
-     6
-    ]
-   }
-  },
-  {
    "x": 4,
    "y": 3,
    "z": 6,
@@ -16037,27 +16970,6 @@
      5,
      3,
      6
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": 6,
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    },
-    "against": [
-     -4,
-     3,
-     7
     ]
    }
   },
@@ -16146,6 +17058,48 @@
    }
   },
   {
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -1,
+     3,
+     8
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     1,
+     3,
+     8
+    ]
+   }
+  },
+  {
    "x": 2,
    "y": 3,
    "z": 7,
@@ -16167,9 +17121,30 @@
    }
   },
   {
-   "x": -7,
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     0,
+     3,
+     9
+    ]
+   }
+  },
+  {
+   "x": -4,
    "y": 1,
-   "z": -1,
+   "z": 6,
    "reg": "Forestry:resourceStorage",
    "meta": 3,
    "role": "microTrim",
@@ -16181,16 +17156,16 @@
      "dz": 0
     },
     "against": [
-     -8,
+     -5,
      1,
-     -1
+     6
     ]
    }
   },
   {
-   "x": -8,
+   "x": -4,
    "y": 1,
-   "z": 0,
+   "z": 6,
    "reg": "Forestry:resourceStorage",
    "meta": 3,
    "role": "microTrim",
@@ -16198,76 +17173,13 @@
     "type": "cover",
     "thicknessEighths": 2,
     "face": {
-     "dx": -1,
-     "dz": 0
+     "dx": 0,
+     "dz": 1
     },
     "against": [
-     -9,
+     -4,
      1,
-     0
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 1,
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -8,
-     1,
-     1
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": -6,
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    },
-    "against": [
-     5,
-     1,
-     -6
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -5,
-   "reg": "Forestry:resourceStorage",
-   "meta": 3,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    },
-    "against": [
-     6,
-     1,
-     -5
+     7
     ]
    }
   }

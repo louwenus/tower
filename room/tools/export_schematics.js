@@ -31,6 +31,8 @@ const MICRO_SLOT = T.SLOT_INDEX.micro;
 const X0 = -18, Y0 = -1, Z0 = -18, W = 37, H = 10, L = 37;   // plan coords -> schematic indices (+18,+1,+18); height includes plenum chandelier at y8
 const OFF = [18, 1, 18];
 const faceMask = f => {
+  if (f.dy > 0) return 0xCC;                   // top corners: panel on top face of this cell
+  if (f.dy < 0) return 0x33;                   // bottom corners: panel on bottom face
   if (f.up) return 0x33;                       // bottom corners (bits 0,1,4,5): cover hugging the top face of the block below
   if (f.dx > 0) return 0xAA; if (f.dx < 0) return 0x55;
   if (f.dz > 0) return 0xF0; return 0x0F;
@@ -75,10 +77,15 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   for (const mc of (plan.microblocks || [])) {
     const i = idx(mc.x, mc.y, mc.z);
     if (occupied.has(i)) { floorSkin.push(mc); continue; }
-    const mask = faceMask(mc.part.face);
+    let mask; const arr = new Array(8).fill(null);
+    if (mc.part.type === 'corners') {
+      mask = 0;
+      mc.part.corners.forEach((c, b) => { if (c) { mask |= (1 << b); arr[b] = { name: c.reg, meta: c.meta }; } });
+    } else {
+      mask = faceMask(mc.part.face);
+      for (let b = 0; b < 8; b++) if (mask & (1 << b)) arr[b] = { name: mc.reg, meta: mc.meta };
+    }
     vox[i] = MICRO_SLOT; met[i] = mask; occupied.add(i);
-    const arr = new Array(8).fill(null);
-    for (let b = 0; b < 8; b++) if (mask & (1 << b)) arr[b] = { name: mc.reg, meta: mc.meta };
     microMaterials.set(i, arr);
     microExported.push(mc);
   }
@@ -114,12 +121,12 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   const ok = root.Width === W && root.Height === H && root.Length === L && nonAir === occupied.size;
   if (!ok) { failures++; console.log('FAIL', roomId, { w: root.Width, h: root.Height, l: root.Length, nonAir, expect: occupied.size }); }
   const detailOp = (plan.openings || []).find(o => o.name === 'balcony') || (plan.openings || []).find(o => o.name.startsWith('window')) || (plan.openings || [])[0];
-  const da = (detailOp ? detailOp.relAngleDeg : 0) * Math.PI / 180;
+  const da = (detailOp ? (detailOp.angleDeg ?? detailOp.relAngleDeg) : 0) * Math.PI / 180;
   // In-game views (ScreenshotJob): camera eye = position, relative to schematic min corner.
   // No quadrant cut exists in-game, so 'exterior' shows the room slice from outside
   // (walls/windows/balcony stub); 'floorplan' is an interior top-down under the ceiling.
   const winOp = (plan.openings || []).find(o => o.name.startsWith('window'));
-  const wRad = (winOp ? winOp.relAngleDeg : 90) * Math.PI / 180;
+  const wRad = (winOp ? (winOp.angleDeg ?? winOp.relAngleDeg) : 90) * Math.PI / 180;
   const wMidY = winOp ? (winOp.yLo + winOp.yHi) / 2 + 0.5 : 3;
   const cameras = [
     Object.assign(camPair('exterior', [21, 17, 21], [0, 2.5, 0]), { fov: 55 }),

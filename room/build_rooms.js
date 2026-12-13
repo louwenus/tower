@@ -178,9 +178,10 @@ function buildRoom(spec, tower) {
 
   // centre disc material varies per room (spec.discMat -> materials key, default floorAccent);
   // the SAME-COLOUR requirement applies to the dyed elevators only (see metadata.elevatorDye).
+  const tunnelAngle = spec.tunnelAngleDeg || 0;   // absolute azimuth of the (experimentally placed) stair tunnel mouth
   const discMatKey = spec.discMat || (spec.floorPattern && spec.floorPattern.accent) || 'floorAccent';
   const discMat = mats[discMatKey] || tower.accentDisc, elevMat = tower.elevator;
-  const spokes = [{ type: 'tunnel', relAngleDeg: 0, widthCells: 2 }];
+  const spokes = [{ type: 'tunnel', relAngleDeg: tunnelAngle, widthCells: 2 }];
   if (spec.balcony && spec.balcony.present) spokes.push({ type: 'balcony', relAngleDeg: spec.balcony.relAngleDeg, widthCells: 2 });
   if (spec.cablePit) spokes.push({ type: 'service', relAngleDeg: spec.cablePit.relAngleDeg, widthCells: 2 });
   const inSpoke = (x, z) => spokes.some(s => sectorHit(x, z, s.relAngleDeg));
@@ -210,10 +211,9 @@ function buildRoom(spec, tower) {
 
   /* walls y1..y5 (RG2) */
   const pilasterCells = new Set();
-  if (wp.pilasterEveryDeg) {
-    for (let a = 0; a < 360; a += wp.pilasterEveryDeg) {
-      const c = nearestCellAt(a, R - 2, 2); if (c) pilasterCells.add(c[0] + ',' + c[1]);
-    }
+  const pilasterAngles = wp.pilasterAnglesDeg || (wp.pilasterEveryDeg ? Array.from({length: 360 / wp.pilasterEveryDeg}, (_, i) => i * wp.pilasterEveryDeg) : []);
+  for (const a of pilasterAngles) {
+    const c = nearestCellAt(a, R - 2, 2); if (c) pilasterCells.add(c[0] + ',' + c[1]);
   }
   const trimRows = new Set(wp.trimRows || []);
   for (let y = 1; y <= 5; y++) for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
@@ -244,7 +244,7 @@ function buildRoom(spec, tower) {
      Interior rooms sit inside it; the tower generator's noisy bark outside RG0 remains generator-side. */
   if (spec.bark && spec.bark.mat) {
     const barkAccentCells = new Set();
-    if (wp.pilasterEveryDeg) for (let a = 0; a < 360; a += wp.pilasterEveryDeg) {
+    for (const a of pilasterAngles) {
       const c = nearestCellAt(a, R, 0); if (c) barkAccentCells.add(c[0] + ',' + c[1]);
     }
     const accentKey = spec.bark.accent || wp.pilaster || 'wallTrim';
@@ -288,15 +288,15 @@ function buildRoom(spec, tower) {
       if (jambMatKey && inSpan && yLo - 1 >= 1) { const e = matEntry(jambMatKey, 'sill'); if (e) set(x, yLo - 1, z, e); }
     }
     if (floorMatKey) for (const [x, z] of cells) { const e = matEntry(floorMatKey, 'threshold'); if (e) set(x, 0, z, e); }
-    openings.push({ name, relAngleDeg: aDeg, widthCells: width, yLo, yHi, cells: cells.length });
+    openings.push({ name, relAngleDeg: aDeg, angleDeg: aDeg, widthCells: width, yLo, yHi, cells: cells.length });
     return cells;
   }
 
-  punch('stairTunnel', 0, 2, 1, 2, 'stairWall', 'stairWall', null);
+  punch('stairTunnel', tunnelAngle, 2, 1, 2, 'stairWall', 'stairWall', null);
   if (spec.balcony && spec.balcony.present) {
     const b = spec.balcony;
     const cells = punch('balcony', b.relAngleDeg, b.widthCells || 2, 1, 2, b.jamb || 'wallTrim', b.threshold || 'floorAccent', null);
-    // deck stub outside bark (RG -1..-3) at y0 + corbels at y-1
+    // deck stub outside bark (RG -1..-5) at y0 + corbels at y-1
     for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
       const rg = RG(x, z); if (rg >= 0 || rg < -5) continue;
       const { pr, pt } = ptPr(x, z, b.relAngleDeg);
@@ -304,11 +304,88 @@ function buildRoom(spec, tower) {
       if (b.deck) { const e = matEntry(b.deck, 'balconyDeckStub'); if (e) set(x, 0, z, e); }
       if (rg <= -2 && b.corbel) { const e = matEntry(b.corbel, 'balconyCorbel'); if (e) set(x, -1, z, e); }
     }
+    // balcony furniture: railing on the outer deck edge, corner posts, planter troughs with leaves at deck corners
+    {
+      for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
+        const rg = RG(x, z);
+        const { pr, pt } = ptPr(x, z, b.relAngleDeg);
+        if (pr <= 0 || pt < -1.5 || pt > 0.5) continue;
+        const isCorner = pt < -1 || pt > 0;
+        if (rg === -5 && get(x, 0, z)) {
+          if (isCorner) {
+            const postMat = b.post || 'bark';
+            for (const yy of [1, 2]) { const e = matEntry(postMat, 'balconyPost'); if (e) set(x, yy, z, e); }
+          } else if (b.rail) {
+            const e = matEntry(b.rail, 'balconyRail'); if (e) set(x, 1, z, e);
+            const e2 = matEntry(b.rail, 'balconyRail'); if (e2) set(x, 2, z, e2);
+          }
+        }
+        if (rg === -4 && isCorner && get(x, 0, z)) {
+          set(x, 1, z, { reg: 'minecraft:dirt', meta: 0, role: 'planterSoil', shape: 'cube' });
+          set(x, 2, z, { reg: 'minecraft:leaves', meta: 0, role: 'planterLeaves', shape: 'cube' });
+        }
+      }
+    }
     void cells;
   }
   const win = spec.windows;
-  if (win) for (const a of win.relAnglesDeg)
-    punch('window' + a, a, win.widthCells || 2, win.sillY || 2, (win.sillY || 2) + (win.heightCells || 2) - 1, win.frame || 'windowFrame', null, win.glass || 'windowGlass');
+  if (win) win.relAnglesDeg.forEach((a, wi) => {
+    const sz = (win.sizes || [])[wi] || {};
+    const sy = sz.sillY ?? (win.sillY || 2), hh = sz.heightCells ?? (win.heightCells || 2), ww = sz.widthCells ?? (win.widthCells || 2);
+    punch('window' + a, a, ww, sy, sy + hh - 1, win.frame || 'windowFrame', null, win.glass || 'windowGlass');
+  });
+
+  /* cable-cavity isolation: glass sits IN the RG1 hole; edge cells split glass/isolation microblocks;
+     panels seal above/below. Balcony/tunnel passages get isolation-only (no glass). */
+  function isolateCavity(aDeg, width, yLo, yHi, glassKey) {
+    const isoKey = spec.cableIso || 'wallTrim';
+    const isoMat = mats[isoKey], glassMat = glassKey ? mats[glassKey] : null;
+    if (!isoMat) { errors.push('cable isolation material missing (' + isoKey + ')'); return; }
+    const lo = width === 1 ? -1 : -1.5, hi = (width === 1 ? 0 : 0.5) + (width - 2);
+    const a = aDeg * D2R, perpx = -Math.sin(a), perpz = Math.cos(a);
+    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+      if (RG(x, z) !== 1) continue;
+      const { pr, pt } = ptPr(x, z, aDeg);
+      if (pr <= 0) continue;
+      const inSpan = pt >= lo && pt <= hi;
+      const edge = !inSpan && pt >= lo - 0.5 && pt <= hi + 0.5;
+      if (!inSpan && !edge) continue;
+      for (let y = yLo; y <= yHi; y++) {
+        if (inSpan && glassMat) {
+          const e = { reg: glassMat.reg, meta: glassMat.meta, role: 'windowGlassCavity', shape: shapeOf(glassMat.reg, glassMat.meta) };
+          set(x, y, z, e);
+        } else if (edge && glassMat) {
+          const corners = [];
+          for (let b = 0; b < 8; b++) {
+            const dxc = (b & 1) ? 0.5 : -0.5, dzc = (b & 4) ? 0.5 : -0.5;
+            const cpt = pt + perpx * dxc + perpz * dzc;
+            corners.push(cpt >= lo && cpt <= hi ? { reg: glassMat.reg, meta: glassMat.meta } : { reg: isoMat.reg, meta: isoMat.meta });
+          }
+          micro.push({ x, y, z, reg: glassMat.reg, meta: glassMat.meta, role: 'windowEdgeSplit',
+            part: { type: 'corners', corners } });
+        } else if (edge) {
+          const sgn = pt > hi ? -1 : 1;
+          let fdx = Math.round(perpx * sgn), fdz = Math.round(perpz * sgn);
+          if (!fdx && !fdz) { fdx = Math.abs(perpx) > Math.abs(perpz) ? Math.sign(perpx * sgn) : 0; fdz = fdx ? 0 : Math.sign(perpz * sgn); }
+          micro.push({ x, y, z, reg: isoMat.reg, meta: isoMat.meta, role: 'cableIsolationPanel',
+            part: { type: 'cover', thicknessEighths: 2, face: { dx: fdx, dz: fdz } } });
+        }
+      }
+      if (inSpan) {
+        if (yLo - 1 >= 1) micro.push({ x, y: yLo - 1, z, reg: isoMat.reg, meta: isoMat.meta, role: 'cableIsolationPanel',
+          part: { type: 'cover', thicknessEighths: 2, face: { dy: 1 } } });
+        if (yHi + 1 <= 5) micro.push({ x, y: yHi + 1, z, reg: isoMat.reg, meta: isoMat.meta, role: 'cableIsolationPanel',
+          part: { type: 'cover', thicknessEighths: 2, face: { dy: -1 } } });
+      }
+    }
+  }
+  if (win) win.relAnglesDeg.forEach((a, wi) => {
+    const sz = (win.sizes || [])[wi] || {};
+    const sy = sz.sillY ?? (win.sillY || 2), hh = sz.heightCells ?? (win.heightCells || 2), ww = sz.widthCells ?? (win.widthCells || 2);
+    isolateCavity(a, ww, sy, sy + hh - 1, win.glass || 'windowGlass');
+  });
+  isolateCavity(tunnelAngle, 2, 1, 2, null);
+  if (spec.balcony && spec.balcony.present) isolateCavity(spec.balcony.relAngleDeg, spec.balcony.widthCells || 2, 1, 2, null);
 
   /* cable pit (RG2 only; RG1 cavity + RG0 bark behind stay) */
   if (spec.cablePit) {
@@ -343,7 +420,57 @@ function buildRoom(spec, tower) {
       warnings.push('cablePit width-1 interval voxelised empty; used nearest RG2 cell ' + c);
       n = yHi - yLo + 1;
     }
-    openings.push({ name: 'cablePit', relAngleDeg: p.relAngleDeg, widthCells: w, yLo, yHi, cells: n });
+    openings.push({ name: 'cablePit', relAngleDeg: p.relAngleDeg, angleDeg: p.relAngleDeg, widthCells: w, yLo, yHi, cells: n });
+  }
+
+  /* display niche: open recess in RG2 backed by a solid RG1 panel (no cavity visibility) */
+  if (spec.niche) {
+    const nch = spec.niche, w = nch.widthCells || 2, yLo = nch.sillY || 2, yHi = yLo + (nch.heightCells || 3) - 1;
+    const lo = w === 1 ? -1 : -1.5, hi = (w === 1 ? 0 : 0.5) + (w - 2);
+    let nCells = 0;
+    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+      const rg = RG(x, z), { pr, pt } = ptPr(x, z, nch.angleDeg);
+      if (pr <= 0) continue;
+      const inSpan = pt >= lo && pt <= hi;
+      if (!inSpan) continue;
+      if (rg === 2) for (let y = yLo; y <= yHi; y++) { del(x, y, z); nCells++; }
+      if (rg === 1) for (let y = yLo; y <= yHi; y++) { const e = matEntry(nch.back || 'wallTrim', 'nicheBack'); if (e) set(x, y, z, e); }
+      if (rg === 2 && nch.frame) {
+        if (yLo - 1 >= 1) { const e = matEntry(nch.frame, 'nicheSill'); if (e) set(x, yLo - 1, z, e); }
+      }
+    }
+    if (nch.frame) for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+      if (RG(x, z) !== 2) continue;
+      const { pr, pt } = ptPr(x, z, nch.angleDeg);
+      if (pr <= 0) continue;
+      const side = (pt > hi && pt <= hi + 1) || (pt < lo && pt >= lo - 1);
+      if (side) for (let y = yLo; y <= yHi; y++) { const e = matEntry(nch.frame, 'nicheJamb'); if (e) set(x, y, z, e); }
+      if (pt >= lo && pt <= hi && yHi + 1 <= 5) { const e = matEntry(nch.frame, 'nicheLintel'); if (e) set(x, yHi + 1, z, e); }
+    }
+    openings.push({ name: 'niche', relAngleDeg: nch.angleDeg, angleDeg: nch.angleDeg, widthCells: w, yLo, yHi, cells: nCells });
+  }
+
+  /* medallion inlays (diamond carving on floor/ceiling, micro-edge precision comes from micro trim system) */
+  for (const inl of (spec.inlays || [])) {
+    const y = inl.layer === 'ceiling' ? 6 : 0;
+    const mm = mats[inl.mat]; if (!mm) { errors.push('inlay material missing ' + inl.mat); continue; }
+    for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
+      if (Math.abs(x - inl.cx) + Math.abs(z - inl.cz) > (inl.r || 2)) continue;
+      const rg = RG(x, z);
+      if (y === 0 && (rg < 3 || Math.hypot(x, z) <= 3)) continue;
+      if (y === 6 && rg < 2) continue;
+      const cur = get(x, y, z);
+      if (cur && (cur.role === 'elevator' || cur.role === 'centreDisc')) continue;
+      set(x, y, z, { reg: mm.reg, meta: mm.meta, role: 'inlay', shape: shapeOf(mm.reg, mm.meta) });
+    }
+  }
+
+  /* exterior branch stubs peeking out of the bark (stair-band conflict to be patched at integration) */
+  for (const br of (spec.branches || [])) {
+    const c1 = nearestCellAt(br.angleDeg, R + 1, -1);
+    if (c1 && !get(c1[0], br.y, c1[1])) { const e = matEntry((spec.bark || {}).mat || 'bark', 'branchStub'); if (e) set(c1[0], br.y, c1[1], e); }
+    const c2 = nearestCellAt(br.angleDeg, R + 2, -2);
+    if (c2 && !get(c2[0], br.y + 1, c2[1])) set(c2[0], br.y + 1, c2[1], { reg: 'minecraft:leaves', meta: 0, role: 'branchLeaves', shape: 'cube' });
   }
 
   /* underfloor trapdoor (Carpenter hatch flush in floor) */
@@ -560,7 +687,7 @@ function buildRoom(spec, tower) {
   }
   for (const mc of micro) {
     if (mc.y >= 1 && mc.y <= 5 && Math.hypot(mc.x, mc.z) <= 3) errors.push('micro in centre disc');
-    if (mc.y >= 1 && inSpoke(mc.x, mc.z)) errors.push('micro in no-build spoke');
+    if (mc.y >= 1 && RG(mc.x, mc.z) >= 3 && inSpoke(mc.x, mc.z)) errors.push('micro in no-build spoke');
   }
   // angular separation report (features vs tunnel=0)
   const feats = [{ n: 'tunnel', a: 0 }];
@@ -646,7 +773,8 @@ for (const spec of specFile.rooms) {
     windows: win0(spec), cablePit: spec.cablePit || null, underfloorTrapdoor: spec.trapdoor || null,
     bark: spec.bark ? { material: matSummary.bark, accent: spec.bark.accent || null,
       note: 'RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring.' } : null,
-    tunnel: { relAngleDeg: 0, note: 'generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement', stairWall: matSummary.stairWall },
+    tunnel: { angleDeg: spec.tunnelAngleDeg || 0, relAngleDeg: 0, note: 'FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.',
+      stairWall: matSummary.stairWall, patchEasiness: spec.tunnelPatch || 'medium: rotate room by delta to align; jambs/lining are parametric per angle' },
     materials: matSummary, lighting: spec.lighting || [],
     patterns: { floor: spec.floorPattern, ceiling: spec.ceilingPattern, wall: spec.wallPattern },
     noBuildSpokes: room.spokes,

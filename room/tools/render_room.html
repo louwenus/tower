@@ -52,7 +52,7 @@ function barkCells(openSet, openings){
   const dOut=bfs(0),out=[];
   const inOpening=(x,y,z)=>{
     for(const o of (openings||[])){ if(o.name==='cablePit')continue;
-      const a=o.relAngleDeg*Math.PI/180, pr=x*Math.cos(a)+z*Math.sin(a), pt=-x*Math.sin(a)+z*Math.cos(a);
+      const a=(o.angleDeg??o.relAngleDeg)*Math.PI/180, pr=x*Math.cos(a)+z*Math.sin(a), pt=-x*Math.sin(a)+z*Math.cos(a);
       const w=o.widthCells||2, lo=w===1?-1:-1.5, hi=w===1?0:0.5+(w-2);
       if(pr>0&&pt>=lo&&pt<=hi&&y>=o.yLo&&y<=o.yHi)return true; }
     return false;
@@ -98,8 +98,9 @@ function buildScene(plan){
   }
   const buckets=new Map();
   const addInst=(reg,meta,shape,rot,item,matReg,matMeta)=>{
-    const upTag=(item&&item.part&&item.part.face&&item.part.face.up)?'|up':'';
-    const k=reg+'@'+meta+'|'+shape+'|'+rot+'|'+(matReg||'')+upTag;
+    const upTag=(item&&item.part&&item.part.face&&(item.part.face.up||item.part.face.dy))?'|flat':'';
+    const cornersTag=(item&&item.part&&item.part.type==='corners')?'|corners':'';
+    const k=reg+'@'+meta+'|'+shape+'|'+rot+'|'+(matReg||'')+upTag+cornersTag;
     let bk=buckets.get(k); if(!bk){bk={reg:matReg||reg,meta:matMeta!=null?matMeta:meta,shape,rot,arr:[]};buckets.set(k,bk);}
     bk.arr.push(item);
   };
@@ -114,19 +115,28 @@ function buildScene(plan){
   for(const mc of (plan.microblocks||[])){
     if(hideCeil&&mc.y>=6)continue;
     if(inCut(mc))continue;
+    if(mc.part&&mc.part.type==='corners'){
+      mc.part.corners.forEach((c,b)=>{ if(c) addInst(c.reg,c.meta,'microCorner',0,Object.assign({},mc,{corner:b}),c.reg,c.meta); });
+      continue;
+    }
     const f=mc.part&&mc.part.face?mc.part.face:{dx:0,dz:1};
-    addInst(mc.reg,mc.meta,'microCover',f.up?0:Math.atan2(f.dx||0,f.dz||0),mc,mc.reg,mc.meta);
+    addInst(mc.reg,mc.meta,'microCover',(f.up||f.dy)?0:Math.atan2(f.dx||0,f.dz||0),mc,mc.reg,mc.meta);
   }
   const mat4=new THREE.Matrix4(),quat=new THREE.Quaternion(),eul=new THREE.Euler(),pos=new THREE.Vector3(),scl=new THREE.Vector3(1,1,1);
   for(const bk of buckets.values()){
-    const isUp = bk.arr[0] && bk.arr[0].part && bk.arr[0].part.face && bk.arr[0].part.face.up;
-    const geom=bk.shape==='microCover'?(isUp?new THREE.BoxGeometry(1,2/8,1):new THREE.BoxGeometry(1,1,2/8)):shapeGeom(bk.shape);
+    const isFlat = bk.arr[0] && bk.arr[0].part && bk.arr[0].part.face && (bk.arr[0].part.face.up||bk.arr[0].part.face.dy);
+    const geom=bk.shape==='microCorner'?new THREE.BoxGeometry(0.5,0.5,0.5)
+      :(bk.shape==='microCover'?(isFlat?new THREE.BoxGeometry(1,2/8,1):new THREE.BoxGeometry(1,1,2/8)):shapeGeom(bk.shape));
     const mesh=new THREE.InstancedMesh(geom,material(bk.reg,bk.meta,''),bk.arr.length);
     mesh.frustumCulled=false;
     bk.arr.forEach((e,i)=>{
       let px=e.x+0.5,py=e.y+yOff(bk.shape),pz=e.z+0.5;
-      if(bk.shape==='microCover'&&e.part&&e.part.face){
-        if(e.part.face.up){ py=e.y+(2/8)/2; }
+      if(bk.shape==='microCorner'){
+        px+=(e.corner&1)?0.25:-0.25; py=e.y+0.5+((e.corner&2)?0.25:-0.25); pz+=(e.corner&4)?0.25:-0.25;
+      }
+      else if(bk.shape==='microCover'&&e.part&&e.part.face){
+        if(e.part.face.dy>0){ py=e.y+1-(2/8)/2; }
+        else if(e.part.face.up||e.part.face.dy<0){ py=e.y+(2/8)/2; }
         else { // panel hugs the wall face of this cell (toward `against`)
           px+= (e.part.face.dx||0)*0.5; pz+= (e.part.face.dz||0)*0.5; py=e.y+0.5;
         }
@@ -147,7 +157,7 @@ function cameraFor(plan){
   if(view==='top'){c.position.set(0,34,0.02);c.lookAt(0,0,0);}
   else if(view==='interior'){c.fov=58;c.position.set(-2.6,3.4,4.2);c.lookAt(9,1.9,-1.2);}
   else if(view==='detail'&&detail){
-    const a=detail.relAngleDeg*Math.PI/180;
+    const a=(detail.angleDeg??detail.relAngleDeg)*Math.PI/180;
     c.position.set(Math.cos(a)*1.8,3.1,Math.sin(a)*1.8);
     c.lookAt(Math.cos(a)*12,2.3,Math.sin(a)*12);
   }

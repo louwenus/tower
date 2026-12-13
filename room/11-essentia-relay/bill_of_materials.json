@@ -1,21 +1,21 @@
 {
  "room": "11-essentia-relay",
- "totalBlocks": 1639,
- "microblockParts": 42,
+ "totalBlocks": 1659,
+ "microblockParts": 61,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "count": 721,
-   "stacks": 12,
+   "count": 698,
+   "stacks": 11,
    "display": "Greatwood Log"
   },
   {
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
    "material": null,
-   "count": 304,
+   "count": 282,
    "stacks": 5,
    "display": "Greatwood Planks"
   },
@@ -23,7 +23,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "material": null,
-   "count": 255,
+   "count": 242,
    "stacks": 4,
    "display": "Arcane Stone Bricks"
   },
@@ -31,15 +31,15 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "material": null,
-   "count": 191,
-   "stacks": 3,
+   "count": 232,
+   "stacks": 4,
    "display": "Thaumium Block"
   },
   {
    "reg": "chisel:copperblock",
    "meta": 5,
    "material": null,
-   "count": 133,
+   "count": 151,
    "stacks": 3,
    "display": "Block of Copper"
   },
@@ -47,7 +47,7 @@
    "reg": "ForgeMicroblock:chisel_copperblock",
    "meta": 5,
    "material": "microblock cover x2/8 material chisel:copperblock@5",
-   "count": 42,
+   "count": 40,
    "stacks": 1,
    "display": "ForgeMicroblock:chisel_copperblock"
   },
@@ -55,25 +55,33 @@
    "reg": "minecraft:stained_glass",
    "meta": 4,
    "material": null,
-   "count": 18,
+   "count": 38,
    "stacks": 1,
    "display": "Yellow Stained Glass"
+  },
+  {
+   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "meta": 4,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
+   "count": 15,
+   "stacks": 1,
+   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid"
+  },
+  {
+   "reg": "ForgeMicroblock:minecraft_stained_glass",
+   "meta": 4,
+   "material": "microblock cover x2/8 material minecraft:stained_glass@4",
+   "count": 6,
+   "stacks": 1,
+   "display": "ForgeMicroblock:minecraft_stained_glass"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
    "meta": 0,
    "material": "cablePitDoor copies TConstruct:MetalBlock@3",
-   "count": 6,
-   "stacks": 1,
-   "display": "Carpenter's Garage Door"
-  },
-  {
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 7,
-   "material": null,
    "count": 4,
    "stacks": 1,
-   "display": "Arcane Lamp"
+   "display": "Carpenter's Garage Door"
   },
   {
    "reg": "minecraft:glowstone",
@@ -82,6 +90,22 @@
    "count": 4,
    "stacks": 1,
    "display": "Glowstone"
+  },
+  {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "material": null,
+   "count": 3,
+   "stacks": 1,
+   "display": "Arcane Lamp"
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 2,
+   "stacks": 1,
+   "display": "Oak Leaves"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",

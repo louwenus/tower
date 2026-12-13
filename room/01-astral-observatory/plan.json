@@ -25,6 +25,7 @@
   {
    "name": "stairTunnel",
    "relAngleDeg": 0,
+   "angleDeg": 0,
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
@@ -33,6 +34,7 @@
   {
    "name": "balcony",
    "relAngleDeg": 150,
+   "angleDeg": 150,
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
@@ -41,6 +43,7 @@
   {
    "name": "window70",
    "relAngleDeg": 70,
+   "angleDeg": 70,
    "widthCells": 2,
    "yLo": 2,
    "yHi": 4,
@@ -49,18 +52,29 @@
   {
    "name": "window310",
    "relAngleDeg": 310,
-   "widthCells": 2,
+   "angleDeg": 310,
+   "widthCells": 3,
    "yLo": 2,
-   "yHi": 4,
-   "cells": 9
+   "yHi": 3,
+   "cells": 13
   },
   {
    "name": "cablePit",
    "relAngleDeg": 240,
+   "angleDeg": 240,
    "widthCells": 1,
    "yLo": 1,
    "yHi": 2,
    "cells": 2
+  },
+  {
+   "name": "niche",
+   "relAngleDeg": 195,
+   "angleDeg": 195,
+   "widthCells": 2,
+   "yLo": 2,
+   "yHi": 4,
+   "cells": 9
   }
  ],
  "noBuildSpokes": [
@@ -1963,9 +1977,9 @@
    "x": 4,
    "y": 0,
    "z": 1,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -2136,7 +2150,7 @@
    "z": 2,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "floorAccent",
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -2145,16 +2159,16 @@
    "z": 2,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "floorAccent",
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": 2,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -2307,16 +2321,16 @@
    "z": 3,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "floorAccent",
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": 3,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -2325,25 +2339,25 @@
    "z": 3,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "floorAccent",
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": 3,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 0,
    "z": 3,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -2487,25 +2501,25 @@
    "z": 4,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "floorAccent",
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -2665,9 +2679,9 @@
    "x": 4,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -3702,7 +3716,7 @@
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
-   "role": "barkAccent",
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -3846,7 +3860,7 @@
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
-   "role": "wallPilaster",
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -3899,8 +3913,8 @@
    "y": 1,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "wallLower",
+   "meta": 4,
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -4051,9 +4065,9 @@
    "x": -8,
    "y": 1,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "wallLower",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "nicheSill",
    "shape": "cube"
   },
   {
@@ -4087,18 +4101,18 @@
    "x": -9,
    "y": 1,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "wallLower",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "nicheSill",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 1,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "wallLower",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "nicheSill",
    "shape": "cube"
   },
   {
@@ -4489,6 +4503,15 @@
    "shape": "cube"
   },
   {
+   "x": -14,
+   "y": 1,
+   "z": 8,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "planterSoil",
+   "shape": "cube"
+  },
+  {
    "x": -8,
    "y": 1,
    "z": 8,
@@ -4576,6 +4599,24 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -15,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "balconyRail",
+   "shape": "pane"
+  },
+  {
+   "x": -13,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "planterSoil",
    "shape": "cube"
   },
   {
@@ -4660,6 +4701,15 @@
    "shape": "cube"
   },
   {
+   "x": -15,
+   "y": 1,
+   "z": 10,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "balconyPost",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 1,
    "z": 10,
@@ -5029,12 +5079,21 @@
    "shape": "cube"
   },
   {
-   "x": 8,
+   "x": 5,
    "y": 2,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "jamb",
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
@@ -5119,21 +5178,39 @@
    "shape": "cube"
   },
   {
+   "x": 6,
+   "y": 2,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 2,
    "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "bark",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 2,
    "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "bark",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -5176,9 +5253,9 @@
    "x": 6,
    "y": 2,
    "z": -6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "jamb",
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
@@ -5230,18 +5307,18 @@
    "x": 6,
    "y": 2,
    "z": -5,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "jamb",
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 2,
    "z": -5,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "wallTrim",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -5322,7 +5399,7 @@
    "z": -3,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "wallTrim",
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
@@ -5331,7 +5408,7 @@
    "z": -3,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "wallTrim",
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
@@ -5380,12 +5457,21 @@
    "shape": "cube"
   },
   {
-   "x": -8,
+   "x": -10,
    "y": 2,
    "z": -2,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "wallTrim",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
@@ -5416,24 +5502,6 @@
    "shape": "cube"
   },
   {
-   "x": -9,
-   "y": 2,
-   "z": -1,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -1,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
    "x": -11,
    "y": 2,
    "z": 0,
@@ -5448,7 +5516,7 @@
    "z": 0,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "wallTrim",
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
@@ -5821,6 +5889,15 @@
    "shape": "cube"
   },
   {
+   "x": -14,
+   "y": 2,
+   "z": 8,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "planterLeaves",
+   "shape": "cube"
+  },
+  {
    "x": -8,
    "y": 2,
    "z": 8,
@@ -5893,6 +5970,15 @@
    "shape": "cube"
   },
   {
+   "x": 4,
+   "y": 2,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 2,
    "z": 8,
@@ -5908,6 +5994,24 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -15,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "balconyRail",
+   "shape": "pane"
+  },
+  {
+   "x": -13,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "planterLeaves",
    "shape": "cube"
   },
   {
@@ -5965,6 +6069,24 @@
    "shape": "cube"
   },
   {
+   "x": 3,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 2,
    "z": 9,
@@ -5989,6 +6111,15 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -15,
+   "y": 2,
+   "z": 10,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "balconyPost",
    "shape": "cube"
   },
   {
@@ -6088,6 +6219,15 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -12,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "branchStub",
    "shape": "cube"
   },
   {
@@ -6343,12 +6483,21 @@
    "shape": "cube"
   },
   {
-   "x": 8,
+   "x": 5,
    "y": 3,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "jamb",
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
@@ -6424,21 +6573,39 @@
    "shape": "cube"
   },
   {
+   "x": 6,
+   "y": 3,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 3,
    "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "bark",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 3,
    "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "role": "bark",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -6481,9 +6648,9 @@
    "x": 6,
    "y": 3,
    "z": -6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "jamb",
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
@@ -6535,18 +6702,18 @@
    "x": 6,
    "y": 3,
    "z": -5,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "jamb",
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": -5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -6625,18 +6792,18 @@
    "x": -8,
    "y": 3,
    "z": -3,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 3,
    "z": -3,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
@@ -6685,12 +6852,21 @@
    "shape": "cube"
   },
   {
-   "x": -8,
+   "x": -10,
    "y": 3,
    "z": -2,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
@@ -6718,24 +6894,6 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -1,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -1,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -6778,9 +6936,9 @@
    "x": -9,
    "y": 3,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "wallPilaster",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
@@ -7288,6 +7446,15 @@
    "shape": "cube"
   },
   {
+   "x": 4,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 3,
    "z": 8,
@@ -7357,6 +7524,24 @@
    "reg": "minecraft:quartz_block",
    "meta": 0,
    "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
@@ -7483,6 +7668,15 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -13,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "branchLeaves",
    "shape": "cube"
   },
   {
@@ -7660,9 +7854,27 @@
    "x": 5,
    "y": 4,
    "z": -9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -9,
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
-   "role": "jamb",
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -7738,12 +7950,21 @@
    "shape": "cube"
   },
   {
+   "x": 7,
+   "y": 4,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 4,
    "z": -8,
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
-   "role": "jamb",
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -7795,27 +8016,27 @@
    "x": 3,
    "y": 4,
    "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "jamb",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 10,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 10,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -7867,9 +8088,9 @@
    "x": 5,
    "y": 4,
    "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 10,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -7878,7 +8099,7 @@
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
-   "role": "jamb",
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -7932,7 +8153,7 @@
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
-   "role": "jamb",
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -8020,18 +8241,18 @@
    "x": -8,
    "y": 4,
    "z": -3,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 4,
    "z": -3,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
@@ -8080,12 +8301,21 @@
    "shape": "cube"
   },
   {
-   "x": -8,
+   "x": -10,
    "y": 4,
    "z": -2,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
@@ -8113,24 +8343,6 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": -1,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": -1,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
    "shape": "cube"
   },
   {
@@ -8683,6 +8895,15 @@
    "shape": "cube"
   },
   {
+   "x": 4,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 4,
    "z": 8,
@@ -8755,6 +8976,24 @@
    "shape": "cube"
   },
   {
+   "x": 3,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 4,
    "z": 9,
@@ -8818,6 +9057,15 @@
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 4,
+   "z": 11,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "branchStub",
+   "shape": "cube"
+  },
+  {
    "x": -3,
    "y": 4,
    "z": 11,
@@ -9064,18 +9312,18 @@
    "x": 6,
    "y": 5,
    "z": -9,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 5,
    "z": -9,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -9154,9 +9402,9 @@
    "x": 7,
    "y": 5,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -9226,18 +9474,18 @@
    "x": 4,
    "y": 5,
    "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "lintel",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 5,
    "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "lintel",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -9289,9 +9537,9 @@
    "x": 5,
    "y": 5,
    "z": -6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "lintel",
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -9507,7 +9755,7 @@
    "z": -2,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "wallTrim",
+   "role": "nicheLintel",
    "shape": "cube"
   },
   {
@@ -9543,7 +9791,7 @@
    "z": -1,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "wallTrim",
+   "role": "nicheLintel",
    "shape": "cube"
   },
   {
@@ -9552,7 +9800,7 @@
    "z": -1,
    "reg": "Ztones:tile.crayBlock",
    "meta": 9,
-   "role": "wallTrim",
+   "role": "nicheLintel",
    "shape": "cube"
   },
   {
@@ -10318,6 +10566,15 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 12,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "branchLeaves",
    "shape": "cube"
   },
   {
@@ -11485,9 +11742,9 @@
    "x": 0,
    "y": 6,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -11656,27 +11913,27 @@
    "x": -1,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 6,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -11836,45 +12093,45 @@
    "x": -2,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -12034,27 +12291,27 @@
    "x": -1,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 6,
    "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -12223,9 +12480,9 @@
    "x": 0,
    "y": 6,
    "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "role": "ceiling",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "inlay",
    "shape": "cube"
   },
   {
@@ -14985,6 +15242,661 @@
  ],
  "microblocks": [
   {
+   "x": 4,
+   "y": 1,
+   "z": 8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -6,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -6,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 10
+     },
+     {
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    }
+   }
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    }
+   }
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    }
+   }
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    }
+   }
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": -1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 0,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    }
+   }
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    }
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    }
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    }
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    }
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    }
+   }
+  },
+  {
    "x": 0,
    "y": 2,
    "z": -8,
@@ -15147,27 +16059,6 @@
     },
     "against": [
      -6,
-     2,
-     -5
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -5,
-   "reg": "gregtech:gt.blockmetal1",
-   "meta": 15,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    },
-    "against": [
-     6,
      2,
      -5
     ]

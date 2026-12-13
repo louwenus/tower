@@ -5,7 +5,7 @@
  "mood": "Hot, heavy, mechanical; warm furnace glow against dark seared walls. Finished empty: rivet bands, pilasters and ceiling firebox ring carry it.",
  "balcony": {
   "present": true,
-  "relAngleDeg": 180,
+  "relAngleDeg": 220,
   "widthCells": 2,
   "heightCells": 2,
   "passageLook": "Pipe-deck: copper deck plates (balconyDeckMat) through RG0-RG2 at y0-y2 opening, iron-rivet threshold at inner face, copper trim band continues over lintel at y3. Radial 2-wide keep-clear spoke from centre disc to opening."
@@ -13,15 +13,15 @@
  "windows": {
   "count": 2,
   "relAnglesDeg": [
-   90,
-   135
+   130,
+   175
   ],
   "widthCells": 2,
   "heightCells": 3,
   "sillY": 2
  },
  "cablePit": {
-  "relAngleDeg": 270,
+  "relAngleDeg": 310,
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 1,
@@ -30,7 +30,7 @@
   "frame": "wallTrim"
  },
  "underfloorTrapdoor": {
-  "relAngleDeg": 270,
+  "relAngleDeg": 310,
   "radius": 6,
   "material": "trapdoorMaterial"
  },
@@ -46,15 +46,17 @@
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
+  "angleDeg": 40,
   "relAngleDeg": 0,
-  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
    "reg": "gregtech:gt.blockcasings",
    "meta": 10,
    "display": "Bronze Plated Bricks",
    "shape": "cube",
    "texture": "gregtech:iconsets/MACHINE_BRONZEPLATEDBRICKS"
-  }
+  },
+  "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
@@ -189,6 +191,13 @@
    "display": "Dark Oak Log",
    "shape": "cube",
    "texture": "minecraft:log_big_oak"
+  },
+  "railMat": {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "display": "Iron Bars",
+   "shape": "pane",
+   "texture": "minecraft:iron_bars"
   }
  },
  "lighting": [
@@ -196,9 +205,9 @@
    "type": "sconce",
    "mat": "light",
    "relAnglesDeg": [
-    45,
-    225,
-    315
+    85,
+    265,
+    355
    ],
    "y": 4
   },
@@ -206,9 +215,9 @@
    "type": "floorInset",
    "mat": "lightAccent",
    "relAnglesDeg": [
-    45,
-    225,
-    315
+    85,
+    265,
+    355
    ],
    "radius": 7
   }
@@ -253,17 +262,17 @@
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 40,
    "widthCells": 2
   },
   {
    "type": "balcony",
-   "relAngleDeg": 180,
+   "relAngleDeg": 220,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 270,
+   "relAngleDeg": 310,
    "widthCells": 2
   }
  ],
@@ -283,80 +292,80 @@
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
   "minLightAnyAir": 0,
-  "minLightSpawnable": 3,
-  "spawnableDarkCells": 90,
+  "minLightSpawnable": 0,
+  "spawnableDarkCells": 91,
   "darkSample": [
    [
-    0,
-    1,
-    -8,
-    5
-   ],
-   [
-    -1,
-    1,
-    -7,
-    7
-   ],
-   [
-    0,
-    1,
-    -7,
-    6
-   ],
-   [
-    1,
-    1,
-    -7,
-    7
-   ],
-   [
-    0,
+    4,
     1,
     -6,
     7
    ],
    [
-    0,
+    -5,
+    1,
+    -5,
+    7
+   ],
+   [
+    3,
+    1,
+    -5,
+    7
+   ],
+   [
+    4,
+    1,
+    -5,
+    6
+   ],
+   [
+    5,
+    1,
+    -5,
+    7
+   ],
+   [
+    -6,
+    1,
+    -4,
+    5
+   ],
+   [
+    -5,
+    1,
+    -4,
+    6
+   ],
+   [
+    -4,
     1,
     -4,
     7
    ],
    [
-    -1,
+    2,
     1,
-    -3,
+    -4,
     7
    ],
    [
-    0,
+    3,
     1,
-    -3,
+    -4,
     6
    ],
    [
+    4,
     1,
+    -4,
+    7
+   ],
+   [
+    -6,
     1,
     -3,
-    7
-   ],
-   [
-    -2,
-    1,
-    -2,
-    7
-   ],
-   [
-    -1,
-    1,
-    -2,
-    6
-   ],
-   [
-    0,
-    1,
-    -2,
-    5
+    4
    ]
   ],
   "chandelier": {
@@ -388,53 +397,76 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": true,
-  "errors": [],
-  "warnings": []
+  "ok": false,
+  "errors": [
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke"
+  ],
+  "warnings": [
+   "sconce at 355deg lands on opening/air - skipped"
+  ]
  },
  "counts": {
-  "blocks": 1646,
-  "microblockParts": 39,
+  "blocks": 1682,
+  "microblockParts": 68,
   "openings": [
    {
     "name": "stairTunnel",
-    "relAngleDeg": 0,
+    "relAngleDeg": 40,
+    "angleDeg": 40,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
-   },
-   {
-    "name": "balcony",
-    "relAngleDeg": 180,
-    "widthCells": 2,
-    "yLo": 1,
-    "yHi": 2,
-    "cells": 7
-   },
-   {
-    "name": "window90",
-    "relAngleDeg": 90,
-    "widthCells": 2,
-    "yLo": 2,
-    "yHi": 4,
-    "cells": 7
-   },
-   {
-    "name": "window135",
-    "relAngleDeg": 135,
-    "widthCells": 2,
-    "yLo": 2,
-    "yHi": 4,
     "cells": 9
    },
    {
+    "name": "balcony",
+    "relAngleDeg": 220,
+    "angleDeg": 220,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 9
+   },
+   {
+    "name": "window130",
+    "relAngleDeg": 130,
+    "angleDeg": 130,
+    "widthCells": 3,
+    "yLo": 2,
+    "yHi": 3,
+    "cells": 13
+   },
+   {
+    "name": "window175",
+    "relAngleDeg": 175,
+    "angleDeg": 175,
+    "widthCells": 2,
+    "yLo": 3,
+    "yHi": 4,
+    "cells": 8
+   },
+   {
     "name": "cablePit",
-    "relAngleDeg": 270,
+    "relAngleDeg": 310,
+    "angleDeg": 310,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
     "cells": 6
+   },
+   {
+    "name": "niche",
+    "relAngleDeg": 355,
+    "angleDeg": 355,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 9
    }
   ]
  },
@@ -445,5 +477,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check (circular): tunnel0, balcony180, pit270 (>=60 from tunnel+balcony), windows 90/135 (>=45 from tunnel/balcony/pit; 135 is exactly 45 from balcony180). Tunnel lining = Bronze Plated Bricks jambs at rel0. Lit furnace meta2 in dump is the lit-front icon; placement facing must be set by builder, otherwise it reads as a plain furnace side - fallback if facing is unsupported: replace 3 floor insets with Copper Lanterns on y1 wall-base cells at same angles (still verified). Carpenters door/hatch copy materials above (verified); their own dump icon is placeholder, textureViaMaterial=true. R2: copper ring/trim now segmented bolted-Chisel copper pieces. Lit-furnace floor insets REMOVED (a furnace facing up in the floor is unplaceable/meaningless) - replaced by flush glowstone grate insets at the same cells (hot-grate read, no facing needed). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (minecraft:log2@1), openings framed through bark depth."
+ "notes": "Angular check (circular): tunnel0, balcony180, pit270 (>=60 from tunnel+balcony), windows 90/135 (>=45 from tunnel/balcony/pit; 135 is exactly 45 from balcony180). Tunnel lining = Bronze Plated Bricks jambs at rel0. Lit furnace meta2 in dump is the lit-front icon; placement facing must be set by builder, otherwise it reads as a plain furnace side - fallback if facing is unsupported: replace 3 floor insets with Copper Lanterns on y1 wall-base cells at same angles (still verified). Carpenters door/hatch copy materials above (verified); their own dump icon is placeholder, textureViaMaterial=true. R2: copper ring/trim now segmented bolted-Chisel copper pieces. Lit-furnace floor insets REMOVED (a furnace facing up in the floor is unplaceable/meaningless) - replaced by flush glowstone grate insets at the same cells (hot-grate read, no facing needed). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (minecraft:log2@1), openings framed through bark depth. R10 fixed-position rework: tunnel at 40deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
 }

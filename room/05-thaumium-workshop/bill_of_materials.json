@@ -1,13 +1,13 @@
 {
  "room": "05-thaumium-workshop",
- "totalBlocks": 1654,
- "microblockParts": 121,
+ "totalBlocks": 1682,
+ "microblockParts": 139,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "count": 690,
+   "count": 689,
    "stacks": 11,
    "display": "Greatwood Log"
   },
@@ -15,7 +15,7 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
    "material": null,
-   "count": 354,
+   "count": 349,
    "stacks": 6,
    "display": "Greatwood Planks"
   },
@@ -23,15 +23,15 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "material": null,
-   "count": 325,
-   "stacks": 6,
+   "count": 299,
+   "stacks": 5,
    "display": "Arcane Stone Bricks"
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "material": null,
-   "count": 171,
+   "count": 191,
    "stacks": 3,
    "display": "Thaumium Block"
   },
@@ -39,15 +39,15 @@
    "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
    "meta": 4,
    "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
-   "count": 121,
-   "stacks": 2,
+   "count": 129,
+   "stacks": 3,
    "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid"
   },
   {
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "material": null,
-   "count": 77,
+   "count": 97,
    "stacks": 2,
    "display": "Amber Block"
   },
@@ -55,17 +55,17 @@
    "reg": "minecraft:stained_glass",
    "meta": 4,
    "material": null,
-   "count": 18,
+   "count": 31,
    "stacks": 1,
    "display": "Yellow Stained Glass"
   },
   {
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 7,
-   "material": null,
-   "count": 7,
+   "reg": "ForgeMicroblock:minecraft_stained_glass",
+   "meta": 4,
+   "material": "microblock cover x2/8 material minecraft:stained_glass@4",
+   "count": 10,
    "stacks": 1,
-   "display": "Arcane Lamp"
+   "display": "ForgeMicroblock:minecraft_stained_glass"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
@@ -76,6 +76,22 @@
    "display": "Carpenter's Garage Door"
   },
   {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "material": null,
+   "count": 6,
+   "stacks": 1,
+   "display": "Arcane Lamp"
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 4,
+   "stacks": 1,
+   "display": "Oak Leaves"
+  },
+  {
    "reg": "minecraft:glowstone",
    "meta": 0,
    "material": null,
@@ -84,12 +100,20 @@
    "display": "Glowstone"
   },
   {
-   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "reg": "minecraft:dirt",
    "meta": 0,
-   "material": "underfloorTrapdoor copies Thaumcraft:blockWoodenDevice@6",
-   "count": 1,
+   "material": null,
+   "count": 2,
    "stacks": 1,
-   "display": "Carpenter's Hatch"
+   "display": "Dirt"
+  },
+  {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "material": null,
+   "count": 2,
+   "stacks": 1,
+   "display": "Iron Bars"
   },
   {
    "reg": "OpenBlocks:elevator",
@@ -98,6 +122,14 @@
    "count": 1,
    "stacks": 1,
    "display": "Elevator"
+  },
+  {
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "meta": 0,
+   "material": "underfloorTrapdoor copies Thaumcraft:blockWoodenDevice@6",
+   "count": 1,
+   "stacks": 1,
+   "display": "Carpenter's Hatch"
   },
   {
    "reg": "ExtraUtilities:chandelier",

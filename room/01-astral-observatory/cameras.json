@@ -330,7 +330,7 @@
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 55,
+  "microExportedAsCorners": 87,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

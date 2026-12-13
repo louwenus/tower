@@ -5,7 +5,7 @@
  "mood": "Bright, botanical, hushed; pale silver wood and stone with green-gold glimmer",
  "balcony": {
   "present": true,
-  "relAngleDeg": 90,
+  "relAngleDeg": 40,
   "widthCells": 2,
   "heightCells": 2,
   "passageLook": "Open 2x2 (y1-y2) with livingrock threshold and silverwood deck outside; livingwood microblock lintel at y3. Radial 2-wide keep-clear; no door leaf."
@@ -13,15 +13,15 @@
  "windows": {
   "count": 2,
   "relAnglesDeg": [
-   180,
-   315
+   130,
+   265
   ],
   "widthCells": 2,
   "heightCells": 3,
   "sillY": 2
  },
  "cablePit": {
-  "relAngleDeg": 225,
+  "relAngleDeg": 175,
   "widthCells": 1,
   "heightCells": 2,
   "sillY": 1,
@@ -30,7 +30,7 @@
   "frame": "wallTrim"
  },
  "underfloorTrapdoor": {
-  "relAngleDeg": 225,
+  "relAngleDeg": 175,
   "radius": 6,
   "material": "trapdoorMaterial"
  },
@@ -46,15 +46,17 @@
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
+  "angleDeg": 310,
   "relAngleDeg": 0,
-  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
    "reg": "Botania:livingrock",
    "meta": 0,
    "display": "Livingrock",
    "shape": "cube",
    "texture": "botania:livingrock0"
-  }
+  },
+  "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
@@ -189,6 +191,13 @@
    "display": "Livingwood",
    "shape": "cube",
    "texture": "botania:livingwood0"
+  },
+  "railMat": {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "display": "Iron Bars",
+   "shape": "pane",
+   "texture": "minecraft:iron_bars"
   }
  },
  "lighting": [
@@ -196,10 +205,10 @@
    "type": "ceilingInset",
    "mat": "light",
    "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
+    355,
+    85,
+    175,
+    265
    ],
    "radius": 5
   },
@@ -207,8 +216,8 @@
    "type": "floorInset",
    "mat": "light",
    "relAnglesDeg": [
-    180,
-    315
+    130,
+    265
    ],
    "radius": 7
   }
@@ -248,17 +257,17 @@
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 310,
    "widthCells": 2
   },
   {
    "type": "balcony",
-   "relAngleDeg": 90,
+   "relAngleDeg": 40,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 225,
+   "relAngleDeg": 175,
    "widthCells": 2
   }
  ],
@@ -277,81 +286,81 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 1,
-  "minLightSpawnable": 1,
-  "spawnableDarkCells": 104,
+  "minLightAnyAir": 4,
+  "minLightSpawnable": 4,
+  "spawnableDarkCells": 107,
   "darkSample": [
    [
-    0,
+    4,
     1,
-    -8,
+    -6,
+    7
+   ],
+   [
+    -5,
+    1,
+    -5,
+    7
+   ],
+   [
+    3,
+    1,
+    -5,
+    7
+   ],
+   [
+    4,
+    1,
+    -5,
+    6
+   ],
+   [
+    5,
+    1,
+    -5,
     5
    ],
    [
-    -2,
+    -6,
     1,
-    -7,
+    -4,
+    5
+   ],
+   [
+    -5,
+    1,
+    -4,
     6
-   ],
-   [
-    -1,
-    1,
-    -7,
-    7
-   ],
-   [
-    0,
-    1,
-    -7,
-    6
-   ],
-   [
-    1,
-    1,
-    -7,
-    7
    ],
    [
     -4,
     1,
-    -6,
+    -4,
     7
    ],
    [
-    -3,
+    2,
     1,
-    -6,
+    -4,
+    7
+   ],
+   [
+    3,
+    1,
+    -4,
     6
    ],
    [
-    -2,
+    4,
     1,
-    -6,
+    -4,
     5
    ],
    [
-    -1,
+    5,
     1,
-    -6,
-    6
-   ],
-   [
-    0,
-    1,
-    -6,
-    7
-   ],
-   [
-    -5,
-    1,
-    -5,
-    7
-   ],
-   [
-    -3,
-    1,
-    -5,
-    7
+    -4,
+    5
    ]
   ],
   "chandelier": {
@@ -381,55 +390,77 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": true,
-  "errors": [],
+  "ok": false,
+  "errors": [
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke"
+  ],
   "warnings": [
-   "cablePit width-1 interval voxelised empty; used nearest RG2 cell -6,-6"
+   "cablePit width-1 interval voxelised empty; used nearest RG2 cell -9,1",
+   "angle crowding: tunnel@0 vs balcony@40 = 40deg (< 45)"
   ]
  },
  "counts": {
-  "blocks": 1705,
-  "microblockParts": 39,
+  "blocks": 1748,
+  "microblockParts": 62,
   "openings": [
    {
     "name": "stairTunnel",
-    "relAngleDeg": 0,
+    "relAngleDeg": 310,
+    "angleDeg": 310,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 9
    },
    {
     "name": "balcony",
-    "relAngleDeg": 90,
+    "relAngleDeg": 40,
+    "angleDeg": 40,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 9
    },
    {
-    "name": "window180",
-    "relAngleDeg": 180,
+    "name": "window130",
+    "relAngleDeg": 130,
+    "angleDeg": 130,
     "widthCells": 2,
-    "yLo": 2,
-    "yHi": 4,
-    "cells": 7
-   },
-   {
-    "name": "window315",
-    "relAngleDeg": 315,
-    "widthCells": 2,
-    "yLo": 2,
+    "yLo": 3,
     "yHi": 4,
     "cells": 9
    },
    {
+    "name": "window265",
+    "relAngleDeg": 265,
+    "angleDeg": 265,
+    "widthCells": 3,
+    "yLo": 1,
+    "yHi": 4,
+    "cells": 11
+   },
+   {
     "name": "cablePit",
-    "relAngleDeg": 225,
+    "relAngleDeg": 175,
+    "angleDeg": 175,
     "widthCells": 1,
     "yLo": 1,
     "yHi": 2,
     "cells": 2
+   },
+   {
+    "name": "niche",
+    "relAngleDeg": 220,
+    "angleDeg": 220,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 9
    }
   ]
  },
@@ -440,5 +471,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Forestry bronze (livingwood is not FMP-registered in this client; bronze renders). Thaumium-family micro keys fixed in tower exporter (tile.*). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth."
+ "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Forestry bronze (livingwood is not FMP-registered in this client; bronze renders). Thaumium-family micro keys fixed in tower exporter (tile.*). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 310deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
 }

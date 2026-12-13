@@ -43,42 +43,42 @@
   {
    "name": "exterior-window",
    "position": [
-    23.81,
+    32.72,
     4.5,
-    33.97
+    9.5
    ],
    "target": [
-    21.42,
+    26.66,
     4,
-    27.4
+    13
    ],
    "direction": [
-    -0.3412,
+    -0.8638,
     -0.0712,
-    -0.9373
+    0.4987
    ],
-   "yawDeg": 160,
+   "yawDeg": 60,
    "pitchDeg": 4.09,
    "fov": 50
   },
   {
    "name": "window-closeup",
    "position": [
-    26.49,
+    29.88,
     4.9,
-    31.56
+    7.29
    ],
    "target": [
-    21.42,
+    26.66,
     4.2,
-    27.4
+    13
    ],
    "direction": [
-    -0.7679,
+    -0.4887,
     -0.1061,
-    -0.6317
+    0.866
    ],
-   "yawDeg": 129.44,
+   "yawDeg": 29.44,
    "pitchDeg": 6.09,
    "fov": 50
   },
@@ -148,21 +148,21 @@
   {
    "name": "detail",
    "position": [
-    16.62,
+    19.38,
     4.1,
     19.16
    ],
    "target": [
-    8.81,
+    27.19,
     3.3,
     25.71
    ],
    "direction": [
-    -0.7637,
+    0.7637,
     -0.0782,
     0.6408
    ],
-   "yawDeg": 50,
+   "yawDeg": -50,
    "pitchDeg": 4.48,
    "fov": 60
   }
@@ -172,7 +172,7 @@
    {
     "x": -4,
     "y": 0,
-    "z": -5,
+    "z": 5,
     "reg": "CarpentersBlocks:blockCarpentersHatch",
     "meta": 0,
     "role": "underfloorTrapdoor",
@@ -184,34 +184,13 @@
     "planCell": [
      14,
      1,
-     13
-    ]
-   },
-   {
-    "x": -6,
-    "y": 1,
-    "z": -6,
-    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "Thaumcraft:blockCosmeticSolid",
-     "meta": 4
-    },
-    "facing": {
-     "dx": 1,
-     "dz": 0
-    },
-    "planCell": [
-     12,
-     2,
-     12
+     23
     ]
    },
    {
     "x": -5,
     "y": 1,
-    "z": -6,
+    "z": 6,
     "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -221,60 +200,18 @@
     },
     "facing": {
      "dx": 0,
-     "dz": 1
+     "dz": -1
     },
     "planCell": [
      13,
      2,
-     12
-    ]
-   },
-   {
-    "x": -6,
-    "y": 1,
-    "z": -5,
-    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "Thaumcraft:blockCosmeticSolid",
-     "meta": 4
-    },
-    "facing": {
-     "dx": 1,
-     "dz": 0
-    },
-    "planCell": [
-     12,
-     2,
-     13
-    ]
-   },
-   {
-    "x": -6,
-    "y": 2,
-    "z": -6,
-    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "Thaumcraft:blockCosmeticSolid",
-     "meta": 4
-    },
-    "facing": {
-     "dx": 1,
-     "dz": 0
-    },
-    "planCell": [
-     12,
-     3,
-     12
+     24
     ]
    },
    {
     "x": -5,
-    "y": 2,
-    "z": -6,
+    "y": 1,
+    "z": 7,
     "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -284,18 +221,18 @@
     },
     "facing": {
      "dx": 0,
-     "dz": 1
+     "dz": -1
     },
     "planCell": [
      13,
-     3,
-     12
+     2,
+     25
     ]
    },
    {
-    "x": -6,
-    "y": 2,
-    "z": -5,
+    "x": -4,
+    "y": 1,
+    "z": 7,
     "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -304,18 +241,81 @@
      "meta": 4
     },
     "facing": {
-     "dx": 1,
-     "dz": 0
+     "dx": 0,
+     "dz": -1
     },
     "planCell": [
-     12,
+     14,
+     2,
+     25
+    ]
+   },
+   {
+    "x": -5,
+    "y": 2,
+    "z": 6,
+    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+    "meta": 0,
+    "role": "cablePitDoor",
+    "material": {
+     "reg": "Thaumcraft:blockCosmeticSolid",
+     "meta": 4
+    },
+    "facing": {
+     "dx": 0,
+     "dz": -1
+    },
+    "planCell": [
+     13,
      3,
-     13
+     24
+    ]
+   },
+   {
+    "x": -5,
+    "y": 2,
+    "z": 7,
+    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+    "meta": 0,
+    "role": "cablePitDoor",
+    "material": {
+     "reg": "Thaumcraft:blockCosmeticSolid",
+     "meta": 4
+    },
+    "facing": {
+     "dx": 0,
+     "dz": -1
+    },
+    "planCell": [
+     13,
+     3,
+     25
+    ]
+   },
+   {
+    "x": -4,
+    "y": 2,
+    "z": 7,
+    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+    "meta": 0,
+    "role": "cablePitDoor",
+    "material": {
+     "reg": "Thaumcraft:blockCosmeticSolid",
+     "meta": 4
+    },
+    "facing": {
+     "dx": 0,
+     "dz": -1
+    },
+    "planCell": [
+     14,
+     3,
+     25
     ]
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 10,
+  "floorSkinCount": 11,
   "floorSkinSample": [
    {
     "x": 0,
@@ -356,7 +356,7 @@
     }
    },
    {
-    "x": -2,
+    "x": 2,
     "y": 3,
     "z": -7,
     "material": "Thaumcraft:blockCosmeticSolid@4",
@@ -364,11 +364,11 @@
      "type": "cover",
      "thicknessEighths": 2,
      "face": {
-      "dx": -1,
+      "dx": 1,
       "dz": 0
      },
      "against": [
-      -3,
+      3,
       3,
       -7
      ]
@@ -394,27 +394,27 @@
     }
    },
    {
-    "x": -4,
+    "x": 4,
     "y": 3,
-    "z": 6,
+    "z": -6,
     "material": "Thaumcraft:blockCosmeticSolid@4",
     "part": {
      "type": "cover",
      "thicknessEighths": 2,
      "face": {
-      "dx": 0,
-      "dz": 1
+      "dx": 1,
+      "dz": 0
      },
      "against": [
-      -4,
+      5,
       3,
-      7
+      -6
      ]
     }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 111,
+  "microExportedAsCorners": 128,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

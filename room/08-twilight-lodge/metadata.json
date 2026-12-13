@@ -5,7 +5,7 @@
  "mood": "Cosy timber-and-stone lodge, dark wood against pale minewood ceiling, mossy stone at the base and threshold. Balcony like a lodge porch-deck.",
  "balcony": {
   "present": true,
-  "relAngleDeg": 180,
+  "relAngleDeg": 140,
   "widthCells": 2,
   "heightCells": 2,
   "passageLook": "Porch-deck: darkwood plank deck through RG0-RG2, mossy mazestone threshold at inner face, canopy trim continues at y3 over lintel. 2-wide radial keep-clear spoke."
@@ -13,15 +13,15 @@
  "windows": {
   "count": 2,
   "relAnglesDeg": [
-   45,
-   270
+   5,
+   230
   ],
   "widthCells": 2,
   "heightCells": 3,
   "sillY": 2
  },
  "cablePit": {
-  "relAngleDeg": 90,
+  "relAngleDeg": 50,
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 1,
@@ -30,7 +30,7 @@
   "frame": "wallTrim"
  },
  "underfloorTrapdoor": {
-  "relAngleDeg": 90,
+  "relAngleDeg": 50,
   "radius": 6,
   "material": "trapdoorMaterial"
  },
@@ -46,15 +46,17 @@
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
+  "angleDeg": 320,
   "relAngleDeg": 0,
-  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
    "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
    "display": "Etched Nagastone",
    "shape": "cube",
    "texture": "twilightforest:nagastone/etched_nagastone_up"
-  }
+  },
+  "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
@@ -189,6 +191,13 @@
    "display": "Darkwood Wood",
    "shape": "cube",
    "texture": "twilightforest:darkwood_side"
+  },
+  "railMat": {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "display": "Iron Bars",
+   "shape": "pane",
+   "texture": "minecraft:iron_bars"
   }
  },
  "lighting": [
@@ -196,9 +205,9 @@
    "type": "sconce",
    "mat": "light",
    "relAnglesDeg": [
-    135,
-    225,
-    315
+    95,
+    185,
+    275
    ],
    "y": 4
   },
@@ -206,14 +215,14 @@
    "type": "ceilingInset",
    "mat": "lightAccent",
    "relAnglesDeg": [
-    0,
-    45,
-    90,
-    135,
-    180,
-    225,
-    270,
-    315
+    320,
+    5,
+    50,
+    95,
+    140,
+    185,
+    230,
+    275
    ],
    "radius": 5
   }
@@ -256,17 +265,17 @@
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 320,
    "widthCells": 2
   },
   {
    "type": "balcony",
-   "relAngleDeg": 180,
+   "relAngleDeg": 140,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 90,
+   "relAngleDeg": 50,
    "widthCells": 2
   }
  ],
@@ -329,13 +338,13 @@
     -4,
     1,
     -6,
-    7
+    6
    ],
    [
     -3,
     1,
     -6,
-    6
+    7
    ],
    [
     -2,
@@ -387,53 +396,75 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": true,
-  "errors": [],
-  "warnings": []
+  "ok": false,
+  "errors": [
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke"
+  ],
+  "warnings": [
+   "sconce at 275deg lands on opening/air - skipped",
+   "angle crowding: tunnel@0 vs window@5 = 5deg (< 45)"
+  ]
  },
  "counts": {
-  "blocks": 1646,
-  "microblockParts": 39,
+  "blocks": 1672,
+  "microblockParts": 68,
   "openings": [
    {
     "name": "stairTunnel",
-    "relAngleDeg": 0,
+    "relAngleDeg": 320,
+    "angleDeg": 320,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 8
    },
    {
     "name": "balcony",
-    "relAngleDeg": 180,
+    "relAngleDeg": 140,
+    "angleDeg": 140,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 8
    },
    {
-    "name": "window45",
-    "relAngleDeg": 45,
+    "name": "window5",
+    "relAngleDeg": 5,
+    "angleDeg": 5,
+    "widthCells": 3,
+    "yLo": 1,
+    "yHi": 4,
+    "cells": 11
+   },
+   {
+    "name": "window230",
+    "relAngleDeg": 230,
+    "angleDeg": 230,
     "widthCells": 2,
     "yLo": 2,
     "yHi": 4,
-    "cells": 9
-   },
-   {
-    "name": "window270",
-    "relAngleDeg": 270,
-    "widthCells": 2,
-    "yLo": 2,
-    "yHi": 4,
-    "cells": 7
+    "cells": 8
    },
    {
     "name": "cablePit",
-    "relAngleDeg": 90,
+    "relAngleDeg": 50,
+    "angleDeg": 50,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
     "cells": 6
+   },
+   {
+    "name": "niche",
+    "relAngleDeg": 275,
+    "angleDeg": 275,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 9
    }
   ]
  },
@@ -444,5 +475,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 45 (45 from tunnel, 45 from pit) and 270 (90 from tunnel/balcony, 180 from pit). Tunnel lining = Mazestone Brick jambs at rel0. TFLog metas in dump use side icon (meta3=darkwood_side, verified); builder sets log orientation meta for vertical pilasters/frames - texture itself exists either way. R2: mazestone replaced by Nagastone (etched/mossy) throughout - available now from the Naga courtyard. Mazestone would need the Labyrinth (Minoshroom) tier, one boss tier beyond Lich. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R6: microTrim changed TF planks -> vanilla dark-oak planks (TFPlank micro renders as missing-material checker in-game despite test-grid ambiguity). Bark: RG0 shell in plan (TwilightForest:tile.TFLog@3), openings framed through bark depth."
+ "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 45 (45 from tunnel, 45 from pit) and 270 (90 from tunnel/balcony, 180 from pit). Tunnel lining = Mazestone Brick jambs at rel0. TFLog metas in dump use side icon (meta3=darkwood_side, verified); builder sets log orientation meta for vertical pilasters/frames - texture itself exists either way. R2: mazestone replaced by Nagastone (etched/mossy) throughout - available now from the Naga courtyard. Mazestone would need the Labyrinth (Minoshroom) tier, one boss tier beyond Lich. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R6: microTrim changed TF planks -> vanilla dark-oak planks (TFPlank micro renders as missing-material checker in-game despite test-grid ambiguity). Bark: RG0 shell in plan (TwilightForest:tile.TFLog@3), openings framed through bark depth. R10 fixed-position rework: tunnel at 320deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
 }

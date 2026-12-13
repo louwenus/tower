@@ -9,15 +9,15 @@
  "windows": {
   "count": 2,
   "relAnglesDeg": [
-   90,
-   270
+   200,
+   20
   ],
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 3
  },
  "cablePit": {
-  "relAngleDeg": 180,
+  "relAngleDeg": 290,
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 1,
@@ -26,7 +26,7 @@
   "frame": "wallTrim"
  },
  "underfloorTrapdoor": {
-  "relAngleDeg": 180,
+  "relAngleDeg": 290,
   "radius": 5,
   "material": "trapdoorMaterial"
  },
@@ -42,15 +42,17 @@
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
+  "angleDeg": 110,
   "relAngleDeg": 0,
-  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "display": "Nether Bricks",
    "shape": "cube",
    "texture": "minecraft:nether_brick"
-  }
+  },
+  "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
@@ -171,18 +173,18 @@
    "type": "ceilingInset",
    "mat": "light",
    "relAnglesDeg": [
-    0,
-    30,
-    60,
-    90,
-    120,
-    150,
-    180,
-    210,
-    240,
-    270,
-    300,
-    330
+    110,
+    140,
+    170,
+    200,
+    230,
+    260,
+    290,
+    320,
+    350,
+    20,
+    50,
+    80
    ],
    "radius": 6
   },
@@ -190,10 +192,10 @@
    "type": "sconce",
    "mat": "light",
    "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
+    155,
+    245,
+    335,
+    65
    ],
    "y": 3
   }
@@ -236,12 +238,12 @@
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 110,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 180,
+   "relAngleDeg": 290,
    "widthCells": 2
   }
  ],
@@ -260,24 +262,24 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 3,
-  "minLightSpawnable": 3,
-  "spawnableDarkCells": 121,
+  "minLightAnyAir": 2,
+  "minLightSpawnable": 2,
+  "spawnableDarkCells": 116,
   "darkSample": [
    [
     0,
     1,
     -8,
-    7
+    6
    ],
    [
     -2,
     1,
     -7,
-    6
+    7
    ],
    [
-    -1,
+    0,
     1,
     -7,
     7
@@ -289,25 +291,7 @@
     7
    ],
    [
-    2,
-    1,
-    -7,
-    6
-   ],
-   [
-    -4,
-    1,
-    -6,
-    7
-   ],
-   [
-    -2,
-    1,
-    -6,
-    7
-   ],
-   [
-    2,
+    -3,
     1,
     -6,
     7
@@ -319,13 +303,13 @@
     7
    ],
    [
-    -5,
+    -2,
     1,
     -5,
     7
    ],
    [
-    -1,
+    0,
     1,
     -5,
     7
@@ -334,6 +318,24 @@
     1,
     1,
     -5,
+    7
+   ],
+   [
+    3,
+    1,
+    -5,
+    7
+   ],
+   [
+    4,
+    1,
+    -5,
+    7
+   ],
+   [
+    -6,
+    1,
+    -4,
     7
    ]
   ],
@@ -366,44 +368,62 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": true,
-  "errors": [],
-  "warnings": []
+  "ok": false,
+  "errors": [
+   "micro in no-build spoke",
+   "micro in no-build spoke"
+  ],
+  "warnings": [
+   "angle crowding: tunnel@0 vs window@20 = 20deg (< 45)"
+  ]
  },
  "counts": {
-  "blocks": 1643,
-  "microblockParts": 42,
+  "blocks": 1653,
+  "microblockParts": 64,
   "openings": [
    {
     "name": "stairTunnel",
-    "relAngleDeg": 0,
+    "relAngleDeg": 110,
+    "angleDeg": 110,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 8
    },
    {
-    "name": "window90",
-    "relAngleDeg": 90,
+    "name": "window200",
+    "relAngleDeg": 200,
+    "angleDeg": 200,
     "widthCells": 2,
-    "yLo": 3,
+    "yLo": 2,
     "yHi": 4,
-    "cells": 7
+    "cells": 8
    },
    {
-    "name": "window270",
-    "relAngleDeg": 270,
-    "widthCells": 2,
-    "yLo": 3,
-    "yHi": 4,
-    "cells": 7
+    "name": "window20",
+    "relAngleDeg": 20,
+    "angleDeg": 20,
+    "widthCells": 3,
+    "yLo": 2,
+    "yHi": 3,
+    "cells": 12
    },
    {
     "name": "cablePit",
-    "relAngleDeg": 180,
+    "relAngleDeg": 290,
+    "angleDeg": 290,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
+    "cells": 6
+   },
+   {
+    "name": "niche",
+    "relAngleDeg": 65,
+    "angleDeg": 65,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
     "cells": 6
    }
   ]
@@ -415,5 +435,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, pit180 (opposite tunnel, 180 separation), windows 90/270 (90 from both tunnel and pit). NO balcony/spoke. EXCLUDED candidate (documented, not used): ExtraUtilities:color_lightgem@10 Purple - gtnh_meta icon is null, absent from GTNH_TEXTURES; fallback is the purple stained glass + obsidian tile already specified (both verified). Tunnel lining = Nether Bricks at rel0. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (minecraft:log2@1), openings framed through bark depth."
+ "notes": "Angular check: tunnel0, pit180 (opposite tunnel, 180 separation), windows 90/270 (90 from both tunnel and pit). NO balcony/spoke. EXCLUDED candidate (documented, not used): ExtraUtilities:color_lightgem@10 Purple - gtnh_meta icon is null, absent from GTNH_TEXTURES; fallback is the purple stained glass + obsidian tile already specified (both verified). Tunnel lining = Nether Bricks at rel0. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (minecraft:log2@1), openings framed through bark depth. R10 fixed-position rework: tunnel at 110deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
 }

@@ -43,42 +43,42 @@
   {
    "name": "exterior-window",
    "position": [
-    9.5,
+    28.93,
     4.5,
-    32.72
+    4.98
    ],
    "target": [
-    13,
+    24.43,
     4,
-    26.66
+    10.34
    ],
    "direction": [
-    0.4987,
+    -0.6412,
     -0.0712,
-    -0.8638
+    0.7641
    ],
-   "yawDeg": -150,
+   "yawDeg": 40,
    "pitchDeg": 4.09,
    "fov": 50
   },
   {
    "name": "window-closeup",
    "position": [
-    13.06,
+    25.5,
     4.9,
-    33.22
+    3.87
    ],
    "target": [
-    13,
+    24.43,
     4.2,
-    26.66
+    10.34
    ],
    "direction": [
-    -0.0097,
+    -0.1631,
     -0.1061,
-    -0.9943
+    0.9809
    ],
-   "yawDeg": 179.44,
+   "yawDeg": 9.44,
    "pitchDeg": 6.09,
    "fov": 50
   },
@@ -148,21 +148,21 @@
   {
    "name": "detail",
    "position": [
-    17.1,
+    19.16,
     4.1,
-    19.56
+    16.62
    ],
    "target": [
-    12,
+    25.71,
     3.3,
-    28.39
+    8.81
    ],
    "direction": [
-    -0.4985,
+    0.6408,
     -0.0782,
-    0.8634
+    -0.7637
    ],
-   "yawDeg": 30,
+   "yawDeg": -140,
    "pitchDeg": 4.48,
    "fov": 60
   }
@@ -170,9 +170,9 @@
  "overrides": {
   "carpenterCells": [
    {
-    "x": 3,
+    "x": -2,
     "y": 0,
-    "z": 5,
+    "z": -6,
     "reg": "CarpentersBlocks:blockCarpentersHatch",
     "meta": 0,
     "role": "underfloorTrapdoor",
@@ -182,15 +182,15 @@
     },
     "facing": null,
     "planCell": [
-     21,
+     16,
      1,
-     23
+     12
     ]
    },
    {
-    "x": 5,
+    "x": -3,
     "y": 1,
-    "z": 6,
+    "z": -8,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -200,18 +200,18 @@
     },
     "facing": {
      "dx": 0,
-     "dz": -1
+     "dz": 1
     },
     "planCell": [
-     23,
+     15,
      2,
-     24
+     10
     ]
    },
    {
-    "x": 4,
+    "x": -4,
     "y": 1,
-    "z": 7,
+    "z": -7,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -221,18 +221,18 @@
     },
     "facing": {
      "dx": 0,
-     "dz": -1
+     "dz": 1
     },
     "planCell": [
-     22,
+     14,
      2,
-     25
+     11
     ]
    },
    {
-    "x": 5,
+    "x": -3,
     "y": 1,
-    "z": 7,
+    "z": -7,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -242,18 +242,18 @@
     },
     "facing": {
      "dx": 0,
-     "dz": -1
+     "dz": 1
     },
     "planCell": [
-     23,
+     15,
      2,
-     25
+     11
     ]
    },
    {
-    "x": 5,
+    "x": -3,
     "y": 2,
-    "z": 6,
+    "z": -8,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -263,18 +263,18 @@
     },
     "facing": {
      "dx": 0,
-     "dz": -1
+     "dz": 1
     },
     "planCell": [
-     23,
+     15,
      3,
-     24
+     10
     ]
    },
    {
-    "x": 4,
+    "x": -4,
     "y": 2,
-    "z": 7,
+    "z": -7,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -284,18 +284,18 @@
     },
     "facing": {
      "dx": 0,
-     "dz": -1
+     "dz": 1
     },
     "planCell": [
-     22,
+     14,
      3,
-     25
+     11
     ]
    },
    {
-    "x": 5,
+    "x": -3,
     "y": 2,
-    "z": 7,
+    "z": -7,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -305,17 +305,17 @@
     },
     "facing": {
      "dx": 0,
-     "dz": -1
+     "dz": 1
     },
     "planCell": [
-     23,
+     15,
      3,
-     25
+     11
     ]
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 9,
+  "floorSkinCount": 11,
   "floorSkinSample": [
    {
     "x": 0,
@@ -356,6 +356,25 @@
     }
    },
    {
+    "x": -2,
+    "y": 3,
+    "z": -7,
+    "material": "chisel:bronzeblock@5",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": -1,
+      "dz": 0
+     },
+     "against": [
+      -3,
+      3,
+      -7
+     ]
+    }
+   },
+   {
     "x": 2,
     "y": 3,
     "z": -7,
@@ -375,7 +394,7 @@
     }
    },
    {
-    "x": 4,
+    "x": -4,
     "y": 3,
     "z": -6,
     "material": "chisel:bronzeblock@5",
@@ -383,38 +402,19 @@
      "type": "cover",
      "thicknessEighths": 2,
      "face": {
-      "dx": 1,
+      "dx": -1,
       "dz": 0
      },
      "against": [
-      5,
+      -5,
       3,
       -6
-     ]
-    }
-   },
-   {
-    "x": 0,
-    "y": 3,
-    "z": 8,
-    "material": "chisel:bronzeblock@5",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 1,
-      "dz": 0
-     },
-     "against": [
-      1,
-      3,
-      8
      ]
     }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 30,
+  "microExportedAsCorners": 69,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

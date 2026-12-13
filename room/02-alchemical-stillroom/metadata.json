@@ -9,15 +9,15 @@
  "windows": {
   "count": 2,
   "relAnglesDeg": [
-   90,
-   270
+   290,
+   110
   ],
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 3
  },
  "cablePit": {
-  "relAngleDeg": 180,
+  "relAngleDeg": 20,
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 1,
@@ -26,7 +26,7 @@
   "frame": "wallTrim"
  },
  "underfloorTrapdoor": {
-  "relAngleDeg": 180,
+  "relAngleDeg": 20,
   "radius": 6,
   "material": "trapdoorMaterial"
  },
@@ -42,15 +42,17 @@
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
+  "angleDeg": 200,
   "relAngleDeg": 0,
-  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "display": "Nether Bricks",
    "shape": "cube",
    "texture": "minecraft:nether_brick"
-  }
+  },
+  "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
@@ -192,14 +194,14 @@
    "type": "ceilingInset",
    "mat": "light",
    "relAnglesDeg": [
-    22,
-    67,
-    112,
-    157,
-    202,
-    247,
-    292,
-    337
+    222,
+    267,
+    312,
+    357,
+    42,
+    87,
+    132,
+    177
    ],
    "radius": 6
   },
@@ -207,10 +209,10 @@
    "type": "sconce",
    "mat": "lightAccent",
    "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
+    245,
+    335,
+    65,
+    155
    ],
    "y": 4
   }
@@ -279,12 +281,12 @@
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 200,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 180,
+   "relAngleDeg": 20,
    "widthCells": 2
   }
  ],
@@ -303,21 +305,21 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 0,
-  "minLightSpawnable": 0,
+  "minLightAnyAir": 1,
+  "minLightSpawnable": 1,
   "spawnableDarkCells": 181,
   "darkSample": [
    [
     0,
     1,
     -8,
-    3
+    5
    ],
    [
     -2,
     1,
     -7,
-    6
+    4
    ],
    [
     -1,
@@ -329,7 +331,7 @@
     0,
     1,
     -7,
-    4
+    6
    ],
    [
     1,
@@ -341,7 +343,7 @@
     2,
     1,
     -7,
-    6
+    4
    ],
    [
     -4,
@@ -353,13 +355,13 @@
     -3,
     1,
     -6,
-    6
+    4
    ],
    [
     -2,
     1,
     -6,
-    7
+    5
    ],
    [
     -1,
@@ -371,7 +373,7 @@
     0,
     1,
     -6,
-    5
+    7
    ],
    [
     1,
@@ -407,44 +409,62 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": true,
-  "errors": [],
-  "warnings": []
+  "ok": false,
+  "errors": [
+   "micro in no-build spoke",
+   "micro in no-build spoke"
+  ],
+  "warnings": [
+   "angle crowding: tunnel@0 vs cablePit@20 = 20deg (< 45)"
+  ]
  },
  "counts": {
-  "blocks": 1643,
-  "microblockParts": 42,
+  "blocks": 1654,
+  "microblockParts": 64,
   "openings": [
    {
     "name": "stairTunnel",
-    "relAngleDeg": 0,
+    "relAngleDeg": 200,
+    "angleDeg": 200,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 8
    },
    {
-    "name": "window90",
-    "relAngleDeg": 90,
+    "name": "window290",
+    "relAngleDeg": 290,
+    "angleDeg": 290,
+    "widthCells": 3,
+    "yLo": 2,
+    "yHi": 3,
+    "cells": 12
+   },
+   {
+    "name": "window110",
+    "relAngleDeg": 110,
+    "angleDeg": 110,
     "widthCells": 2,
     "yLo": 3,
     "yHi": 4,
-    "cells": 7
-   },
-   {
-    "name": "window270",
-    "relAngleDeg": 270,
-    "widthCells": 2,
-    "yLo": 3,
-    "yHi": 4,
-    "cells": 7
+    "cells": 8
    },
    {
     "name": "cablePit",
-    "relAngleDeg": 180,
+    "relAngleDeg": 20,
+    "angleDeg": 20,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
+    "cells": 6
+   },
+   {
+    "name": "niche",
+    "relAngleDeg": 155,
+    "angleDeg": 155,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
     "cells": 6
    }
   ]
@@ -456,5 +476,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0, windows90/270 (90deg from tunnel and pit180), pit180 opposite tunnel. No balcony spoke. Carpenter garage/hatch texture via copied copper/greatwood (verified). Fallback if Ztones lamp emissive is too low in-game: swap ceiling ring cells to minecraft:glowstone (verified) without pattern change. R2: continuous metal panels replaced by bolted Chisel copper/bronze pieces (segmented floor rings, segmented copper wainscot plates over greatwood backing, segmented trim band) - pieces read far better side by side and cost less. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (Thaumcraft:blockMagicalLog@0), openings framed through bark depth."
+ "notes": "Separations: tunnel0, windows90/270 (90deg from tunnel and pit180), pit180 opposite tunnel. No balcony spoke. Carpenter garage/hatch texture via copied copper/greatwood (verified). Fallback if Ztones lamp emissive is too low in-game: swap ceiling ring cells to minecraft:glowstone (verified) without pattern change. R2: continuous metal panels replaced by bolted Chisel copper/bronze pieces (segmented floor rings, segmented copper wainscot plates over greatwood backing, segmented trim band) - pieces read far better side by side and cost less. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (Thaumcraft:blockMagicalLog@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 200deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
 }

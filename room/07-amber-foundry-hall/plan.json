@@ -24,54 +24,68 @@
  "openings": [
   {
    "name": "stairTunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 190,
+   "angleDeg": 190,
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
    "cells": 7
   },
   {
-   "name": "window120",
-   "relAngleDeg": 120,
+   "name": "window310",
+   "relAngleDeg": 310,
+   "angleDeg": 310,
    "widthCells": 3,
    "yLo": 2,
    "yHi": 4,
-   "cells": 12
+   "cells": 13
   },
   {
-   "name": "window180",
-   "relAngleDeg": 180,
-   "widthCells": 3,
+   "name": "window10",
+   "relAngleDeg": 10,
+   "angleDeg": 10,
+   "widthCells": 2,
    "yLo": 2,
    "yHi": 4,
-   "cells": 11
+   "cells": 7
   },
   {
-   "name": "window240",
-   "relAngleDeg": 240,
+   "name": "window70",
+   "relAngleDeg": 70,
+   "angleDeg": 70,
    "widthCells": 3,
-   "yLo": 2,
+   "yLo": 3,
    "yHi": 4,
    "cells": 12
   },
   {
    "name": "cablePit",
-   "relAngleDeg": 60,
+   "relAngleDeg": 250,
+   "angleDeg": 250,
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
    "cells": 6
+  },
+  {
+   "name": "niche",
+   "relAngleDeg": 130,
+   "angleDeg": 130,
+   "widthCells": 2,
+   "yLo": 2,
+   "yHi": 4,
+   "cells": 9
   }
  ],
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 190,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 60,
+   "relAngleDeg": 250,
    "widthCells": 2
   }
  ],
@@ -557,10 +571,15 @@
    "x": -2,
    "y": 0,
    "z": -6,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floorAccent",
-   "shape": "cube"
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "meta": 0,
+   "role": "underfloorTrapdoor",
+   "shape": "flat",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "chisel:bronzeblock",
+    "meta": 5
+   }
   },
   {
    "x": -1,
@@ -1160,9 +1179,27 @@
    "x": -11,
    "y": 0,
    "z": -2,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 0,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -1331,9 +1368,18 @@
    "x": -11,
    "y": 0,
    "z": -1,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "threshold",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 0,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -1341,8 +1387,8 @@
    "y": 0,
    "z": -1,
    "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallBase",
+   "meta": 2,
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -1350,8 +1396,8 @@
    "y": 0,
    "z": -1,
    "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallBase",
+   "meta": 2,
+   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -1494,8 +1540,8 @@
    "y": 0,
    "z": -1,
    "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "threshold",
+   "meta": 9,
+   "role": "wallBase",
    "shape": "cube"
   },
   {
@@ -1503,26 +1549,17 @@
    "y": 0,
    "z": -1,
    "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "threshold",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": -1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "threshold",
+   "meta": 9,
+   "role": "wallBase",
    "shape": "cube"
   },
   {
    "x": 11,
    "y": 0,
    "z": -1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "threshold",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -1702,26 +1739,17 @@
    "y": 0,
    "z": 0,
    "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "threshold",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "threshold",
+   "meta": 9,
+   "role": "wallBase",
    "shape": "cube"
   },
   {
    "x": 11,
    "y": 0,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "threshold",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -2538,15 +2566,10 @@
    "x": 3,
    "y": 0,
    "z": 5,
-   "reg": "CarpentersBlocks:blockCarpentersHatch",
-   "meta": 0,
-   "role": "underfloorTrapdoor",
-   "shape": "flat",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "chisel:bronzeblock",
-    "meta": 5
-   }
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floorAccent",
+   "shape": "cube"
   },
   {
    "x": 4,
@@ -3236,9 +3259,9 @@
    "x": -5,
    "y": 1,
    "z": -10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -3299,18 +3322,18 @@
    "x": -6,
    "y": 1,
    "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 1,
    "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -3353,18 +3376,18 @@
    "x": 6,
    "y": 1,
    "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 1,
    "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -3389,780 +3412,6 @@
    "x": -3,
    "y": 1,
    "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": -8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": -8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": -8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": -8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -8,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -7,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": -7,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -7,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -6,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -6,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": -6,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": -5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -4,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -4,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -4,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -4,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -2,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 2,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 2,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 4,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 4,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 4,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 4,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 6,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 6,
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "role": "cablePitDoor",
@@ -4174,31 +3423,76 @@
    },
    "facing": {
     "dx": 0,
-    "dz": -1
+    "dz": 1
    }
   },
   {
-   "x": 6,
+   "x": -2,
    "y": 1,
-   "z": 6,
+   "z": -8,
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
   {
-   "x": 9,
+   "x": -1,
    "y": 1,
-   "z": 6,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
    "x": -9,
    "y": 1,
-   "z": 7,
+   "z": -7,
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
@@ -4207,7 +3501,7 @@
   {
    "x": -8,
    "y": 1,
-   "z": 7,
+   "z": -7,
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
@@ -4216,43 +3510,16 @@
   {
    "x": -5,
    "y": 1,
-   "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 7,
+   "z": -7,
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
   {
-   "x": 4,
+   "x": -4,
    "y": 1,
-   "z": 7,
+   "z": -7,
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "role": "cablePitDoor",
@@ -4264,13 +3531,13 @@
    },
    "facing": {
     "dx": 0,
-    "dz": -1
+    "dz": 1
    }
   },
   {
-   "x": 5,
+   "x": -3,
    "y": 1,
-   "z": 7,
+   "z": -7,
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "role": "cablePitDoor",
@@ -4282,13 +3549,40 @@
    },
    "facing": {
     "dx": 0,
-    "dz": -1
+    "dz": 1
    }
   },
   {
+   "x": 3,
+   "y": 1,
+   "z": -7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 1,
-   "z": 7,
+   "z": -7,
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
@@ -4297,645 +3591,6 @@
   {
    "x": 9,
    "y": 1,
-   "z": 7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 8,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 8,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 9,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 9,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": -11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": -11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": -11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": -11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": -11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": -10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": -10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": -9,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": -9,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -8,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": -8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": -8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": -8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -8,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -7,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": -7,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -7,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 2,
    "z": -7,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -4944,7 +3599,7 @@
   },
   {
    "x": -9,
-   "y": 2,
+   "y": 1,
    "z": -6,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -4953,34 +3608,7 @@
   },
   {
    "x": -6,
-   "y": 2,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": -6,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -6,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
+   "y": 1,
    "z": -6,
    "reg": "chisel:bronzeblock",
    "meta": 5,
@@ -4988,8 +3616,35 @@
    "shape": "cube"
   },
   {
+   "x": -5,
+   "y": 1,
+   "z": -6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
    "x": 9,
-   "y": 2,
+   "y": 1,
    "z": -6,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -4998,7 +3653,7 @@
   },
   {
    "x": -10,
-   "y": 2,
+   "y": 1,
    "z": -5,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5007,7 +3662,7 @@
   },
   {
    "x": -9,
-   "y": 2,
+   "y": 1,
    "z": -5,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5016,7 +3671,7 @@
   },
   {
    "x": -7,
-   "y": 2,
+   "y": 1,
    "z": -5,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5025,7 +3680,7 @@
   },
   {
    "x": -6,
-   "y": 2,
+   "y": 1,
    "z": -5,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5034,16 +3689,16 @@
   },
   {
    "x": 6,
-   "y": 2,
+   "y": 1,
    "z": -5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
    "x": 7,
-   "y": 2,
+   "y": 1,
    "z": -5,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5052,7 +3707,7 @@
   },
   {
    "x": 9,
-   "y": 2,
+   "y": 1,
    "z": -5,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5061,7 +3716,7 @@
   },
   {
    "x": 10,
-   "y": 2,
+   "y": 1,
    "z": -5,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5070,7 +3725,7 @@
   },
   {
    "x": -10,
-   "y": 2,
+   "y": 1,
    "z": -4,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5079,7 +3734,7 @@
   },
   {
    "x": -7,
-   "y": 2,
+   "y": 1,
    "z": -4,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5088,7 +3743,7 @@
   },
   {
    "x": 7,
-   "y": 2,
+   "y": 1,
    "z": -4,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5097,7 +3752,7 @@
   },
   {
    "x": 10,
-   "y": 2,
+   "y": 1,
    "z": -4,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5106,25 +3761,25 @@
   },
   {
    "x": -11,
-   "y": 2,
+   "y": 1,
    "z": -3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": -10,
-   "y": 2,
+   "y": 1,
    "z": -3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": -8,
-   "y": 2,
+   "y": 1,
    "z": -3,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5133,7 +3788,7 @@
   },
   {
    "x": -7,
-   "y": 2,
+   "y": 1,
    "z": -3,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5142,7 +3797,7 @@
   },
   {
    "x": 7,
-   "y": 2,
+   "y": 1,
    "z": -3,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5151,7 +3806,7 @@
   },
   {
    "x": 8,
-   "y": 2,
+   "y": 1,
    "z": -3,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5160,7 +3815,7 @@
   },
   {
    "x": 10,
-   "y": 2,
+   "y": 1,
    "z": -3,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5169,8 +3824,62 @@
   },
   {
    "x": 11,
-   "y": 2,
+   "y": 1,
    "z": -3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -2,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -1,
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
@@ -5178,89 +3887,17 @@
   },
   {
    "x": -11,
-   "y": 2,
-   "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 2,
-   "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": -1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
+   "y": 1,
    "z": 0,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": -9,
-   "y": 2,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": 1,
+   "y": 1,
+   "z": 0,
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "jamb",
@@ -5268,43 +3905,97 @@
   },
   {
    "x": 9,
-   "y": 2,
-   "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
    "x": 11,
-   "y": 2,
-   "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
    "shape": "cube"
   },
   {
    "x": -11,
-   "y": 2,
-   "z": 2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "y": 1,
+   "z": 1,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": -8,
-   "y": 2,
-   "z": 2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
+   "y": 1,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 8,
-   "y": 2,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 2,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
    "z": 2,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5313,16 +4004,16 @@
   },
   {
    "x": 11,
-   "y": 2,
+   "y": 1,
    "z": 2,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
    "x": -11,
-   "y": 2,
+   "y": 1,
    "z": 3,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5331,7 +4022,7 @@
   },
   {
    "x": -10,
-   "y": 2,
+   "y": 1,
    "z": 3,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5340,7 +4031,7 @@
   },
   {
    "x": -8,
-   "y": 2,
+   "y": 1,
    "z": 3,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5349,7 +4040,7 @@
   },
   {
    "x": -7,
-   "y": 2,
+   "y": 1,
    "z": 3,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5358,7 +4049,7 @@
   },
   {
    "x": 7,
-   "y": 2,
+   "y": 1,
    "z": 3,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5367,7 +4058,7 @@
   },
   {
    "x": 8,
-   "y": 2,
+   "y": 1,
    "z": 3,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5376,7 +4067,7 @@
   },
   {
    "x": 10,
-   "y": 2,
+   "y": 1,
    "z": 3,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5385,7 +4076,7 @@
   },
   {
    "x": 11,
-   "y": 2,
+   "y": 1,
    "z": 3,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5394,7 +4085,7 @@
   },
   {
    "x": -10,
-   "y": 2,
+   "y": 1,
    "z": 4,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5403,7 +4094,7 @@
   },
   {
    "x": -7,
-   "y": 2,
+   "y": 1,
    "z": 4,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5412,7 +4103,7 @@
   },
   {
    "x": 7,
-   "y": 2,
+   "y": 1,
    "z": 4,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5421,7 +4112,7 @@
   },
   {
    "x": 10,
-   "y": 2,
+   "y": 1,
    "z": 4,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5430,7 +4121,7 @@
   },
   {
    "x": -10,
-   "y": 2,
+   "y": 1,
    "z": 5,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5439,7 +4130,7 @@
   },
   {
    "x": -9,
-   "y": 2,
+   "y": 1,
    "z": 5,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5448,7 +4139,7 @@
   },
   {
    "x": -7,
-   "y": 2,
+   "y": 1,
    "z": 5,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5457,7 +4148,7 @@
   },
   {
    "x": -6,
-   "y": 2,
+   "y": 1,
    "z": 5,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5466,7 +4157,7 @@
   },
   {
    "x": 6,
-   "y": 2,
+   "y": 1,
    "z": 5,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5475,7 +4166,7 @@
   },
   {
    "x": 7,
-   "y": 2,
+   "y": 1,
    "z": 5,
    "reg": "TConstruct:Smeltery",
    "meta": 9,
@@ -5484,7 +4175,7 @@
   },
   {
    "x": 9,
-   "y": 2,
+   "y": 1,
    "z": 5,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5493,7 +4184,7 @@
   },
   {
    "x": 10,
-   "y": 2,
+   "y": 1,
    "z": 5,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5502,7 +4193,7 @@
   },
   {
    "x": -9,
-   "y": 2,
+   "y": 1,
    "z": 6,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -5511,26 +4202,629 @@
   },
   {
    "x": -6,
-   "y": 2,
+   "y": 1,
    "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheSill",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 6,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheSill",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheSill",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 8,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 8,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 9,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 9,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 11,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -11,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -9,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -9,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -9,
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "jamb",
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -8,
    "y": 2,
-   "z": 6,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
    "shape": "cube"
   },
   {
-   "x": 5,
+   "x": -7,
    "y": 2,
-   "z": 6,
+   "z": -8,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -8,
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "role": "cablePitDoor",
@@ -5542,31 +4836,76 @@
    },
    "facing": {
     "dx": 0,
-    "dz": -1
+    "dz": 1
    }
   },
   {
-   "x": 6,
+   "x": -2,
    "y": 2,
-   "z": 6,
+   "z": -8,
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
   {
-   "x": 9,
+   "x": -1,
    "y": 2,
-   "z": 6,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
    "x": -9,
    "y": 2,
-   "z": 7,
+   "z": -7,
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
@@ -5575,7 +4914,7 @@
   {
    "x": -8,
    "y": 2,
-   "z": 7,
+   "z": -7,
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
@@ -5584,43 +4923,16 @@
   {
    "x": -5,
    "y": 2,
-   "z": 7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": 7,
+   "z": -7,
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "pitFrame",
    "shape": "cube"
   },
   {
-   "x": 4,
+   "x": -4,
    "y": 2,
-   "z": 7,
+   "z": -7,
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "role": "cablePitDoor",
@@ -5632,13 +4944,13 @@
    },
    "facing": {
     "dx": 0,
-    "dz": -1
+    "dz": 1
    }
   },
   {
-   "x": 5,
+   "x": -3,
    "y": 2,
-   "z": 7,
+   "z": -7,
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "role": "cablePitDoor",
@@ -5650,10 +4962,784 @@
    },
    "facing": {
     "dx": 0,
-    "dz": -1
+    "dz": 1
    }
   },
   {
+   "x": 3,
+   "y": 2,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -6,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -6,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -6,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -6,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": -5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -5,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": -5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": -4,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": -4,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": -3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": -3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": -2,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": -1,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": 1,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 1,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 1,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 1,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": 2,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 2,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 2,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 2,
+   "z": 3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": 3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": 4,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 4,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": 5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 6,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 6,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 2,
    "z": 7,
@@ -5684,27 +5770,45 @@
    "x": -7,
    "y": 2,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 2,
    "z": 8,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 2,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -5729,18 +5833,18 @@
    "x": 2,
    "y": 2,
    "z": 8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 2,
    "z": 8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -5765,9 +5869,27 @@
    "x": -7,
    "y": 2,
    "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -5825,48 +5947,57 @@
    "shape": "cube"
   },
   {
+   "x": -5,
+   "y": 2,
+   "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
    "x": -4,
    "y": 2,
    "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 2,
    "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 2,
    "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 2,
    "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 2,
    "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -5927,9 +6058,9 @@
    "x": 3,
    "y": 2,
    "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "sill",
    "shape": "cube"
   },
   {
@@ -5990,6 +6121,15 @@
    "x": 3,
    "y": 3,
    "z": -11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -10,
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
@@ -5999,18 +6139,18 @@
    "x": -4,
    "y": 3,
    "z": -10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 3,
    "z": -10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -6044,9 +6184,27 @@
    "x": -7,
    "y": 3,
    "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -6080,27 +6238,9 @@
    "x": 5,
    "y": 3,
    "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -6116,18 +6256,18 @@
    "x": -7,
    "y": 3,
    "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 3,
    "z": -8,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -6136,7 +6276,7 @@
    "z": -8,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "jamb",
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -6176,21 +6316,21 @@
    "shape": "cube"
   },
   {
-   "x": 7,
+   "x": 5,
    "y": 3,
    "z": -8,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
-   "x": 8,
+   "x": 6,
    "y": 3,
    "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
@@ -6215,27 +6355,27 @@
    "x": -5,
    "y": 3,
    "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 3,
    "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 3,
    "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -6244,43 +6384,61 @@
    "z": -7,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "wallTrim",
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 3,
    "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 3,
    "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 3,
    "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 3,
    "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -6298,11 +6456,20 @@
    "z": -6,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "jamb",
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
    "x": -5,
+   "y": 3,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
    "y": 3,
    "z": -6,
    "reg": "minecraft:stained_glass",
@@ -6311,21 +6478,12 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 3,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
    "x": 6,
    "y": 3,
    "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
@@ -6377,9 +6535,9 @@
    "x": 6,
    "y": 3,
    "z": -5,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
@@ -6388,7 +6546,7 @@
    "z": -5,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "wallTrim",
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -6521,9 +6679,9 @@
    "x": -11,
    "y": 3,
    "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -6532,7 +6690,7 @@
    "z": -2,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "jamb",
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -6554,25 +6712,7 @@
    "shape": "cube"
   },
   {
-   "x": -9,
-   "y": 3,
-   "z": -1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
+   "x": -11,
    "y": 3,
    "z": -1,
    "reg": "TConstruct:Smeltery",
@@ -6581,7 +6721,7 @@
    "shape": "cube"
   },
   {
-   "x": 9,
+   "x": -9,
    "y": 3,
    "z": -1,
    "reg": "TConstruct:Smeltery",
@@ -6590,7 +6730,7 @@
    "shape": "cube"
   },
   {
-   "x": 11,
+   "x": -8,
    "y": 3,
    "z": -1,
    "reg": "TConstruct:Smeltery",
@@ -6599,9 +6739,99 @@
    "shape": "cube"
   },
   {
+   "x": 8,
+   "y": 3,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": -1,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
    "x": -9,
    "y": 3,
    "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": 1,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 1,
    "reg": "minecraft:stained_glass",
    "meta": 4,
    "role": "windowGlass",
@@ -6610,451 +6840,415 @@
   {
    "x": 9,
    "y": 3,
-   "z": 0,
+   "z": 1,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 1,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": 2,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 2,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 2,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": 3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": 3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": 4,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 4,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": 5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 6,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 6,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 7,
    "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "lintel",
+   "meta": 4,
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
-   "x": 11,
+   "x": -3,
    "y": 3,
-   "z": 0,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheJamb",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 7,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 8,
    "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
    "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": 1,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": 2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": 2,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 4,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 4,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 5,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 5,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 5,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 5,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 6,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 3,
-   "z": 6,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 6,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": 7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": 7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 3,
    "z": 8,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -7063,7 +7257,7 @@
    "z": 8,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "jamb",
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -7081,25 +7275,34 @@
    "z": 8,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "wallTrim",
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 3,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 3,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallTrim",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
@@ -7121,12 +7324,39 @@
    "shape": "cube"
   },
   {
+   "x": 9,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "branchStub",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 3,
    "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7153,16 +7383,43 @@
    "z": 9,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "wallTrim",
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 3,
    "z": 9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -7178,6 +7435,15 @@
    "x": 7,
    "y": 3,
    "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 10,
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
@@ -7187,40 +7453,13 @@
    "x": -4,
    "y": 3,
    "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -3,
-   "y": 3,
-   "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
    "y": 3,
    "z": 10,
    "reg": "minecraft:log2",
@@ -7277,18 +7516,9 @@
    "x": 2,
    "y": 3,
    "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -7349,6 +7579,15 @@
    "x": 3,
    "y": 4,
    "z": -11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -10,
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
@@ -7358,18 +7597,18 @@
    "x": -4,
    "y": 4,
    "z": -10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 4,
    "z": -10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7403,9 +7642,27 @@
    "x": -7,
    "y": 4,
    "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7419,6 +7676,15 @@
   },
   {
    "x": 0,
+   "y": 4,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
    "y": 4,
    "z": -9,
    "reg": "Thaumcraft:blockMetalDevice",
@@ -7427,39 +7693,12 @@
    "shape": "cube"
   },
   {
-   "x": 1,
-   "y": 4,
-   "z": -9,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
    "x": 5,
    "y": 4,
    "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -7475,27 +7714,27 @@
    "x": -7,
    "y": 4,
    "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 4,
    "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
@@ -7535,21 +7774,21 @@
    "shape": "cube"
   },
   {
-   "x": 7,
+   "x": 5,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
-   "x": 8,
+   "x": 6,
    "y": 4,
    "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
@@ -7574,72 +7813,90 @@
    "x": -5,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 4,
    "z": -7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 4,
    "z": -7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "wallMix",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 4,
    "z": -7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "wallMix",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -7,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -7657,11 +7914,20 @@
    "z": -6,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "jamb",
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
    "x": -5,
+   "y": 4,
+   "z": -6,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
    "y": 4,
    "z": -6,
    "reg": "minecraft:stained_glass",
@@ -7670,21 +7936,12 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 4,
-   "z": -6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
    "x": 6,
    "y": 4,
    "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallPilaster",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
@@ -7736,31 +7993,22 @@
    "x": 6,
    "y": 4,
    "z": -5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "wallMix",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 4,
    "z": -5,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 7,
-   "role": "light",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 9,
-   "y": 4,
-   "z": -5,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
    "y": 4,
    "z": -5,
    "reg": "minecraft:log2",
@@ -7769,6 +8017,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 4,
+   "z": -5,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
    "x": -10,
    "y": 4,
    "z": -4,
@@ -7853,312 +8110,6 @@
    "x": 8,
    "y": 4,
    "z": -3,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": -3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": -3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": -2,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": -2,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": -1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": -1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": -1,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": -1,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": -1,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": 0,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "wallPilaster",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 1,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": 1,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": 1,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": 1,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": 2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": 2,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": 2,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": 3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": 3,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": 3,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": 3,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 4,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": 4,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 7,
-   "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": 4,
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 7,
    "role": "light",
@@ -8167,6 +8118,357 @@
   {
    "x": 10,
    "y": 4,
+   "z": -3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": -3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 4,
+   "z": -2,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -2,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -2,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": -2,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 4,
+   "z": -1,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": -1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": -1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": -1,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 4,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 4,
+   "z": 1,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": 1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 1,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 1,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 1,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 4,
+   "z": 2,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 2,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 2,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 2,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 4,
+   "z": 3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 4,
+   "z": 3,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 3,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 3,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 3,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 3,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 4,
+   "z": 4,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "branchStub",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 4,
+   "z": 4,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 4,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 4,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 4,
    "z": 4,
    "reg": "minecraft:log2",
    "meta": 0,
@@ -8204,9 +8506,9 @@
    "x": -6,
    "y": 4,
    "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
@@ -8222,9 +8524,9 @@
    "x": 7,
    "y": 4,
    "z": 5,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -8260,16 +8562,7 @@
    "z": 6,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": 6,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
@@ -8318,57 +8611,48 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 4,
    "z": 7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:Smeltery",
    "meta": 4,
-   "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 4,
-   "z": 7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 4,
    "z": 7,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "nicheJamb",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 4,
    "z": 7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 4,
    "z": 7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 4,
    "z": 7,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -8402,27 +8686,45 @@
    "x": -7,
    "y": 4,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "nicheBack",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "nicheBack",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 4,
    "z": 8,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 4,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
@@ -8438,27 +8740,36 @@
    "x": 1,
    "y": 4,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 4,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 4,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
@@ -8483,22 +8794,31 @@
    "x": -7,
    "y": 4,
    "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -1,
-   "y": 4,
-   "z": 9,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
    "y": 4,
    "z": 9,
    "reg": "Thaumcraft:blockMetalDevice",
@@ -8507,21 +8827,57 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 4,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "wallPilaster",
+   "shape": "cube"
+  },
+  {
    "x": 1,
    "y": 4,
    "z": 9,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowGlassCavity",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 4,
    "z": 9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -8543,9 +8899,90 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "branchLeaves",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
    "x": -4,
    "y": 4,
    "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 11,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "barkAccent",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 11,
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 11,
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "jamb",
@@ -8553,105 +8990,6 @@
   },
   {
    "x": -3,
-   "y": 4,
-   "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 4,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 4,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkAccent",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 4,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
    "y": 5,
    "z": -11,
    "reg": "minecraft:log2",
@@ -8717,9 +9055,9 @@
    "x": -5,
    "y": 5,
    "z": -10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -8780,18 +9118,18 @@
    "x": -6,
    "y": 5,
    "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 5,
    "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -8834,18 +9172,18 @@
    "x": 6,
    "y": 5,
    "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 5,
    "z": -9,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -8870,9 +9208,9 @@
    "x": -3,
    "y": 5,
    "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
@@ -8924,9 +9262,9 @@
    "x": 7,
    "y": 5,
    "z": -8,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -8935,7 +9273,7 @@
    "z": -8,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "barkAccent",
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -8960,27 +9298,27 @@
    "x": -5,
    "y": 5,
    "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 5,
    "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 5,
    "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
@@ -8996,18 +9334,18 @@
    "x": 4,
    "y": 5,
    "z": -7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 5,
    "z": -7,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -9050,18 +9388,18 @@
    "x": -5,
    "y": 5,
    "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 5,
    "z": -6,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -9070,7 +9408,7 @@
    "z": -6,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "wallPilaster",
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -9122,9 +9460,9 @@
    "x": 6,
    "y": 5,
    "z": -5,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -9302,27 +9640,27 @@
    "x": -11,
    "y": 5,
    "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -9,
    "y": 5,
    "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 5,
    "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
@@ -9358,7 +9696,7 @@
    "z": 0,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "lintel",
+   "role": "barkAccent",
    "shape": "cube"
   },
   {
@@ -9367,7 +9705,7 @@
    "z": 0,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "lintel",
+   "role": "wallPilaster",
    "shape": "cube"
   },
   {
@@ -9392,54 +9730,54 @@
    "x": -11,
    "y": 5,
    "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -9,
    "y": 5,
    "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 5,
    "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 5,
    "z": 1,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 5,
    "z": 1,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": 11,
    "y": 5,
    "z": 1,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -9473,9 +9811,9 @@
    "x": 11,
    "y": 5,
    "z": 2,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -9584,6 +9922,15 @@
    "reg": "minecraft:log2",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": 5,
+   "z": 5,
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "role": "branchLeaves",
    "shape": "cube"
   },
   {
@@ -9682,7 +10029,7 @@
    "z": 6,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "lintel",
+   "role": "nicheLintel",
    "shape": "cube"
   },
   {
@@ -9736,7 +10083,7 @@
    "z": 7,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "lintel",
+   "role": "nicheLintel",
    "shape": "cube"
   },
   {
@@ -9745,11 +10092,20 @@
    "z": 7,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "lintel",
+   "role": "nicheLintel",
    "shape": "cube"
   },
   {
    "x": -3,
+   "y": 5,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallMix",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
    "y": 5,
    "z": 7,
    "reg": "chisel:bronzeblock",
@@ -9758,21 +10114,12 @@
    "shape": "cube"
   },
   {
-   "x": 3,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
-   "shape": "cube"
-  },
-  {
    "x": 4,
    "y": 5,
    "z": 7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -9824,9 +10171,9 @@
    "x": -3,
    "y": 5,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1,
+   "role": "wallMix",
    "shape": "cube"
   },
   {
@@ -9860,18 +10207,18 @@
    "x": 2,
    "y": 5,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 5,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 1,
-   "role": "wallMix",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -9905,18 +10252,18 @@
    "x": -6,
    "y": 5,
    "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 5,
    "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -9977,9 +10324,9 @@
    "x": -5,
    "y": 5,
    "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "minecraft:log2",
+   "meta": 0,
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10004,27 +10351,27 @@
    "x": 3,
    "y": 5,
    "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 5,
    "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 5,
    "z": 10,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -10085,9 +10432,9 @@
    "x": 3,
    "y": 5,
    "z": 11,
-   "reg": "minecraft:log2",
-   "meta": 0,
-   "role": "bark",
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -14755,6 +15102,863 @@
  ],
  "microblocks": [
   {
+   "x": 5,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -6,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -6,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -6,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 0,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 0,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 0,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 4,
+   "role": "windowEdgeSplit",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     },
+     {
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:stained_glass",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dy": -1
+    }
+   }
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    }
+   }
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "cableIsolationPanel",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    }
+   }
+  },
+  {
    "x": 0,
    "y": 3,
    "z": -8,
@@ -14860,6 +16064,48 @@
    }
   },
   {
+   "x": -4,
+   "y": 3,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    },
+    "against": [
+     -4,
+     3,
+     -7
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -3,
+     3,
+     -7
+    ]
+   }
+  },
+  {
    "x": 2,
    "y": 3,
    "z": -7,
@@ -14881,7 +16127,7 @@
    }
   },
   {
-   "x": 4,
+   "x": -4,
    "y": 3,
    "z": -6,
    "reg": "chisel:bronzeblock",
@@ -14891,32 +16137,11 @@
     "type": "cover",
     "thicknessEighths": 2,
     "face": {
-     "dx": 0,
-     "dz": -1
-    },
-    "against": [
-     4,
-     3,
-     -7
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
+     "dx": -1,
      "dz": 0
     },
     "against": [
-     5,
+     -5,
      3,
      -6
     ]
@@ -14938,27 +16163,6 @@
     },
     "against": [
      -6,
-     3,
-     -5
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -5,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    },
-    "against": [
-     6,
      3,
      -5
     ]
@@ -15093,7 +16297,7 @@
   {
    "x": 7,
    "y": 3,
-   "z": 1,
+   "z": -1,
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "microTrim",
@@ -15106,6 +16310,48 @@
     },
     "against": [
      8,
+     3,
+     -1
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     9,
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -8,
      3,
      1
     ]
@@ -15280,9 +16526,30 @@
    }
   },
   {
-   "x": 2,
+   "x": -4,
    "y": 3,
-   "z": 7,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -5,
+     3,
+     6
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 6,
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "microTrim",
@@ -15294,7 +16561,49 @@
      "dz": 0
     },
     "against": [
+     5,
      3,
+     6
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     -4,
+     3,
+     7
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -3,
      3,
      7
     ]
@@ -15364,27 +16673,6 @@
    }
   },
   {
-   "x": 2,
-   "y": 3,
-   "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    },
-    "against": [
-     2,
-     3,
-     8
-    ]
-   }
-  },
-  {
    "x": 0,
    "y": 3,
    "z": 8,
@@ -15406,133 +16694,7 @@
    }
   },
   {
-   "x": -4,
-   "y": 1,
-   "z": 6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -5,
-     1,
-     6
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    },
-    "against": [
-     -4,
-     1,
-     7
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -3,
-     1,
-     7
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -8,
-     1,
-     -1
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -9,
-     1,
-     0
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -8,
-     1,
-     1
-    ]
-   }
-  },
-  {
-   "x": -4,
+   "x": 4,
    "y": 1,
    "z": -6,
    "reg": "chisel:bronzeblock",
@@ -15546,14 +16708,14 @@
      "dz": -1
     },
     "against": [
-     -4,
+     4,
      1,
      -7
     ]
    }
   },
   {
-   "x": -4,
+   "x": 4,
    "y": 1,
    "z": -6,
    "reg": "chisel:bronzeblock",
@@ -15563,13 +16725,139 @@
     "type": "cover",
     "thicknessEighths": 2,
     "face": {
-     "dx": -1,
+     "dx": 1,
      "dz": 0
     },
     "against": [
-     -5,
+     5,
      1,
      -6
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     9,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     8,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     8,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 1,
+     "dz": 0
+    },
+    "against": [
+     3,
+     1,
+     7
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     4,
+     1,
+     7
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    },
+    "against": [
+     2,
+     1,
+     8
     ]
    }
   }

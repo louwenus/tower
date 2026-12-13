@@ -9,15 +9,15 @@
  "windows": {
   "count": 2,
   "relAnglesDeg": [
-   90,
-   300
+   230,
+   80
   ],
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 3
  },
  "cablePit": {
-  "relAngleDeg": 200,
+  "relAngleDeg": 340,
   "widthCells": 1,
   "heightCells": 2,
   "sillY": 1,
@@ -26,7 +26,7 @@
   "frame": "wallTrim"
  },
  "underfloorTrapdoor": {
-  "relAngleDeg": 200,
+  "relAngleDeg": 340,
   "radius": 6,
   "material": "trapdoorMaterial"
  },
@@ -42,15 +42,17 @@
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
+  "angleDeg": 140,
   "relAngleDeg": 0,
-  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 12,
    "display": "Ancient Rock",
    "shape": "cube",
    "texture": "thaumcraft:er_1"
-  }
+  },
+  "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
@@ -178,8 +180,8 @@
    "type": "ceilingInset",
    "mat": "light",
    "relAnglesDeg": [
-    135,
-    315
+    275,
+    95
    ],
    "radius": 5
   },
@@ -187,9 +189,9 @@
    "type": "floorInset",
    "mat": "light",
    "relAnglesDeg": [
-    90,
-    180,
-    270
+    230,
+    320,
+    50
    ],
    "radius": 7
   },
@@ -197,10 +199,10 @@
    "type": "sconce",
    "mat": "lightAccent",
    "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
+    185,
+    275,
+    5,
+    95
    ],
    "y": 3
   }
@@ -264,12 +266,12 @@
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 140,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 200,
+   "relAngleDeg": 340,
    "widthCells": 2
   }
  ],
@@ -288,80 +290,80 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 1,
-  "minLightSpawnable": 1,
-  "spawnableDarkCells": 78,
+  "minLightAnyAir": 0,
+  "minLightSpawnable": 2,
+  "spawnableDarkCells": 77,
   "darkSample": [
    [
-    -5,
+    0,
     1,
-    -5,
+    -8,
     6
    ],
    [
-    -4,
+    0,
     1,
-    -5,
+    -7,
     7
    ],
    [
-    5,
     1,
-    -5,
-    7
-   ],
-   [
-    -5,
     1,
-    -4,
-    7
-   ],
-   [
-    -4,
-    1,
-    -4,
+    -7,
     6
-   ],
-   [
-    -3,
-    1,
-    -4,
-    7
-   ],
-   [
-    6,
-    1,
-    -4,
-    7
-   ],
-   [
-    -4,
-    1,
-    -3,
-    7
-   ],
-   [
-    -3,
-    1,
-    -3,
-    6
-   ],
-   [
-    -2,
-    1,
-    -3,
-    7
    ],
    [
     2,
     1,
+    -7,
+    7
+   ],
+   [
+    1,
+    1,
+    -6,
+    7
+   ],
+   [
+    0,
+    1,
     -3,
     7
    ],
    [
-    3,
+    -7,
     1,
-    -3,
+    -2,
+    7
+   ],
+   [
+    -1,
+    1,
+    -2,
+    7
+   ],
+   [
+    0,
+    1,
+    -2,
+    6
+   ],
+   [
+    1,
+    1,
+    -2,
+    7
+   ],
+   [
+    -7,
+    1,
+    -1,
+    6
+   ],
+   [
+    -6,
+    1,
+    -1,
     7
    ]
   ],
@@ -392,47 +394,65 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": true,
-  "errors": [],
+  "ok": false,
+  "errors": [
+   "micro in no-build spoke",
+   "micro in no-build spoke"
+  ],
   "warnings": [
-   "cablePit width-1 interval voxelised empty; used nearest RG2 cell -8,-3"
+   "cablePit width-1 interval voxelised empty; used nearest RG2 cell 8,-3",
+   "sconce at 275deg lands on opening/air - skipped",
+   "angle crowding: tunnel@0 vs cablePit@340 = 20deg (< 45)"
   ]
  },
  "counts": {
-  "blocks": 1643,
-  "microblockParts": 5,
+  "blocks": 1650,
+  "microblockParts": 24,
   "openings": [
    {
     "name": "stairTunnel",
-    "relAngleDeg": 0,
+    "relAngleDeg": 140,
+    "angleDeg": 140,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 7
+    "cells": 8
    },
    {
-    "name": "window90",
-    "relAngleDeg": 90,
-    "widthCells": 2,
-    "yLo": 3,
+    "name": "window230",
+    "relAngleDeg": 230,
+    "angleDeg": 230,
+    "widthCells": 3,
+    "yLo": 1,
     "yHi": 4,
-    "cells": 7
+    "cells": 13
    },
    {
-    "name": "window300",
-    "relAngleDeg": 300,
+    "name": "window80",
+    "relAngleDeg": 80,
+    "angleDeg": 80,
     "widthCells": 2,
-    "yLo": 3,
+    "yLo": 2,
     "yHi": 4,
     "cells": 8
    },
    {
     "name": "cablePit",
-    "relAngleDeg": 200,
+    "relAngleDeg": 340,
+    "angleDeg": 340,
     "widthCells": 1,
     "yLo": 1,
     "yHi": 2,
     "cells": 2
+   },
+   {
+    "name": "niche",
+    "relAngleDeg": 285,
+    "angleDeg": 285,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 9
    }
   ]
  },
@@ -443,5 +463,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed warded glass -> obsidian tile (warded-glass micro not registered; obsidian renders via tile.* key). R5: warded glass REMOVED entirely (requires nether star + infusion; micro also unavailable) - trim band now Ztones Cray@10 purple tile, window glass purple stained glass. Bark: RG0 shell in plan (TwilightForest:tile.TFLog@3), openings framed through bark depth."
+ "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed warded glass -> obsidian tile (warded-glass micro not registered; obsidian renders via tile.* key). R5: warded glass REMOVED entirely (requires nether star + infusion; micro also unavailable) - trim band now Ztones Cray@10 purple tile, window glass purple stained glass. Bark: RG0 shell in plan (TwilightForest:tile.TFLog@3), openings framed through bark depth. R10 fixed-position rework: tunnel at 140deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
 }

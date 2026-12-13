@@ -9,16 +9,16 @@
  "windows": {
   "count": 3,
   "relAnglesDeg": [
-   120,
-   180,
-   240
+   310,
+   10,
+   70
   ],
   "widthCells": 3,
   "heightCells": 3,
   "sillY": 2
  },
  "cablePit": {
-  "relAngleDeg": 60,
+  "relAngleDeg": 250,
   "widthCells": 2,
   "heightCells": 2,
   "sillY": 1,
@@ -27,7 +27,7 @@
   "frame": "wallTrim"
  },
  "underfloorTrapdoor": {
-  "relAngleDeg": 60,
+  "relAngleDeg": 250,
   "radius": 6,
   "material": "trapdoorMaterial"
  },
@@ -43,15 +43,17 @@
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
+  "angleDeg": 190,
   "relAngleDeg": 0,
-  "note": "generator-fixed bore; room rotated so rel 0 = stair.doorAngle(k) on placement",
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "display": "Seared Bricks",
    "shape": "cube",
    "texture": "tinker:searedbrick"
-  }
+  },
+  "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
@@ -193,12 +195,12 @@
    "type": "sconce",
    "mat": "lightAccent",
    "relAnglesDeg": [
-    30,
-    90,
-    150,
-    210,
-    270,
-    330
+    220,
+    280,
+    340,
+    40,
+    100,
+    160
    ],
    "y": 4
   }
@@ -278,12 +280,12 @@
  "noBuildSpokes": [
   {
    "type": "tunnel",
-   "relAngleDeg": 0,
+   "relAngleDeg": 190,
    "widthCells": 2
   },
   {
    "type": "service",
-   "relAngleDeg": 60,
+   "relAngleDeg": 250,
    "widthCells": 2
   }
  ],
@@ -304,8 +306,26 @@
  "lightingAudit": {
   "minLightAnyAir": 6,
   "minLightSpawnable": 6,
-  "spawnableDarkCells": 28,
+  "spawnableDarkCells": 32,
   "darkSample": [
+   [
+    0,
+    1,
+    -8,
+    7
+   ],
+   [
+    -1,
+    1,
+    -7,
+    7
+   ],
+   [
+    1,
+    1,
+    -7,
+    7
+   ],
    [
     4,
     1,
@@ -359,24 +379,6 @@
     1,
     -3,
     7
-   ],
-   [
-    2,
-    1,
-    -3,
-    6
-   ],
-   [
-    3,
-    1,
-    -3,
-    7
-   ],
-   [
-    2,
-    1,
-    -2,
-    7
    ]
   ],
   "chandelier": {
@@ -407,53 +409,73 @@
   "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
  },
  "validation": {
-  "ok": true,
-  "errors": [],
-  "warnings": []
+  "ok": false,
+  "errors": [
+   "micro in no-build spoke",
+   "micro in no-build spoke",
+   "micro in no-build spoke"
+  ],
+  "warnings": [
+   "angle crowding: tunnel@0 vs window@10 = 10deg (< 45)"
+  ]
  },
  "counts": {
-  "blocks": 1624,
-  "microblockParts": 39,
+  "blocks": 1661,
+  "microblockParts": 80,
   "openings": [
    {
     "name": "stairTunnel",
-    "relAngleDeg": 0,
+    "relAngleDeg": 190,
+    "angleDeg": 190,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
     "cells": 7
    },
    {
-    "name": "window120",
-    "relAngleDeg": 120,
+    "name": "window310",
+    "relAngleDeg": 310,
+    "angleDeg": 310,
     "widthCells": 3,
     "yLo": 2,
     "yHi": 4,
-    "cells": 12
+    "cells": 13
    },
    {
-    "name": "window180",
-    "relAngleDeg": 180,
-    "widthCells": 3,
+    "name": "window10",
+    "relAngleDeg": 10,
+    "angleDeg": 10,
+    "widthCells": 2,
     "yLo": 2,
     "yHi": 4,
-    "cells": 11
+    "cells": 7
    },
    {
-    "name": "window240",
-    "relAngleDeg": 240,
+    "name": "window70",
+    "relAngleDeg": 70,
+    "angleDeg": 70,
     "widthCells": 3,
-    "yLo": 2,
+    "yLo": 3,
     "yHi": 4,
     "cells": 12
    },
    {
     "name": "cablePit",
-    "relAngleDeg": 60,
+    "relAngleDeg": 250,
+    "angleDeg": 250,
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
     "cells": 6
+   },
+   {
+    "name": "niche",
+    "relAngleDeg": 130,
+    "angleDeg": 130,
+    "widthCells": 2,
+    "yLo": 2,
+    "yHi": 4,
+    "cells": 9
    }
   ]
  },
@@ -464,5 +486,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, pit60 (exactly 60 from tunnel; no balcony), windows 120/180/240 (each >=60 from pit, >=120 from tunnel). Window120-pit60 separation is 60. NO balcony and NO balcony spoke. Glowing Amber icon in dump (thaumcraft:amberblock) verified present; its emissiveness is an Automagy in-game property - if the pack treats it as non-emissive, use the stated Arcane-Lamp fallback (both verified). R2: ceiling seal ring is now solid Glowing Amber (reads far better than alternating amber/glowing segments). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R7: amber rebalanced - regular Amber Block now forms the outer floor ring and the upper walls (Amber Bricks kept for the inner floor field only); GT bronze (poor striped texture) replaced everywhere by Chisel bolted-bronze (bronzeblock@5) trim/pilasters/frames/micro. R8: bands tri-mixed (glowing amber / amber bricks / regular amber woven per-cell in inner+outer floor bands and upper walls; ceiling glow ring dashed_segmented) to cut the uniform glow. Chisel amber checked: exists in dump but has no texture, not used. R9: mix selector changed from diagonal stripes to spiral arms (floor) / angular sectors with row shift (walls); BoP amber (dull, non-glowing) and GT amber block added to the mix - BoP carries ~1/4 of mixed cells. Bark: RG0 shell in plan (minecraft:log2@0), openings framed through bark depth."
+ "notes": "Angular check: tunnel0, pit60 (exactly 60 from tunnel; no balcony), windows 120/180/240 (each >=60 from pit, >=120 from tunnel). Window120-pit60 separation is 60. NO balcony and NO balcony spoke. Glowing Amber icon in dump (thaumcraft:amberblock) verified present; its emissiveness is an Automagy in-game property - if the pack treats it as non-emissive, use the stated Arcane-Lamp fallback (both verified). R2: ceiling seal ring is now solid Glowing Amber (reads far better than alternating amber/glowing segments). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R7: amber rebalanced - regular Amber Block now forms the outer floor ring and the upper walls (Amber Bricks kept for the inner floor field only); GT bronze (poor striped texture) replaced everywhere by Chisel bolted-bronze (bronzeblock@5) trim/pilasters/frames/micro. R8: bands tri-mixed (glowing amber / amber bricks / regular amber woven per-cell in inner+outer floor bands and upper walls; ceiling glow ring dashed_segmented) to cut the uniform glow. Chisel amber checked: exists in dump but has no texture, not used. R9: mix selector changed from diagonal stripes to spiral arms (floor) / angular sectors with row shift (walls); BoP amber (dull, non-glowing) and GT amber block added to the mix - BoP carries ~1/4 of mixed cells. Bark: RG0 shell in plan (minecraft:log2@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 190deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
 }

@@ -43,42 +43,42 @@
   {
    "name": "exterior-window",
    "position": [
-    30.02,
-    4.5,
-    30.02
+    34.94,
+    4,
+    19.48
    ],
    "target": [
-    25.07,
-    4,
-    25.07
+    27.96,
+    3.5,
+    18.87
    ],
    "direction": [
-    -0.7053,
+    -0.9937,
     -0.0712,
-    -0.7053
+    -0.0869
    ],
-   "yawDeg": 135,
+   "yawDeg": 95,
    "pitchDeg": 4.09,
    "fov": 50
   },
   {
    "name": "window-closeup",
    "position": [
-    31.42,
-    4.9,
-    26.71
+    33.88,
+    4.4,
+    16.04
    ],
    "target": [
-    25.07,
-    4.2,
-    25.07
+    27.96,
+    3.7,
+    18.87
    ],
    "direction": [
-    -0.9629,
+    -0.897,
     -0.1061,
-    -0.2479
+    0.429
    ],
-   "yawDeg": 104.44,
+   "yawDeg": 64.44,
    "pitchDeg": 6.09,
    "fov": 50
   },
@@ -148,21 +148,21 @@
   {
    "name": "detail",
    "position": [
-    16.2,
+    16.62,
     4.1,
-    18
+    19.16
    ],
    "target": [
-    6,
+    8.81,
     3.3,
-    18
+    25.71
    ],
    "direction": [
-    -0.9969,
+    -0.7637,
     -0.0782,
-    0
+    0.6408
    ],
-   "yawDeg": 90,
+   "yawDeg": 50,
    "pitchDeg": 4.48,
    "fov": 60
   }
@@ -170,9 +170,9 @@
  "overrides": {
   "carpenterCells": [
    {
-    "x": 0,
+    "x": 4,
     "y": 0,
-    "z": 6,
+    "z": 5,
     "reg": "CarpentersBlocks:blockCarpentersHatch",
     "meta": 0,
     "role": "underfloorTrapdoor",
@@ -182,15 +182,57 @@
     },
     "facing": null,
     "planCell": [
-     18,
+     22,
      1,
+     23
+    ]
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "z": 5,
+    "reg": "CarpentersBlocks:blockCarpentersDoor",
+    "meta": 0,
+    "role": "cablePitDoor",
+    "material": {
+     "reg": "TwilightForest:tile.TFPlank",
+     "meta": 3
+    },
+    "facing": {
+     "dx": -1,
+     "dz": 0
+    },
+    "planCell": [
+     24,
+     2,
+     23
+    ]
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "z": 6,
+    "reg": "CarpentersBlocks:blockCarpentersDoor",
+    "meta": 0,
+    "role": "cablePitDoor",
+    "material": {
+     "reg": "TwilightForest:tile.TFPlank",
+     "meta": 3
+    },
+    "facing": {
+     "dx": 0,
+     "dz": -1
+    },
+    "planCell": [
+     23,
+     2,
      24
     ]
    },
    {
-    "x": 1,
+    "x": 6,
     "y": 1,
-    "z": 8,
+    "z": 6,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -199,61 +241,19 @@
      "meta": 3
     },
     "facing": {
-     "dx": 0,
-     "dz": -1
+     "dx": -1,
+     "dz": 0
     },
     "planCell": [
-     19,
+     24,
      2,
-     26
+     24
     ]
    },
    {
-    "x": 0,
-    "y": 1,
-    "z": 9,
-    "reg": "CarpentersBlocks:blockCarpentersDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "TwilightForest:tile.TFPlank",
-     "meta": 3
-    },
-    "facing": {
-     "dx": 0,
-     "dz": -1
-    },
-    "planCell": [
-     18,
-     2,
-     27
-    ]
-   },
-   {
-    "x": 1,
-    "y": 1,
-    "z": 9,
-    "reg": "CarpentersBlocks:blockCarpentersDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "TwilightForest:tile.TFPlank",
-     "meta": 3
-    },
-    "facing": {
-     "dx": 0,
-     "dz": -1
-    },
-    "planCell": [
-     19,
-     2,
-     27
-    ]
-   },
-   {
-    "x": 1,
+    "x": 6,
     "y": 2,
-    "z": 8,
+    "z": 5,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -262,19 +262,19 @@
      "meta": 3
     },
     "facing": {
-     "dx": 0,
-     "dz": -1
+     "dx": -1,
+     "dz": 0
     },
     "planCell": [
-     19,
+     24,
      3,
-     26
+     23
     ]
    },
    {
-    "x": 0,
+    "x": 5,
     "y": 2,
-    "z": 9,
+    "z": 6,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -287,15 +287,15 @@
      "dz": -1
     },
     "planCell": [
-     18,
+     23,
      3,
-     27
+     24
     ]
    },
    {
-    "x": 1,
+    "x": 6,
     "y": 2,
-    "z": 9,
+    "z": 6,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -304,19 +304,57 @@
      "meta": 3
     },
     "facing": {
-     "dx": 0,
-     "dz": -1
+     "dx": -1,
+     "dz": 0
     },
     "planCell": [
-     19,
+     24,
      3,
-     27
+     24
     ]
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 10,
+  "floorSkinCount": 12,
   "floorSkinSample": [
+   {
+    "x": 0,
+    "y": 3,
+    "z": -8,
+    "material": "minecraft:planks@5",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": -1,
+      "dz": 0
+     },
+     "against": [
+      -1,
+      3,
+      -8
+     ]
+    }
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "z": -8,
+    "material": "minecraft:planks@5",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": 1,
+      "dz": 0
+     },
+     "against": [
+      1,
+      3,
+      -8
+     ]
+    }
+   },
    {
     "x": -2,
     "y": 3,
@@ -356,25 +394,6 @@
     }
    },
    {
-    "x": -4,
-    "y": 3,
-    "z": -6,
-    "material": "minecraft:planks@5",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": -1,
-      "dz": 0
-     },
-     "against": [
-      -5,
-      3,
-      -6
-     ]
-    }
-   },
-   {
     "x": 4,
     "y": 3,
     "z": -6,
@@ -392,29 +411,10 @@
       -6
      ]
     }
-   },
-   {
-    "x": -4,
-    "y": 3,
-    "z": 6,
-    "material": "minecraft:planks@5",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 0,
-      "dz": 1
-     },
-     "against": [
-      -4,
-      3,
-      7
-     ]
-    }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 29,
+  "microExportedAsCorners": 56,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

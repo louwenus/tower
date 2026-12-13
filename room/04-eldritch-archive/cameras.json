@@ -43,42 +43,42 @@
   {
    "name": "exterior-window",
    "position": [
-    18,
-    5,
-    35
+    7.07,
+    4,
+    4.98
    ],
    "target": [
-    18,
-    4.5,
-    28
+    11.57,
+    3.5,
+    10.34
    ],
    "direction": [
-    0,
+    0.6412,
     -0.0712,
-    -0.9975
+    0.7641
    ],
-   "yawDeg": 180,
+   "yawDeg": -40,
    "pitchDeg": 4.09,
    "fov": 50
   },
   {
    "name": "window-closeup",
    "position": [
-    21.34,
-    5.4,
-    33.65
+    5.39,
+    4.4,
+    8.16
    ],
    "target": [
-    18,
-    4.7,
-    28
+    11.57,
+    3.7,
+    10.34
    ],
    "direction": [
-    -0.5056,
+    0.9377,
     -0.1061,
-    -0.8562
+    0.3309
    ],
-   "yawDeg": 149.44,
+   "yawDeg": -70.56,
    "pitchDeg": 6.09,
    "fov": 50
   },
@@ -148,21 +148,21 @@
   {
    "name": "detail",
    "position": [
-    18,
+    16.84,
     4.1,
-    19.8
+    16.62
    ],
    "target": [
-    18,
+    10.29,
     3.3,
-    30
+    8.81
    ],
    "direction": [
-    0,
+    -0.6408,
     -0.0782,
-    0.9969
+    -0.7637
    ],
-   "yawDeg": 0,
+   "yawDeg": 140,
    "pitchDeg": 4.48,
    "fov": 60
   }
@@ -170,7 +170,7 @@
  "overrides": {
   "carpenterCells": [
    {
-    "x": -6,
+    "x": 6,
     "y": 0,
     "z": -2,
     "reg": "CarpentersBlocks:blockCarpentersHatch",
@@ -182,13 +182,13 @@
     },
     "facing": null,
     "planCell": [
-     12,
+     24,
      1,
      16
     ]
    },
    {
-    "x": -8,
+    "x": 8,
     "y": 1,
     "z": -3,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
@@ -199,17 +199,17 @@
      "meta": 1
     },
     "facing": {
-     "dx": 1,
+     "dx": -1,
      "dz": 0
     },
     "planCell": [
-     10,
+     26,
      2,
      15
     ]
    },
    {
-    "x": -8,
+    "x": 8,
     "y": 2,
     "z": -3,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
@@ -220,79 +220,21 @@
      "meta": 1
     },
     "facing": {
-     "dx": 1,
+     "dx": -1,
      "dz": 0
     },
     "planCell": [
-     10,
+     26,
      3,
      15
     ]
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 3,
-  "floorSkinSample": [
-   {
-    "x": 0,
-    "y": 2,
-    "z": 8,
-    "material": "Thaumcraft:blockCosmeticSolid@1",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 1,
-      "dz": 0
-     },
-     "against": [
-      1,
-      2,
-      8
-     ]
-    }
-   },
-   {
-    "x": 0,
-    "y": 2,
-    "z": 8,
-    "material": "Thaumcraft:blockCosmeticSolid@1",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 0,
-      "dz": 1
-     },
-     "against": [
-      0,
-      2,
-      9
-     ]
-    }
-   },
-   {
-    "x": 4,
-    "y": 2,
-    "z": -6,
-    "material": "Thaumcraft:blockCosmeticSolid@1",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 1,
-      "dz": 0
-     },
-     "against": [
-      5,
-      2,
-      -6
-     ]
-    }
-   }
-  ],
+  "floorSkinCount": 0,
+  "floorSkinSample": [],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 2,
+  "microExportedAsCorners": 24,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {
