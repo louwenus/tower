@@ -11,11 +11,14 @@
   "passageLook": "Garden terrace: livingrock deck through RG0-RG2, livingwood-plank threshold, livingwood trim at y3 over lintel. 2-wide radial keep-clear spoke. Balcony at 180 sits between the 225 window (45deg) and pit quadrant - checked below."
  },
  "windows": {
-  "count": 3,
+  "count": 6,
   "relAnglesDeg": [
+   5,
    95,
-   140,
-   185
+   125,
+   155,
+   185,
+   275
   ],
   "widthCells": 3,
   "heightCells": 4,
@@ -199,49 +202,69 @@
    "display": "Iron Bars",
    "shape": "pane",
    "texture": "minecraft:iron_bars"
+  },
+  "quartzTypeMana_0": {
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "display": "Block of Mana Quartz",
+   "shape": "cube",
+   "texture": "botania:blockManaQuartz0"
+  },
+  "quartz_block_2": {
+   "reg": "minecraft:quartz_block",
+   "meta": 2,
+   "display": "Quartz Pillar",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_lines"
+  },
+  "livingwood_5": {
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "display": "Glimmering Livingwood",
+   "shape": "cube",
+   "texture": "botania:livingwood5"
+  },
+  "petalBlock_13": {
+   "reg": "Botania:petalBlock",
+   "meta": 13,
+   "display": "Green Petal Block",
+   "shape": "cube",
+   "texture": "botania:petalBlock"
+  },
+  "shinyFlower_9": {
+   "reg": "Botania:shinyFlower",
+   "meta": 9,
+   "display": "Glimmering Cyan Flower",
+   "shape": "small",
+   "texture": "botania:flowerGlimmering9"
+  },
+  "shinyFlower_3": {
+   "reg": "Botania:shinyFlower",
+   "meta": 3,
+   "display": "Glimmering Light Blue Flower",
+   "shape": "small",
+   "texture": "botania:flowerGlimmering3"
+  },
+  "storage_0": {
+   "reg": "Botania:storage",
+   "meta": 0,
+   "display": "Block of Manasteel",
+   "shape": "cube",
+   "texture": "botania:storage0"
+  },
+  "lapis_block_0": {
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "display": "Lapis Lazuli Block",
+   "shape": "cube",
+   "texture": "minecraft:lapis_block"
   }
  },
- "lighting": [
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    230,
-    275,
-    320,
-    5,
-    50,
-    95,
-    140,
-    185
-   ],
-   "radius": 6
-  },
-  {
-   "type": "floorInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    275,
-    5
-   ],
-   "radius": 7
-  },
-  {
-   "type": "sconce",
-   "mat": "lightAccent",
-   "relAnglesDeg": [
-    275,
-    5
-   ],
-   "y": 4
-  }
- ],
+ "lighting": [],
  "patterns": {
   "floor": {
-   "mode": "checkerRim",
-   "field": "floor",
-   "accent": "floorAccent",
-   "rimR": 7
+   "mode": "field",
+   "field": "floor"
   },
   "ceiling": {
    "mode": "ringsWithStars",
@@ -255,15 +278,18 @@
    ]
   },
   "wall": {
+   "lower": "floorAccent",
    "lowerH": 2,
-   "lower": "wallLower",
-   "upper": "wallUpper",
-   "trim": "wallTrim",
+   "upper": "floor",
+   "trim": "ceilingAccent",
    "trimRows": [
-    3
+    2,
+    5
    ],
-   "pilaster": "beam",
-   "pilasterEveryDeg": 45
+   "pilasterAnglesDeg": [
+    72
+   ],
+   "pilaster": "beam"
   }
  },
  "noBuildSpokes": [
@@ -298,81 +324,81 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 4,
-  "minLightSpawnable": 4,
-  "spawnableDarkCells": 91,
+  "minLightAnyAir": 0,
+  "minLightSpawnable": 0,
+  "spawnableDarkCells": 163,
   "darkSample": [
    [
-    -6,
+    0,
     1,
-    -4,
-    6
-   ],
-   [
-    -5,
-    1,
-    -4,
-    7
-   ],
-   [
-    -3,
-    1,
-    -4,
+    -8,
     7
    ],
    [
     -2,
     1,
-    -4,
-    7
-   ],
-   [
-    -6,
-    1,
-    -3,
-    7
-   ],
-   [
-    -5,
-    1,
-    -3,
-    6
-   ],
-   [
-    -4,
-    1,
-    -3,
-    7
-   ],
-   [
-    -3,
-    1,
-    -3,
-    6
-   ],
-   [
-    -2,
-    1,
-    -3,
+    -7,
     6
    ],
    [
     -1,
     1,
+    -7,
+    7
+   ],
+   [
+    2,
+    1,
+    -7,
+    6
+   ],
+   [
+    -4,
+    1,
+    -6,
+    5
+   ],
+   [
     -3,
+    1,
+    -6,
+    6
+   ],
+   [
+    -2,
+    1,
+    -6,
+    7
+   ],
+   [
+    2,
+    1,
+    -6,
     7
    ],
    [
     3,
     1,
-    -3,
-    7
+    -6,
+    6
    ],
    [
     4,
     1,
-    -3,
-    7
+    -6,
+    5
+   ],
+   [
+    -5,
+    1,
+    -5,
+    3
+   ],
+   [
+    -4,
+    1,
+    -5,
+    4
    ]
   ],
   "chandelier": {
@@ -417,13 +443,13 @@
   "ok": true,
   "errors": [],
   "warnings": [
-   "sconce at 5deg lands on opening/air - skipped",
+   "angle crowding: tunnel@0 vs window@5 = 5deg (< 45)",
    "angle crowding: tunnel@0 vs cablePit@320 = 40deg (< 45)"
   ]
  },
  "counts": {
-  "blocks": 1834,
-  "microblockParts": 36,
+  "blocks": 1866,
+  "microblockParts": 17,
   "openings": [
    {
     "name": "stairTunnel",
@@ -444,6 +470,15 @@
     "cells": 8
    },
    {
+    "name": "window5",
+    "relAngleDeg": 5,
+    "angleDeg": 5,
+    "widthCells": 3,
+    "yLo": 1,
+    "yHi": 4,
+    "cells": 11
+   },
+   {
     "name": "window95",
     "relAngleDeg": 95,
     "angleDeg": 95,
@@ -453,22 +488,40 @@
     "cells": 11
    },
    {
-    "name": "window140",
-    "relAngleDeg": 140,
-    "angleDeg": 140,
+    "name": "window125",
+    "relAngleDeg": 125,
+    "angleDeg": 125,
     "widthCells": 3,
     "yLo": 1,
     "yHi": 4,
-    "cells": 13
+    "cells": 12
+   },
+   {
+    "name": "window155",
+    "relAngleDeg": 155,
+    "angleDeg": 155,
+    "widthCells": 3,
+    "yLo": 1,
+    "yHi": 4,
+    "cells": 10
    },
    {
     "name": "window185",
     "relAngleDeg": 185,
     "angleDeg": 185,
-    "widthCells": 2,
-    "yLo": 2,
+    "widthCells": 3,
+    "yLo": 1,
     "yHi": 4,
-    "cells": 7
+    "cells": 11
+   },
+   {
+    "name": "window275",
+    "relAngleDeg": 275,
+    "angleDeg": 275,
+    "widthCells": 3,
+    "yLo": 1,
+    "yHi": 4,
+    "cells": 11
    },
    {
     "name": "cablePit",

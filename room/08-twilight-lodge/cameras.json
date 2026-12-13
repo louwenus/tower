@@ -297,46 +297,8 @@
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 12,
+  "floorSkinCount": 10,
   "floorSkinSample": [
-   {
-    "x": 0,
-    "y": 3,
-    "z": -8,
-    "material": "minecraft:planks@5",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": -1,
-      "dz": 0
-     },
-     "against": [
-      -1,
-      3,
-      -8
-     ]
-    }
-   },
-   {
-    "x": 0,
-    "y": 3,
-    "z": -8,
-    "material": "minecraft:planks@5",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 1,
-      "dz": 0
-     },
-     "against": [
-      1,
-      3,
-      -8
-     ]
-    }
-   },
    {
     "x": -2,
     "y": 3,
@@ -393,10 +355,48 @@
       -6
      ]
     }
+   },
+   {
+    "x": -4,
+    "y": 3,
+    "z": 6,
+    "material": "minecraft:planks@5",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": 0,
+      "dz": 1
+     },
+     "against": [
+      -4,
+      3,
+      7
+     ]
+    }
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "z": 6,
+    "material": "minecraft:planks@5",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": 0,
+      "dz": 1
+     },
+     "against": [
+      4,
+      3,
+      7
+     ]
+    }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 26,
+  "microExportedAsCorners": 48,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

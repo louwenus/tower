@@ -166,51 +166,111 @@
    "display": "Greatwood Log",
    "shape": "cube",
    "texture": "thaumcraft:greatwoodside"
+  },
+  "red_netherbrick_2": {
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "display": "Chiseled Nether Bricks",
+   "shape": "cube",
+   "texture": "minecraft:chiseled_nether_bricks"
+  },
+  "netherrack_2": {
+   "reg": "chisel:netherrack",
+   "meta": 2,
+   "display": "Netherrack",
+   "shape": "cube",
+   "texture": "chisel:netherrack/a1-netherrack-bloodrock"
+  },
+  "nether_brick_9": {
+   "reg": "chisel:nether_brick",
+   "meta": 9,
+   "display": "Nether Brick",
+   "shape": "cube",
+   "texture": "chisel:netherbrick/a1-netherbrick-lavastonedark"
+  },
+  "soul_sand_0": {
+   "reg": "minecraft:soul_sand",
+   "meta": 0,
+   "display": "Soul Sand",
+   "shape": "cube",
+   "texture": "minecraft:soul_sand"
+  },
+  "blood_stone_3": {
+   "reg": "BloodArsenal:blood_stone",
+   "meta": 3,
+   "display": "Demonic Blood Stone",
+   "shape": "cube",
+   "texture": "bloodarsenal:blood_stone_4"
+  },
+  "bloodRune_2": {
+   "reg": "chisel:bloodRune",
+   "meta": 2,
+   "display": "Blood Rune",
+   "shape": "cube",
+   "texture": "chisel:bloodMagic/bloodRuneCarved"
+  },
+  "magma_0": {
+   "reg": "etfuturum:magma",
+   "meta": 0,
+   "display": "Magma Block",
+   "shape": "cube",
+   "texture": "minecraft:magma"
+  },
+  "blood_infused_glowstone_0": {
+   "reg": "BloodArsenal:blood_infused_glowstone",
+   "meta": 0,
+   "display": "Blood Infused Glowstone",
+   "shape": "cube",
+   "texture": "bloodarsenal:blood_infused_glowstone"
+  },
+  "netherrack_1": {
+   "reg": "chisel:netherrack",
+   "meta": 1,
+   "display": "Netherrack",
+   "shape": "cube",
+   "texture": "chisel:netherrack/a1-netherrack-bloodgravel"
+  },
+  "chain_0": {
+   "reg": "etfuturum:chain",
+   "meta": 0,
+   "display": "Chain",
+   "shape": "cube",
+   "texture": "minecraft:chain"
+  },
+  "blockCosmeticSolid_15": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 15,
+   "display": "Ancient Stone Pedestal",
+   "shape": "cube",
+   "texture": "thaumcraft:es_p"
+  },
+  "blockCandle_14": {
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 14,
+   "display": "Red Tallow Candle",
+   "shape": "slab_top",
+   "texture": "thaumcraft:candle"
+  },
+  "iron_block_0": {
+   "reg": "minecraft:iron_block",
+   "meta": 0,
+   "display": "Block of Iron",
+   "shape": "cube",
+   "texture": "minecraft:iron_block"
+  },
+  "blockCosmeticSolid_4": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
   }
  },
- "lighting": [
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    110,
-    140,
-    170,
-    200,
-    230,
-    260,
-    290,
-    320,
-    350,
-    20,
-    50,
-    80
-   ],
-   "radius": 6
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    155,
-    245,
-    335,
-    65
-   ],
-   "y": 3
-  }
- ],
+ "lighting": [],
  "patterns": {
   "floor": {
-   "mode": "rings",
-   "field": "floor",
-   "accent": "floorAccent",
-   "accentRadii": [
-    [
-     5.51,
-     6.5
-    ]
-   ]
+   "mode": "field",
+   "field": "floor"
   },
   "ceiling": {
    "mode": "ringsWithStars",
@@ -224,15 +284,15 @@
    ]
   },
   "wall": {
-   "lowerH": 2,
-   "lower": "wallLower",
-   "upper": "wallUpper",
+   "lower": "netherrack_2",
+   "lowerH": 1,
+   "upper": "floorAccent",
    "trim": "wallTrim",
    "trimRows": [
     3
    ],
-   "pilaster": "ceilingAccent",
-   "pilasterEveryDeg": 45
+   "pilasterAnglesDeg": [],
+   "pilasterEveryDeg": 0
   }
  },
  "noBuildSpokes": [
@@ -252,91 +312,91 @@
   "cells": 29,
   "discMaterial": {
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "display": "Red Nether Bricks",
+   "meta": 2,
+   "display": "Chiseled Nether Bricks",
    "shape": "cube",
-   "texture": "minecraft:red_nether_bricks"
+   "texture": "minecraft:chiseled_nether_bricks"
   },
   "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
  },
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 2,
-  "minLightSpawnable": 2,
-  "spawnableDarkCells": 116,
+  "minLightAnyAir": 0,
+  "minLightSpawnable": 0,
+  "spawnableDarkCells": 174,
   "darkSample": [
    [
     0,
     1,
     -8,
+    7
+   ],
+   [
+    -2,
+    1,
+    -7,
+    6
+   ],
+   [
+    -1,
+    1,
+    -7,
+    5
+   ],
+   [
+    0,
+    1,
+    -7,
+    6
+   ],
+   [
+    1,
+    1,
+    -7,
+    7
+   ],
+   [
+    2,
+    1,
+    -7,
     6
    ],
    [
     -2,
     1,
-    -7,
-    7
-   ],
-   [
-    0,
-    1,
-    -7,
-    7
-   ],
-   [
-    1,
-    1,
-    -7,
-    7
-   ],
-   [
-    -3,
-    1,
     -6,
     7
    ],
    [
-    4,
+    -1,
     1,
     -6,
-    7
-   ],
-   [
-    -2,
-    1,
-    -5,
-    7
+    6
    ],
    [
     0,
     1,
-    -5,
-    7
+    -6,
+    5
    ],
    [
     1,
     1,
-    -5,
-    7
+    -6,
+    6
+   ],
+   [
+    2,
+    1,
+    -6,
+    5
    ],
    [
     3,
     1,
-    -5,
-    7
-   ],
-   [
-    4,
-    1,
-    -5,
-    7
-   ],
-   [
     -6,
-    1,
-    -4,
-    7
+    6
    ]
   ],
   "chandelier": {
@@ -382,8 +442,8 @@
   ]
  },
  "counts": {
-  "blocks": 1771,
-  "microblockParts": 36,
+  "blocks": 1774,
+  "microblockParts": 32,
   "openings": [
    {
     "name": "stairTunnel",
@@ -398,19 +458,19 @@
     "name": "window200",
     "relAngleDeg": 200,
     "angleDeg": 200,
-    "widthCells": 2,
+    "widthCells": 1,
     "yLo": 2,
     "yHi": 4,
-    "cells": 8
+    "cells": 0
    },
    {
     "name": "window20",
     "relAngleDeg": 20,
     "angleDeg": 20,
-    "widthCells": 3,
+    "widthCells": 2,
     "yLo": 2,
-    "yHi": 3,
-    "cells": 12
+    "yHi": 2,
+    "cells": 8
    },
    {
     "name": "cablePit",

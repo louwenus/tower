@@ -1,93 +1,101 @@
 {
  "room": "10-mana-glasshouse",
- "totalBlocks": 1834,
- "microblockParts": 36,
+ "totalBlocks": 1866,
+ "microblockParts": 17,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "count": 731,
-   "stacks": 12,
+   "count": 646,
+   "stacks": 11,
    "display": "Greatwood Log"
   },
   {
    "reg": "Botania:livingrock",
    "meta": 0,
    "material": null,
-   "count": 278,
-   "stacks": 5,
+   "count": 242,
+   "stacks": 4,
    "display": "Livingrock"
   },
   {
-   "reg": "Botania:livingrock",
-   "meta": 1,
+   "reg": "Botania:livingwood",
+   "meta": 0,
    "material": null,
    "count": 219,
    "stacks": 4,
-   "display": "Livingrock Brick"
+   "display": "Livingwood"
+  },
+  {
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "material": null,
+   "count": 213,
+   "stacks": 4,
+   "display": "Livingwood Planks"
   },
   {
    "reg": "minecraft:quartz_block",
    "meta": 0,
    "material": null,
-   "count": 183,
+   "count": 170,
    "stacks": 3,
    "display": "Block of Quartz"
-  },
-  {
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "material": null,
-   "count": 151,
-   "stacks": 3,
-   "display": "Livingwood Planks"
-  },
-  {
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "material": null,
-   "count": 147,
-   "stacks": 3,
-   "display": "Livingwood"
   },
   {
    "reg": "Botania:manaGlass",
    "meta": 0,
    "material": null,
-   "count": 83,
-   "stacks": 2,
+   "count": 167,
+   "stacks": 3,
    "display": "Managlass"
   },
   {
-   "reg": "ForgeMicroblock:chisel_copperblock",
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "material": null,
+   "count": 146,
+   "stacks": 3,
+   "display": "Livingrock Brick"
+  },
+  {
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "material": null,
+   "count": 24,
+   "stacks": 1,
+   "display": "Block of Mana Quartz"
+  },
+  {
+   "reg": "ForgeMicroblock:minecraft_quartz_block",
+   "meta": 0,
+   "material": "microblock cover x2/8 material minecraft:quartz_block@0",
+   "count": 11,
+   "stacks": 1,
+   "display": "ForgeMicroblock:minecraft_quartz_block"
+  },
+  {
+   "reg": "Botania:livingwood",
    "meta": 5,
-   "material": "microblock cover x2/8 material chisel:copperblock@5",
-   "count": 36,
+   "material": null,
+   "count": 8,
    "stacks": 1,
-   "display": "ForgeMicroblock:chisel_copperblock"
+   "display": "Glimmering Livingwood"
   },
   {
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
+   "reg": "Botania:petalBlock",
+   "meta": 13,
    "material": null,
-   "count": 12,
+   "count": 7,
    "stacks": 1,
-   "display": "Iron Bars"
-  },
-  {
-   "reg": "minecraft:glowstone",
-   "meta": 0,
-   "material": null,
-   "count": 10,
-   "stacks": 1,
-   "display": "Glowstone"
+   "display": "Green Petal Block"
   },
   {
    "reg": "minecraft:leaves",
    "meta": 0,
    "material": null,
-   "count": 10,
+   "count": 5,
    "stacks": 1,
    "display": "Oak Leaves"
   },
@@ -100,20 +108,52 @@
    "display": "Carpenter's Door"
   },
   {
+   "reg": "ForgeMicroblock:Botania_storage",
+   "meta": 0,
+   "material": "microblock cover x2/8 material Botania:storage@0",
+   "count": 4,
+   "stacks": 1,
+   "display": "ForgeMicroblock:Botania_storage"
+  },
+  {
+   "reg": "Botania:shinyFlower",
+   "meta": 3,
+   "material": null,
+   "count": 3,
+   "stacks": 1,
+   "display": "Glimmering Light Blue Flower"
+  },
+  {
+   "reg": "Botania:shinyFlower",
+   "meta": 9,
+   "material": null,
+   "count": 3,
+   "stacks": 1,
+   "display": "Glimmering Cyan Flower"
+  },
+  {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "count": 3,
+   "stacks": 1,
+   "display": "Glowstone"
+  },
+  {
+   "reg": "minecraft:quartz_block",
+   "meta": 2,
+   "material": null,
+   "count": 2,
+   "stacks": 1,
+   "display": "Quartz Pillar"
+  },
+  {
    "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "material": null,
    "count": 2,
    "stacks": 1,
    "display": "Chandelier"
-  },
-  {
-   "reg": "CarpentersBlocks:blockCarpentersHatch",
-   "meta": 0,
-   "material": "underfloorTrapdoor copies Botania:livingrock@1",
-   "count": 1,
-   "stacks": 1,
-   "display": "Carpenter's Hatch"
   },
   {
    "reg": "OpenBlocks:elevator",
@@ -124,20 +164,28 @@
    "display": "Elevator"
   },
   {
-   "reg": "minecraft:dirt",
-   "meta": 0,
-   "material": null,
-   "count": 1,
-   "stacks": 1,
-   "display": "Dirt"
-  },
-  {
    "reg": "Botania:blazeBlock",
    "meta": 0,
    "material": null,
    "count": 1,
    "stacks": 1,
    "display": "Blaze Lamp"
+  },
+  {
+   "reg": "ForgeMicroblock:minecraft_lapis_block",
+   "meta": 0,
+   "material": "microblock cover x2/8 material minecraft:lapis_block@0",
+   "count": 1,
+   "stacks": 1,
+   "display": "ForgeMicroblock:minecraft_lapis_block"
+  },
+  {
+   "reg": "ForgeMicroblock:Botania_livingrock",
+   "meta": 1,
+   "material": "microblock cover x2/8 material Botania:livingrock@1",
+   "count": 1,
+   "stacks": 1,
+   "display": "ForgeMicroblock:Botania_livingrock"
   }
  ]
 }

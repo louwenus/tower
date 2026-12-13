@@ -188,56 +188,55 @@
    "display": "Greatwood Log",
    "shape": "cube",
    "texture": "thaumcraft:greatwoodside"
+  },
+  "Smeltery_6": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "display": "Seared Paver",
+   "shape": "cube",
+   "texture": "tinker:searedpaver"
+  },
+  "blockTranslucent_1": {
+   "reg": "Automagy:blockTranslucent",
+   "meta": 1,
+   "display": "Glowing Amber Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:amberbrick"
+  },
+  "blockCustomOre_7": {
+   "reg": "Thaumcraft:blockCustomOre",
+   "meta": 7,
+   "display": "Amber Bearing Stone",
+   "shape": "cube",
+   "texture": "thaumcraft:amberore"
+  },
+  "gemOre_14": {
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 14,
+   "display": "Amber Ore",
+   "shape": "cube",
+   "texture": "biomesoplenty:amberore"
+  },
+  "blockMetalDevice_0": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 0,
+   "display": "Crucible",
+   "shape": "cube",
+   "texture": "thaumcraft:metalbase"
+  },
+  "SearedBlock_2": {
+   "reg": "TConstruct:SearedBlock",
+   "meta": 2,
+   "display": "Casting Basin",
+   "shape": "cube",
+   "texture": "tinker:blockcast_side"
   }
  },
- "lighting": [
-  {
-   "type": "sconce",
-   "mat": "lightAccent",
-   "relAnglesDeg": [
-    220,
-    280,
-    340,
-    40,
-    100,
-    160
-   ],
-   "y": 4
-  }
- ],
+ "lighting": [],
  "patterns": {
   "floor": {
-   "mode": "triMix",
-   "bands": [
-    {
-     "maxR": 5.5,
-     "mats": [
-      "floor",
-      "ceilingAccent",
-      "light",
-      "amberBop"
-     ],
-     "selector": "spiral",
-     "spin": 18
-    },
-    {
-     "maxR": 6.5,
-     "mats": [
-      "floorAccent"
-     ]
-    },
-    {
-     "maxR": 99,
-     "mats": [
-      "ceilingAccent",
-      "amberBop",
-      "amberGT",
-      "floor"
-     ],
-     "selector": "spiral",
-     "spin": 18
-    }
-   ]
+   "mode": "field",
+   "field": "floorAccent"
   },
   "ceiling": {
    "mode": "ringsWithStars",
@@ -252,29 +251,13 @@
    "segmented": true
   },
   "wall": {
-   "lowerH": 2,
    "lower": "wallLower",
-   "upper": "wallUpper",
-   "trim": "wallTrim",
+   "lowerH": 2,
+   "upper": "ceiling",
+   "trim": "beam",
    "trimRows": [
     3
-   ],
-   "pilaster": "wallTrim",
-   "pilasterEveryDeg": 45,
-   "mixRows": {
-    "rows": [
-     4,
-     5
-    ],
-    "mats": [
-     "wallUpper",
-     "amberBop",
-     "floor",
-     "light"
-    ],
-    "selector": "sector",
-    "yShift": 30
-   }
+   ]
   }
  },
  "noBuildSpokes": [
@@ -305,8 +288,8 @@
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
   "minLightAnyAir": 6,
-  "minLightSpawnable": 6,
-  "spawnableDarkCells": 32,
+  "minLightSpawnable": 7,
+  "spawnableDarkCells": 16,
   "darkSample": [
    [
     0,
@@ -327,9 +310,15 @@
     7
    ],
    [
-    4,
+    -4,
     1,
     -6,
+    7
+   ],
+   [
+    -5,
+    1,
+    -5,
     7
    ],
    [
@@ -339,45 +328,39 @@
     7
    ],
    [
-    1,
-    1,
-    -5,
-    7
-   ],
-   [
-    5,
-    1,
-    -5,
-    7
-   ],
-   [
-    0,
+    -6,
     1,
     -4,
     7
    ],
    [
-    1,
-    1,
-    -4,
-    6
-   ],
-   [
-    2,
+    -2,
     1,
     -4,
     7
    ],
    [
-    6,
+    -1,
     1,
     -4,
     7
    ],
    [
-    1,
+    -3,
     1,
     -3,
+    7
+   ],
+   [
+    -2,
+    1,
+    -3,
+    7
+   ],
+   [
+    -4,
+    1,
+    -2,
     7
    ]
   ],
@@ -423,8 +406,8 @@
   ]
  },
  "counts": {
-  "blocks": 1815,
-  "microblockParts": 43,
+  "blocks": 1821,
+  "microblockParts": 52,
   "openings": [
    {
     "name": "stairTunnel",
@@ -439,28 +422,28 @@
     "name": "window310",
     "relAngleDeg": 310,
     "angleDeg": 310,
-    "widthCells": 3,
+    "widthCells": 4,
     "yLo": 2,
-    "yHi": 4,
-    "cells": 13
+    "yHi": 5,
+    "cells": 18
    },
    {
     "name": "window10",
     "relAngleDeg": 10,
     "angleDeg": 10,
-    "widthCells": 2,
+    "widthCells": 3,
     "yLo": 2,
-    "yHi": 4,
-    "cells": 7
+    "yHi": 5,
+    "cells": 11
    },
    {
     "name": "window70",
     "relAngleDeg": 70,
     "angleDeg": 70,
-    "widthCells": 3,
-    "yLo": 3,
-    "yHi": 4,
-    "cells": 12
+    "widthCells": 4,
+    "yLo": 2,
+    "yHi": 5,
+    "cells": 17
    },
    {
     "name": "cablePit",

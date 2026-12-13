@@ -198,97 +198,133 @@
    "display": "Iron Bars",
    "shape": "pane",
    "texture": "minecraft:iron_bars"
+  },
+  "tile_agonBlock_7": {
+   "reg": "Ztones:tile.agonBlock",
+   "meta": 7,
+   "display": "Agon ⑦",
+   "shape": "cube",
+   "texture": "ztones:sets/agon/agon_ (7)"
+  },
+  "blockCosmeticSolid_6": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 6,
+   "display": "Arcane Stone Block",
+   "shape": "cube",
+   "texture": "thaumcraft:pedestal_top"
+  },
+  "tile_bittBlock_9": {
+   "reg": "Ztones:tile.bittBlock",
+   "meta": 9,
+   "display": "Bitt ⑨",
+   "shape": "cube",
+   "texture": "ztones:sets/bitt/bitt_ (9)"
+  },
+  "amethyst_block_0": {
+   "reg": "etfuturum:amethyst_block",
+   "meta": 0,
+   "display": "Amethyst Block",
+   "shape": "cube",
+   "texture": "minecraft:amethyst_block"
+  },
+  "quartz_block_1": {
+   "reg": "minecraft:quartz_block",
+   "meta": 1,
+   "display": "Chiseled Quartz Block",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_chiseled"
+  },
+  "gt_blockgem1_2": {
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 2,
+   "display": "Block of Amethyst",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/BLOCK_AMETHYST"
+  },
+  "tile_solsBlock_1": {
+   "reg": "Ztones:tile.solsBlock",
+   "meta": 1,
+   "display": "Sols ①",
+   "shape": "cube",
+   "texture": "ztones:sets/sols/sols_ (1)"
+  },
+  "livingwood_0": {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "display": "Livingwood",
+   "shape": "cube",
+   "texture": "botania:livingwood0"
+  },
+  "tile_TFLeaves_0": {
+   "reg": "TwilightForest:tile.TFLeaves",
+   "meta": 0,
+   "display": "Twilight Oak Leaves",
+   "shape": "cube",
+   "texture": "minecraft:leaves_oak"
+  },
+  "bookshelf_0": {
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "display": "Bookshelf",
+   "shape": "cube",
+   "texture": "minecraft:bookshelf"
+  },
+  "blockStoneDevice_1": {
+   "reg": "Thaumcraft:blockStoneDevice",
+   "meta": 1,
+   "display": "Arcane Pedestal",
+   "shape": "cube",
+   "texture": "thaumcraft:pedestal_side"
+  },
+  "blockCrystal_4": {
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 4,
+   "display": "Order Crystal Cluster",
+   "shape": "cube",
+   "texture": "thaumcraft:crystal"
+  },
+  "blockTable_15": {
+   "reg": "Thaumcraft:blockTable",
+   "meta": 15,
+   "display": "Arcane Worktable",
+   "shape": "cube",
+   "texture": "thaumcraft:woodplain"
+  },
+  "quartz_block_2": {
+   "reg": "minecraft:quartz_block",
+   "meta": 2,
+   "display": "Quartz Pillar",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_lines"
+  },
+  "tile_crayBlock_10": {
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "display": "Cray ⑩",
+   "shape": "cube",
+   "texture": "ztones:sets/cray/cray_ (10)"
   }
  },
- "lighting": [
-  {
-   "type": "ceilingInset",
-   "mat": "light",
-   "relAnglesDeg": [
-    45,
-    135,
-    225,
-    315
-   ],
-   "radius": 5
-  },
-  {
-   "type": "sconce",
-   "mat": "light",
-   "relAnglesDeg": [
-    90,
-    180,
-    270,
-    0
-   ],
-   "y": 4
-  }
- ],
+ "lighting": [],
  "patterns": {
   "floor": {
-   "mode": "rune",
-   "field": "floor",
-   "accent": "floorAccent",
-   "borderR": 7,
-   "runeRadii": [
-    [
-     3,
-     5
-    ]
-   ],
-   "runeSpokes": 12,
-   "tickDeg": 8
+   "mode": "field",
+   "field": "floor"
   },
   "ceiling": {
-   "mode": "ringsWithStars",
-   "field": "ceiling",
-   "accent": "ceilingAccent",
-   "accentRadii": [
-    [
-     6.01,
-     7
-    ]
-   ],
-   "accent2": "beam",
-   "accentRadii2": [
-    [
-     3.01,
-     4
-    ]
-   ],
-   "rune": {
-    "mat": "beam",
-    "radii": [
-     [
-      3,
-      4
-     ]
-    ],
-    "spokes": 12,
-    "tickDeg": 10
-   },
-   "starMat": "lightAccent",
-   "starMod": {
-    "a": 3,
-    "b": 5,
-    "m": 7
-   },
-   "starR": [
-    4,
-    7
-   ]
+   "mode": "field",
+   "field": "tile_bittBlock_9"
   },
   "wall": {
+   "lower": "blockCosmeticSolid_6",
    "lowerH": 1,
-   "lower": "wallLower",
-   "upper": "wallUpper",
-   "trim": "wallTrim",
+   "upper": "floor",
+   "trim": "floorAccent",
    "trimRows": [
-    2,
-    5
+    2
    ],
-   "pilaster": "beam",
-   "pilasterEveryDeg": 45
+   "pilasterAnglesDeg": [],
+   "pilasterEveryDeg": 0
   }
  },
  "noBuildSpokes": [
@@ -312,65 +348,35 @@
   "discRadius": 3,
   "cells": 29,
   "discMaterial": {
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "display": "Cray ⑨",
+   "reg": "Ztones:tile.agonBlock",
+   "meta": 7,
+   "display": "Agon ⑦",
    "shape": "cube",
-   "texture": "ztones:sets/cray/cray_ (9)"
+   "texture": "ztones:sets/agon/agon_ (7)"
   },
   "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
  },
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 4,
-  "minLightSpawnable": 4,
-  "spawnableDarkCells": 83,
+  "minLightAnyAir": 6,
+  "minLightSpawnable": 6,
+  "spawnableDarkCells": 55,
   "darkSample": [
    [
-    -2,
+    4,
     1,
-    -7,
-    7
-   ],
-   [
-    2,
-    1,
-    -7,
+    -6,
     7
    ],
    [
     -4,
     1,
-    -6,
-    7
-   ],
-   [
-    -3,
-    1,
-    -6,
-    6
-   ],
-   [
-    -2,
-    1,
-    -6,
-    7
-   ],
-   [
-    1,
-    1,
-    -6,
-    7
-   ],
-   [
-    -3,
-    1,
     -5,
     7
    ],
    [
-    1,
+    -2,
     1,
     -5,
     7
@@ -382,21 +388,51 @@
     7
    ],
    [
-    -2,
+    -1,
     1,
     -4,
     7
+   ],
+   [
+    4,
+    1,
+    -4,
+    7
+   ],
+   [
+    -2,
+    1,
+    -3,
+    7
+   ],
+   [
+    -1,
+    1,
+    -3,
+    6
    ],
    [
     0,
     1,
-    -4,
+    -3,
     7
    ],
    [
-    6,
+    -2,
     1,
-    -4,
+    -2,
+    7
+   ],
+   [
+    -1,
+    1,
+    -2,
+    6
+   ],
+   [
+    0,
+    1,
+    -2,
     7
    ]
   ],
@@ -420,7 +456,7 @@
    ],
    "block": "ExtraUtilities:chandelier",
    "radius": 16,
-   "maxSpawnableDist": 14.46,
+   "maxSpawnableDist": 14.07,
    "uncoveredSpawnableCells": 0
   },
   "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
@@ -444,8 +480,8 @@
   "warnings": []
  },
  "counts": {
-  "blocks": 1847,
-  "microblockParts": 75,
+  "blocks": 1861,
+  "microblockParts": 169,
   "openings": [
    {
     "name": "stairTunnel",
@@ -480,7 +516,7 @@
     "angleDeg": 310,
     "widthCells": 3,
     "yLo": 2,
-    "yHi": 3,
+    "yHi": 4,
     "cells": 13
    },
    {

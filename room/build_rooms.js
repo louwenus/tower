@@ -300,14 +300,16 @@ function buildRoom(spec, tower) {
     // full perimeter railing two blocks high (no walk-off; a jump is required), side-bracket
     // supports under the deck edges, planters inside the front corners.
     const deckPt = (x, z) => ptPr(x, z, b.relAngleDeg);
+    // b.custom: deck/barrier/supports come from spec.customCells/customMicro (redesign proposals);
+    // the generic deck, railing, brackets and planters below are then skipped (punch + lantern stay).
     for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
-      const rg = RG(x, z); if (rg >= 0 || rg < -4) continue;
+      const rg = RG(x, z); if (rg >= 0 || rg < -4 || b.custom) continue;
       const { pr, pt } = deckPt(x, z);
       if (pr <= 0 || pt < -2.5 || pt > 2.5) continue;
       if (!get(x, 0, z) && b.deck) { const e = matEntry(b.deck, 'balconyDeck'); if (e) set(x, 0, z, e); }
     }
     for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
-      const rg = RG(x, z); if (rg >= 0 || rg < -4) continue;
+      const rg = RG(x, z); if (rg >= 0 || rg < -4 || b.custom) continue;
       const { pr, pt } = deckPt(x, z);
       if (pr <= 0 || pt < -2.5 || pt > 2.5) continue;
       const sideEdge = pt < -2 || pt > 2;
@@ -334,7 +336,9 @@ function buildRoom(spec, tower) {
     // chandelier's 16-block sphere does not reach the deck front row: horiz ~15 + dy 7 > 16)
     {
       let best = null;
+      if (b.lanternCell) best = { x: b.lanternCell[0], z: b.lanternCell[1], pt: 0 };
       for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
+        if (best) break;
         if (RG(x, z) !== -3 || get(x, 3, z)) continue;
         const { pr, pt } = deckPt(x, z);
         if (pr <= 0 || pt < -1.5 || pt > 0.5) continue;
@@ -343,8 +347,9 @@ function buildRoom(spec, tower) {
       if (!best) warnings.push('balcony lantern: no RG-3 cell found for chandelier');
       else {
         const dx = Math.abs(best.x) >= Math.abs(best.z) ? -Math.sign(best.x) : 0, dz = dx ? 0 : -Math.sign(best.z);
-        // support beam at y4 from the bark outward to above the lantern (chandelier hangs from above)
-        for (let s = 0; s <= 2; s++) {
+        // support beam at y4 from the bark outward to above the lantern (chandelier hangs from above);
+        // custom balconies supply their own beam cells via customCells, generic beam then skipped.
+        for (let s = 0; s <= 2 && !b.custom; s++) {
           const bx = best.x + s * dx, bz = best.z + s * dz;
           if (get(bx, 4, bz)) continue;
           const e = matEntry(b.corbel || 'beam', 'balconyLanternBeam'); if (e) set(bx, 4, bz, e);
@@ -354,7 +359,7 @@ function buildRoom(spec, tower) {
     }
     // planter troughs inside the front corners (soil + leaves, acts as corner infill)
     for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
-      const rg = RG(x, z); if (rg !== -3) continue;
+      const rg = RG(x, z); if (rg !== -3 || b.custom) continue;
       const { pr, pt } = deckPt(x, z);
       if (pr <= 0 || !(pt < -2 || pt > 2)) continue;
       if (!get(x, 0, z)) continue;
@@ -673,6 +678,36 @@ function buildRoom(spec, tower) {
                   against: [x, sp.y, z] } });
       }
     }
+  }
+
+  /* ---------- redesign custom cells/micros (explicit agent-proposal overrides) ----------
+     Applied last so they win over patterns/punches; translator is responsible for disc/spoke/opening hygiene. */
+  for (const c of (spec.customCells || [])) {
+    let e = null;
+    if (c.reg) e = { reg: c.reg, meta: c.meta | 0, role: c.role || 'custom', shape: shapeOf(c.reg, c.meta) };
+    else if (c.mat) e = matEntry(c.mat, c.role || 'custom');
+    if (!e) { errors.push('customCell missing reg/mat at ' + JSON.stringify(c)); continue; }
+    if (c.material) { e.textureViaMaterial = true; e.material = { reg: c.material.reg, meta: c.material.meta | 0 }; }
+    if (c.facing) e.facing = c.facing;
+    set(c.x, c.y, c.z, e);
+    for (let i = micro.length - 1; i >= 0; i--) if (micro[i].x === c.x && micro[i].y === c.y && micro[i].z === c.z) micro.splice(i, 1);
+  }
+  for (const mc of (spec.customMicro || [])) {
+    const m = mc.reg ? { reg: mc.reg, meta: mc.meta | 0 } : mats[mc.mat];
+    if (!m) { errors.push('customMicro missing material at ' + JSON.stringify(mc)); continue; }
+    let part = null;
+    if (mc.part && mc.part.type === 'cornersList') {
+      part = { type: 'corners', corners: mc.part.corners.map(c => c ? { reg: c.reg, meta: c.meta | 0 } : null) };
+    } else if (mc.part && mc.part.type === 'corners') {
+      const mask = mc.part.mask | 0;
+      const corners = [];
+      for (let b = 0; b < 8; b++) corners.push(mask & (1 << b) ? { reg: m.reg, meta: m.meta | 0 } : null);
+      part = { type: 'corners', corners };
+    } else if (mc.part && mc.part.type === 'cover') {
+      part = { type: 'cover', thicknessEighths: mc.part.thicknessEighths || 2, face: mc.part.face || { up: true } };
+    } else { errors.push('customMicro bad part at ' + JSON.stringify(mc)); continue; }
+    for (let i = micro.length - 1; i >= 0; i--) if (micro[i].x === mc.x && micro[i].y === mc.y && micro[i].z === mc.z) micro.splice(i, 1);
+    micro.push({ x: mc.x, y: mc.y, z: mc.z, reg: m.reg, meta: m.meta | 0, role: mc.role || 'customMicro', part });
   }
 
   /* ---------- mob-spawn light audit (BFS light propagation) ---------- */

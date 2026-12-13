@@ -198,6 +198,34 @@
    "display": "Iron Bars",
    "shape": "pane",
    "texture": "minecraft:iron_bars"
+  },
+  "dirt_0": {
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "display": "Dirt",
+   "shape": "cube",
+   "texture": "minecraft:dirt"
+  },
+  "tile_DarkLeaves_0": {
+   "reg": "TwilightForest:tile.DarkLeaves",
+   "meta": 0,
+   "display": "Darkwood Leaves",
+   "shape": "cube",
+   "texture": "twilightforest:darkwood_leaves2"
+  },
+  "bookshelf_0": {
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "display": "Bookshelf",
+   "shape": "cube",
+   "texture": "minecraft:bookshelf"
+  },
+  "tile_TFChestDarkwood_0": {
+   "reg": "TwilightForest:tile.TFChestDarkwood",
+   "meta": 0,
+   "display": "Darkwood Chest",
+   "shape": "cube",
+   "texture": "twilightforest:wood/planks_darkwood_0"
   }
  },
  "lighting": [
@@ -296,7 +324,7 @@
  "lightingAudit": {
   "minLightAnyAir": 4,
   "minLightSpawnable": 4,
-  "spawnableDarkCells": 141,
+  "spawnableDarkCells": 139,
   "darkSample": [
    [
     0,
@@ -379,9 +407,9 @@
    ],
    "cells": [
     [
-     -11,
+     -10,
      3,
-     10
+     9
     ],
     [
      0,
@@ -416,8 +444,8 @@
   ]
  },
  "counts": {
-  "blocks": 1830,
-  "microblockParts": 38,
+  "blocks": 1833,
+  "microblockParts": 58,
   "openings": [
    {
     "name": "stairTunnel",

@@ -198,6 +198,55 @@
    "display": "Iron Bars",
    "shape": "pane",
    "texture": "minecraft:iron_bars"
+  },
+  "livingrock_2": {
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "display": "Mossy Livingrock Brick",
+   "shape": "cube",
+   "texture": "botania:livingrock2"
+  },
+  "blockWoodenDevice_6": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "display": "Greatwood Planks",
+   "shape": "cube",
+   "texture": "thaumcraft:planks_greatwood"
+  },
+  "bookshelf_0": {
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "display": "Bookshelf",
+   "shape": "cube",
+   "texture": "minecraft:bookshelf"
+  },
+  "dirt_0": {
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "display": "Dirt",
+   "shape": "cube",
+   "texture": "minecraft:dirt"
+  },
+  "blockMagicalLeaves_0": {
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "display": "Greatwood Leaves",
+   "shape": "cube",
+   "texture": "thaumcraft:greatwoodleaves"
+  },
+  "tile_TFPlank_3": {
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "display": "Darkwood Planks",
+   "shape": "cube",
+   "texture": "twilightforest:wood/planks_darkwood_0"
+  },
+  "blockCosmeticSolid_4": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
   }
  },
  "lighting": [
@@ -243,15 +292,15 @@
    "field": "ceiling"
   },
   "wall": {
-   "lowerH": 2,
-   "lower": "wallLower",
-   "upper": "wallUpper",
+   "lower": "floorAccent",
+   "lowerH": 1,
+   "upper": "ceiling",
    "trim": "wallTrim",
    "trimRows": [
     3
    ],
-   "pilaster": "beam",
-   "pilasterEveryDeg": 45
+   "pilasterAnglesDeg": [],
+   "pilaster": "beam"
   }
  },
  "noBuildSpokes": [
@@ -324,13 +373,7 @@
     -6,
     1,
     -4,
-    5
-   ],
-   [
-    -5,
-    1,
-    -4,
-    6
+    4
    ],
    [
     -4,
@@ -361,6 +404,12 @@
     1,
     -4,
     5
+   ],
+   [
+    6,
+    1,
+    -4,
+    4
    ]
   ],
   "chandelier": {
@@ -371,7 +420,7 @@
    ],
    "cells": [
     [
-     12,
+     10,
      3,
      9
     ],
@@ -409,8 +458,8 @@
   ]
  },
  "counts": {
-  "blocks": 1896,
-  "microblockParts": 36,
+  "blocks": 1886,
+  "microblockParts": 26,
   "openings": [
    {
     "name": "stairTunnel",

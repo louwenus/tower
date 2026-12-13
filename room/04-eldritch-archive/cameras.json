@@ -43,42 +43,42 @@
   {
    "name": "exterior-window",
    "position": [
-    7.07,
-    4,
-    4.98
+    20.95,
+    5,
+    34.74
    ],
    "target": [
-    11.57,
-    3.5,
-    10.34
+    19.74,
+    4.5,
+    27.85
    ],
    "direction": [
-    0.6412,
+    -0.1732,
     -0.0712,
-    0.7641
+    -0.9823
    ],
-   "yawDeg": -40,
+   "yawDeg": 170,
    "pitchDeg": 4.09,
    "fov": 50
   },
   {
    "name": "window-closeup",
    "position": [
-    5.39,
-    4.4,
-    8.16
+    24,
+    5.4,
+    32.83
    ],
    "target": [
-    11.57,
-    3.7,
-    10.34
+    19.74,
+    4.7,
+    27.85
    ],
    "direction": [
-    0.9377,
+    -0.6466,
     -0.1061,
-    0.3309
+    -0.7554
    ],
-   "yawDeg": -70.56,
+   "yawDeg": 139.44,
    "pitchDeg": 6.09,
    "fov": 50
   },
@@ -148,48 +148,27 @@
   {
    "name": "detail",
    "position": [
-    16.84,
+    18.31,
     4.1,
-    16.62
+    19.77
    ],
    "target": [
-    10.29,
+    20.08,
     3.3,
-    8.81
+    29.82
    ],
    "direction": [
-    -0.6408,
+    0.1731,
     -0.0782,
-    -0.7637
+    0.9818
    ],
-   "yawDeg": 140,
+   "yawDeg": -10,
    "pitchDeg": 4.48,
    "fov": 60
   }
  ],
  "overrides": {
   "carpenterCells": [
-   {
-    "x": 6,
-    "y": 0,
-    "z": -2,
-    "reg": "CarpentersBlocks:blockCarpentersHatch",
-    "meta": 0,
-    "role": "underfloorTrapdoor",
-    "material": {
-     "reg": "Thaumcraft:blockCosmeticSolid",
-     "meta": 11
-    },
-    "facing": {
-     "dx": -1,
-     "dz": 0
-    },
-    "planCell": [
-     24,
-     1,
-     16
-    ]
-   },
    {
     "x": 8,
     "y": 1,
@@ -234,10 +213,58 @@
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 0,
-  "floorSkinSample": [],
+  "floorSkinCount": 2,
+  "floorSkinSample": [
+   {
+    "x": 0,
+    "y": 2,
+    "z": 8,
+    "material": "Thaumcraft:blockCosmeticSolid@1",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": 0,
+      "dz": 1
+     },
+     "against": [
+      0,
+      2,
+      9
+     ]
+    }
+   },
+   {
+    "x": -7,
+    "y": 0,
+    "z": -2,
+    "material": "Thaumcraft:blockCosmeticSolid@1",
+    "part": {
+     "type": "corners",
+     "corners": [
+      {
+       "reg": "Thaumcraft:blockCosmeticSolid",
+       "meta": 1
+      },
+      {
+       "reg": "Thaumcraft:blockCosmeticSolid",
+       "meta": 1
+      },
+      {
+       "reg": "Thaumcraft:blockCosmeticSolid",
+       "meta": 1
+      },
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   }
+  ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 1,
+  "microExportedAsCorners": 7,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

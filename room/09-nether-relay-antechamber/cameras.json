@@ -171,27 +171,6 @@
   "carpenterCells": [
    {
     "x": 2,
-    "y": 0,
-    "z": -5,
-    "reg": "CarpentersBlocks:blockCarpentersHatch",
-    "meta": 0,
-    "role": "underfloorTrapdoor",
-    "material": {
-     "reg": "minecraft:nether_brick",
-     "meta": 0
-    },
-    "facing": {
-     "dx": 0,
-     "dz": 1
-    },
-    "planCell": [
-     20,
-     1,
-     13
-    ]
-   },
-   {
-    "x": 2,
     "y": 1,
     "z": -8,
     "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
@@ -318,106 +297,55 @@
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 10,
+  "floorSkinCount": 2,
   "floorSkinSample": [
    {
-    "x": 0,
+    "x": -7,
     "y": 3,
-    "z": -8,
-    "material": "Thaumcraft:blockCosmeticSolid@1",
+    "z": 3,
+    "material": "minecraft:iron_block@0",
     "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": -1,
-      "dz": 0
-     },
-     "against": [
-      -1,
-      3,
-      -8
+     "type": "corners",
+     "corners": [
+      null,
+      null,
+      {
+       "reg": "minecraft:iron_block",
+       "meta": 0
+      },
+      null,
+      null,
+      null,
+      null,
+      null
      ]
     }
    },
    {
-    "x": 0,
+    "x": 7,
     "y": 3,
-    "z": -8,
-    "material": "Thaumcraft:blockCosmeticSolid@1",
+    "z": -3,
+    "material": "minecraft:iron_block@0",
     "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 1,
-      "dz": 0
-     },
-     "against": [
-      1,
-      3,
-      -8
-     ]
-    }
-   },
-   {
-    "x": -2,
-    "y": 3,
-    "z": -7,
-    "material": "Thaumcraft:blockCosmeticSolid@1",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": -1,
-      "dz": 0
-     },
-     "against": [
-      -3,
-      3,
-      -7
-     ]
-    }
-   },
-   {
-    "x": -4,
-    "y": 3,
-    "z": -6,
-    "material": "Thaumcraft:blockCosmeticSolid@1",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": -1,
-      "dz": 0
-     },
-     "against": [
-      -5,
-      3,
-      -6
-     ]
-    }
-   },
-   {
-    "x": 4,
-    "y": 3,
-    "z": -6,
-    "material": "Thaumcraft:blockCosmeticSolid@1",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 1,
-      "dz": 0
-     },
-     "against": [
-      5,
-      3,
-      -6
+     "type": "corners",
+     "corners": [
+      null,
+      null,
+      null,
+      {
+       "reg": "minecraft:iron_block",
+       "meta": 0
+      },
+      null,
+      null,
+      null,
+      null
      ]
     }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 26,
+  "microExportedAsCorners": 30,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

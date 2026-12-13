@@ -191,27 +191,6 @@
  "overrides": {
   "carpenterCells": [
    {
-    "x": -3,
-    "y": 0,
-    "z": -5,
-    "reg": "CarpentersBlocks:blockCarpentersHatch",
-    "meta": 0,
-    "role": "underfloorTrapdoor",
-    "material": {
-     "reg": "minecraft:quartz_block",
-     "meta": 0
-    },
-    "facing": {
-     "dx": 0,
-     "dz": 1
-    },
-    "planCell": [
-     15,
-     1,
-     13
-    ]
-   },
-   {
     "x": -5,
     "y": 1,
     "z": -7,
@@ -255,106 +234,39 @@
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 21,
+  "floorSkinCount": 2,
   "floorSkinSample": [
    {
-    "x": 0,
-    "y": 2,
-    "z": -8,
-    "material": "gregtech:gt.blockmetal1@15",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": -1,
-      "dz": 0
-     },
-     "against": [
-      -1,
-      2,
-      -8
-     ]
-    }
-   },
-   {
-    "x": 0,
-    "y": 2,
-    "z": -8,
-    "material": "gregtech:gt.blockmetal1@15",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 1,
-      "dz": 0
-     },
-     "against": [
-      1,
-      2,
-      -8
-     ]
-    }
-   },
-   {
-    "x": -2,
-    "y": 2,
-    "z": -7,
-    "material": "gregtech:gt.blockmetal1@15",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": -1,
-      "dz": 0
-     },
-     "against": [
-      -3,
-      2,
-      -7
-     ]
-    }
-   },
-   {
-    "x": 2,
-    "y": 2,
-    "z": -7,
-    "material": "gregtech:gt.blockmetal1@15",
-    "part": {
-     "type": "cover",
-     "thicknessEighths": 2,
-     "face": {
-      "dx": 1,
-      "dz": 0
-     },
-     "against": [
-      3,
-      2,
-      -7
-     ]
-    }
-   },
-   {
-    "x": -4,
-    "y": 2,
+    "x": 5,
+    "y": 3,
     "z": 6,
-    "material": "gregtech:gt.blockmetal1@15",
+    "material": "Ztones:tile.crayBlock@10",
+    "part": {
+     "type": "cover",
+     "thicknessEighths": 2,
+     "face": {
+      "dx": -1,
+      "dz": 0
+     }
+    }
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "z": 7,
+    "material": "Ztones:tile.crayBlock@10",
     "part": {
      "type": "cover",
      "thicknessEighths": 2,
      "face": {
       "dx": 0,
-      "dz": 1
-     },
-     "against": [
-      -4,
-      2,
-      7
-     ]
+      "dz": -1
+     }
     }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 54,
+  "microExportedAsCorners": 167,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

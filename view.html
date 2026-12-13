@@ -40,6 +40,7 @@ details.pgroup[open]>summary:before{content:'▾'}
 #view{position:relative;min-width:0;min-height:0;overflow:hidden}#app>*{min-height:0}#c3d{width:100%;height:100%;display:block}
 #vbar{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;background:#16130fcc;padding:6px;border-radius:8px}
 #vbar label{display:flex;gap:4px;align-items:center}#vinfo{position:absolute;left:10px;bottom:10px;color:var(--mute);background:#16130fcc;padding:6px 8px;border-radius:8px;max-width:70%}
+#clickHud{position:absolute;left:10px;bottom:52px;z-index:7;pointer-events:none;background:rgba(5,10,16,0.82);color:#bfeaff;border:1px solid #2a6a80;border-radius:8px;padding:6px 8px;font:11px/1.35 ui-monospace,monospace;white-space:pre-wrap;max-width:72%}
 #side{display:flex;flex-direction:column;border-left:1px solid var(--line);background:var(--panel);min-width:0}
 #tabs{display:flex;border-bottom:1px solid var(--line)}#tabs button{border:0;border-radius:0;background:none;padding:8px 12px;color:var(--mute)}
 #tabs button.on{color:var(--brass);box-shadow:inset 0 -2px var(--brass)}
@@ -87,6 +88,7 @@ th{color:var(--mute);font-weight:500;font-size:12px}
       <label>Show up to y <input type="range" id="optY" min="0" max="120" value="120" style="width:110px"> <span id="optYv"></span></label>
     </div>
     <pre id="dbgInfo"></pre>
+    <div id="clickHud">click a block → coords/slot/mask readout</div>
     <div id="vinfo"></div>
   </div>
   <div id="side">
@@ -119,6 +121,30 @@ th{color:var(--mute);font-weight:500;font-size:12px}
         <div id="blockList" class="blocklist"></div>
       </details>
       <table class="pal"><thead><tr><th>#</th><th></th><th>Slot / registry name</th><th>meta</th></tr></thead><tbody id="palBody"></tbody></table>
+      <details class="pgroup" id="carpenterTools">
+        <summary>Carpenter's Blocks hatch / door (export helper)</summary>
+        <div class="row">
+          <label>Kind <select id="cbKind"><option value="hatch">Hatch</option><option value="door">Door (2 high)</option></select></label>
+          <label>X <input id="cbX" type="number" value="0" style="width:64px"></label>
+          <label>Y <input id="cbY" type="number" value="0" style="width:64px"></label>
+          <label>Z <input id="cbZ" type="number" value="0" style="width:64px"></label>
+          <button id="cbPick" title="Use the block last clicked in the 3D view">Use last click</button>
+        </div>
+        <div class="row">
+          <label>Material <input id="cbMaterial" value="minecraft:planks@5" style="width:180px" placeholder="block[@meta]"></label>
+          <button id="cbUseStair" title="Use the stairFull palette material">Use stair material</button>
+          <label>Facing <select id="cbFacing"><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select></label>
+        </div>
+        <div class="row">
+          <label>Hinge <select id="cbHinge"><option value="left">left</option><option value="right">right</option></select></label>
+          <label>Type / fill <select id="cbType"></select></label>
+          <label><input type="checkbox" id="cbOpen"> open</label>
+          <label><input type="checkbox" id="cbHigh"> high (ceiling hatch)</label>
+          <label><input type="checkbox" id="cbRigid"> redstone</label>
+        </div>
+        <div class="row"><button id="cbPlace">Place</button><button id="cbClear">Clear</button><span id="cbMsg" class="mute"></span></div>
+        <p class="mute">The hatch/door block and a <code>TileEntityCarpentersBlock</code> are exported together: material is the base cover (skin), Type/fill is the hatch/door pattern, and Facing/Hinge/High/Open set the orientation. Door Y is its bottom half; the cell above is part of the door. Schematica 1.13.4+ is needed for survival printing of Carpenters blocks.</p>
+      </details>
     </div>
     <div class="tab" id="tLayer">
       <div class="row"><button id="lyDown">▼</button><input type="range" id="lyY" min="0" max="120" value="20" style="flex:1"><button id="lyUp">▲</button><span id="lyYv" style="min-width:60px"></span></div>
@@ -128,11 +154,13 @@ th{color:var(--mute);font-weight:500;font-size:12px}
     </div>
     <div class="tab" id="tBom">
       <div class="row"><button id="btnBomCopy">Copy as CSV</button><span id="bomTot" class="mute"></span></div>
-      <table><thead><tr><th>Block</th><th>meta</th><th>count</th><th>stacks</th></tr></thead><tbody id="bomBody"></tbody></table>
+      <table><thead><tr><th>Item</th><th>meta</th><th>count</th><th>stacks</th></tr></thead><tbody id="bomBody"></tbody></table>
     </div>
     <div class="tab guide" id="tGuide">
       <h3>What the generator builds</h3>
       <ul>
+        <li><b>Microblock export</b>: stair corner fillers are written as real Forge Multipart <code>mcr_cnr</code> parts (size 4, 0.5³ corner cubes) of the stair full-block material inside a <code>savedMultipart</code> tile entity; the material list counts <code>ForgeMicroblock:microblock</code> items (damage 516, <code>mat=&lt;stair material&gt;</code>), not the old magenta marker. The separate magenta <code>cableMarker</code> risers still appear as <code>minecraft:stained_glass@2</code>. Future blueprints can give each corner its own material with <code>TowerGen.setMicroMaterials(res, x, y, z, [m0..m7])</code> (1-based palette slot, block name, or <code>{name, meta}</code>); the 3D view and export honour it, and there is no per-corner UI yet. Modded materials need a matching entry in <code>config/microblocks.cfg</code>.</li>
+        <li><b>Carpenter's Blocks hatch/door</b>: use the Palette tab's <i>Carpenter's Blocks hatch / door</i> helper (or <code>TowerGen.setCarpenterHatch/setCarpenterDoor</code>). It writes the block id/meta plus a <code>TileEntityCarpentersBlock</code> with the base cover skin (<code>cbAttrList</code>), orientation/type (<code>cbMetadata</code>) and chisel designs. A door is two schematic cells (bottom + top); the material list counts one <code>itemCarpentersDoor</code> plus the cover items. Schematica <b>1.13.4-GTNH</b> is required for survival printing; older printers ignore Carpenters tile data.</li>
         <li><b>Mesa</b>: banded terracotta, red-sand top, optional hollow core (filler slot). A tunnel at its foot leads to an <b>OpenBlocks elevator</b> at desert level that jumps straight to the ground floor.</li>
         <li><b>Trunk</b>: round tower, triple wall: bark (outer) · <b>1-block cable cavity ring</b> · inner wall, with noisy bark bumps. Stair/balcony openings are walkable tunnels; their left/right sides are <b>closed cable-shaft access panels</b>, plus openable cable access doors in the inner wall. On balcony floors the nearest regular access door becomes a solid bronze blanking plate so the other one stays useful.</li>
         <li><b>Entrance</b>: a monumental arcane-stone portal spanning the ground floor, flanked by two magic roots, with a bronze forecourt and a grand arch.</li>
@@ -256,7 +284,16 @@ const SLOTS = [
                  t:['gregtech:gt.blockcasings2',12,'#a9793c',null,'verify: Bronze Pipe Casing']},
  {key:'cableMarker',label:'Functional riser marker (put GT pipe/cable here)', group:'Steampunk', kind:'block', trans:true, v:['minecraft:stained_glass',2,'#c04ce0','minecraft:glass_magenta']},
  {key:'solar',   label:'Solar panel marker', group:'Roof', kind:'block', trans:true, v:['minecraft:daylight_detector',0,'#3d5f8f','minecraft:daylight_detector_top']},
- {key:'dome',    label:'Glass dome', group:'Roof', kind:'block', trans:true, v:['minecraft:glass',0,'#c0dde0','minecraft:glass']}
+ {key:'dome',    label:'Glass dome', group:'Roof', kind:'block', trans:true, v:['minecraft:glass',0,'#c0dde0','minecraft:glass']},
+
+ /* Carpenter's Blocks are not emitted by the tower generator itself. These two
+    slots are targets for the hatch/door export helper in the Palette tab; the
+    helper also writes the TileEntityCarpentersBlock that carries the skin,
+    orientation and type/fill. */
+ {key:'carpenterHatch', label:"Carpenter's hatch (export helper)", group:'Carpenters', kind:'carpenter',
+  v:['CarpentersBlocks:blockCarpentersHatch',0,'#8a6a3a','',"Carpenter's Hatch"]},
+ {key:'carpenterDoor', label:"Carpenter's door (export helper)", group:'Carpenters', kind:'carpenter',
+  v:['CarpentersBlocks:blockCarpentersDoor',0,'#6f4f2a','',"Carpenter's Door"]}
 ];
 const SLOT_INDEX = {}; SLOTS.forEach((s, i) => SLOT_INDEX[s.key] = i + 1);
  
@@ -275,7 +312,7 @@ function presetPalette(which) {
 const DEFAULT_PARAMS = {
   seed: 2929,
   mesaHeight: 18, mesaBaseRadius: 34, mesaTopRadius: 26, mesaRough: 0.10, mesaShell: 4,
-  towerRadius: 9, towerHeight: 84, floorSpacing: 7,
+  towerRadius: 11, towerHeight: 84, floorSpacing: 9,
   stairWidth: 2, stairStartDeg: 200, doorEvery: 1,
   windowsPerFloor: 6, accessPanels: 8, riserCount: 3, floorBelts: 1,
   rootCount: 7, rootLength: 11,
@@ -320,7 +357,8 @@ function resolve(slotIdx, m, pal) {
   if (m !== 255) {
     if (p.kind === 'log') meta = (p.meta & 3) | m;
     else if (p.kind === 'slab') meta = (p.meta & 7) | (m & 8);
-    else if (p.kind === 'micro') meta = p.meta & 15;   // export as marker, mask is render-only
+    else if (p.kind === 'micro') meta = p.meta & 15;   // hover/layer marker only; buildSchematic writes FMP parts
+    else if (p.kind === 'carpenter') meta = m & 15;    // hatch dir/high or door meta; tile data lives in res.tileEntities
     else if (p.kind !== 'block') meta = m;
   }
   return [p.name, meta & 15];
@@ -340,12 +378,281 @@ function nbtWriter() {
     int(name, v) { this.tag(3, name); i32(v); },
     string(name, v) { this.tag(8, name); str(v); },
     bytes(name, arr) { this.tag(7, name); i32(arr.length); grow(arr.length); buf.set(arr, n); n += arr.length; },
-    beginCompound(name) { this.tag(10, name); }, end() { u8(0); },
+    byte(name, v) { this.tag(1, name); u8(v); },
+    beginCompound(name) { this.tag(10, name); },
+    beginList(name, type, count) { this.tag(9, name); u8(type); i32(count); },
+    beginListElement() {},
+    end() { u8(0); },
     emptyList(name) { this.tag(9, name); u8(10); i32(0); },
     result() { return buf.slice(0, n); }
   };
 }
  
+/* ---------- Forge Multipart microblock export ----------
+   The stair generator's micro cells are 0.5^3 corner cubes (one bit per corner of the block).
+   FMP's corner microblock with size 4 is exactly that 0.5^3 cube, so each set bit becomes one
+   mcr_cnr part (size 4) in a savedMultipart tile entity.
+
+   Per-corner materials are optional and backward compatible. res.microMaterials is a
+   Map<cellIndex, Array(8)>; each entry is null (default = stairFull), a 1-based palette slot,
+   a block name string, or {name, meta}. Future blueprints can call setMicroMaterials(res, ...)
+   after generate(); the stair generator itself keeps emitting the default stair material. */
+function microCellIndex(res, x, y, z) { return (y * res.L + z) * res.W + x; }
+function microInBounds(res, x, y, z) {
+  return !!res && x >= 0 && y >= 0 && z >= 0 && x < res.W && y < res.H && z < res.L;
+}
+function microMaterialSpec(spec, pal) {
+  if (spec == null) spec = SLOT_INDEX.stairFull;
+  if (typeof spec === 'number') {
+    const p = pal[spec - 1];
+    if (p && p.kind !== 'micro' && p.name && p.name !== 'minecraft:air') return { name: p.name, meta: p.meta | 0 };
+    const q = pal[SLOT_INDEX.stairFull - 1];
+    if (q && q.kind !== 'micro' && q.name && q.name !== 'minecraft:air') return { name: q.name, meta: q.meta | 0 };
+    return { name: 'minecraft:stone', meta: 0 };
+  }
+  if (typeof spec === 'string') return { name: spec, meta: 0 };
+  if (typeof spec === 'object' && (spec.name || spec.reg)) return { name: spec.name || spec.reg, meta: spec.meta | 0 };
+  return { name: 'minecraft:stone', meta: 0 };
+}
+/* FMP material key for a block. Most mods register under their registry name, but
+   Thaumcraft registers its blocks under their unlocalised tile.* names
+   (verified in-game: thaumium slab item mat="tile.blockCosmeticSolid_4"), so a
+   registry-name key renders as the pink/black missing-material checker. */
+function fmpMaterialKey(name, meta) {
+  let base = name;
+  // 1.7.10 FMP registers mod blocks by their unlocalised name. GTNH palette
+  // names carry the registry namespace (e.g. TwilightForest:tile.TFLog), so
+  // strip the namespace when the remainder is already a tile.* name.
+  // Thaumcraft registers plainly as tile.blockCosmeticSolid_4 (verified in-game).
+  if (base.indexOf('Thaumcraft:') === 0) base = 'tile.' + base.slice('Thaumcraft:'.length);
+  else { const ci = base.indexOf(':tile.'); if (ci > 0) base = base.slice(ci + 1); }
+  return base + (meta > 0 ? '_' + meta : '');
+}
+function microMaterialKeyOf(spec, pal) {
+  const s = microMaterialSpec(spec, pal);
+  return fmpMaterialKey(s.name, s.meta);
+}
+/* Palette-entry-like view for the 3D renderer. Returns the palette slot itself when possible,
+   otherwise resolves the block's icons/colors from GTNH_META (Ztones etc.). */
+function microMaterialView(spec, pal) {
+  const slotView = n => { const p = pal[n - 1]; return p && p.kind !== 'micro' && p.name && p.name !== 'minecraft:air' ? p : null; };
+  if (typeof spec === 'number') { const p = slotView(spec); if (p) return p; }
+  if (spec == null) { const q = slotView(SLOT_INDEX.stairFull); if (q) return q; }
+  const s = microMaterialSpec(spec, pal);
+  const fallback = slotView(SLOT_INDEX.stairFull);
+  if (fallback && fallback.name === s.name && (fallback.meta | 0) === s.meta) return fallback;
+  const m = (G.GTNH_META || {})[s.name];
+  return { key: 'microMaterial', name: s.name, meta: s.meta, kind: 'block', trans: false,
+    color: (m && m.colors && m.colors[s.meta & 15]) || '#ffffff',
+    tex: '', icons: m ? m.icons : null, colors: m ? m.colors : null, shape: m ? m.shape : null, id: m ? m.id : null };
+}
+function microMaterialAt(res, x, y, z, corner) {
+  if (!microInBounds(res, x, y, z)) return null;
+  const map = res.microMaterials;
+  if (!map) return null;
+  const a = map.get(microCellIndex(res, x, y, z));
+  return a ? a[corner & 7] : null;
+}
+function setMicroMaterial(res, x, y, z, corner, material) {
+  if (!microInBounds(res, x, y, z)) {
+    throw new Error('setMicroMaterial: voxel index out of range (use 0-based res.vox indices)');
+  }
+  if (!res.microMaterials) res.microMaterials = new Map();
+  const i = microCellIndex(res, x, y, z);
+  let a = res.microMaterials.get(i);
+  if (!a) { a = new Array(8).fill(null); res.microMaterials.set(i, a); }
+  a[corner & 7] = material == null ? null : material;
+}
+function setMicroMaterials(res, x, y, z, materials) {
+  if (!materials) return;
+  for (let c = 0; c < 8; c++) setMicroMaterial(res, x, y, z, c, materials[c]);
+}
+/* Default (stair-full) material key, kept for callers that want the current default. */
+function microMaterialKey(pal) { return microMaterialKeyOf(null, pal); }
+
+/* ---------- Carpenter's Blocks hatch/door export ----------
+   Carpenter's Blocks keep the skin (per-face covers/dyes/overlays), the shape
+   (facing/hinge/piece/direction) and the hatch/door type ("fill") in the tile
+   entity, not in the block metadata. A .schematic must therefore contain a
+   TileEntityCarpentersBlock with cbMetadata, cbAttrList and cbChiselDesign_*.
+   The block id/meta is still written: the hatch meta is dir | high<<3, the door
+   block meta is 0 (the door item stores everything in the TE).
+
+   Source of the bit layouts: CarpentersBlocks 3.7.3-GTNH
+   data/Hatch.java, data/Hinge.java and tileentity/TEBase.java. The GTNH
+   Schematica 1.13.4 Carpenters support reads the same tags. */
+const CARPENTER_HATCH = 'CarpentersBlocks:blockCarpentersHatch';
+const CARPENTER_DOOR = 'CarpentersBlocks:blockCarpentersDoor';
+const CARPENTER_DOOR_ITEM = 'CarpentersBlocks:itemCarpentersDoor';
+const CARPENTER_TILE = 'TileEntityCarpentersBlock';
+/* Hatch: 0 hidden, 1 window, 2 screen, 3 french, 4 panel (solid fill). */
+const CARPENTER_HATCH_TYPES = { hidden:0, window:1, screen:2, french:3, french_window:3, panel:4 };
+/* Door: 0 glass top, 1 glass tall, 2 panels, 3 screen tall, 4 french, 5 hidden. */
+const CARPENTER_DOOR_TYPES = { glass_top:0, glass_tall:1, panels:2, panel:2, screen_tall:3, french:4, french_glass:4, hidden:5 };
+/* Hatch direction: Z_NEG/Z_POS/X_NEG/X_POS = north/south/west/east. */
+const CARPENTER_HATCH_DIRS = { north:0, south:1, west:2, east:3 };
+/* Hinge facing: FACING_XP/ZP/XN/ZN = east/south/west/north. */
+const CARPENTER_DOOR_FACINGS = { east:0, south:1, west:2, north:3 };
+
+function carpenterDefaultMaterial(pal) {
+  const q = (SLOT_INDEX.stairFull && pal) ? pal[SLOT_INDEX.stairFull - 1] : null;
+  if (q && q.name && q.name !== 'minecraft:air') return { name: q.name, meta: q.meta | 0 };
+  return { name: 'minecraft:planks', meta: 5 };
+}
+function carpenterMaterial(spec, pal) {
+  const item = (spec && typeof spec === 'object' && (spec.item || spec.unique)) || null;
+  const s = spec == null ? carpenterDefaultMaterial(pal) : microMaterialSpec(spec, pal);
+  return { name: s.name, meta: s.meta | 0, item: item || s.name, unique: item || s.name };
+}
+function carpenterName(v) { return String(v == null ? '' : v).toLowerCase().replace(/[\s-]+/g, '_'); }
+function carpenterType(kind, type) {
+  const max = kind === 'hatch' ? 5 : 6;
+  if (typeof type === 'number' && type >= 0 && type < max) return type;
+  const map = kind === 'hatch' ? CARPENTER_HATCH_TYPES : CARPENTER_DOOR_TYPES;
+  const n = carpenterName(type);
+  if (map[n] != null) return map[n];
+  return kind === 'hatch' ? 4 : 2; // solid panel / paneled door
+}
+function carpenterFacing(kind, facing) {
+  if (typeof facing === 'number' && facing >= 0 && facing <= 3) return facing;
+  const map = kind === 'hatch' ? CARPENTER_HATCH_DIRS : CARPENTER_DOOR_FACINGS;
+  const n = map[carpenterName(facing)];
+  return n == null ? (kind === 'hatch' ? 0 : 3) : n;
+}
+function carpenterHinge(v) { return (v === 'right' || v === 1) ? 1 : 0; }
+function carpenterChisel(opts) {
+  const out = new Array(7).fill('');
+  const v = opts.chisel;
+  if (Array.isArray(v)) { for (let i = 0; i < 7; i++) out[i] = v[i] == null ? '' : String(v[i]); }
+  else if (v && typeof v === 'object') { for (const k in v) { const i = +k; if (i >= 0 && i < 7) out[i] = v[k] == null ? '' : String(v[k]); } }
+  else if (v != null) out[6] = String(v);
+  return out;
+}
+/* Build the cbAttrList. Covers 0..5 are the sides and 6 is the block's own
+   (base) cover; dyes are 7..13 and overlays 14..20. The hatch/door renderer
+   takes its material from the base cover (6). */
+function carpenterAttrs(opts, pal, material) {
+  const attrs = [], seen = new Set();
+  const add = (attribute, spec) => {
+    if (spec == null || seen.has(attribute)) return;
+    const m = carpenterMaterial(spec, pal);
+    attrs.push({ attribute, item: m.item, meta: m.meta, unique: m.unique });
+    seen.add(attribute);
+  };
+  const base = material == null ? carpenterDefaultMaterial(pal) : material;
+  const covers = opts.covers ? Object.assign({}, opts.covers) : { 6: base };
+  for (const k of Object.keys(covers)) { const side = +k; if (side >= 0 && side <= 6) add(side, covers[k]); }
+  add(13, opts.dye);
+  add(20, opts.overlay);
+  if (opts.dyes) for (const k of Object.keys(opts.dyes)) { const side = +k; if (side >= 0 && side <= 6) add(7 + side, opts.dyes[k]); }
+  if (opts.overlays) for (const k of Object.keys(opts.overlays)) { const side = +k; if (side >= 0 && side <= 6) add(14 + side, opts.overlays[k]); }
+  return attrs;
+}
+function carpenterHatchSpec(opts) {
+  opts = opts || {};
+  const type = carpenterType('hatch', opts.type);
+  const dir = carpenterFacing('hatch', opts.facing);
+  const high = opts.high ? 1 : 0;
+  const data = type | (high << 3) | (opts.open ? 16 : 0) | (dir << 5) | (opts.rigid ? 128 : 0);
+  return { id: CARPENTER_TILE, kind: 'hatch', block: CARPENTER_HATCH,
+    meta: dir | (high ? 8 : 0), data, opts, bomBlock: [[CARPENTER_HATCH + '@0', 1]] };
+}
+function carpenterDoorSpecs(opts) {
+  opts = opts || {};
+  const type = carpenterType('door', opts.type);
+  const facing = carpenterFacing('door', opts.facing);
+  const hinge = carpenterHinge(opts.hinge);
+  const open = opts.open ? 1 : 0, rigid = opts.rigid ? 1 : 0;
+  const data = piece => type | (hinge << 3) | (facing << 4) | (open << 6) | (piece ? 128 : 0) | (rigid ? 256 : 0);
+  const bottomOpts = Object.assign({}, opts);
+  const topOpts = Object.assign({}, opts);
+  if (opts.materialTop != null) topOpts.material = opts.materialTop;
+  if (opts.coversTop != null) topOpts.covers = opts.coversTop;
+  if (opts.dyeTop != null) topOpts.dye = opts.dyeTop;
+  if (opts.overlayTop != null) topOpts.overlay = opts.overlayTop;
+  if (opts.chiselTop != null) topOpts.chisel = opts.chiselTop;
+  return [
+    { id: CARPENTER_TILE, kind: 'door', block: CARPENTER_DOOR, meta: 0, data: data(0),
+      opts: bottomOpts, bomBlock: [[CARPENTER_DOOR_ITEM + '@0', 1]] },
+    { id: CARPENTER_TILE, kind: 'door', block: CARPENTER_DOOR, meta: 0, data: data(1),
+      opts: topOpts, bomBlock: [] }
+  ];
+}
+/* Resolve palette-slot materials at export time, so changing a palette entry
+   after placing a hatch/door updates the schematic and the material list. */
+function carpenterExpand(t, pal) {
+  const opts = t.opts || {};
+  const attrs = carpenterAttrs(opts, pal, opts.material);
+  const bom = {};
+  for (const a of attrs) { const k = a.item + '@' + (a.meta | 0); bom[k] = (bom[k] || 0) + 1; }
+  return { attrs, chisel: carpenterChisel(opts), bom };
+}
+function writeCarpenterTile(w, t, x, y, z, pal) {
+  const ex = carpenterExpand(t, pal);
+  w.string('id', t.id || CARPENTER_TILE);
+  w.int('x', x); w.int('y', y); w.int('z', z);
+  w.beginList('cbAttrList', 10, ex.attrs.length);
+  for (const a of ex.attrs) {
+    w.beginListElement();
+    w.byte('cbAttribute', a.attribute & 255);
+    // 1.7.10 ItemStack: id is the registry name string; Carpenters remaps it
+    // from cbUniqueId on schematic load (EndlessIDs included).
+    w.string('id', a.item);
+    w.short('Damage', a.meta & 0xFFFF);
+    w.byte('Count', 1);
+    w.string('cbUniqueId', a.unique);
+    w.end();
+  }
+  for (let i = 0; i < 7; i++) w.string('cbChiselDesign_' + i, ex.chisel[i] || '');
+  w.int('cbMetadata', t.data | 0);
+  w.string('cbDesign', t.design || '');
+  w.string('cbOwner', t.owner || '');
+  w.end();
+}
+function setCarpenterCell(res, x, y, z, spec) {
+  if (!microInBounds(res, x, y, z)) throw new Error('setCarpenter: voxel index out of range (use 0-based res.vox indices)');
+  const i = microCellIndex(res, x, y, z);
+  const slot = spec.kind === 'door' ? SLOT_INDEX.carpenterDoor : SLOT_INDEX.carpenterHatch;
+  if (!slot) throw new Error('setCarpenter: Carpenter palette slots are missing');
+  res.vox[i] = slot;
+  res.met[i] = spec.meta & 15;
+  if (!res.tileEntities) res.tileEntities = new Map();
+  res.tileEntities.set(i, spec);
+  if (!res.blockOverrides) res.blockOverrides = new Map();
+  res.blockOverrides.set(i, { name: spec.block, meta: spec.meta & 15 });
+  return i;
+}
+function setCarpenterHatch(res, x, y, z, opts) {
+  const spec = carpenterHatchSpec(opts || {});
+  setCarpenterCell(res, x, y, z, spec);
+  return spec;
+}
+function setCarpenterDoor(res, x, y, z, opts) {
+  if (!microInBounds(res, x, y + 1, z)) throw new Error('setCarpenterDoor: the top half is outside the schematic');
+  const specs = carpenterDoorSpecs(opts || {});
+  setCarpenterCell(res, x, y, z, specs[0]);
+  setCarpenterCell(res, x, y + 1, z, specs[1]);
+  return specs;
+}
+function clearCarpenter(res, x, y, z) {
+  if (!res || !microInBounds(res, x, y, z)) return;
+  const i = microCellIndex(res, x, y, z);
+  const t = res.tileEntities && res.tileEntities.get(i);
+  const clearAt = k => {
+    res.vox[k] = 0; res.met[k] = 255;
+    if (res.tileEntities) res.tileEntities.delete(k);
+    if (res.blockOverrides) res.blockOverrides.delete(k);
+  };
+  if (t && t.kind === 'door') {
+    const oy = (t.data & 128) ? y - 1 : y + 1;
+    if (microInBounds(res, x, oy, z)) clearAt(microCellIndex(res, x, oy, z));
+  }
+  clearAt(i);
+}
+/* Our mask bit 0=+x, 1=+y, 2=+z. FMP stores a corner as +x<<2 | +y<<0 | +z<<1. */
+function microCornerIndex(bit) {
+  return ((bit & 1) ? 4 : 0) | ((bit & 2) ? 1 : 0) | ((bit & 4) ? 2 : 0);
+}
 function buildSchematic(res, pal) {
   const { W, H, L, vox, met } = res, total = W * H * L;
   const ids = { 'minecraft:air': 0 };
@@ -361,15 +668,83 @@ function buildSchematic(res, pal) {
       : (gid != null && gid >= 0 && gid <= 4095 ? gid : allocId()); return ids[name]; };
   const blocks = new Uint8Array(total), data = new Uint8Array(total), add = new Uint8Array(Math.ceil(total / 2));
   let hasAdd = false; const bom = {};
-  for (let i = 0; i < total; i++) { if (!vox[i]) continue; const r = resolve(vox[i], met[i], pal); if (!r) continue;
+  const microSlot = SLOT_INDEX.micro;
+  const microTiles = [], extraTiles = [];
+  for (let i = 0; i < total; i++) {
+    if (!vox[i]) continue;
+    if (microSlot && vox[i] === microSlot) {
+      const mask = met[i] & 255;
+      if (!mask) continue; // no corner bits: leave the cell empty
+      const x = i % W, z = Math.floor(i / W) % L, y = Math.floor(i / (W * L));
+      if (mask === 0xFF && SLOT_INDEX.stairFull) {
+        // All eight corners: collapse to a full block only if every corner uses the same material.
+        let first = null, same = true;
+        for (let b = 0; b < 8; b++) {
+          const key = microMaterialKeyOf(microMaterialAt(res, x, y, z, b), pal);
+          if (b === 0) first = key; else if (key !== first) { same = false; break; }
+        }
+        if (same) {
+          const spec = microMaterialSpec(microMaterialAt(res, x, y, z, 0), pal);
+          const fullId = idOf(spec.name); blocks[i] = fullId & 255; data[i] = spec.meta & 15;
+          const fullHi = (fullId >> 8) & 15; if (fullHi) { hasAdd = true; add[i >> 1] |= (i & 1) ? fullHi : (fullHi << 4); }
+          const fullKey = spec.name + '@' + (spec.meta & 15); bom[fullKey] = (bom[fullKey] || 0) + 1;
+          continue;
+        }
+      }
+      const id = idOf('ForgeMultipart:block');
+      blocks[i] = id & 255; data[i] = 0;
+      const hi = (id >> 8) & 15; if (hi) { hasAdd = true; add[i >> 1] |= (i & 1) ? hi : (hi << 4); }
+      const parts = [];
+      for (let b = 0; b < 8; b++) if (mask & (1 << b)) {
+        const matKey = microMaterialKeyOf(microMaterialAt(res, x, y, z, b), pal);
+        // One size-4 corner item per 0.5^3 cube: ItemMicroPart damage = class 2 << 8 | size 4.
+        parts.push({ shape: (4 << 4) | microCornerIndex(b), mat: matKey });
+        const key = 'ForgeMicroblock:microblock@516#' + matKey;
+        bom[key] = (bom[key] || 0) + 1;
+      }
+      microTiles.push({ x, y, z, parts });
+      continue;
+    }
+    const x = i % W, z = Math.floor(i / W) % L, y = Math.floor(i / (W * L));
+    const ov = res.blockOverrides && res.blockOverrides.get(i);
+    const r = ov ? [ov.name, ov.meta & 15] : resolve(vox[i], met[i], pal); if (!r) continue;
     const id = idOf(r[0]); blocks[i] = id & 255; data[i] = r[1];
     const hi = (id >> 8) & 15; if (hi) { hasAdd = true; add[i >> 1] |= (i & 1) ? hi : (hi << 4); }
-    const k = r[0] + '@' + r[1]; bom[k] = (bom[k] || 0) + 1; }
+    // A hatch assigned through the ordinary palette still gets a default TE;
+    // the dedicated helper/UI supplies an explicit tile for both hatch and door.
+    let tile = res.tileEntities && res.tileEntities.get(i);
+    if (!tile && r[0] === CARPENTER_HATCH) tile = carpenterHatchSpec({ facing: r[1] & 3, high: !!(r[1] & 8) });
+    if (tile) {
+      extraTiles.push({ x, y, z, tile });
+      if (tile.bomBlock) for (const [k, n] of tile.bomBlock) bom[k] = (bom[k] || 0) + n;
+      else { const k = r[0] + '@' + r[1]; bom[k] = (bom[k] || 0) + 1; }
+      const ex = carpenterExpand(tile, pal);
+      for (const k in ex.bom) bom[k] = (bom[k] || 0) + ex.bom[k];
+    } else {
+      const k = r[0] + '@' + r[1]; bom[k] = (bom[k] || 0) + 1;
+    }
+  }
   const w = nbtWriter();
   w.beginCompound('Schematic');
   w.short('Width', W); w.short('Height', H); w.short('Length', L); w.string('Materials', 'Alpha');
   w.bytes('Blocks', blocks); w.bytes('Data', data); if (hasAdd) w.bytes('AddBlocks', add);
-  w.emptyList('Entities'); w.emptyList('TileEntities');
+  w.emptyList('Entities');
+  w.beginList('TileEntities', 10, microTiles.length + extraTiles.length);
+  for (const t of microTiles) {
+    w.beginListElement();
+    w.string('id', 'savedMultipart');
+    w.int('x', t.x); w.int('y', t.y); w.int('z', t.z);
+    w.beginList('parts', 10, t.parts.length);
+    for (const p of t.parts) {
+      w.beginListElement();
+      w.string('id', 'mcr_cnr');
+      w.byte('shape', p.shape);
+      w.string('material', p.mat);
+      w.end();
+    }
+    w.end();
+  }
+  for (const t of extraTiles) writeCarpenterTile(w, t.tile, t.x, t.y, t.z, pal);
   w.beginCompound('SchematicaMapping'); for (const k in ids) w.short(k, ids[k]); w.end();
   w.end();
   return { nbt: w.result(), bom, ids };
@@ -429,13 +804,23 @@ function makeZip(files) { // [{name, data:Uint8Array}]
   let p = 0; for (const a of all) { out.set(a, p); p += a.length; } return out; }
  
 G.TowerGen = { SLOTS, SLOT_INDEX, DEFAULT_PARAMS, PARAM_SPEC, presetPalette, resolve, buildSchematic,
-  parseNBT, readPaletteSample, makeZip, VANILLA_IDS };
+  parseNBT, readPaletteSample, makeZip, VANILLA_IDS,
+  microCellIndex, microInBounds, microMaterialSpec, microMaterialKeyOf, fmpMaterialKey, microMaterialView, microMaterialAt,
+  setMicroMaterial, setMicroMaterials,
+  CARPENTER_HATCH, CARPENTER_DOOR, CARPENTER_DOOR_ITEM, CARPENTER_TILE,
+  carpenterHatchSpec, carpenterDoorSpecs, carpenterMaterial, carpenterExpand,
+  setCarpenterHatch, setCarpenterDoor, clearCarpenter };
 })(typeof window !== 'undefined' ? window : globalThis);
  
 </script>
 <!-- generator v2: adds its own palette slots + params and replaces TowerGen.generate -->
-<script src="stair_generator.js"></script>
-<script src="generate_v2.js"></script>
+<!-- Cache-busting: bump SCRIPT_VERSION whenever stair_generator.js or
+     generate_v2.js changes and you are testing from file:// (Chrome caches
+     plain external scripts aggressively; a stale copy otherwise looks like a
+     generation bug). Keep the same version on both generator tags. -->
+<script>const SCRIPT_VERSION = '20261213g';</script>
+<script src="stair_generator.js?v=20261213g"></script>
+<script src="generate_v2.js?v=20261213g"></script>
 <!-- static palette colours extracted from the local GTNH instance -->
 <script src="gtnh_palette.js"></script>
 <!-- searchable block library built from the GTNH registry dump -->
@@ -620,6 +1005,69 @@ function buildPalette() {
   markActiveSlot();
 }
 function savePal() { store.set('palette', palette); }
+
+/* ---------- Carpenter's Blocks hatch/door tool ---------- */
+const CB_TYPE_OPTIONS = {
+  hatch: [['panel', 'Panel (solid fill)'], ['hidden', 'Hidden'], ['window', 'Window (glass)'], ['screen', 'Screen'], ['french', 'French window']],
+  door: [['panels', 'Panels (solid fill)'], ['glass_top', 'Glass top'], ['glass_tall', 'Glass tall'], ['screen_tall', 'Screen tall'], ['french', 'French glass'], ['hidden', 'Hidden']]
+};
+function cbParseMaterial(text) {
+  const s = String(text == null ? '' : text).trim();
+  if (!s) return null;
+  const at = s.lastIndexOf('@');
+  if (at < 0) return { name: s, meta: 0 };
+  const meta = parseInt(s.slice(at + 1), 10);
+  return { name: s.slice(0, at).trim(), meta: Number.isFinite(meta) ? Math.max(0, Math.min(15, meta)) : 0 };
+}
+function cbTypeOptions() {
+  const kind = $('cbKind').value;
+  const sel = $('cbType'), old = sel.value;
+  sel.innerHTML = '';
+  for (const [v, label] of CB_TYPE_OPTIONS[kind]) { const o = document.createElement('option'); o.value = v; o.textContent = label; sel.appendChild(o); }
+  const keep = [...sel.options].some(o => o.value === old);
+  sel.value = keep ? old : CB_TYPE_OPTIONS[kind][0][0];
+  $('cbHinge').disabled = kind === 'hatch';
+  $('cbHigh').disabled = kind === 'door';
+}
+function cbMessage(s) { $('cbMsg').textContent = s || ''; }
+$('cbKind').onchange = () => { cbTypeOptions(); cbMessage(''); };
+$('cbPick').onclick = () => {
+  const c = window.__lastClick;
+  if (!c || !c.index) { cbMessage('Click a block in the 3D view first.'); return; }
+  $('cbX').value = c.index[0]; $('cbY').value = c.index[1]; $('cbZ').value = c.index[2];
+  cbMessage(`Using schematic cell ${c.index.join(',')}.`);
+};
+$('cbUseStair').onclick = () => {
+  const p = palette[T.SLOT_INDEX.stairFull - 1];
+  if (p && p.name && p.name !== 'minecraft:air') $('cbMaterial').value = p.name + '@' + (p.meta | 0);
+  else cbMessage('The stair material slot has no block.');
+};
+$('cbPlace').onclick = () => {
+  if (!res) { cbMessage('Generate the tower first.'); return; }
+  const x = +$('cbX').value | 0, y = +$('cbY').value | 0, z = +$('cbZ').value | 0;
+  const opts = {
+    material: cbParseMaterial($('cbMaterial').value),
+    facing: $('cbFacing').value,
+    hinge: $('cbHinge').value,
+    type: $('cbType').value,
+    open: $('cbOpen').checked,
+    high: $('cbHigh').checked,
+    rigid: $('cbRigid').checked
+  };
+  try {
+    if ($('cbKind').value === 'door') T.setCarpenterDoor(res, x, y, z, opts);
+    else T.setCarpenterHatch(res, x, y, z, opts);
+    refreshExport(); redraw();
+    cbMessage(`Placed ${$('cbKind').value} at ${x},${y},${z}.`);
+  } catch (e) { cbMessage((e && e.message) || String(e)); }
+};
+$('cbClear').onclick = () => {
+  if (!res) { cbMessage('Generate the tower first.'); return; }
+  const x = +$('cbX').value | 0, y = +$('cbY').value | 0, z = +$('cbZ').value | 0;
+  T.clearCarpenter(res, x, y, z); refreshExport(); redraw();
+  cbMessage(`Cleared ${x},${y},${z}.`);
+};
+cbTypeOptions();
 
 /* ---------- stair material family sync ---------- */
 function deriveStairParts(name, meta) {
@@ -864,10 +1312,57 @@ function isTransparentBlock(p) {
 let meshes = [], debugMeshes = [];
 const orbit = { theta: 0.8, phi: 1.15, dist: 190, target: new THREE.Vector3(0, 50, 0) };
 const ZMIN = 2, ZMAX = 2000;
+/* Click-debug HUD (mirrors the render tool's HUD in render_views.js, adapted
+   to this viewer's custom orbit). The #clickHud div is static DOM inside
+   #view, created once in the markup above, so draw3D() mesh rebuilds never
+   remove it. Coordinate convention: block=[world x,y,z] with x/z in
+   [-half..half] (bx = xIdx - half, bz = zIdx - half — same as audits/debug
+   lines) and y = voxel y index (by = yIdx). mask is the full
+   res.met[(y*L+z)*W+x] & 255 value (the packed 2x2x2 half-cell mask; set for
+   every block, not only micro blocks — micro instances are one merged
+   geometry per mask group, so there is no per-subcell instance to report).
+   On a click hit: window.__lastClick =
+   {meta:{x,y,z,key,mask,v}, point:[hit.point xyz], index:[xIdx,yIdx,zIdx]}
+   (v = 1-based slot index, key = slot key); on a miss it is null.
+   window.__hudInfo = {cam, target, az, el, theta, phi, dist} is refreshed on
+   every click and every placeCam() (orbit/wheel/pan all go through it).
+   az = atan2(dx,dz), el = atan2(dy,hypot(dx,dz)) in degrees, with
+   d = camera position - orbit.target (same convention as render_views.js);
+   theta/phi/dist are the raw orbit values, also shown in the HUD. */
+const clickHudEl = $('clickHud');
+window.__lastClick = null;
+let clickHudLine = 'click a block → coords/slot/mask readout';
+function camReadout() {
+  const cam = [camera.position.x, camera.position.y, camera.position.z];
+  const tgt = [orbit.target.x, orbit.target.y, orbit.target.z];
+  const dx = cam[0] - tgt[0], dy = cam[1] - tgt[1], dz = cam[2] - tgt[2];
+  return { cam: cam, target: tgt,
+    az: Math.atan2(dx, dz) * 180 / Math.PI,
+    el: Math.atan2(dy, Math.hypot(dx, dz)) * 180 / Math.PI,
+    theta: orbit.theta, phi: orbit.phi, dist: orbit.dist };
+}
+function updateClickHud(firstLine) {
+  if (firstLine !== undefined) clickHudLine = firstLine;
+  const c = camReadout(), f = n => n.toFixed(1);
+  window.__hudInfo = { cam: c.cam, target: c.target, az: c.az, el: c.el, theta: c.theta, phi: c.phi, dist: c.dist };
+  // Active generation parameters. LocalStorage stores the last UI param set and
+  // overrides the file defaults, so always show what was actually generated
+  // (res.P) rather than only DEFAULT_PARAMS. Refreshed on every regenerate.
+  let paramsLine = 'params (not generated)';
+  if (res && res.P) {
+    const P = res.P, D = T.DEFAULT_PARAMS;
+    const diff = ['seed', 'towerRadius', 'floorSpacing'].filter(k => P[k] !== D[k]);
+    window.__activeParams = { seed: P.seed, towerRadius: P.towerRadius, floorSpacing: P.floorSpacing };
+    paramsLine = 'params seed=' + P.seed + ' towerRadius=' + P.towerRadius + ' floorSpacing=' + P.floorSpacing
+      + (diff.length ? ' (stored UI params override file defaults)' : ' (file defaults)');
+  }
+  if (clickHudEl) clickHudEl.textContent = clickHudLine + '\n' + paramsLine + '\ncam=[' + c.cam.map(f).join(', ') + '] target=[' + c.target.map(f).join(', ') + '] az=' + f(c.az) + 'deg el=' + f(c.el) + 'deg dist=' + f(c.dist) + ' theta=' + c.theta.toFixed(3) + ' phi=' + c.phi.toFixed(3);
+  return c;
+}
 function placeCam() {
   const o = orbit, s = Math.sin(o.phi);
   camera.position.set(o.target.x + o.dist * s * Math.cos(o.theta), o.target.y + o.dist * Math.cos(o.phi), o.target.z + o.dist * s * Math.sin(o.theta));
-  camera.lookAt(o.target); render();
+  camera.lookAt(o.target); updateClickHud(); render();
 }
 function resize() { const r = cv.parentElement.getBoundingClientRect(); renderer.setSize(r.width, r.height, false);
   camera.aspect = r.width / Math.max(1, r.height); camera.updateProjectionMatrix(); render(); }
@@ -924,8 +1419,18 @@ cv.addEventListener('pointerup', e => {
   pickNdc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   pickRay.setFromCamera(pickNdc, camera);
   const hit = pickRay.intersectObjects(meshes, false)[0];
-  if (!hit || !hit.object.userData.voxels) return;
-  const v = hit.object.userData.voxels[hit.instanceId * 4 + 3];
+  if (!hit || !hit.object.userData.voxels || !res) {
+    window.__lastClick = null;
+    updateClickHud('CLICK no block hit');
+    return;
+  }
+  const voxArr = hit.object.userData.voxels, o4 = hit.instanceId * 4;
+  const xIdx = voxArr[o4], yIdx = voxArr[o4 + 1], zIdx = voxArr[o4 + 2], v = voxArr[o4 + 3];
+  const bx = xIdx - res.half, by = yIdx, bz = zIdx - res.half;
+  const mask = res.met[(yIdx * res.L + zIdx) * res.W + xIdx] & 255;
+  const key = v ? slotKey(v) : null;
+  window.__lastClick = { meta: { x: bx, y: by, z: bz, key: key, mask: mask, v: v }, point: [hit.point.x, hit.point.y, hit.point.z], index: [xIdx, yIdx, zIdx] };
+  updateClickHud('CLICK block=[' + bx + ', ' + by + ', ' + bz + '] slot=' + (key || '?') + ' mask=0x' + mask.toString(16) + ' v=' + v);
   if (v) selectSlot(v - 1, palette[v - 1].name);
 });
  
@@ -961,32 +1466,51 @@ function draw3D() {
     // palette; without this it would flip every generated stair in the preview.
     if (keys[v - 1] === 'stairs') sh = (m & 4) ? 'stairs_flip' : 'stairs';
     else if (keys[v - 1] === 'stairSlab' || p.kind === 'slab') sh = (m & 8) ? 'slab_top' : 'slab';
-    // Microblocks are a shape marker in the export, but in the preview they
-    // should read as the stair timber, not as the magenta marker texture.
-    let texP = p;
-    if (keys[v - 1] === 'micro') {
-      const si = keys.indexOf('stairFull');
-      if (si >= 0) texP = palette[si];
+    if (sh === 'micro') {
+      // Split the cell into one group per corner material so each 0.5^3 cube uses its own
+      // texture. The default (no per-corner data) is the stair full-block material.
+      const bits = met[(y * L + z) * W + x] & 255;
+      const byMat = new Map();
+      for (let b = 0; b < 8; b++) if (bits & (1 << b)) {
+        const view = T.microMaterialView(T.microMaterialAt(res, x, y, z, b), palette);
+        const key = view.name + '@' + (view.meta | 0);
+        let mg = byMat.get(key);
+        if (!mg) { mg = { view, mask: 0 }; byMat.set(key, mg); }
+        mg.mask |= 1 << b;
+      }
+      for (const mg of byMat.values()) {
+        const texP = mg.view, im = iconMetaOf(texP);
+        const icon = (texP.icons && texP.icons[im]) || texP.tex;
+        const color = (texP.colors && texP.colors[im]) || texP.color;
+        const rec = icon && texCache.get(icon);
+        const tex = rec && rec.loaded && rec.embed ? icon : null;
+        const tr = isTransparentBlock(texP);
+        const gk = 'micro|' + (tex || '#' + color) + '|' + (tr ? 1 : 0) + '|0|' + mg.mask;
+        let gr = groups.get(gk); if (!gr) { gr = { sh: 'micro', tex, color, trans: tr, mask: 0, microMask: mg.mask, arr: [] }; groups.set(gk, gr); }
+        gr.arr.push(x, y, z, v);
+      }
+      continue;
     }
+    let texP = p;
     const im = iconMetaOf(texP);
     const icon = (texP.icons && texP.icons[im]) || texP.tex;
     const color = (texP.colors && texP.colors[im]) || texP.color;
     const rec = icon && texCache.get(icon);
     const tex = rec && rec.loaded && rec.embed ? icon : null;
-    const tr = keys[v - 1] === 'micro' ? false : !!alpha[v];
+    const tr = !!alpha[v];
     let mask = 0;
     if (sh === 'pane' || sh === 'fence' || sh === 'fence_gate') {
       const same = (dx, dz) => { const n = shown(x + dx, y, z + dz); return n && palette[n - 1].name === p.name; };
       if (same(1, 0)) mask |= 1; if (same(-1, 0)) mask |= 2;
       if (same(0, 1)) mask |= 4; if (same(0, -1)) mask |= 8;
     }
-    const microMask = sh === 'micro' ? (met[(y * L + z) * W + x] & 255) : 0;
+    const microMask = 0;
     const gk = sh + '|' + (tex || '#' + color) + '|' + (tr ? 1 : 0) + '|' + mask + '|' + microMask;
     let g = groups.get(gk); if (!g) { g = { sh, tex, color, trans: tr, mask, microMask, arr: [] }; groups.set(gk, g); }
     g.arr.push(x, y, z, v);
   }
   const m4 = new THREE.Matrix4(), col = new THREE.Color(); let total = 0;
-  for (const g of groups.values()) { const arr = g.arr, n = arr.length / 4; if (!n) continue; total += n;
+  for (const g of groups.values()) { const arr = g.arr, n = arr.length / 4; if (!n) continue;
     const isStair = g.sh === 'stairs' || g.sh === 'stairs_flip';
     const isPane = g.sh === 'pane' || g.sh === 'fence' || g.sh === 'fence_gate';
     const shape = SHAPES[g.sh] || SHAPES.cube;
@@ -1062,6 +1586,7 @@ function draw3D() {
       mesh.instanceMatrix.needsUpdate = true; mesh.renderOrder = 1001; mesh.frustumCulled = false; scene.add(mesh); debugMeshes.push(mesh);
     }
   }
+  total = visibleVoxels.size;
   $('vinfo').textContent = total.toLocaleString() + ' visible blocks · drag = rotate · right-drag / shift-drag = pan · wheel = zoom';
   if ($('dbgInfo').style.display === 'block') updateDebugInfo();
   render();
@@ -1112,13 +1637,19 @@ let lastBuild = null;
 function refreshExport() {
   if (!res) return; lastBuild = T.buildSchematic(res, palette);
   const rows = Object.entries(lastBuild.bom).sort((a, b) => b[1] - a[1]), tb = $('bomBody'); tb.innerHTML = ''; let tot = 0;
-  rows.forEach(([k, n]) => { tot += n; const [name, meta] = k.split('@'); const tr = document.createElement('tr');
-    [name, meta, n.toLocaleString(), (n / 64).toFixed(1)].forEach(t => { const td = document.createElement('td'); td.textContent = t; tr.appendChild(td); });
+  const splitKey = k => { const at = k.indexOf('@'); const name = at < 0 ? k : k.slice(0, at); const rest = at < 0 ? '' : k.slice(at + 1);
+    const hash = rest.indexOf('#'); return { name, meta: hash < 0 ? rest : rest.slice(0, hash), mat: hash < 0 ? '' : rest.slice(hash + 1) }; };
+  rows.forEach(([k, n]) => { tot += n; const { name, meta, mat } = splitKey(k); const tr = document.createElement('tr');
+    [mat ? name + ' [' + mat + ']' : name, meta, n.toLocaleString(), (n / 64).toFixed(1)].forEach(t => { const td = document.createElement('td'); td.textContent = t; tr.appendChild(td); });
     tb.appendChild(tr); });
-  $('bomTot').textContent = tot.toLocaleString() + ' blocks';
+  $('bomTot').textContent = tot.toLocaleString() + ' items';
 }
 $('btnBomCopy').onclick = async () => { if (!lastBuild) return;
-  const csv = 'name,meta,count\n' + Object.entries(lastBuild.bom).map(([k, n]) => k.replace('@', ',') + ',' + n).join('\n');
+  const splitKey = k => { const at = k.indexOf('@'); const name = at < 0 ? k : k.slice(0, at); const rest = at < 0 ? '' : k.slice(at + 1);
+    const hash = rest.indexOf('#'); return { name, meta: hash < 0 ? rest : rest.slice(0, hash), mat: hash < 0 ? '' : rest.slice(hash + 1) }; };
+  const csv = 'name,meta,material,count\n' + Object.entries(lastBuild.bom).map(([k, n]) => {
+    const { name, meta, mat } = splitKey(k); return [name, meta, mat, n].join(',');
+  }).join('\n');
   try { await navigator.clipboard.writeText(csv); $('btnBomCopy').textContent = 'Copied'; } catch (e) { $('btnBomCopy').textContent = 'Copy blocked'; }
   setTimeout(() => $('btnBomCopy').textContent = 'Copy as CSV', 1500); };
  
@@ -1131,6 +1662,7 @@ function regen() {
   $('optYv').textContent = $('optY').value; $('lyY').max = res.H - 1; if (+$('lyY').value > res.H - 1) $('lyY').value = inf.y0 + 2;
   if (!regen.done) { orbit.target.set(0, res.H * 0.4, 0); orbit.dist = Math.max(140, res.H * 1.9); orbit.phi = 1.3; regen.done = true; placeCam(); }
   refreshExport(); draw3D(); drawLayer();
+  updateClickHud(); // show the freshly generated seed/R/S in the HUD
   $('status').innerHTML = '';
   const s = document.createElement('span');
   s.textContent = `${res.W}×${res.H}×${res.L} · ${inf.floors} floors (+roof) · tower ${inf.towerAboveMesa} above mesa · rooms ${inf.roomHeight} high${inf.grandBalcony ? ` · grand balcony F${inf.grandBalcony.floor}` : ''} · ${Math.round(performance.now() - t0)} ms`;
@@ -1188,6 +1720,13 @@ document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
   document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.id === b.dataset.t)); if (b.dataset.t === 'tLayer') drawLayer(); });
  
+/* Programmatic per-corner microblock hook for future blueprints/tests (no UI):
+   window.applyMicroMaterials(res => T.setMicroMaterial(res, x, y, z, corner, material)); */
+window.applyMicroMaterials = fn => { if (!res) return; if (typeof fn === 'function') fn(res, T); refreshExport(); redraw(); };
+/* Programmatic hatch/door hook, e.g.
+   window.applyCarpenter(res => T.setCarpenterHatch(res, x,y,z, {material:{name:'minecraft:planks',meta:5}, type:'panel'})); */
+window.applyCarpenter = fn => { if (!res) return; if (typeof fn === 'function') fn(res, T); refreshExport(); redraw(); };
+window.redrawTower = redraw;
 window.addEventListener('resize', resize);
 buildParams(); buildPalette(); renderBlockLibrary(); resize(); placeCam(); regen(); placeCam();
 $('lyY').value = res.info.y0 + 2; drawLayer();

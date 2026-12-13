@@ -98,10 +98,46 @@
   {
    "x": -11,
    "y": -1,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -13,
+   "y": -1,
    "z": 6,
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
-   "role": "balconyBracket",
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
    "shape": "cube"
   },
   {
@@ -110,79 +146,115 @@
    "z": 7,
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
-   "role": "balconyBracket",
+   "role": "balcony radial beam / front fascia (darkwood log)",
    "shape": "cube"
   },
   {
-   "x": -13,
+   "x": -8,
    "y": -1,
-   "z": 8,
+   "z": 7,
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
-   "role": "balconyBracket",
-   "shape": "cube"
-  },
-  {
-   "x": -14,
-   "y": -1,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "balconyBracket",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": -1,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "balconyBracket",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": -1,
-   "z": 10,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "balconyBracket",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": -1,
-   "z": 11,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "balconyBracket",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": -1,
-   "z": 11,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "balconyBracket",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": -1,
-   "z": 12,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "balconyBracket",
+   "role": "balcony radial beam / front fascia (darkwood log)",
    "shape": "cube"
   },
   {
    "x": -11,
    "y": -1,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": 10,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": 10,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": 11,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": -1,
+   "z": 11,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": 11,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": 11,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": -1,
    "z": 12,
    "reg": "TwilightForest:tile.TFLog",
    "meta": 3,
-   "role": "balconyBracket",
+   "role": "balcony radial beam / front fascia (darkwood log)",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": 12,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony radial beam / front fascia (darkwood log)",
    "shape": "cube"
   },
   {
@@ -2455,12 +2527,21 @@
    "shape": "cube"
   },
   {
+   "x": -12,
+   "y": 0,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
+   "shape": "cube"
+  },
+  {
    "x": -11,
    "y": 0,
    "z": 4,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "barkBump",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -2626,12 +2707,39 @@
    "shape": "cube"
   },
   {
+   "x": -13,
+   "y": 0,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": 0,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
+   "shape": "cube"
+  },
+  {
    "x": -10,
    "y": 0,
    "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -2806,12 +2914,30 @@
    "shape": "cube"
   },
   {
+   "x": -13,
+   "y": 0,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
+   "shape": "cube"
+  },
+  {
+   "x": -12,
+   "y": 0,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
+   "shape": "cube"
+  },
+  {
    "x": -11,
    "y": 0,
    "z": 6,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -2820,16 +2946,16 @@
    "z": 6,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
    "x": -9,
    "y": 0,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -2973,7 +3099,7 @@
    "z": 7,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -2982,7 +3108,7 @@
    "z": 7,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -2991,7 +3117,7 @@
    "z": 7,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -3000,7 +3126,7 @@
    "z": 7,
    "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
    "meta": 0,
-   "role": "threshold",
+   "role": "balcony threshold (mossy etched, at door mouth)",
    "shape": "cube"
   },
   {
@@ -3009,7 +3135,7 @@
    "z": 7,
    "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
    "meta": 0,
-   "role": "threshold",
+   "role": "balcony threshold (mossy etched, at door mouth)",
    "shape": "cube"
   },
   {
@@ -3139,30 +3265,12 @@
    "shape": "cube"
   },
   {
-   "x": -13,
-   "y": 0,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 0,
-   "z": 8,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
    "x": -11,
    "y": 0,
    "z": 8,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -3171,7 +3279,7 @@
    "z": 8,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -3180,25 +3288,25 @@
    "z": 8,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 0,
    "z": 8,
-   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
-   "meta": 0,
-   "role": "threshold",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 0,
    "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
+   "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
    "meta": 0,
-   "role": "bark",
+   "role": "balcony threshold (mossy etched, at door mouth)",
    "shape": "cube"
   },
   {
@@ -3283,48 +3391,12 @@
    "shape": "cube"
   },
   {
-   "x": -14,
-   "y": 0,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 0,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 0,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
    "x": -10,
    "y": 0,
    "z": 9,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -3333,7 +3405,7 @@
    "z": 9,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -3342,16 +3414,16 @@
    "z": 9,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 0,
    "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -3427,48 +3499,39 @@
    "shape": "cube"
   },
   {
-   "x": -13,
-   "y": 0,
-   "z": 10,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 0,
-   "z": 10,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": 10,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": 10,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 3,
-   "role": "balconyDeck",
-   "shape": "cube"
-  },
-  {
    "x": -9,
    "y": 0,
    "z": 10,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 10,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 10,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 10,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -3526,39 +3589,39 @@
    "shape": "cube"
   },
   {
-   "x": -13,
+   "x": -9,
    "y": 0,
    "z": 11,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
-   "x": -12,
+   "x": -8,
    "y": 0,
    "z": 11,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
-   "x": -11,
+   "x": -7,
    "y": 0,
    "z": 11,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
-   "x": -10,
+   "x": -6,
    "y": 0,
    "z": 11,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -3634,21 +3697,21 @@
    "shape": "cube"
   },
   {
-   "x": -12,
+   "x": -8,
    "y": 0,
    "z": 12,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
-   "x": -11,
+   "x": -7,
    "y": 0,
    "z": 12,
    "reg": "TwilightForest:tile.TFPlank",
    "meta": 3,
-   "role": "balconyDeck",
+   "role": "balcony deck (darkwood planks, tangential deck)",
    "shape": "cube"
   },
   {
@@ -4300,6 +4363,15 @@
    "shape": "cube"
   },
   {
+   "x": -7,
+   "y": 1,
+   "z": -2,
+   "reg": "TwilightForest:tile.TFChestDarkwood",
+   "meta": 0,
+   "role": "darkwood chest beside west bookshelf (empty y1/y2 ",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 1,
    "z": -2,
@@ -4342,6 +4414,15 @@
    "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
    "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "bookshelf against west wall face (wallLower at (-8",
    "shape": "cube"
   },
   {
@@ -4588,273 +4669,282 @@
    "shape": "cube"
   },
   {
-   "x": -10,
-   "y": 1,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 4,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 5,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "TwilightForest:tile.TFPlank",
-    "meta": 3
-   },
-   "facing": {
-    "dx": -1,
-    "dz": 0
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 5,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "pitFrame",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -11,
    "y": 1,
-   "z": 6,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 6,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableEdgeIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 6,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "TwilightForest:tile.TFPlank",
-    "meta": 3
-   },
-   "facing": {
-    "dx": -1,
-    "dz": 0
-   }
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 1,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "balconyPost",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "cableEdgeIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFNagastoneEtched",
-   "meta": 0,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 7,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "pitFrame",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 1,
-   "z": 8,
+   "z": 4,
    "reg": "minecraft:dirt",
    "meta": 0,
-   "role": "planterSoil",
+   "role": "planter soil (back corner, inside rail line against bark)",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 4,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -13,
+   "y": 1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony corner/intermediate post (darkwood log, full block)",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 5,
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "TwilightForest:tile.TFPlank",
+    "meta": 3
+   },
+   "facing": {
+    "dx": -1,
+    "dz": 0
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 6,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "role": "cablePitDoor",
+   "shape": "thin",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "TwilightForest:tile.TFPlank",
+    "meta": 3
+   },
+   "facing": {
+    "dx": -1,
+    "dz": 0
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "barkBump",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "cableEdgeIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "bookshelf against south wall face (wallLower at (-",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFNagastoneEtched",
+   "meta": 0,
+   "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 7,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "pitFrame",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony corner/intermediate post (darkwood log, full block)",
    "shape": "cube"
   },
   {
@@ -4939,24 +5029,6 @@
    "shape": "cube"
   },
   {
-   "x": -14,
-   "y": 1,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "balconyPost",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 1,
-   "z": 9,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
-  },
-  {
    "x": -7,
    "y": 1,
    "z": 9,
@@ -5038,13 +5110,22 @@
    "shape": "cube"
   },
   {
-   "x": -13,
+   "x": -9,
    "y": 1,
    "z": 10,
-   "reg": "minecraft:iron_bars",
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony corner/intermediate post (darkwood log, full block)",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:dirt",
    "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
+   "role": "planter soil (back corner, inside rail line against bark)",
+   "shape": "cube"
   },
   {
    "x": -5,
@@ -5099,24 +5180,6 @@
    "meta": 0,
    "role": "bark",
    "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
-  },
-  {
-   "x": -12,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
   },
   {
    "x": -3,
@@ -5182,21 +5245,12 @@
    "shape": "cube"
   },
   {
-   "x": -12,
+   "x": -7,
    "y": 1,
    "z": 12,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "balconyPost",
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony corner/intermediate post (darkwood log, full block)",
    "shape": "cube"
   },
   {
@@ -5893,6 +5947,15 @@
    "shape": "cube"
   },
   {
+   "x": -7,
+   "y": 2,
+   "z": -1,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "upper bookshelf block (2-high shelf under 185deg s",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 2,
    "z": -1,
@@ -6136,6 +6199,15 @@
    "shape": "cube"
   },
   {
+   "x": -11,
+   "y": 2,
+   "z": 4,
+   "reg": "TwilightForest:tile.DarkLeaves",
+   "meta": 0,
+   "role": "planter darkwood leaves",
+   "shape": "cube"
+  },
+  {
    "x": -10,
    "y": 2,
    "z": 4,
@@ -6169,6 +6241,15 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -13,
+   "y": 2,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony corner/intermediate post (darkwood log, full block)",
    "shape": "cube"
   },
   {
@@ -6253,15 +6334,6 @@
    "shape": "cube"
   },
   {
-   "x": -11,
-   "y": 2,
-   "z": 6,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
-  },
-  {
    "x": -9,
    "y": 2,
    "z": 6,
@@ -6307,15 +6379,6 @@
    "shape": "cube"
   },
   {
-   "x": -12,
-   "y": 2,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "balconyPost",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 2,
    "z": 7,
@@ -6349,6 +6412,15 @@
    "reg": "TwilightForest:tile.TFNagastoneEtched",
    "meta": 0,
    "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 7,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "upper bookshelf block (2-high shelf under 95deg sc",
    "shape": "cube"
   },
   {
@@ -6397,12 +6469,12 @@
    "shape": "cube"
   },
   {
-   "x": -13,
+   "x": -11,
    "y": 2,
    "z": 8,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "planterLeaves",
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony corner/intermediate post (darkwood log, full block)",
    "shape": "cube"
   },
   {
@@ -6485,24 +6557,6 @@
    "meta": 0,
    "role": "barkAccent",
    "shape": "cube"
-  },
-  {
-   "x": -14,
-   "y": 2,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "balconyPost",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 2,
-   "z": 9,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
   },
   {
    "x": -7,
@@ -6586,13 +6640,22 @@
    "shape": "cube"
   },
   {
-   "x": -13,
+   "x": -9,
    "y": 2,
    "z": 10,
-   "reg": "minecraft:iron_bars",
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony corner/intermediate post (darkwood log, full block)",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 10,
+   "reg": "TwilightForest:tile.DarkLeaves",
    "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
+   "role": "planter darkwood leaves",
+   "shape": "cube"
   },
   {
    "x": -5,
@@ -6647,24 +6710,6 @@
    "meta": 0,
    "role": "bark",
    "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 2,
-   "z": 11,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
-  },
-  {
-   "x": -12,
-   "y": 2,
-   "z": 11,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
   },
   {
    "x": -4,
@@ -6739,21 +6784,12 @@
    "shape": "cube"
   },
   {
-   "x": -12,
+   "x": -7,
    "y": 2,
    "z": 12,
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "role": "balconyRail",
-   "shape": "pane"
-  },
-  {
-   "x": -11,
-   "y": 2,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "balconyPost",
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony corner/intermediate post (darkwood log, full block)",
    "shape": "cube"
   },
   {
@@ -8143,96 +8179,96 @@
    "shape": "cube"
   },
   {
-   "x": -7,
+   "x": -10,
    "y": 3,
    "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": 9,
-   "reg": "TwilightForest:tile.TFPlank",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": 10,
    "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "role": "spawnChandelierBalcony",
    "shape": "cube"
   },
   {
+   "x": -7,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 1,
+   "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 3,
    "z": 10,
@@ -9568,9 +9604,9 @@
    "x": -8,
    "y": 4,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony lantern beam (darkwood log, radial y4)",
    "shape": "cube"
   },
   {
@@ -9652,6 +9688,15 @@
    "reg": "TwilightForest:tile.TFNagastoneEtchedMossy",
    "meta": 0,
    "role": "barkBump",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony lantern beam (darkwood log, radial y4)",
    "shape": "cube"
   },
   {
@@ -9745,6 +9790,15 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 4,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFLog",
+   "meta": 3,
+   "role": "balcony lantern beam (darkwood log, radial y4)",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 4,
    "z": 9,
@@ -9823,33 +9877,6 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": 10,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "balconyLanternBeam",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 10,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "balconyLanternBeam",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": 10,
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
-   "role": "balconyLanternBeam",
    "shape": "cube"
   },
   {
@@ -16614,27 +16641,6 @@
  ],
  "microblocks": [
   {
-   "x": 0,
-   "y": 3,
-   "z": -8,
-   "reg": "minecraft:planks",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    },
-    "against": [
-     0,
-     3,
-     -9
-    ]
-   }
-  },
-  {
    "x": -2,
    "y": 3,
    "z": -7,
@@ -16650,48 +16656,6 @@
     },
     "against": [
      -2,
-     3,
-     -8
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": -8,
-   "reg": "minecraft:planks",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -1,
-     3,
-     -8
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": -8,
-   "reg": "minecraft:planks",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    },
-    "against": [
-     1,
      3,
      -8
     ]
@@ -17408,6 +17372,675 @@
      -5,
      1,
      -6
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 11,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "baluster corner sticks continue to handrail",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 12,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "baluster corner sticks continue to handrail",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 11,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "baluster corner sticks continue to handrail",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 11,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "baluster corner sticks continue to handrail",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "baluster corner sticks continue to handrail",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -12,
+   "y": 2,
+   "z": 7,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "baluster corner sticks continue to handrail",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -12,
+   "y": 2,
+   "z": 6,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "baluster corner sticks continue to handrail",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -13,
+   "y": 2,
+   "z": 6,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "baluster corner sticks continue to handrail",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -12,
+   "y": 2,
+   "z": 4,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "baluster corner sticks continue to handrail",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 12,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "post cap plate on post at (-7, 12) - caps corners (-7,12)/(-",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 10,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "post cap plate on post at (-9, 10) - caps corners (-7,12)/(-",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -11,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "post cap plate on post at (-11, 8) - caps corners (-7,12)/(-",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -13,
+   "y": 3,
+   "z": 5,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "post cap plate on post at (-13, 5) - caps corners (-7,12)/(-",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "centre flat baluster between corner sticks; gaps <0.4 block ",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -12,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "centre flat baluster between corner sticks; gaps <0.4 block ",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -12,
+   "y": 1,
+   "z": 4,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "centre flat baluster between corner sticks; gaps <0.4 block ",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -8,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "y3 trim-row wall relief (keep current cells exactly, listed ",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "centre flat baluster between corner sticks; gaps <0.4 block ",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 12,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "centre flat baluster between corner sticks; gaps <0.4 block ",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "centre flat baluster between corner sticks; gaps <0.4 block ",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "centre flat baluster between corner sticks; gaps <0.4 block ",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -12,
+   "y": 1,
+   "z": 6,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "centre flat baluster between corner sticks; gaps <0.4 block ",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -13,
+   "y": 1,
+   "z": 6,
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "role": "centre flat baluster between corner sticks; gaps <0.4 block ",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     null,
+     null,
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     },
+     {
+      "reg": "minecraft:planks",
+      "meta": 5
+     }
     ]
    }
   }
