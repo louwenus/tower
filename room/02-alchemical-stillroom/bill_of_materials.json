@@ -1,15 +1,23 @@
 {
  "room": "02-alchemical-stillroom",
- "totalBlocks": 1678,
+ "totalBlocks": 1782,
  "microblockParts": 38,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "count": 702,
-   "stacks": 11,
+   "count": 766,
+   "stacks": 12,
    "display": "Greatwood Log"
+  },
+  {
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "material": null,
+   "count": 175,
+   "stacks": 3,
+   "display": "Block of Bronze"
   },
   {
    "reg": "minecraft:planks",
@@ -18,14 +26,6 @@
    "count": 169,
    "stacks": 3,
    "display": "Dark Oak Planks"
-  },
-  {
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "material": null,
-   "count": 157,
-   "stacks": 3,
-   "display": "Block of Bronze"
   },
   {
    "reg": "Thaumcraft:blockWoodenDevice",
@@ -76,6 +76,14 @@
    "display": "ForgeMicroblock:TConstruct_MetalBlock"
   },
   {
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "material": null,
+   "count": 35,
+   "stacks": 1,
+   "display": "Nether Bricks"
+  },
+  {
    "reg": "minecraft:stained_glass",
    "meta": 1,
    "material": null,
@@ -84,12 +92,12 @@
    "display": "Orange Stained Glass"
   },
   {
-   "reg": "minecraft:nether_brick",
+   "reg": "minecraft:leaves",
    "meta": 0,
    "material": null,
-   "count": 24,
+   "count": 13,
    "stacks": 1,
-   "display": "Nether Bricks"
+   "display": "Oak Leaves"
   },
   {
    "reg": "Ztones:lampf",
@@ -114,14 +122,6 @@
    "count": 4,
    "stacks": 1,
    "display": "White Tallow Candle"
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "count": 2,
-   "stacks": 1,
-   "display": "Oak Leaves"
   },
   {
    "reg": "OpenBlocks:elevator",

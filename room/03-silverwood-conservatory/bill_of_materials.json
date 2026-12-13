@@ -1,23 +1,31 @@
 {
  "room": "03-silverwood-conservatory",
- "totalBlocks": 1774,
+ "totalBlocks": 1896,
  "microblockParts": 36,
  "items": [
   {
-   "reg": "Botania:livingwood",
+   "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "count": 751,
+   "count": 757,
    "stacks": 12,
-   "display": "Livingwood"
+   "display": "Greatwood Log"
   },
   {
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "material": null,
-   "count": 352,
+   "count": 366,
    "stacks": 6,
    "display": "Silverwood Planks"
+  },
+  {
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "material": null,
+   "count": 149,
+   "stacks": 3,
+   "display": "Livingrock"
   },
   {
    "reg": "Botania:livingrock",
@@ -26,14 +34,6 @@
    "count": 143,
    "stacks": 3,
    "display": "Livingrock Brick"
-  },
-  {
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "material": null,
-   "count": 134,
-   "stacks": 3,
-   "display": "Livingrock"
   },
   {
    "reg": "Botania:livingwood",
@@ -55,9 +55,17 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 1,
    "material": null,
-   "count": 72,
+   "count": 85,
    "stacks": 2,
    "display": "Silverwood Log"
+  },
+  {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "material": null,
+   "count": 57,
+   "stacks": 1,
+   "display": "Livingwood"
   },
   {
    "reg": "Thaumcraft:blockMagicalLeaves",
@@ -84,6 +92,22 @@
    "display": "ForgeMicroblock:Forestry_resourceStorage"
   },
   {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "material": null,
+   "count": 12,
+   "stacks": 1,
+   "display": "Iron Bars"
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 11,
+   "stacks": 1,
+   "display": "Oak Leaves"
+  },
+  {
    "reg": "Botania:livingwood",
    "meta": 5,
    "material": null,
@@ -108,28 +132,12 @@
    "display": "Carpenter's Door"
   },
   {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "count": 4,
-   "stacks": 1,
-   "display": "Oak Leaves"
-  },
-  {
-   "reg": "minecraft:dirt",
+   "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "material": null,
    "count": 2,
    "stacks": 1,
-   "display": "Dirt"
-  },
-  {
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "material": null,
-   "count": 2,
-   "stacks": 1,
-   "display": "Iron Bars"
+   "display": "Chandelier"
   },
   {
    "reg": "OpenBlocks:elevator",
@@ -148,12 +156,12 @@
    "display": "Carpenter's Hatch"
   },
   {
-   "reg": "ExtraUtilities:chandelier",
+   "reg": "minecraft:dirt",
    "meta": 0,
    "material": null,
    "count": 1,
    "stacks": 1,
-   "display": "Chandelier"
+   "display": "Dirt"
   }
  ]
 }

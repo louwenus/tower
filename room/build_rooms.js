@@ -296,35 +296,70 @@ function buildRoom(spec, tower) {
   if (spec.balcony && spec.balcony.present) {
     const b = spec.balcony;
     const cells = punch('balcony', b.relAngleDeg, b.widthCells || 2, 1, 2, b.jamb || 'wallTrim', b.threshold || 'floorAccent', null);
-    // deck stub outside bark (RG -1..-5) at y0 + corbels at y-1
+    // Proper balcony (not a branch stub): wide deck RG-1..-4 x tangential pt[-2.5,2.5] at y0,
+    // full perimeter railing two blocks high (no walk-off; a jump is required), side-bracket
+    // supports under the deck edges, planters inside the front corners.
+    const deckPt = (x, z) => ptPr(x, z, b.relAngleDeg);
     for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
-      const rg = RG(x, z); if (rg >= 0 || rg < -5) continue;
-      const { pr, pt } = ptPr(x, z, b.relAngleDeg);
-      if (pr <= 0 || pt < -1.5 || pt > 0.5) continue;
-      if (b.deck) { const e = matEntry(b.deck, 'balconyDeckStub'); if (e) set(x, 0, z, e); }
-      if (rg <= -2 && b.corbel) { const e = matEntry(b.corbel, 'balconyCorbel'); if (e) set(x, -1, z, e); }
+      const rg = RG(x, z); if (rg >= 0 || rg < -4) continue;
+      const { pr, pt } = deckPt(x, z);
+      if (pr <= 0 || pt < -2.5 || pt > 2.5) continue;
+      if (!get(x, 0, z) && b.deck) { const e = matEntry(b.deck, 'balconyDeck'); if (e) set(x, 0, z, e); }
     }
-    // balcony furniture: railing on the outer deck edge, corner posts, planter troughs with leaves at deck corners
-    {
-      for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
-        const rg = RG(x, z);
-        const { pr, pt } = ptPr(x, z, b.relAngleDeg);
-        if (pr <= 0 || pt < -1.5 || pt > 0.5) continue;
-        const isCorner = pt < -1 || pt > 0;
-        if (rg === -5 && get(x, 0, z)) {
-          if (isCorner) {
-            const postMat = b.post || 'bark';
-            for (const yy of [1, 2]) { const e = matEntry(postMat, 'balconyPost'); if (e) set(x, yy, z, e); }
-          } else if (b.rail) {
-            const e = matEntry(b.rail, 'balconyRail'); if (e) set(x, 1, z, e);
-            const e2 = matEntry(b.rail, 'balconyRail'); if (e2) set(x, 2, z, e2);
-          }
-        }
-        if (rg === -4 && isCorner && get(x, 0, z)) {
-          set(x, 1, z, { reg: 'minecraft:dirt', meta: 0, role: 'planterSoil', shape: 'cube' });
-          set(x, 2, z, { reg: 'minecraft:leaves', meta: 0, role: 'planterLeaves', shape: 'cube' });
+    for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
+      const rg = RG(x, z); if (rg >= 0 || rg < -4) continue;
+      const { pr, pt } = deckPt(x, z);
+      if (pr <= 0 || pt < -2.5 || pt > 2.5) continue;
+      const sideEdge = pt < -2 || pt > 2;
+      const frontEdge = rg === -4;
+      if (!get(x, 0, z)) continue;
+      const isFrontCorner = frontEdge && sideEdge;
+      // perimeter railing: front edge + both side edges, posts at front corners and mid-sides
+      if (frontEdge || sideEdge) {
+        const midSidePost = sideEdge && rg === -2 && Math.abs(pt) > 2;
+        if (isFrontCorner || midSidePost) {
+          const postMat = b.post || 'bark';
+          for (const yy of [1, 2]) { const e = matEntry(postMat, 'balconyPost'); if (e) set(x, yy, z, e); }
+        } else if (b.rail) {
+          const e = matEntry(b.rail, 'balconyRail'); if (e) set(x, 1, z, e);
+          const e2 = matEntry(b.rail, 'balconyRail'); if (e2) set(x, 2, z, e2);
         }
       }
+      // side-bracket supports: beams under both deck side edges + front edge beam (y-1), hugging the wall
+      if ((sideEdge || frontEdge) && b.corbel) { const e = matEntry(b.corbel, 'balconyBracket'); if (e) set(x, -1, z, e); }
+      // stepped bracket feet against the bark at RG-1 side columns
+      if (rg === -1 && sideEdge && b.corbel) { const e = matEntry(b.corbel, 'balconyBracket'); if (e) set(x, -1, z, e); }
+    }
+    // hanging balcony lantern: EU chandelier on a wall beam over the deck (the plenum
+    // chandelier's 16-block sphere does not reach the deck front row: horiz ~15 + dy 7 > 16)
+    {
+      let best = null;
+      for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
+        if (RG(x, z) !== -3 || get(x, 3, z)) continue;
+        const { pr, pt } = deckPt(x, z);
+        if (pr <= 0 || pt < -1.5 || pt > 0.5) continue;
+        if (!best || Math.abs(pt + 0.5) < Math.abs(best.pt + 0.5)) best = { x, z, pt };
+      }
+      if (!best) warnings.push('balcony lantern: no RG-3 cell found for chandelier');
+      else {
+        const dx = Math.abs(best.x) >= Math.abs(best.z) ? -Math.sign(best.x) : 0, dz = dx ? 0 : -Math.sign(best.z);
+        // support beam at y4 from the bark outward to above the lantern (chandelier hangs from above)
+        for (let s = 0; s <= 2; s++) {
+          const bx = best.x + s * dx, bz = best.z + s * dz;
+          if (get(bx, 4, bz)) continue;
+          const e = matEntry(b.corbel || 'beam', 'balconyLanternBeam'); if (e) set(bx, 4, bz, e);
+        }
+        set(best.x, 3, best.z, { reg: 'ExtraUtilities:chandelier', meta: 0, role: 'spawnChandelierBalcony', shape: 'cube' });
+      }
+    }
+    // planter troughs inside the front corners (soil + leaves, acts as corner infill)
+    for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
+      const rg = RG(x, z); if (rg !== -3) continue;
+      const { pr, pt } = deckPt(x, z);
+      if (pr <= 0 || !(pt < -2 || pt > 2)) continue;
+      if (!get(x, 0, z)) continue;
+      set(x, 1, z, { reg: 'minecraft:dirt', meta: 0, role: 'planterSoil', shape: 'cube' });
+      set(x, 2, z, { reg: 'minecraft:leaves', meta: 0, role: 'planterLeaves', shape: 'cube' });
     }
     void cells;
   }
@@ -472,6 +507,49 @@ function buildRoom(spec, tower) {
     if (c2 && !get(c2[0], br.y + 1, c2[1])) set(c2[0], br.y + 1, c2[1], { reg: 'minecraft:leaves', meta: 0, role: 'branchLeaves', shape: 'cube' });
   }
 
+  /* stair portal: separate pluggable frame at the tunnel mouth (posts + lintel just outside
+     the bark at RG-1), distinct from the balcony; the generator stair ribbon passes between posts. */
+  {
+    for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
+      if (RG(x, z) !== -1) continue;
+      const { pr, pt } = ptPr(x, z, tunnelAngle);
+      if (pr <= 0) continue;
+      const inSpan = pt >= -1.5 && pt <= 0.5;
+      const post = (pt >= -2.5 && pt < -1.5) || (pt > 0.5 && pt <= 1.5);
+      if (inSpan && !get(x, 3, z)) { const e = matEntry('stairWall', 'stairPortalLintel'); if (e) set(x, 3, z, e); }
+      if (post) for (const yy of [0, 1, 2, 3]) if (!get(x, yy, z)) { const e = matEntry('stairWall', 'stairPortalPost'); if (e) set(x, yy, z, e); }
+    }
+  }
+
+  /* exterior bark noise: seeded protruding bark bumps (RG-1; root flare RG-2 at the base and
+     branch bases up high), occasional leaf patches. Skips openings (inward RG0 missing or a
+     jamb/lintel/sill cell) and any occupied cell (deck, portal, branches). Deterministic per room. */
+  if (spec.bark && spec.bark.mat) {
+    let seed = 2166136261 >>> 0;
+    for (const ch of spec.id) { seed ^= ch.codePointAt(0); seed = Math.imul(seed, 16777619) >>> 0; }
+    const rand = () => { seed = (seed + 0x6D2B79F5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const accentKey = spec.bark.accent || spec.bark.mat;
+    for (let y = 0; y <= 8; y++) for (const tier of [-1, -2]) for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
+      if (RG(x, z) !== tier) continue;
+      if (get(x, y, z)) continue;
+      const dx = Math.abs(x) >= Math.abs(z) ? -Math.sign(x) : 0, dz = dx ? 0 : -Math.sign(z);
+      // RG-2 bumps attach to an existing RG-1 bump (tier order guarantees it was placed this pass)
+      if (tier === -2 && !get(x + dx, y, z + dz)) continue;
+      const behind = get(x + (tier === -1 ? dx : 2 * dx), y, z + (tier === -1 ? dz : 2 * dz));
+      if (!behind || /jamb|lintel|sill|threshold/i.test(behind.role || '')) continue;
+      // No base root flare: which room lands on the ground is undecided (roots/floor will be
+      // added later, probably with a specialized entrance room and great door).
+      const dens = tier === -1 ? (y <= 1 ? 0.14 : y >= 6 ? 0.20 : 0.11)
+                               : (y >= 7 ? 0.20 : 0);
+      if (!dens || rand() >= dens) continue;
+      if (tier === -1 && y >= 3 && rand() < 0.10) {
+        set(x, y, z, { reg: 'minecraft:leaves', meta: 0, role: 'barkLeafPatch', shape: 'cube' });
+      } else {
+        const e = matEntry(rand() < 0.22 ? accentKey : spec.bark.mat, 'barkBump'); if (e) set(x, y, z, e);
+      }
+    }
+  }
+
   /* underfloor trapdoor (Carpenter hatch flush in floor) */
   if (spec.trapdoor) {
     const t = spec.trapdoor, [tx, tz] = polar(t.relAngleDeg, t.radius);
@@ -608,7 +686,7 @@ function buildRoom(spec, tower) {
     const k = e.reg + '|' + e.meta, kw = e.reg + '|*';
     if (EMISSIVE[k] != null) return EMISSIVE[k];
     if (EMISSIVE[kw] != null) return EMISSIVE[kw];
-    if (['light', 'floorInsetLight', 'hangingRingStar', 'chandelier'].includes(e.role)) return 11;
+    if (['light', 'floorInsetLight', 'hangingRingStar', 'chandelier', 'spawnChandelierBalcony'].includes(e.role)) return 11;
     return 0;
   }
   const lightAudit = (() => {
@@ -647,23 +725,29 @@ function buildRoom(spec, tower) {
       const spawnable = below && !isGlass(below) && !above;
       if (spawnable) { if (lv < minSpawn) minSpawn = lv; if (lv < 8) darkSpawn.push([x, y, z, lv]); }
     }
-    // spawn protection comes from the plenum chandelier (16-block radius), not light level
+    // Spawn protection from EU chandeliers. Verified in extrautilities-1.2.12.jar
+    // (TileEntityAntiMobTorch): horizontal range^2 = vertical range^2 = 256, combined as
+    // horiz^2/256 + vert^2/256 <= 1, i.e. a 16-block-radius sphere (not diameter).
+    // The plenum chandelier alone does NOT reach the balcony deck front row
+    // (horizontal ~15.5 at RG-4 plus dy 7 from y8 exceeds 16), hence the balcony lantern.
+    const chandeliers = [...grid.values()].filter(e => e.reg === 'ExtraUtilities:chandelier').map(e => [e.x, e.y, e.z]);
     let uncovered = 0, maxChandelierDist = 0;
-    if (chandelierCell) {
-      for (let y = 1; y <= 5; y++) for (let z = -11; z <= 11; z++) for (let x = -11; x <= 11; x++) {
-        if (RG(x, z) < 3 || grid.has(key(x, y, z))) continue;
+    if (chandeliers.length) {
+      for (let y = 1; y <= 5; y++) for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
+        if (grid.has(key(x, y, z))) continue;
         const below = grid.get(key(x, y - 1, z)), above = grid.get(key(x, y + 1, z));
         if (!below || isGlass(below) || above) continue;
-        const dd = Math.hypot(x - chandelierCell[0], y - chandelierCell[1], z - chandelierCell[2]);
+        let dd = Infinity;
+        for (const c of chandeliers) dd = Math.min(dd, Math.hypot(x - c[0], y - c[1], z - c[2]));
         if (dd > maxChandelierDist) maxChandelierDist = dd;
         if (dd > 16) uncovered++;
       }
     }
     return { minLightAnyAir: minAll, minLightSpawnable: minSpawn, spawnableDarkCells: darkSpawn.length,
              darkSample: darkSpawn.slice(0, 12),
-             chandelier: chandelierCell ? { cell: chandelierCell, block: 'ExtraUtilities:chandelier', radius: 16, maxSpawnableDist: +maxChandelierDist.toFixed(2), uncoveredSpawnableCells: uncovered } : null,
-             verdict: chandelierCell && !uncovered
-               ? 'OK: spawn-proof via plenum chandelier (16-block radius covers room); light levels are aesthetic only, dark cells below are intentional where present'
+             chandelier: chandeliers.length ? { cell: chandelierCell, cells: chandeliers, block: 'ExtraUtilities:chandelier', radius: 16, maxSpawnableDist: +maxChandelierDist.toFixed(2), uncoveredSpawnableCells: uncovered } : null,
+             verdict: chandeliers.length && !uncovered
+               ? 'OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present'
                : 'CHECK: spawnable cells outside chandelier radius (or no chandelier) - see uncovered count' };
   })();
   if (lightAudit.chandelier && lightAudit.chandelier.uncoveredSpawnableCells) warnings.push('mob-spawn: ' + lightAudit.chandelier.uncoveredSpawnableCells + ' spawnable cells outside chandelier radius');

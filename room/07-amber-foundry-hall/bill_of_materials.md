@@ -1,12 +1,12 @@
 # Bill of material — 07-amber-foundry-hall (Amber Foundry Hall)
 
-Total plan blocks: **1698** · microblock trim parts: **43**
+Total plan blocks: **1815** · microblock trim parts: **43**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `minecraft:log2@0` | Acacia Log | 682 | 11 |  |
-| `TConstruct:Smeltery@2` | Seared Bricks | 252 | 4 |  |
-| `chisel:bronzeblock@5` | Block of Bronze | 238 | 4 |  |
+| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 755 | 12 |  |
+| `chisel:bronzeblock@5` | Block of Bronze | 266 | 5 |  |
+| `TConstruct:Smeltery@2` | Seared Bricks | 262 | 5 |  |
 | `TConstruct:Smeltery@9` | Fancy Seared Bricks | 152 | 3 |  |
 | `TConstruct:Smeltery@4` | Seared Stone | 76 | 2 |  |
 | `Automagy:blockTranslucent@0` | Glowing Amber | 69 | 2 |  |
@@ -16,9 +16,9 @@ Total plan blocks: **1698** · microblock trim parts: **43**
 | `Thaumcraft:blockCosmeticOpaque@1` | Amber Bricks | 43 | 1 |  |
 | `ForgeMicroblock:chisel_bronzeblock@5` | ForgeMicroblock:chisel_bronzeblock | 43 | 1 | microblock cover x2/8 material chisel:bronzeblock@5 |
 | `gregtech:gt.blockgem1@1` | Block of Amber | 11 | 1 |  |
+| `minecraft:leaves@0` | Oak Leaves | 8 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 6 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticOpaque@0 |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 6 | 1 |  |
-| `minecraft:leaves@0` | Oak Leaves | 2 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies chisel:bronzeblock@5 |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |

@@ -1,14 +1,14 @@
 {
  "room": "11-essentia-relay",
- "totalBlocks": 1680,
+ "totalBlocks": 1801,
  "microblockParts": 40,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "count": 698,
-   "stacks": 11,
+   "count": 777,
+   "stacks": 13,
    "display": "Greatwood Log"
   },
   {
@@ -23,15 +23,15 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "material": null,
-   "count": 253,
-   "stacks": 4,
+   "count": 274,
+   "stacks": 5,
    "display": "Thaumium Block"
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "material": null,
-   "count": 242,
+   "count": 256,
    "stacks": 4,
    "display": "Arcane Stone Bricks"
   },
@@ -60,6 +60,14 @@
    "display": "Yellow Stained Glass"
   },
   {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 9,
+   "stacks": 1,
+   "display": "Oak Leaves"
+  },
+  {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
    "meta": 0,
    "material": "cablePitDoor copies TConstruct:MetalBlock@3",
@@ -82,14 +90,6 @@
    "count": 3,
    "stacks": 1,
    "display": "Arcane Lamp"
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "count": 2,
-   "stacks": 1,
-   "display": "Oak Leaves"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",

@@ -1,21 +1,21 @@
 {
  "room": "04-eldritch-archive",
- "totalBlocks": 1671,
+ "totalBlocks": 1785,
  "microblockParts": 1,
  "items": [
   {
-   "reg": "TwilightForest:tile.TFLog",
-   "meta": 3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
    "material": null,
-   "count": 691,
-   "stacks": 11,
-   "display": "Darkwood Wood"
+   "count": 769,
+   "stacks": 13,
+   "display": "Greatwood Log"
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 11,
    "material": null,
-   "count": 338,
+   "count": 359,
    "stacks": 6,
    "display": "Ancient Stone"
   },
@@ -31,7 +31,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 12,
    "material": null,
-   "count": 174,
+   "count": 185,
    "stacks": 3,
    "display": "Ancient Rock"
   },
@@ -50,6 +50,14 @@
    "count": 51,
    "stacks": 1,
    "display": "Purple Stained Glass"
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 6,
+   "stacks": 1,
+   "display": "Oak Leaves"
   },
   {
    "reg": "minecraft:glowstone",
@@ -74,14 +82,6 @@
    "count": 2,
    "stacks": 1,
    "display": "Carpenter's Door"
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "count": 2,
-   "stacks": 1,
-   "display": "Oak Leaves"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",

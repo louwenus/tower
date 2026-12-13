@@ -1,31 +1,31 @@
 {
  "room": "07-amber-foundry-hall",
- "totalBlocks": 1698,
+ "totalBlocks": 1815,
  "microblockParts": 43,
  "items": [
   {
-   "reg": "minecraft:log2",
+   "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "count": 682,
-   "stacks": 11,
-   "display": "Acacia Log"
-  },
-  {
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "material": null,
-   "count": 252,
-   "stacks": 4,
-   "display": "Seared Bricks"
+   "count": 755,
+   "stacks": 12,
+   "display": "Greatwood Log"
   },
   {
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "material": null,
-   "count": 238,
-   "stacks": 4,
+   "count": 266,
+   "stacks": 5,
    "display": "Block of Bronze"
+  },
+  {
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
+   "material": null,
+   "count": 262,
+   "stacks": 5,
+   "display": "Seared Bricks"
   },
   {
    "reg": "TConstruct:Smeltery",
@@ -100,6 +100,14 @@
    "display": "Block of Amber"
   },
   {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 8,
+   "stacks": 1,
+   "display": "Oak Leaves"
+  },
+  {
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "material": "cablePitDoor copies Thaumcraft:blockCosmeticOpaque@0",
@@ -114,14 +122,6 @@
    "count": 6,
    "stacks": 1,
    "display": "Arcane Lamp"
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "count": 2,
-   "stacks": 1,
-   "display": "Oak Leaves"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",

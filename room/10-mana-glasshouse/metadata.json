@@ -37,11 +37,11 @@
  },
  "bark": {
   "material": {
-   "reg": "Botania:livingwood",
+   "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
-   "display": "Livingwood",
+   "display": "Greatwood Log",
    "shape": "cube",
-   "texture": "botania:livingwood0"
+   "texture": "thaumcraft:greatwoodside"
   },
   "accent": "beam",
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
@@ -187,11 +187,11 @@
    "texture": "chisel:metals/copper/bolted"
   },
   "bark": {
-   "reg": "Botania:livingwood",
+   "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
-   "display": "Livingwood",
+   "display": "Greatwood Log",
    "shape": "cube",
-   "texture": "botania:livingwood0"
+   "texture": "thaumcraft:greatwoodside"
   },
   "railMat": {
    "reg": "minecraft:iron_bars",
@@ -381,12 +381,24 @@
     8,
     0
    ],
+   "cells": [
+    [
+     10,
+     3,
+     11
+    ],
+    [
+     0,
+     8,
+     0
+    ]
+   ],
    "block": "ExtraUtilities:chandelier",
    "radius": 16,
-   "maxSpawnableDist": 10.63,
+   "maxSpawnableDist": 14.21,
    "uncoveredSpawnableCells": 0
   },
-  "verdict": "OK: spawn-proof via plenum chandelier (16-block radius covers room); light levels are aesthetic only, dark cells below are intentional where present"
+  "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
  },
  "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
  "progression": {
@@ -410,7 +422,7 @@
   ]
  },
  "counts": {
-  "blocks": 1708,
+  "blocks": 1834,
   "microblockParts": 36,
   "openings": [
    {

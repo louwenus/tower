@@ -1,20 +1,20 @@
 # Bill of material — 11-essentia-relay (Essentia Relay)
 
-Total plan blocks: **1680** · microblock trim parts: **40**
+Total plan blocks: **1801** · microblock trim parts: **40**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 698 | 11 |  |
+| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 777 | 13 |  |
 | `Thaumcraft:blockWoodenDevice@6` | Greatwood Planks | 282 | 5 |  |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 253 | 4 |  |
-| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 242 | 4 |  |
+| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 274 | 5 |  |
+| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 256 | 4 |  |
 | `chisel:copperblock@5` | Block of Copper | 151 | 3 |  |
 | `ForgeMicroblock:chisel_copperblock@5` | ForgeMicroblock:chisel_copperblock | 40 | 1 | microblock cover x2/8 material chisel:copperblock@5 |
 | `minecraft:stained_glass@4` | Yellow Stained Glass | 38 | 1 |  |
+| `minecraft:leaves@0` | Oak Leaves | 9 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 4 | 1 | cablePitDoor copies TConstruct:MetalBlock@3 |
 | `minecraft:glowstone@0` | Glowstone | 4 | 1 |  |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 3 | 1 |  |
-| `minecraft:leaves@0` | Oak Leaves | 2 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies Thaumcraft:blockCosmeticSolid@4 |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |

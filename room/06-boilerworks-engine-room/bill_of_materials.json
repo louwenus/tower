@@ -1,15 +1,15 @@
 {
  "room": "06-boilerworks-engine-room",
- "totalBlocks": 1710,
+ "totalBlocks": 1841,
  "microblockParts": 40,
  "items": [
   {
-   "reg": "minecraft:log2",
-   "meta": 1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
    "material": null,
-   "count": 700,
-   "stacks": 11,
-   "display": "Dark Oak Log"
+   "count": 759,
+   "stacks": 12,
+   "display": "Greatwood Log"
   },
   {
    "reg": "TConstruct:Smeltery",
@@ -23,7 +23,7 @@
    "reg": "gregtech:gt.blockcasings",
    "meta": 10,
    "material": null,
-   "count": 294,
+   "count": 309,
    "stacks": 5,
    "display": "Bronze Plated Bricks"
   },
@@ -31,7 +31,7 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "material": null,
-   "count": 150,
+   "count": 173,
    "stacks": 3,
    "display": "Block of Copper"
   },
@@ -39,7 +39,7 @@
    "reg": "chisel:iron_block",
    "meta": 6,
    "material": null,
-   "count": 90,
+   "count": 92,
    "stacks": 2,
    "display": "Iron Block"
   },
@@ -71,9 +71,25 @@
    "reg": "gregtech:gt.blockmetal2",
    "meta": 7,
    "material": null,
-   "count": 14,
+   "count": 28,
    "stacks": 1,
    "display": "Block of Copper"
+  },
+  {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "material": null,
+   "count": 12,
+   "stacks": 1,
+   "display": "Iron Bars"
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 12,
+   "stacks": 1,
+   "display": "Oak Leaves"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
@@ -84,14 +100,6 @@
    "display": "Carpenter's Garage Door"
   },
   {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "count": 4,
-   "stacks": 1,
-   "display": "Oak Leaves"
-  },
-  {
    "reg": "minecraft:glowstone",
    "meta": 0,
    "material": null,
@@ -100,20 +108,12 @@
    "display": "Glowstone"
   },
   {
-   "reg": "minecraft:iron_bars",
+   "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "material": null,
    "count": 2,
    "stacks": 1,
-   "display": "Iron Bars"
-  },
-  {
-   "reg": "minecraft:dirt",
-   "meta": 0,
-   "material": null,
-   "count": 2,
-   "stacks": 1,
-   "display": "Dirt"
+   "display": "Chandelier"
   },
   {
    "reg": "Railcraft:lantern.metal",
@@ -140,12 +140,12 @@
    "display": "Elevator"
   },
   {
-   "reg": "ExtraUtilities:chandelier",
+   "reg": "minecraft:dirt",
    "meta": 0,
    "material": null,
    "count": 1,
    "stacks": 1,
-   "display": "Chandelier"
+   "display": "Dirt"
   }
  ]
 }

@@ -1,22 +1,22 @@
 {
  "room": "10-mana-glasshouse",
- "totalBlocks": 1708,
+ "totalBlocks": 1834,
  "microblockParts": 36,
  "items": [
   {
-   "reg": "Botania:livingwood",
+   "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "count": 793,
-   "stacks": 13,
-   "display": "Livingwood"
+   "count": 731,
+   "stacks": 12,
+   "display": "Greatwood Log"
   },
   {
    "reg": "Botania:livingrock",
    "meta": 0,
    "material": null,
-   "count": 253,
-   "stacks": 4,
+   "count": 278,
+   "stacks": 5,
    "display": "Livingrock"
   },
   {
@@ -44,6 +44,14 @@
    "display": "Livingwood Planks"
   },
   {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "material": null,
+   "count": 147,
+   "stacks": 3,
+   "display": "Livingwood"
+  },
+  {
    "reg": "Botania:manaGlass",
    "meta": 0,
    "material": null,
@@ -60,12 +68,28 @@
    "display": "ForgeMicroblock:chisel_copperblock"
   },
   {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "material": null,
+   "count": 12,
+   "stacks": 1,
+   "display": "Iron Bars"
+  },
+  {
    "reg": "minecraft:glowstone",
    "meta": 0,
    "material": null,
    "count": 10,
    "stacks": 1,
    "display": "Glowstone"
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 10,
+   "stacks": 1,
+   "display": "Oak Leaves"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersDoor",
@@ -76,20 +100,12 @@
    "display": "Carpenter's Door"
   },
   {
-   "reg": "minecraft:iron_bars",
+   "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "material": null,
-   "count": 4,
+   "count": 2,
    "stacks": 1,
-   "display": "Iron Bars"
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "count": 3,
-   "stacks": 1,
-   "display": "Oak Leaves"
+   "display": "Chandelier"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",
@@ -122,14 +138,6 @@
    "count": 1,
    "stacks": 1,
    "display": "Blaze Lamp"
-  },
-  {
-   "reg": "ExtraUtilities:chandelier",
-   "meta": 0,
-   "material": null,
-   "count": 1,
-   "stacks": 1,
-   "display": "Chandelier"
   }
  ]
 }

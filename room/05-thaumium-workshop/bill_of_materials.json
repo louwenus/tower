@@ -1,21 +1,21 @@
 {
  "room": "05-thaumium-workshop",
- "totalBlocks": 1712,
+ "totalBlocks": 1834,
  "microblockParts": 107,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "count": 689,
-   "stacks": 11,
+   "count": 754,
+   "stacks": 12,
    "display": "Greatwood Log"
   },
   {
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
    "material": null,
-   "count": 349,
+   "count": 363,
    "stacks": 6,
    "display": "Greatwood Planks"
   },
@@ -23,7 +23,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "material": null,
-   "count": 299,
+   "count": 313,
    "stacks": 5,
    "display": "Arcane Stone Bricks"
   },
@@ -31,7 +31,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "material": null,
-   "count": 223,
+   "count": 239,
    "stacks": 4,
    "display": "Thaumium Block"
   },
@@ -60,6 +60,22 @@
    "display": "Yellow Stained Glass"
   },
   {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "material": null,
+   "count": 12,
+   "stacks": 1,
+   "display": "Iron Bars"
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "count": 7,
+   "stacks": 1,
+   "display": "Oak Leaves"
+  },
+  {
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 7,
    "material": null,
@@ -76,14 +92,6 @@
    "display": "Carpenter's Garage Door"
   },
   {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "count": 4,
-   "stacks": 1,
-   "display": "Oak Leaves"
-  },
-  {
    "reg": "minecraft:glowstone",
    "meta": 0,
    "material": null,
@@ -92,20 +100,12 @@
    "display": "Glowstone"
   },
   {
-   "reg": "minecraft:dirt",
+   "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "material": null,
    "count": 2,
    "stacks": 1,
-   "display": "Dirt"
-  },
-  {
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "material": null,
-   "count": 2,
-   "stacks": 1,
-   "display": "Iron Bars"
+   "display": "Chandelier"
   },
   {
    "reg": "OpenBlocks:elevator",
@@ -124,12 +124,12 @@
    "display": "Carpenter's Hatch"
   },
   {
-   "reg": "ExtraUtilities:chandelier",
+   "reg": "minecraft:dirt",
    "meta": 0,
    "material": null,
    "count": 1,
    "stacks": 1,
-   "display": "Chandelier"
+   "display": "Dirt"
   }
  ]
 }

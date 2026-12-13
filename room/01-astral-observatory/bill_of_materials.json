@@ -1,21 +1,21 @@
 {
  "room": "01-astral-observatory",
- "totalBlocks": 1711,
+ "totalBlocks": 1847,
  "microblockParts": 75,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
+   "meta": 0,
    "material": null,
-   "count": 696,
-   "stacks": 11,
-   "display": "Silverwood Log"
+   "count": 778,
+   "stacks": 13,
+   "display": "Greatwood Log"
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 7,
    "material": null,
-   "count": 297,
+   "count": 307,
    "stacks": 5,
    "display": "Arcane Stone Bricks"
   },
@@ -31,7 +31,7 @@
    "reg": "minecraft:quartz_block",
    "meta": 0,
    "material": null,
-   "count": 225,
+   "count": 238,
    "stacks": 4,
    "display": "Block of Quartz"
   },
@@ -39,7 +39,7 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 4,
    "material": null,
-   "count": 147,
+   "count": 165,
    "stacks": 3,
    "display": "Thaumium Block"
   },
@@ -68,6 +68,14 @@
    "display": "Glowstone"
   },
   {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "material": null,
+   "count": 14,
+   "stacks": 1,
+   "display": "Iron Bars"
+  },
+  {
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 7,
    "material": null,
@@ -79,7 +87,7 @@
    "reg": "minecraft:leaves",
    "meta": 0,
    "material": null,
-   "count": 4,
+   "count": 6,
    "stacks": 1,
    "display": "Oak Leaves"
   },
@@ -92,20 +100,12 @@
    "display": "Carpenter's Door"
   },
   {
-   "reg": "minecraft:dirt",
+   "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "material": null,
    "count": 2,
    "stacks": 1,
-   "display": "Dirt"
-  },
-  {
-   "reg": "minecraft:iron_bars",
-   "meta": 0,
-   "material": null,
-   "count": 2,
-   "stacks": 1,
-   "display": "Iron Bars"
+   "display": "Chandelier"
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",
@@ -122,14 +122,6 @@
    "count": 1,
    "stacks": 1,
    "display": "Elevator"
-  },
-  {
-   "reg": "ExtraUtilities:chandelier",
-   "meta": 0,
-   "material": null,
-   "count": 1,
-   "stacks": 1,
-   "display": "Chandelier"
   }
  ]
 }
