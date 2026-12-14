@@ -79,7 +79,7 @@ function exportHall(propPath, outDir) {
     }
   }
   for (const b of doorCols.values()) {
-    T.setCarpenterDoor(res0, b.x - X0, b.y - Y0, b.z - Z0, { material: cmat(b), type: 'panels', facing: dirName(b.facing) });
+    T.setCarpenterDoor(res0, b.x - X0, b.y - Y0, b.z - Z0, { material: cmat(b), type: 'panels', facing: dirName(b.facing), hinge: b.hinge || 0 });
     occupied.add(idx(b.x, b.y, b.z)); occupied.add(idx(b.x, b.y + 1, b.z));
   }
   const CLS = { face: 'mcr_face', edge: 'mcr_edge', corner: 'mcr_cnr' };
