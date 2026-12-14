@@ -113,11 +113,11 @@
    "texture": "chisel:metals/bronze/bolted"
   },
   "windowGlass": {
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "display": "Yellow Stained Glass",
    "shape": "cube",
-   "texture": "minecraft:glass_yellow"
+   "texture": "tinker:glass/stained/yellow/glass"
   },
   "windowFrame": {
    "reg": "chisel:bronzeblock",
@@ -289,7 +289,7 @@
  "lightingAudit": {
   "minLightAnyAir": 5,
   "minLightSpawnable": 6,
-  "spawnableDarkCells": 25,
+  "spawnableDarkCells": 30,
   "darkSample": [
    [
     0,
@@ -346,21 +346,21 @@
     7
    ],
    [
-    -3,
-    1,
-    -3,
-    7
-   ],
-   [
     -1,
     1,
-    -3,
+    -4,
     6
    ],
    [
     0,
     1,
-    -3,
+    -4,
+    7
+   ],
+   [
+    1,
+    1,
+    -4,
     7
    ]
   ],
@@ -406,8 +406,8 @@
   ]
  },
  "counts": {
-  "blocks": 1771,
-  "microblockParts": 113,
+  "blocks": 1796,
+  "microblockParts": 82,
   "gtPipes": 0,
   "openings": [
    {
@@ -453,7 +453,7 @@
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 6
+    "cells": 4
    },
    {
     "name": "niche",

@@ -47,7 +47,7 @@
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
-   "cells": 6
+   "cells": 4
   }
  ],
  "noBuildSpokes": [
@@ -428,8 +428,8 @@
    "y": 0,
    "z": -7,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "floor",
+   "meta": 5,
+   "role": "floor ray integration (N): tallow floor cell under N pedestal completes N ray bone(0,-5)->tallow tick(0,-6)->front step base",
    "shape": "cube"
   },
   {
@@ -671,8 +671,8 @@
    "y": 0,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "floor",
+   "meta": 5,
+   "role": "floor ray integration (NW): tallow floor cell under shrine pedestal completes diagonal ray bone-inlay(-3,-3) -> existing tick (-4,-4) -> pedestal base (visible in y0 cutaway layer, ray ends at altar face in room view)",
    "shape": "cube"
   },
   {
@@ -761,8 +761,8 @@
    "y": 0,
    "z": -5,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 14,
-   "role": "floorWeathered",
+   "meta": 5,
+   "role": "floor ray integration (NE): tallow floor cell under shrine pedestal completes diagonal ray bone-inlay(3,-3) -> existing tick (4,-4) -> pedestal base (visible in y0 cutaway layer, ray ends at altar face in room view)",
    "shape": "cube"
   },
   {
@@ -2490,8 +2490,8 @@
    "y": 0,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 14,
-   "role": "floorWeathered",
+   "meta": 5,
+   "role": "floor ray integration (SW): tallow floor cell under shrine pedestal completes diagonal ray bone-inlay(-3,3) -> existing tick (-4,4) -> pedestal base (visible in y0 cutaway layer, ray ends at altar face in room view)",
    "shape": "cube"
   },
   {
@@ -2535,8 +2535,8 @@
    "y": 0,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "floor",
+   "meta": 5,
+   "role": "S altar approach ray: tallow floor cell from bone inlay ring cell (0,0,4) toward S front step",
    "shape": "cube"
   },
   {
@@ -2580,8 +2580,8 @@
    "y": 0,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "floor",
+   "meta": 5,
+   "role": "floor ray integration (SE): tallow floor cell under shrine pedestal completes diagonal ray bone-inlay(3,3) -> existing tick (4,4) -> pedestal base (visible in y0 cutaway layer, ray ends at altar face in room view)",
    "shape": "cube"
   },
   {
@@ -2688,8 +2688,8 @@
    "y": 0,
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "floor",
+   "meta": 5,
+   "role": "S altar approach ray: tallow floor cell under S front step (visible segment ends at step face)",
    "shape": "cube"
   },
   {
@@ -2823,8 +2823,8 @@
    "y": 0,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "floor",
+   "meta": 5,
+   "role": "S altar approach ray: tallow floor cell under S pedestal completes ray ring->step->pedestal",
    "shape": "cube"
   },
   {
@@ -3201,7 +3201,7 @@
    "y": 1,
    "z": -12,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -3443,9 +3443,9 @@
    "x": -1,
    "y": 1,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "N altar panel frame west pilaster: Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -3461,9 +3461,9 @@
    "x": 1,
    "y": 1,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "N altar panel frame east pilaster: Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -3653,6 +3653,15 @@
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 5,
    "role": "NW deep shrine (largest bell): tallow candle-step ",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 5,
+   "role": "N altar: centre front altar step (tallow full block toward room, extends side candle-step row into T platform; N step sits on existing tallow ray floor cell (0,0,-6), S step on new S ray)",
    "shape": "cube"
   },
   {
@@ -4079,24 +4088,6 @@
    }
   },
   {
-   "x": -8,
-   "y": 1,
-   "z": 1,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "Thaumcraft:blockCosmeticSolid",
-    "meta": 4
-   },
-   "facing": {
-    "dx": 1,
-    "dz": 0
-   }
-  },
-  {
    "x": 8,
    "y": 1,
    "z": 1,
@@ -4156,7 +4147,7 @@
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 5,
-   "role": "pitFrame",
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -4439,6 +4430,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 5,
+   "role": "S altar: centre front altar step (tallow full block toward room, extends side candle-step row into T platform; N step sits on existing tallow ray floor cell (0,0,-6), S step on new S ray)",
+   "shape": "cube"
+  },
+  {
    "x": 4,
    "y": 1,
    "z": 6,
@@ -4631,9 +4631,9 @@
    "x": -1,
    "y": 1,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "S altar panel frame west pilaster (stops at window sill): Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -4649,9 +4649,9 @@
    "x": 1,
    "y": 1,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "S altar panel frame east pilaster (stops at window sill): Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -4776,7 +4776,7 @@
    "y": 1,
    "z": 10,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -5136,7 +5136,7 @@
    "y": 2,
    "z": -9,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -5180,9 +5180,9 @@
    "x": -1,
    "y": 2,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallY2",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "N altar panel frame west pilaster: Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -5198,9 +5198,9 @@
    "x": 1,
    "y": 2,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallY2",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "N altar panel frame east pilaster: Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -5390,6 +5390,15 @@
    "reg": "minecraft:skull",
    "meta": 0,
    "role": "skeleton skull on NW shrine steps (exceptionalAsk approved)",
+   "shape": "slab"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -6,
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "role": "N altar: centre-front candle on front step - completes 3-candle triangle cluster with existing side candles at (±1,2,∓7)",
    "shape": "slab"
   },
   {
@@ -5748,7 +5757,7 @@
    "y": 2,
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -5790,24 +5799,6 @@
   },
   {
    "x": -9,
-   "y": 2,
-   "z": 1,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "Thaumcraft:blockCosmeticSolid",
-    "meta": 4
-   },
-   "facing": {
-    "dx": 1,
-    "dz": 0
-   }
-  },
-  {
-   "x": -8,
    "y": 2,
    "z": 1,
    "reg": "CarpentersBlocks:blockCarpentersDoor",
@@ -5910,7 +5901,7 @@
    "y": 2,
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -6176,6 +6167,15 @@
    "shape": "slab"
   },
   {
+   "x": 0,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "role": "S altar: centre-front candle on front step - completes 3-candle triangle cluster with existing side candles at (±1,2,∓7)",
+   "shape": "slab"
+  },
+  {
    "x": 4,
    "y": 2,
    "z": 6,
@@ -6359,9 +6359,9 @@
    "x": -1,
    "y": 2,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallY2",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "S altar panel frame west pilaster: Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -6377,9 +6377,9 @@
    "x": 1,
    "y": 2,
    "z": 8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "wallY2",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "S altar panel frame east pilaster: Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -6890,9 +6890,9 @@
    "x": -1,
    "y": 3,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 12,
-   "role": "wallUpper",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "N altar panel frame west pilaster (top, below sconce lamp): Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -6908,9 +6908,9 @@
    "x": 1,
    "y": 3,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 12,
-   "role": "wallUpper",
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "role": "N altar panel frame east pilaster (top, below sconce lamp): Bone Block pillar-side strip framing bone niche back panel (overrides wallLower/wallY2/wallUpper cell)",
    "shape": "cube"
   },
   {
@@ -7287,7 +7287,7 @@
    "y": 3,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -10446,7 +10446,7 @@
    "y": 5,
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -10752,7 +10752,7 @@
    "y": 5,
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -11283,7 +11283,7 @@
    "y": 6,
    "z": -11,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -12768,7 +12768,7 @@
    "y": 6,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -14739,7 +14739,7 @@
    "y": 7,
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -14883,7 +14883,7 @@
    "y": 7,
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -15324,7 +15324,7 @@
    "y": 7,
    "z": 11,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -15828,7 +15828,7 @@
    "y": 8,
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -15918,7 +15918,7 @@
    "y": 8,
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -16206,7 +16206,7 @@
    "y": 8,
    "z": 9,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "role": "barkBump",
    "shape": "cube"
   },
@@ -17909,30 +17909,6 @@
   },
   {
    "x": -7,
-   "y": 1,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "floor-to-wall tallow skirting slope: RG3 floor -> tallow cor",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 5
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": -7,
    "y": 5,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -17946,30 +17922,6 @@
      {
       "reg": "Thaumcraft:blockCosmeticSolid",
       "meta": 6
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "floor-to-wall tallow skirting slope: RG3 floor -> tallow cor",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 5
      },
      null,
      null,
@@ -18005,30 +17957,6 @@
   },
   {
    "x": -7,
-   "y": 1,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "floor-to-wall tallow skirting slope: RG3 floor -> tallow cor",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 5
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": -7,
    "y": 5,
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -18042,30 +17970,6 @@
      {
       "reg": "Thaumcraft:blockCosmeticSolid",
       "meta": 6
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "floor-to-wall tallow skirting slope: RG3 floor -> tallow cor",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 5
      },
      null,
      null,
@@ -19136,30 +19040,6 @@
   },
   {
    "x": 7,
-   "y": 1,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "floor-to-wall tallow skirting slope: RG3 floor -> tallow cor",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 5
-     },
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 7,
    "y": 5,
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -19174,30 +19054,6 @@
      {
       "reg": "Thaumcraft:blockCosmeticSolid",
       "meta": 6
-     },
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "floor-to-wall tallow skirting slope: RG3 floor -> tallow cor",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 5
      },
      null,
      null,
@@ -19232,30 +19088,6 @@
   },
   {
    "x": 7,
-   "y": 1,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "floor-to-wall tallow skirting slope: RG3 floor -> tallow cor",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 5
-     },
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 7,
    "y": 5,
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -19270,30 +19102,6 @@
      {
       "reg": "Thaumcraft:blockCosmeticSolid",
       "meta": 6
-     },
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
-   "role": "floor-to-wall tallow skirting slope: RG3 floor -> tallow cor",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 5
      },
      null,
      null,
@@ -19323,6 +19131,263 @@
      null,
      null,
      null
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 5,
+   "role": "N altar panel tallow inlay: cover on north face against niche back panel top cell (0,3,-8), diamond pixel above warded jar",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": -1
+    }
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 5,
+   "role": "S altar panel tallow inlay: cover on south face against window-sill panel cell (0,2,8) top, diamond pixel under slit window",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": 0,
+     "dz": 1
+    }
+   }
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "N altar front-step edging paver: thaumium bottom corner-cube slab (mask 0x33) in air cell flanking front step, sits on floor and extends tallow skirting line around altar front",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     null,
+     null,
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "N altar front-step edging paver: thaumium bottom corner-cube slab (mask 0x33) in air cell flanking front step, sits on floor and extends tallow skirting line around altar front",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     null,
+     null,
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "S altar front-step edging paver: thaumium bottom corner-cube slab (mask 0x33) in air cell flanking front step, sits on floor and extends tallow skirting line around altar front",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     null,
+     null,
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "S altar front-step edging paver: thaumium bottom corner-cube slab (mask 0x33) in air cell flanking front step, sits on floor and extends tallow skirting line around altar front",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     null,
+     null,
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "N Lamp of Growth lantern CAP: thaumium cover plate (2/8) on underside face of lantern cell - visible cap so fixture reads capped, not a hole in ceiling (single micro entry per cell in builder; a second top-face cover entry would be spliced/replaced, so the visible underside cap is the one entry)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "S Lamp of Growth lantern CAP: thaumium cover plate (2/8) on underside face of lantern cell - visible cap so fixture reads capped, not a hole in ceiling (single micro entry per cell in builder; a second top-face cover entry would be spliced/replaced, so the visible underside cap is the one entry)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "E Lamp of Growth lantern CAP: thaumium cover plate (2/8) on underside face of lantern cell - visible cap so fixture reads capped, not a hole in ceiling (single micro entry per cell in builder; a second top-face cover entry would be spliced/replaced, so the visible underside cap is the one entry)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "W Lamp of Growth lantern CAP: thaumium cover plate (2/8) on underside face of lantern cell - visible cap so fixture reads capped, not a hole in ceiling (single micro entry per cell in builder; a second top-face cover entry would be spliced/replaced, so the visible underside cap is the one entry)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "S lantern collar: thaumium top corner-cube slab (mask 0xCC) in air cell directly below lantern, stepped hood ring under cap plate (N lantern omitted here: cell below it holds N bell iron chain collar micro, bells untouched)",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     null,
+     null,
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
     ]
    }
   }

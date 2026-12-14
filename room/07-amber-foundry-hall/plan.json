@@ -65,7 +65,7 @@
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
-   "cells": 6
+   "cells": 4
   },
   {
    "name": "niche",
@@ -676,6 +676,15 @@
    "shape": "cube"
   },
   {
+   "x": 4,
+   "y": 0,
+   "z": -6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 0,
    "z": -6,
@@ -829,6 +838,15 @@
    "shape": "cube"
   },
   {
+   "x": 5,
+   "y": 0,
+   "z": -5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
    "x": 6,
    "y": 0,
    "z": -5,
@@ -937,6 +955,33 @@
    "shape": "cube"
   },
   {
+   "x": -1,
+   "y": 0,
+   "z": -4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
    "x": 2,
    "y": 0,
    "z": -4,
@@ -956,6 +1001,24 @@
   },
   {
    "x": 4,
+   "y": 0,
+   "z": -4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
    "y": 0,
    "z": -4,
    "reg": "TConstruct:Smeltery",
@@ -1055,6 +1118,15 @@
   },
   {
    "x": -3,
+   "y": 0,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
    "y": 0,
    "z": -3,
    "reg": "TConstruct:Smeltery",
@@ -1252,6 +1324,15 @@
    "shape": "cube"
   },
   {
+   "x": -2,
+   "y": 0,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
    "x": -1,
    "y": 0,
    "z": -2,
@@ -1405,25 +1486,7 @@
    "shape": "cube"
   },
   {
-   "x": -1,
-   "y": 0,
-   "z": -1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
+   "x": -2,
    "y": 0,
    "z": -1,
    "reg": "TConstruct:Smeltery",
@@ -1567,7 +1630,34 @@
    "shape": "cube"
   },
   {
-   "x": -1,
+   "x": -5,
+   "y": 0,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
    "y": 0,
    "z": 0,
    "reg": "TConstruct:Smeltery",
@@ -1586,12 +1676,39 @@
    "dye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)"
   },
   {
-   "x": 1,
+   "x": 2,
    "y": 0,
    "z": 0,
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "PASS3 restore full-block chunk (was pass-1 GT chunk converted to a carved micro in pass2 integration; concept has no x=5 seam, chunk returns as a standalone full amber block east of centre)",
    "shape": "cube"
   },
   {
@@ -1712,7 +1829,7 @@
    "shape": "cube"
   },
   {
-   "x": 0,
+   "x": -2,
    "y": 0,
    "z": 1,
    "reg": "TConstruct:Smeltery",
@@ -1745,6 +1862,24 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "PASS3 restore full-block chunk (pass-1 BoP chunk by the crucible; full block only - BoP gemOre is CHECKER as a micro and is never used as one here)",
    "shape": "cube"
   },
   {
@@ -1847,6 +1982,33 @@
    "shape": "cube"
   },
   {
+   "x": -1,
+   "y": 0,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
    "x": 3,
    "y": 0,
    "z": 2,
@@ -1857,6 +2019,15 @@
   },
   {
    "x": 4,
+   "y": 0,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
    "y": 0,
    "z": 2,
    "reg": "TConstruct:Smeltery",
@@ -1979,6 +2150,15 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -2108,6 +2288,15 @@
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 0,
+   "z": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
    "x": -2,
    "y": 0,
    "z": 4,
@@ -2126,16 +2315,16 @@
    "shape": "cube"
   },
   {
-   "x": 1,
+   "x": 0,
    "y": 0,
    "z": 4,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 restore full-block chunk south of disc (pass-1 raw chunk; its pass2 carved-B conversion is removed, no x=0 seam in the new concept)",
    "shape": "cube"
   },
   {
-   "x": 2,
+   "x": 1,
    "y": 0,
    "z": 4,
    "reg": "TConstruct:Smeltery",
@@ -2262,6 +2451,15 @@
   },
   {
    "x": -1,
+   "y": 0,
+   "z": 5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
    "y": 0,
    "z": 5,
    "reg": "TConstruct:Smeltery",
@@ -2402,6 +2600,33 @@
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "pool S inner ring raw, feeds east vein",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -3209,28 +3434,19 @@
    "x": -5,
    "y": 1,
    "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "pitFrame",
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 1,
    "z": -7,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "Thaumcraft:blockCosmeticOpaque",
-    "meta": 0
-   },
-   "facing": {
-    "dx": 0,
-    "dz": 1
-   }
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pitFrame",
+   "shape": "cube"
   },
   {
    "x": -3,
@@ -4883,7 +5099,7 @@
    "x": 5,
    "y": 2,
    "z": -8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -4892,7 +5108,7 @@
    "x": 6,
    "y": 2,
    "z": -8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -4919,28 +5135,19 @@
    "x": -5,
    "y": 2,
    "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "pitFrame",
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 2,
    "z": -7,
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "Thaumcraft:blockCosmeticOpaque",
-    "meta": 0
-   },
-   "facing": {
-    "dx": 0,
-    "dz": 1
-   }
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pitFrame",
+   "shape": "cube"
   },
   {
    "x": -3,
@@ -4973,7 +5180,7 @@
    "x": 4,
    "y": 2,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -4982,7 +5189,7 @@
    "x": 5,
    "y": 2,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -4991,7 +5198,7 @@
    "x": 6,
    "y": 2,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -5000,7 +5207,7 @@
    "x": 7,
    "y": 2,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -5036,7 +5243,7 @@
    "x": 5,
    "y": 2,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5045,7 +5252,7 @@
    "x": 6,
    "y": 2,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5054,7 +5261,7 @@
    "x": 7,
    "y": 2,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -5063,7 +5270,7 @@
    "x": 8,
    "y": 2,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -5117,7 +5324,7 @@
    "x": 6,
    "y": 2,
    "z": -5,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5126,7 +5333,7 @@
    "x": 7,
    "y": 2,
    "z": -5,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5432,7 +5639,7 @@
    "x": 8,
    "y": 2,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5441,7 +5648,7 @@
    "x": 9,
    "y": 2,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5450,7 +5657,7 @@
    "x": 10,
    "y": 2,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -5477,7 +5684,7 @@
    "x": 8,
    "y": 2,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5486,7 +5693,7 @@
    "x": 9,
    "y": 2,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -5495,7 +5702,7 @@
    "x": 10,
    "y": 2,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -5558,7 +5765,7 @@
    "x": 9,
    "y": 2,
    "z": 3,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -5783,7 +5990,7 @@
    "x": 3,
    "y": 2,
    "z": 7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5792,7 +5999,7 @@
    "x": 4,
    "y": 2,
    "z": 7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5900,7 +6107,7 @@
    "x": 2,
    "y": 2,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5909,7 +6116,7 @@
    "x": 3,
    "y": 2,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -5918,7 +6125,7 @@
    "x": 4,
    "y": 2,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -5999,7 +6206,7 @@
    "x": 1,
    "y": 2,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -6008,7 +6215,7 @@
    "x": 2,
    "y": 2,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6017,7 +6224,7 @@
    "x": 3,
    "y": 2,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6026,7 +6233,7 @@
    "x": 4,
    "y": 2,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6089,7 +6296,7 @@
    "x": 1,
    "y": 2,
    "z": 10,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6098,7 +6305,7 @@
    "x": 2,
    "y": 2,
    "z": 10,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6440,7 +6647,7 @@
    "x": 5,
    "y": 3,
    "z": -8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6449,7 +6656,7 @@
    "x": 6,
    "y": 3,
    "z": -8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6521,7 +6728,7 @@
    "x": 4,
    "y": 3,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -6530,7 +6737,7 @@
    "x": 5,
    "y": 3,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -6539,7 +6746,7 @@
    "x": 6,
    "y": 3,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6548,7 +6755,7 @@
    "x": 7,
    "y": 3,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6584,7 +6791,7 @@
    "x": 5,
    "y": 3,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -6593,7 +6800,7 @@
    "x": 6,
    "y": 3,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -6602,7 +6809,7 @@
    "x": 7,
    "y": 3,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6611,7 +6818,7 @@
    "x": 8,
    "y": 3,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -6665,7 +6872,7 @@
    "x": 6,
    "y": 3,
    "z": -5,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -6674,7 +6881,7 @@
    "x": 7,
    "y": 3,
    "z": -5,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7043,7 +7250,7 @@
    "x": 8,
    "y": 3,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7052,7 +7259,7 @@
    "x": 9,
    "y": 3,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7061,7 +7268,7 @@
    "x": 10,
    "y": 3,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -7097,7 +7304,7 @@
    "x": 8,
    "y": 3,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7106,7 +7313,7 @@
    "x": 9,
    "y": 3,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -7115,7 +7322,7 @@
    "x": 10,
    "y": 3,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -7178,7 +7385,7 @@
    "x": 9,
    "y": 3,
    "z": 3,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -7385,7 +7592,7 @@
    "x": 3,
    "y": 3,
    "z": 7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7394,7 +7601,7 @@
    "x": 4,
    "y": 3,
    "z": 7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7493,7 +7700,7 @@
    "x": 1,
    "y": 3,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7502,7 +7709,7 @@
    "x": 2,
    "y": 3,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7511,7 +7718,7 @@
    "x": 3,
    "y": 3,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7520,7 +7727,7 @@
    "x": 4,
    "y": 3,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -7610,7 +7817,7 @@
    "x": 1,
    "y": 3,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -7619,7 +7826,7 @@
    "x": 2,
    "y": 3,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -7628,7 +7835,7 @@
    "x": 3,
    "y": 3,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -7637,7 +7844,7 @@
    "x": 4,
    "y": 3,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -7700,7 +7907,7 @@
    "x": 1,
    "y": 3,
    "z": 10,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -7709,7 +7916,7 @@
    "x": 2,
    "y": 3,
    "z": 10,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8042,7 +8249,7 @@
    "x": 5,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8051,7 +8258,7 @@
    "x": 6,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8114,7 +8321,7 @@
    "x": 4,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8123,7 +8330,7 @@
    "x": 5,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8132,7 +8339,7 @@
    "x": 6,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8141,7 +8348,7 @@
    "x": 7,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8177,7 +8384,7 @@
    "x": 5,
    "y": 4,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8186,7 +8393,7 @@
    "x": 6,
    "y": 4,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8195,7 +8402,7 @@
    "x": 7,
    "y": 4,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8204,7 +8411,7 @@
    "x": 8,
    "y": 4,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8258,7 +8465,7 @@
    "x": 6,
    "y": 4,
    "z": -5,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8267,7 +8474,7 @@
    "x": 7,
    "y": 4,
    "z": -5,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8573,7 +8780,7 @@
    "x": 8,
    "y": 4,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8582,7 +8789,7 @@
    "x": 9,
    "y": 4,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8591,7 +8798,7 @@
    "x": 10,
    "y": 4,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8618,7 +8825,7 @@
    "x": 8,
    "y": 4,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8627,7 +8834,7 @@
    "x": 9,
    "y": 4,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8636,7 +8843,7 @@
    "x": 10,
    "y": 4,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8699,7 +8906,7 @@
    "x": 9,
    "y": 4,
    "z": 3,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -8933,7 +9140,7 @@
    "x": 3,
    "y": 4,
    "z": 7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -8942,7 +9149,7 @@
    "x": 4,
    "y": 4,
    "z": 7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9041,7 +9248,7 @@
    "x": 1,
    "y": 4,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9050,7 +9257,7 @@
    "x": 2,
    "y": 4,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9059,7 +9266,7 @@
    "x": 3,
    "y": 4,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9068,7 +9275,7 @@
    "x": 4,
    "y": 4,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9149,7 +9356,7 @@
    "x": 1,
    "y": 4,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9158,7 +9365,7 @@
    "x": 2,
    "y": 4,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9167,7 +9374,7 @@
    "x": 3,
    "y": 4,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9176,7 +9383,7 @@
    "x": 4,
    "y": 4,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9257,7 +9464,7 @@
    "x": 1,
    "y": 4,
    "z": 10,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9266,7 +9473,7 @@
    "x": 2,
    "y": 4,
    "z": 10,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9572,7 +9779,7 @@
    "x": 5,
    "y": 5,
    "z": -8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9581,7 +9788,7 @@
    "x": 6,
    "y": 5,
    "z": -8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9644,7 +9851,7 @@
    "x": 4,
    "y": 5,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9653,7 +9860,7 @@
    "x": 5,
    "y": 5,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9662,7 +9869,7 @@
    "x": 6,
    "y": 5,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9671,7 +9878,7 @@
    "x": 7,
    "y": 5,
    "z": -7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9707,7 +9914,7 @@
    "x": 5,
    "y": 5,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9716,7 +9923,7 @@
    "x": 6,
    "y": 5,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9725,7 +9932,7 @@
    "x": 7,
    "y": 5,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9734,7 +9941,7 @@
    "x": 8,
    "y": 5,
    "z": -6,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -9788,7 +9995,7 @@
    "x": 6,
    "y": 5,
    "z": -5,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -9797,7 +10004,7 @@
    "x": 7,
    "y": 5,
    "z": -5,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10112,7 +10319,7 @@
    "x": 8,
    "y": 5,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10121,7 +10328,7 @@
    "x": 9,
    "y": 5,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10130,7 +10337,7 @@
    "x": 10,
    "y": 5,
    "z": 1,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -10157,7 +10364,7 @@
    "x": 8,
    "y": 5,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10166,7 +10373,7 @@
    "x": 9,
    "y": 5,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -10175,7 +10382,7 @@
    "x": 10,
    "y": 5,
    "z": 2,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -10238,7 +10445,7 @@
    "x": 9,
    "y": 5,
    "z": 3,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -10463,7 +10670,7 @@
    "x": 3,
    "y": 5,
    "z": 7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10472,7 +10679,7 @@
    "x": 4,
    "y": 5,
    "z": 7,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10553,7 +10760,7 @@
    "x": 1,
    "y": 5,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10562,7 +10769,7 @@
    "x": 2,
    "y": 5,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10571,7 +10778,7 @@
    "x": 3,
    "y": 5,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10580,7 +10787,7 @@
    "x": 4,
    "y": 5,
    "z": 8,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -10661,7 +10868,7 @@
    "x": 1,
    "y": 5,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlass",
    "shape": "cube"
@@ -10670,7 +10877,7 @@
    "x": 2,
    "y": 5,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -10679,7 +10886,7 @@
    "x": 3,
    "y": 5,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -10688,7 +10895,7 @@
    "x": 4,
    "y": 5,
    "z": 9,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -10769,7 +10976,7 @@
    "x": 1,
    "y": 5,
    "z": 10,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -10778,7 +10985,7 @@
    "x": 2,
    "y": 5,
    "z": 10,
-   "reg": "minecraft:stained_glass",
+   "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
    "shape": "cube"
@@ -17032,126 +17239,6 @@
    }
   },
   {
-   "x": 3,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 hairline crack inlay linking Run1 (3,-2) to Run7 (2,-4) east end (replaces pass1 corner micro)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 hairline inlay x=2 north spur: joins Run3 taper (2,3) toward Run5",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 hairline inlay x=2 south spur raw rhythm, ends at Run5 (2,6)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 hairline inlay NW of disc linking Run6 (-2,-1) to Run10 (-3,0)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 hairline inlay spur north from Run7 (0,-4) toward north wall apron",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 hairline inlay spur west from Run4 (-3,4 sett latitude) toward S pool west apron",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
    "x": 5,
    "y": 2,
    "z": 6,
@@ -17392,94 +17479,12 @@
    }
   },
   {
-   "x": -5,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case A: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case A: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
    "x": -3,
    "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "z": 4,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,NE,SE,SW)",
    "part": {
     "type": "parts",
     "parts": [
@@ -17491,37 +17496,30 @@
       "meta": 4
      },
      {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      },
      {
       "kind": "corner",
       "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
+      "idx": 3,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17531,10 +17529,10 @@
   {
    "x": -2,
    "y": 0,
-   "z": -3,
+   "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,NE)",
    "part": {
     "type": "parts",
     "parts": [
@@ -17546,8 +17544,8 @@
       "meta": 4
      },
      {
-      "kind": "edge",
-      "size": 2,
+      "kind": "corner",
+      "size": 4,
       "idx": 7,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
@@ -17561,15 +17559,15 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
-      "idx": 3,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17579,10 +17577,10 @@
   {
    "x": -2,
    "y": 0,
-   "z": -2,
+   "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case B: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours N,SW)",
    "part": {
     "type": "parts",
     "parts": [
@@ -17594,36 +17592,91 @@
       "meta": 4
      },
      {
-      "kind": "edge",
-      "size": 2,
+      "kind": "corner",
+      "size": 4,
       "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
   },
   {
    "x": -2,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,N,SE,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
    "y": 0,
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case C: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,S)",
    "part": {
     "type": "parts",
     "parts": [
@@ -17637,14 +17690,14 @@
      {
       "kind": "edge",
       "size": 2,
-      "idx": 7,
+      "idx": 11,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
      {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
@@ -17654,120 +17707,17 @@
       "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
      }
     ]
    }
   },
   {
-   "x": -2,
+   "x": -1,
    "y": 0,
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,N,NE,SE)",
    "part": {
     "type": "parts",
     "parts": [
@@ -17812,1231 +17762,10 @@
   {
    "x": -1,
    "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case A: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case A: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case A: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case A: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case C: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case A: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 4,
-   "reg": "gregtech:gt.blockgem1",
-   "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,N,SW)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19084,7 +17813,7 @@
    "z": 6,
    "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,S,SE,NW)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19106,8 +17835,8 @@
       "kind": "corner",
       "size": 4,
       "idx": 5,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
      },
      {
       "kind": "corner",
@@ -19132,7 +17861,7 @@
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,N,NW)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19177,10 +17906,10 @@
   {
    "x": 0,
    "y": 0,
-   "z": 4,
+   "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case B: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,NE,SE,SW)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19192,25 +17921,80 @@
       "meta": 4
      },
      {
-      "kind": "edge",
-      "size": 2,
+      "kind": "corner",
+      "size": 4,
       "idx": 7,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,NE,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -19221,7 +18005,7 @@
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,NW)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19243,8 +18027,296 @@
       "kind": "corner",
       "size": 4,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,S,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,S,N,NE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,N,SW,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,N,SE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
      },
      {
       "kind": "corner",
@@ -19269,7 +18341,7 @@
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,N,SE)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19281,71 +18353,9 @@
       "meta": 4
      },
      {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
       "kind": "corner",
       "size": 4,
       "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
@@ -19358,15 +18368,104 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case C: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,N)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 thin-carved seam (layered carving v4, case D: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours NE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      },
      {
       "kind": "corner",
       "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -19379,7 +18478,7 @@
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case A: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case A: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19420,7 +18519,7 @@
    "z": 4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,NE,SE,NW)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19432,27 +18531,6 @@
       "meta": 4
      },
      {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
       "kind": "corner",
       "size": 4,
       "idx": 7,
@@ -19462,16 +18540,23 @@
      {
       "kind": "corner",
       "size": 4,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -19482,62 +18567,7 @@
    "z": 6,
    "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case D: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,NE,SW)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19552,22 +18582,22 @@
       "kind": "corner",
       "size": 4,
       "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      },
      {
       "kind": "corner",
@@ -19585,7 +18615,7 @@
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,NE,SE)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19597,20 +18627,6 @@
       "meta": 4
      },
      {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
       "kind": "corner",
       "size": 4,
       "idx": 7,
@@ -19620,16 +18636,23 @@
      {
       "kind": "corner",
       "size": 4,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -19640,7 +18663,7 @@
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,N,NE)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19678,212 +18701,6 @@
       "idx": 1,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -5,
-   "reg": "gregtech:gt.blockgem1",
-   "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 0,
-   "reg": "gregtech:gt.blockgem1",
-   "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": 1,
-   "reg": "gregtech:gt.blockgem1",
-   "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "gregtech:gt.blockgem1",
-      "meta": 1
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
      }
     ]
    }

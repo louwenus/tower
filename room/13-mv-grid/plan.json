@@ -56,7 +56,7 @@
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
-   "cells": 6
+   "cells": 4
   }
  ],
  "noBuildSpokes": [
@@ -1633,18 +1633,18 @@
    "x": -4,
    "y": 0,
    "z": 0,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "floor",
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "floor conduit spur west disc-ring to r5 ring (y0)",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": 0,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "floor conduit spur west disc-ring to r5 ring (y0)",
    "shape": "cube"
   },
   {
@@ -1697,18 +1697,18 @@
    "x": 3,
    "y": 0,
    "z": 0,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "floor conduit spur east disc-ring to r5 ring (y0)",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": 0,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "floor",
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "floor conduit spur east disc-ring to r5 ring (y0)",
    "shape": "cube"
   },
   {
@@ -3524,45 +3524,54 @@
    "x": -3,
    "y": 1,
    "z": -8,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 1,
    "z": -8,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 1,
    "z": -8,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 1,
    "z": -8,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
    "z": -8,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
@@ -3614,54 +3623,54 @@
    "x": -5,
    "y": 1,
    "z": -7,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 1,
    "z": -7,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 1,
    "z": -7,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
    "z": -7,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 1,
    "z": -7,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 1,
    "z": -7,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
@@ -3706,25 +3715,25 @@
    "z": -6,
    "reg": "gregtech:gt.blockcasings2",
    "meta": 0,
-   "role": "diagonal pier rib (angle 225), solid steel y1-2",
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 1,
    "z": -6,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 1,
    "z": -6,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
@@ -3733,7 +3742,7 @@
    "z": -6,
    "reg": "gregtech:gt.blockcasings2",
    "meta": 0,
-   "role": "diagonal pier rib (angle 315), solid steel y1-2",
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
@@ -3776,49 +3785,40 @@
    "x": -7,
    "y": 1,
    "z": -5,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 1,
    "z": -5,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 1,
    "z": -5,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 1,
    "z": -5,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": 9,
-   "y": 1,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
    "y": 1,
    "z": -5,
    "reg": "Thaumcraft:blockMagicalLog",
@@ -3827,6 +3827,15 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 1,
+   "z": -5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
    "x": -10,
    "y": 1,
    "z": -4,
@@ -3839,522 +3848,558 @@
    "x": -7,
    "y": 1,
    "z": -4,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -4,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -3,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -2,
    "reg": "gregtech:gt.blockcasings2",
    "meta": 0,
-   "role": "window pier rib framing window, solid steel",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -1,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "cableIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": -1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -1,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "cableIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 0,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 0,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "cableIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 0,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 0,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 0,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "cableIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 0,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 1,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "cableIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 1,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "cableIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 3,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 3,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 3,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 3,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 4,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 4,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 5,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 1,
-   "z": 5,
+   "z": -4,
    "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "MV arc-end pillar, west terminator of console arc",
+   "meta": 3,
+   "role": "deco machine-row silhouette base (HV casing, no machine function)",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "deco machine-row silhouette base (HV casing, no machine function)",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:quartz_block",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:quartz_block",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 0,
+   "reg": "minecraft:quartz_block",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 0,
+   "reg": "minecraft:quartz_block",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 1,
+   "reg": "minecraft:quartz_block",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 1,
+   "reg": "minecraft:quartz_block",
+   "meta": 1,
+   "role": "cableIsolation",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sill",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "deco machine-row silhouette base (HV casing, no machine function)",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "deco machine-row silhouette base (HV casing, no machine function)",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "barkBump",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar, west terminator of console arc [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
@@ -4379,18 +4424,18 @@
    "x": 6,
    "y": 1,
    "z": 5,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "MV arc-end pillar, east terminator of console arc",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar, east terminator of console arc [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 1,
    "z": 5,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band",
    "shape": "cube"
   },
   {
@@ -4424,18 +4469,18 @@
    "x": -6,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
@@ -4451,18 +4496,18 @@
    "x": -3,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
@@ -4478,18 +4523,18 @@
    "x": 5,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
@@ -4523,54 +4568,54 @@
    "x": -5,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
@@ -4622,45 +4667,45 @@
    "x": -3,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
@@ -4712,9 +4757,9 @@
    "x": -1,
    "y": 1,
    "z": 9,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
@@ -5207,45 +5252,54 @@
    "x": -3,
    "y": 2,
    "z": -8,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 2,
    "z": -8,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 2,
    "z": -8,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 2,
    "z": -8,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 2,
    "z": -8,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -5297,54 +5351,54 @@
    "x": -5,
    "y": 2,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 2,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 2,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 2,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 2,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 2,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -5378,36 +5432,36 @@
    "x": -6,
    "y": 2,
    "z": -6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "diagonal pier rib (angle 225), solid steel y1-2",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 2,
    "z": -6,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 2,
    "z": -6,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 2,
    "z": -6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "diagonal pier rib (angle 315), solid steel y1-2",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
@@ -5441,36 +5495,36 @@
    "x": -7,
    "y": 2,
    "z": -5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 2,
    "z": -5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 2,
    "z": -5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 2,
    "z": -5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -5504,18 +5558,36 @@
    "x": -7,
    "y": 2,
    "z": -4,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 7,
+   "role": "deco machine-row silhouette head unit (Data Drive casing)",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 7,
+   "role": "deco machine-row silhouette head unit (Data Drive casing)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 2,
    "z": -4,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -5558,36 +5630,36 @@
    "x": -8,
    "y": 2,
    "z": -3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 2,
    "z": -3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 2,
    "z": -3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 2,
    "z": -3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -5621,18 +5693,18 @@
    "x": -8,
    "y": 2,
    "z": -2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 2,
    "z": -2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
@@ -5684,18 +5756,18 @@
    "x": -8,
    "y": 2,
    "z": -1,
-   "reg": "gregtech:gt.blocktintedglass",
-   "meta": 1,
-   "role": "windowGlass",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 2,
    "z": -1,
-   "reg": "gregtech:gt.blocktintedglass",
-   "meta": 1,
-   "role": "windowGlass",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -5774,18 +5846,18 @@
    "x": -8,
    "y": 2,
    "z": 1,
-   "reg": "gregtech:gt.blocktintedglass",
-   "meta": 1,
-   "role": "windowGlass",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 2,
    "z": 1,
-   "reg": "gregtech:gt.blocktintedglass",
-   "meta": 1,
-   "role": "windowGlass",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -5837,18 +5909,18 @@
    "x": -8,
    "y": 2,
    "z": 2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 2,
    "z": 2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
@@ -5900,36 +5972,36 @@
    "x": -8,
    "y": 2,
    "z": 3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 2,
    "z": 3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 2,
    "z": 3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 2,
    "z": 3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -5963,18 +6035,36 @@
    "x": -7,
    "y": 2,
    "z": 4,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 7,
+   "role": "deco machine-row silhouette head unit (Data Drive casing)",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 7,
+   "role": "deco machine-row silhouette head unit (Data Drive casing)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 2,
    "z": 4,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -6008,36 +6098,36 @@
    "x": -7,
    "y": 2,
    "z": 5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 2,
    "z": 5,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "MV arc-end pillar west",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar west [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 2,
    "z": 5,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "MV arc-end pillar east",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar east [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 2,
    "z": 5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y2, 3-cell module rhythm",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2",
    "shape": "cube"
   },
   {
@@ -6818,54 +6908,54 @@
    "x": -3,
    "y": 3,
    "z": -8,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 3,
    "z": -8,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 3,
    "z": -8,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "lintel",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 3,
    "z": -8,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 3,
    "z": -8,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 3,
    "z": -8,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -6917,54 +7007,54 @@
    "x": -5,
    "y": 3,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 3,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 3,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 3,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 3,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 3,
    "z": -7,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -7007,36 +7097,36 @@
    "x": -6,
    "y": 3,
    "z": -6,
-   "reg": "chisel:laboratoryblock",
-   "meta": 4,
-   "role": "diagonal pier vent panel y3 (angle 225, 45deg from tunnel/window)",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 3,
    "z": -6,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 3,
    "z": -6,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 3,
    "z": -6,
-   "reg": "chisel:laboratoryblock",
-   "meta": 4,
-   "role": "diagonal pier vent panel y3 (angle 315, 45deg from tunnel/window)",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
@@ -7070,36 +7160,36 @@
    "x": -7,
    "y": 3,
    "z": -5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 3,
    "z": -5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 3,
    "z": -5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": -5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -7133,18 +7223,18 @@
    "x": -7,
    "y": 3,
    "z": -4,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": -4,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -7178,36 +7268,36 @@
    "x": -8,
    "y": 3,
    "z": -3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 3,
    "z": -3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": -3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 3,
    "z": -3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -7241,18 +7331,18 @@
    "x": -8,
    "y": 3,
    "z": -2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 3,
    "z": -2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
@@ -7304,18 +7394,18 @@
    "x": -8,
    "y": 3,
    "z": -1,
-   "reg": "gregtech:gt.blocktintedglass",
-   "meta": 1,
-   "role": "windowGlass",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 3,
    "z": -1,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -7394,18 +7484,18 @@
    "x": -8,
    "y": 3,
    "z": 1,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 3,
    "z": 1,
-   "reg": "gregtech:gt.blocktintedglass",
-   "meta": 1,
-   "role": "windowGlass",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -7457,18 +7547,18 @@
    "x": -8,
    "y": 3,
    "z": 2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 3,
    "z": 2,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "window pier rib framing window, solid steel",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)",
    "shape": "cube"
   },
   {
@@ -7529,36 +7619,36 @@
    "x": -8,
    "y": 3,
    "z": 3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 3,
    "z": 3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": 3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 3,
    "z": 3,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -7592,18 +7682,18 @@
    "x": -7,
    "y": 3,
    "z": 4,
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
-   "role": "panel seam variant (small steel) y3, staggered running bond",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": 4,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -7637,36 +7727,36 @@
    "x": -7,
    "y": 3,
    "z": 5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "MV arc-end pillar west",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar west [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 3,
    "z": 5,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "MV arc-end pillar east",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar east [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 3,
    "z": 5,
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)",
    "shape": "cube"
   },
   {
@@ -8348,27 +8438,27 @@
    "x": -1,
    "y": 4,
    "z": -9,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 4,
    "z": -9,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 4,
    "z": -9,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8420,54 +8510,63 @@
    "x": -3,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:quartz_block",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -8,
+   "reg": "gregtech:gt.block.longdistancepipe",
    "meta": 1,
-   "role": "wallTrim",
+   "role": "overhead radial pipe arm north y4, reaches tunnel pipe-ring cell",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 4,
    "z": -8,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8519,54 +8618,63 @@
    "x": -5,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:quartz_block",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -7,
+   "reg": "gregtech:gt.block.longdistancepipe",
    "meta": 1,
-   "role": "wallTrim",
+   "role": "overhead radial pipe arm north y4 (over tunnel spoke, allowed y4+)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 4,
    "z": -7,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8600,36 +8708,45 @@
    "x": -6,
    "y": 4,
    "z": -6,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 4,
    "z": -6,
-   "reg": "minecraft:quartz_block",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.block.longdistancepipe",
    "meta": 1,
-   "role": "wallTrim",
+   "role": "overhead radial pipe arm north y4 (over tunnel spoke, allowed y4+)",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 4,
    "z": -6,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 4,
    "z": -6,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8672,36 +8789,45 @@
    "x": -7,
    "y": 4,
    "z": -5,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 4,
    "z": -5,
-   "reg": "minecraft:quartz_block",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -5,
+   "reg": "gregtech:gt.block.longdistancepipe",
    "meta": 1,
-   "role": "wallTrim",
+   "role": "overhead radial pipe arm north y4 (over tunnel spoke, allowed y4+)",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 4,
    "z": -5,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 4,
    "z": -5,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8744,18 +8870,27 @@
    "x": -7,
    "y": 4,
    "z": -4,
-   "reg": "minecraft:quartz_block",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -4,
+   "reg": "gregtech:gt.block.longdistancepipe",
    "meta": 1,
-   "role": "wallTrim",
+   "role": "overhead radial pipe arm north y4 (over tunnel spoke, allowed y4+)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 4,
    "z": -4,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8798,36 +8933,36 @@
    "x": -8,
    "y": 4,
    "z": -3,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 4,
    "z": -3,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 4,
    "z": -3,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 4,
    "z": -3,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8861,18 +8996,18 @@
    "x": -8,
    "y": 4,
    "z": -2,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 4,
    "z": -2,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8907,8 +9042,8 @@
    "y": 4,
    "z": -1,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8916,8 +9051,8 @@
    "y": 4,
    "z": -1,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8925,8 +9060,8 @@
    "y": 4,
    "z": -1,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8934,8 +9069,8 @@
    "y": 4,
    "z": -1,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -8979,8 +9114,98 @@
    "y": 4,
    "z": 0,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)",
    "shape": "cube"
   },
   {
@@ -8988,8 +9213,8 @@
    "y": 4,
    "z": 0,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -9033,8 +9258,8 @@
    "y": 4,
    "z": 1,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -9042,8 +9267,8 @@
    "y": 4,
    "z": 1,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -9051,8 +9276,8 @@
    "y": 4,
    "z": 1,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -9060,8 +9285,8 @@
    "y": 4,
    "z": 1,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "lintel",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -9095,18 +9320,18 @@
    "x": -8,
    "y": 4,
    "z": 2,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 4,
    "z": 2,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -9140,36 +9365,36 @@
    "x": -8,
    "y": 4,
    "z": 3,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": -7,
    "y": 4,
    "z": 3,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 4,
    "z": 3,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 4,
    "z": 3,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -9212,18 +9437,27 @@
    "x": -7,
    "y": 4,
    "z": 4,
-   "reg": "minecraft:quartz_block",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 4,
+   "reg": "gregtech:gt.block.longdistancepipe",
    "meta": 1,
-   "role": "wallTrim",
+   "role": "overhead radial pipe arm south y4 (over pit spoke, allowed y4+)",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 4,
    "z": 4,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -9257,36 +9491,45 @@
    "x": -7,
    "y": 4,
    "z": 5,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 4,
    "z": 5,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "MV arc-end pillar west",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar west [pass3: MV casing too costly -> Solid Steel casing]",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 5,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm south y4 (over pit spoke, allowed y4+)",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 4,
    "z": 5,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "role": "MV arc-end pillar east",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar east [pass3: MV casing too costly -> Solid Steel casing]",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 4,
    "z": 5,
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)",
    "shape": "cube"
   },
   {
@@ -9332,6 +9575,15 @@
    "reg": "minecraft:quartz_block",
    "meta": 1,
    "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 6,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm south y4 (over pit spoke, allowed y4+)",
    "shape": "cube"
   },
   {
@@ -9404,6 +9656,15 @@
    "reg": "minecraft:quartz_block",
    "meta": 1,
    "role": "wallTrim",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 7,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm south y4 (over pit spoke, allowed y4+)",
    "shape": "cube"
   },
   {
@@ -11687,9 +11948,9 @@
    "x": -2,
    "y": 6,
    "z": -7,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "ceiling",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)",
    "shape": "cube"
   },
   {
@@ -11723,9 +11984,9 @@
    "x": 2,
    "y": 6,
    "z": -7,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "ceiling",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)",
    "shape": "cube"
   },
   {
@@ -11822,9 +12083,9 @@
    "x": -2,
    "y": 6,
    "z": -6,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "ceiling",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)",
    "shape": "cube"
   },
   {
@@ -11858,9 +12119,9 @@
    "x": 2,
    "y": 6,
    "z": -6,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "ceiling",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)",
    "shape": "cube"
   },
   {
@@ -11976,8 +12237,8 @@
    "y": 6,
    "z": -5,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "ceilingSteelRing",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)",
    "shape": "cube"
   },
   {
@@ -12012,8 +12273,8 @@
    "y": 6,
    "z": -5,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "ceilingSteelRing",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)",
    "shape": "cube"
   },
   {
@@ -12821,18 +13082,18 @@
    "x": -7,
    "y": 6,
    "z": 0,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "ceiling",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core west y6",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 6,
    "z": 0,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "ceiling",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core west y6",
    "shape": "cube"
   },
   {
@@ -12840,8 +13101,8 @@
    "y": 6,
    "z": 0,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "ceilingSteelRing",
+   "meta": 13,
+   "role": "ceiling pipe core west y6",
    "shape": "cube"
   },
   {
@@ -12930,26 +13191,26 @@
    "y": 6,
    "z": 0,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "ceilingSteelRing",
+   "meta": 13,
+   "role": "ceiling pipe core east y6",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 6,
    "z": 0,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "ceiling",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core east y6",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 6,
    "z": 0,
-   "reg": "Botania:stone",
-   "meta": 5,
-   "role": "ceiling",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core east y6",
    "shape": "cube"
   },
   {
@@ -16762,770 +17023,6 @@
    }
   },
   {
-   "x": 8,
-   "y": 3,
-   "z": -3,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, east quiet wall at y3 (interior face -x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": -2,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, east quiet wall at y3 (interior face -x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 2,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, east quiet wall at y3 (interior face -x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 3,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, east quiet wall at y3 (interior face -x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -3,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, west quiet wall at y3 (interior face +x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -2,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, west quiet wall at y3 (interior face +x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 2,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, west quiet wall at y3 (interior face +x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 3,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, west quiet wall at y3 (interior face +x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 4,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, east turn toward console quiet wall at y3 (interior face -x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 5,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, east turn toward console quiet wall at y3 (interior face -x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 4,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, west turn toward console quiet wall at y3 (interior face +x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 5,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, west turn toward console quiet wall at y3 (interior face +x)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": -8,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, north quiet wall at y3 (interior face +z)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 10,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -8,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, north quiet wall at y3 (interior face +z)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": -8,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, north quiet wall at y3 (interior face +z)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 10,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -8,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "cable tray run, north quiet wall at y3 (interior face +z)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -3,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -2,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": -1,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 0,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 1,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 2,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 3,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -3,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -2,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -1,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 0,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 1,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 2,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 3,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": -8,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -8,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": -8,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -8,
-   "reg": "gregtech:gt.blockmetal6",
-   "meta": 13,
-   "role": "steel kick rail protecting basalt base band, interior face",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "gregtech:gt.blockmetal6",
-      "meta": 13
-     }
-    ]
-   }
-  },
-  {
    "x": 2,
    "y": 1,
    "z": 3,
@@ -17562,6 +17059,192 @@
       "reg": "gregtech:gt.blockmetal6",
       "meta": 13
      }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe stub nub on deco machine head (Data Drive top)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe stub nub on deco machine head (Data Drive top)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe stub nub on deco machine head (Data Drive top)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe stub nub on deco machine head (Data Drive top)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "steel top plate on control desk (MV casing body)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "steel top plate on control desk (MV casing body)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe-ring joint collar corner at bay junction (y4 pipe ring)",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     null
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe-ring joint collar corner at bay junction (y4 pipe ring)",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     null
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe-ring joint collar corner at bay junction (y4 pipe ring)",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     null
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe-ring joint collar corner at bay junction (y4 pipe ring)",
+   "part": {
+    "type": "corners",
+    "corners": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     {
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     null
     ]
    }
   }

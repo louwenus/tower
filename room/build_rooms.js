@@ -392,7 +392,8 @@ function buildRoom(spec, tower) {
     }
     // hanging balcony lantern: EU chandelier on a wall beam over the deck (the plenum
     // chandelier's 16-block sphere does not reach the deck front row: horiz ~15 + dy 7 > 16)
-    {
+    // spec.balcony.lantern === false suppresses it (hidden under-deck chandelier via customCells instead)
+    if (b.lantern !== false) {
       let best = null;
       if (b.lanternCell) best = { x: b.lanternCell[0], z: b.lanternCell[1], pt: 0 };
       for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
@@ -478,11 +479,20 @@ function buildRoom(spec, tower) {
   if (spec.cablePit) {
     const p = spec.cablePit, w = p.widthCells || 2, yLo = p.sillY || 1, yHi = yLo + (p.heightCells || 2) - 1;
     let n = 0;
+    // Collect span candidates, then keep exactly w cells nearest the pit axis
+    // (smallest |pt|, then largest pr): at cardinal angles the raw span catches
+    // an L-tromino of RG2 cells, which produced 3 door columns for a 2-wide pit.
+    const pitCands = [];
     for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
       if (RG(x, z) !== 2) continue;
       const { pr, pt } = ptPr(x, z, p.relAngleDeg);
       const inSpan = pt >= (w === 1 ? -1 : -1.5) && pt <= (w === 1 ? 0 : 0.5 + (w - 2));
       if (pr <= 0 || !inSpan) continue;
+      pitCands.push({ x, z, pr, pt });
+    }
+    pitCands.sort((a, b) => (Math.abs(a.pt) - Math.abs(b.pt)) || (b.pr - a.pr));
+    for (const cand of pitCands.slice(0, w)) {
+      const { x, z } = cand;
       // inward facing = toward centre (cardinal dominant)
       const dx = Math.abs(x) >= Math.abs(z) ? -Math.sign(x) : 0, dz = dx ? 0 : -Math.sign(z);
       for (let y = yLo; y <= yHi; y++) {
@@ -796,13 +806,13 @@ function buildRoom(spec, tower) {
       part = { type: 'cover', thicknessEighths: mc.part.thicknessEighths || 2, face: mc.part.face || { up: true } };
     } else if (mc.part && mc.part.type === 'parts') {
       // Generic FMP part list (face/edge/corner, variable size). Each part:
-      // {kind:'face'|'edge'|'corner', size:1..7 (face/corner; edge 1..7 too), idx:
+      // {kind:'face'|'edge'|'corner', size:1..7, idx:
       //  face slot 0-5 | edge slot-15 0-11 | corner slot-7 0-7, reg?, meta?}
       // Missing reg/meta defaults to the cell material. Exporter encodes shape=(size<<4)|idx.
       const parts = (mc.part.parts || []).map(p => ({
         kind: p.kind, size: p.size | 0, idx: p.idx | 0,
         reg: p.reg || m.reg, meta: (p.meta != null ? p.meta : m.meta) | 0 }));
-      if (!parts.length || parts.some(p => !['face', 'edge', 'corner'].includes(p.kind) || p.size < 1 || p.size > 8))
+      if (!parts.length || parts.some(p => !['face', 'edge', 'corner'].includes(p.kind) || p.size < 1 || p.size > 7))
         { errors.push('customMicro bad parts list at ' + JSON.stringify(mc)); continue; }
       part = { type: 'parts', parts };
     } else { errors.push('customMicro bad part at ' + JSON.stringify(mc)); continue; }
@@ -910,7 +920,7 @@ function buildRoom(spec, tower) {
       if ((e.pipe.connections & ~63) !== 0) errors.push('pipe connections out of range at ' + e.x + ',' + e.y + ',' + e.z);
     } else if (e.textureViaMaterial) { if (e.material) checkMat(e.material.reg, e.material.meta, e.role + ' material'); }
     if (e.y >= 1 && e.y <= 5 && Math.hypot(e.x, e.z) <= 3 && !(e.role === 'chandelier' && e.x === 0 && e.z === 0 && e.y === 5)) errors.push('block in centre disc at ' + e.x + ',' + e.y + ',' + e.z);
-    if (e.y >= 1 && e.y <= 5 && RG(e.x, e.z) >= 3 && inSpoke(e.x, e.z)) errors.push('block in no-build spoke at ' + e.x + ',' + e.y + ',' + e.z);
+    if (e.y >= 1 && e.y <= 5 && RG(e.x, e.z) >= 3 && inSpoke(e.x, e.z) && !(e.y >= 4 && (e.pipe || /pipe/i.test(e.reg)))) errors.push('block in no-build spoke at ' + e.x + ',' + e.y + ',' + e.z);
   }
   for (const mc of micro) {
     if (mc.y >= 1 && mc.y <= 5 && Math.hypot(mc.x, mc.z) <= 3) errors.push('micro in centre disc');

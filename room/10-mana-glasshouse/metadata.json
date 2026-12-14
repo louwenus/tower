@@ -333,7 +333,7 @@
  "lightingAudit": {
   "minLightAnyAir": 0,
   "minLightSpawnable": 0,
-  "spawnableDarkCells": 163,
+  "spawnableDarkCells": 151,
   "darkSample": [
    [
     0,
@@ -455,8 +455,8 @@
   ]
  },
  "counts": {
-  "blocks": 1865,
-  "microblockParts": 48,
+  "blocks": 1855,
+  "microblockParts": 64,
   "gtPipes": 0,
   "openings": [
    {
@@ -538,7 +538,7 @@
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 6
+    "cells": 4
    },
    {
     "name": "niche",

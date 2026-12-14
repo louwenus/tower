@@ -37,7 +37,7 @@
    "shape": "cube",
    "texture": "thaumcraft:greatwoodside"
   },
-  "accent": "wallTrim",
+  "accent": "blockCosmeticSolid_14",
   "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
  },
  "tunnel": {
@@ -372,8 +372,8 @@
   "warnings": []
  },
  "counts": {
-  "blocks": 1808,
-  "microblockParts": 115,
+  "blocks": 1810,
+  "microblockParts": 118,
   "gtPipes": 0,
   "openings": [
    {
@@ -401,7 +401,7 @@
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 6
+    "cells": 4
    }
   ]
  },

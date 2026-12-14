@@ -101,7 +101,7 @@
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
-   "cells": 6
+   "cells": 4
   },
   {
    "name": "niche",
@@ -936,18 +936,18 @@
    "x": 0,
    "y": 0,
    "z": -5,
-   "reg": "Botania:quartzTypeMana",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "mana stream to 275deg window, r5 (lapis pixel)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:quartz_block",
+   "reg": "Botania:quartzTypeMana",
    "meta": 0,
-   "role": "floor",
+   "role": "pass3 realigned 275deg thread r5 node on line halo(0,-1)->window centre (1,-8)",
    "shape": "cube"
   },
   {
@@ -1572,33 +1572,6 @@
    "shape": "cube"
   },
   {
-   "x": -7,
-   "y": 0,
-   "z": -1,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "mana stream to 185deg window, r7",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 0,
-   "z": -1,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "mana stream to 185deg window, r6",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": -1,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
    "x": -4,
    "y": 0,
    "z": -1,
@@ -1782,36 +1755,9 @@
    "x": -5,
    "y": 0,
    "z": 0,
-   "reg": "Botania:quartzTypeMana",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "mana stream to 185deg window, r5 (lapis pixel)",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 0,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "mana stream to 185deg window, r4",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 0,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 0,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1873,9 +1819,9 @@
    "x": 5,
    "y": 0,
    "z": 0,
-   "reg": "Botania:quartzTypeMana",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "mana stream to 5deg window, r5 (lapis pixel on top)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1999,18 +1945,9 @@
    "x": -3,
    "y": 0,
    "z": 1,
-   "reg": "Botania:quartzTypeMana",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 1,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2071,9 +2008,9 @@
    "x": 5,
    "y": 0,
    "z": 1,
-   "reg": "minecraft:quartz_block",
+   "reg": "Botania:quartzTypeMana",
    "meta": 0,
-   "role": "floor",
+   "role": "pass3 realigned 5deg thread r5 node on Bresenham line halo(1,0)->window centre (8,1)",
    "shape": "cube"
   },
   {
@@ -2155,42 +2092,6 @@
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "floorAccentRing",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": 2,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "mana stream to 155deg window, r5 (lapis pixel)",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 2,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "mana stream to 155deg window, r4",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 2,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 2,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
@@ -2329,21 +2230,12 @@
    "shape": "cube"
   },
   {
-   "x": -6,
-   "y": 0,
-   "z": 3,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "mana stream to 155deg window, r7",
-   "shape": "cube"
-  },
-  {
    "x": -5,
    "y": 0,
    "z": 3,
-   "reg": "Botania:quartzTypeMana",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "mana stream to 155deg window, r6",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2362,15 +2254,6 @@
    "reg": "minecraft:quartz_block",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 3,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "mana stream to 125deg window, r4",
    "shape": "cube"
   },
   {
@@ -2524,15 +2407,6 @@
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "floorAccentRing",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 4,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "mana stream to 125deg window, r5 (lapis pixel)",
    "shape": "cube"
   },
   {
@@ -2689,21 +2563,12 @@
    "shape": "cube"
   },
   {
-   "x": -4,
-   "y": 0,
-   "z": 5,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "floorAccentRing",
-   "shape": "cube"
-  },
-  {
    "x": -3,
    "y": 0,
    "z": 5,
-   "reg": "Botania:quartzTypeMana",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "mana stream to 125deg window, r6",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2719,18 +2584,18 @@
    "x": -1,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:quartz_block",
+   "reg": "Botania:quartzTypeMana",
    "meta": 0,
-   "role": "floor",
+   "role": "pass3 realigned 95deg thread r5 node on line halo(0,1)->window centre (-1,8)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 5,
-   "reg": "Botania:quartzTypeMana",
+   "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "mana stream to 95deg window, r5 (lapis pixel)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2839,15 +2704,6 @@
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 6,
-   "reg": "Botania:quartzTypeMana",
-   "meta": 0,
-   "role": "mana stream to 125deg window, r7",
    "shape": "cube"
   },
   {
@@ -4051,9 +3907,9 @@
    "x": 5,
    "y": 1,
    "z": -7,
-   "reg": "Botania:livingwood",
+   "reg": "Botania:livingrock",
    "meta": 1,
-   "role": "pitFrame",
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -4091,6 +3947,15 @@
    "meta": 1,
    "role": "cableEdgeIsolation",
    "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -6,
+   "reg": "minecraft:flower_pot",
+   "meta": 0,
+   "role": "pass3 SUPPORT: flower pot directly beneath floating shinyFlower@3 at (1,2,-6) - sits on floor/deck y0, flower now potted/placeable",
+   "shape": "small"
   },
   {
    "x": 6,
@@ -4399,6 +4264,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:flower_pot",
+   "meta": 0,
+   "role": "pass3 SUPPORT: flower pot directly beneath floating shinyFlower@9 at (-6,2,-1) - sits on floor/deck y0, flower now potted/placeable",
+   "shape": "small"
+  },
+  {
    "x": 8,
    "y": 1,
    "z": -1,
@@ -4505,6 +4379,15 @@
    "meta": 2,
    "role": "wall base y1 170deg pier damp accent: mossy livingrock",
    "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 1,
+   "reg": "minecraft:flower_pot",
+   "meta": 0,
+   "role": "pass3 SUPPORT: flower pot directly beneath floating shinyFlower@9 at (6,2,1) - sits on floor/deck y0, flower now potted/placeable",
+   "shape": "small"
   },
   {
    "x": 7,
@@ -4912,6 +4795,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:flower_pot",
+   "meta": 0,
+   "role": "pass3 SUPPORT: flower pot directly beneath floating shinyFlower@3 at (0,2,7) - sits on floor/deck y0, flower now potted/placeable",
+   "shape": "small"
+  },
+  {
    "x": 3,
    "y": 1,
    "z": 7,
@@ -4955,6 +4847,15 @@
    "meta": 1,
    "role": "jamb",
    "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:flower_pot",
+   "meta": 0,
+   "role": "pass3 SUPPORT: flower pot directly beneath floating shinyFlower@9 at (10,2,7) - sits on floor/deck y0, flower now potted/placeable",
+   "shape": "small"
   },
   {
    "x": -8,
@@ -5261,6 +5162,15 @@
    "meta": 1,
    "role": "planter box inside SW corner rail",
    "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 13,
+   "reg": "minecraft:flower_pot",
+   "meta": 0,
+   "role": "pass3 SUPPORT: flower pot directly beneath floating shinyFlower@3 at (7,2,13) - sits on floor/deck y0, flower now potted/placeable",
+   "shape": "small"
   },
   {
    "x": -3,
@@ -5655,7 +5565,7 @@
    "z": -7,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "pitFrame",
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -16956,21 +16866,6 @@
  ],
  "microblocks": [
   {
-   "x": 5,
-   "y": 1,
-   "z": 0,
-   "reg": "minecraft:lapis_block",
-   "meta": 0,
-   "role": "deep-blue pixel at r5 node of 5deg mana stream (repeat at (0",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
    "x": 4,
    "y": 5,
    "z": 0,
@@ -18425,6 +18320,747 @@
       "meta": 0
      }
     ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 2,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 125deg window centre (layered carving v4, case C: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours W,S,N)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 3,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 125deg window centre (layered carving v4, case E: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours N,SW,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 4,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 125deg window centre (layered carving v4, case D: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours NE,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 5,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 125deg window centre (layered carving v4, case E: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours S,NE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 6,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 125deg window centre (layered carving v4, case B: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours N)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 155deg window centre (layered carving v4, case E: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours S,N,SW,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 2,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 155deg window centre (layered carving v4, case E: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours E,W,NE,SE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 2,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 155deg window centre (layered carving v4, case A: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours E,W)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 2,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 155deg window centre (layered carving v4, case E: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours E,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 3,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 155deg window centre (layered carving v4, case D: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours NE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 185deg window centre (layered carving v4, case C: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours W,S)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 185deg window centre (layered carving v4, case E: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours E,W,SE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 185deg window centre (layered carving v4, case E: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours E,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 185deg window centre (layered carving v4, case E: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours W,SE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 185deg window centre (layered carving v4, case A: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours E,W)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 thin-carved mana thread to 185deg window centre (layered carving v4, case A: quartz@0 base slab face6 + lapis@0 seam exact top tiling; neighbours E)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 1,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass3 lapis pixel moved with realigned 5deg thread r5 node (was cover at (5,1,0) over removed off-line cell)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
    }
   }
  ]

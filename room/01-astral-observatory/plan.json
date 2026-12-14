@@ -415,8 +415,8 @@
    "y": 0,
    "z": -9,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 6,
-   "role": "wallBase",
+   "meta": 4,
+   "role": "pilaster foot: thaumium pilaster extended to floor/skirting level (replaces wallBase arcane@6 pattern cell at pilaster xz; column now reads y0 foot -> y1-4 shaft -> crownBand y5)",
    "shape": "cube"
   },
   {
@@ -636,15 +636,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 0,
-   "z": -7,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floorField quartz",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 0,
    "z": -7,
@@ -745,15 +736,6 @@
   },
   {
    "x": -1,
-   "y": 0,
-   "z": -6,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "floor orbit-echo ring 5.4<=r<6.1 (low contrast vs quartz field; hatch cell (-3,-5) and pit-spoke gap excluded)",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
    "y": 0,
    "z": -6,
    "reg": "Ztones:tile.crayBlock",
@@ -906,15 +888,6 @@
    "shape": "cube"
   },
   {
-   "x": -1,
-   "y": 0,
-   "z": -5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floorField quartz",
-   "shape": "cube"
-  },
-  {
    "x": 0,
    "y": 0,
    "z": -5,
@@ -1051,15 +1024,6 @@
   },
   {
    "x": -3,
-   "y": 0,
-   "z": -4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floorField quartz",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
    "y": 0,
    "z": -4,
    "reg": "minecraft:quartz_block",
@@ -1369,8 +1333,8 @@
    "y": 0,
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 6,
-   "role": "wallBase",
+   "meta": 4,
+   "role": "pilaster foot: thaumium pilaster extended to floor/skirting level (replaces wallBase arcane@6 pattern cell at pilaster xz; column now reads y0 foot -> y1-4 shaft -> crownBand y5)",
    "shape": "cube"
   },
   {
@@ -1416,15 +1380,6 @@
    "reg": "minecraft:quartz_block",
    "meta": 0,
    "role": "floorField quartz",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -2,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 10,
-   "role": "pass2 centre compass (design)",
    "shape": "cube"
   },
   {
@@ -2238,15 +2193,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 0,
-   "z": 2,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 10,
-   "role": "pass2 centre compass (design)",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 0,
    "z": 2,
@@ -2418,15 +2364,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 0,
-   "z": 3,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floorField quartz",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 0,
    "z": 3,
@@ -2589,24 +2526,6 @@
    "shape": "cube"
   },
   {
-   "x": 1,
-   "y": 0,
-   "z": 4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floorField quartz",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floorField quartz",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 0,
    "z": 4,
@@ -2778,24 +2697,6 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 0,
-   "z": 5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floorField quartz",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floorField quartz",
-   "shape": "cube"
-  },
-  {
    "x": 2,
    "y": 0,
    "z": 5,
@@ -2985,24 +2886,6 @@
    "shape": "cube"
   },
   {
-   "x": -1,
-   "y": 0,
-   "z": 6,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "floor orbit-echo ring 5.4<=r<6.1 (low contrast vs quartz field; hatch cell (-3,-5) and pit-spoke gap excluded)",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 6,
-   "reg": "Ztones:tile.crayBlock",
-   "meta": 9,
-   "role": "floor orbit-echo ring 5.4<=r<6.1 (low contrast vs quartz field; hatch cell (-3,-5) and pit-spoke gap excluded)",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 0,
    "z": 6,
@@ -3052,8 +2935,8 @@
    "y": 0,
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 6,
-   "role": "wallBase",
+   "meta": 4,
+   "role": "pilaster foot: thaumium pilaster extended to floor/skirting level (replaces wallBase arcane@6 pattern cell at pilaster xz; column now reads y0 foot -> y1-4 shaft -> crownBand y5)",
    "shape": "cube"
   },
   {
@@ -3160,17 +3043,8 @@
    "y": 0,
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 6,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 7,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floorField quartz",
+   "meta": 4,
+   "role": "pilaster foot: thaumium pilaster extended to floor/skirting level (replaces wallBase arcane@6 pattern cell at pilaster xz; column now reads y0 foot -> y1-4 shaft -> crownBand y5)",
    "shape": "cube"
   },
   {
@@ -9243,9 +9117,9 @@
    "x": -8,
    "y": 4,
    "z": -2,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 7,
-   "role": "light",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pilaster@195deg thaumium full block y4 RESTORED (was arcane lamp light cell interrupting column; 195 sconce at (-7,3,-2) retained and rod-hung, point 2)",
    "shape": "cube"
   },
   {
@@ -12138,15 +12012,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 6,
-   "z": -7,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 6,
    "z": -7,
@@ -12247,33 +12112,6 @@
   },
   {
    "x": -1,
-   "y": 6,
-   "z": -6,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -6,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -6,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
    "y": 6,
    "z": -6,
    "reg": "Ztones:tile.bittBlock",
@@ -12391,33 +12229,6 @@
   },
   {
    "x": -2,
-   "y": 6,
-   "z": -5,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -5,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -5,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
    "y": 6,
    "z": -5,
    "reg": "Ztones:tile.bittBlock",
@@ -12544,24 +12355,6 @@
   },
   {
    "x": -2,
-   "y": 6,
-   "z": -4,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -4,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
    "y": 6,
    "z": -4,
    "reg": "Ztones:tile.bittBlock",
@@ -12894,15 +12687,6 @@
    "shape": "cube"
   },
   {
-   "x": -3,
-   "y": 6,
-   "z": -2,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
    "x": -2,
    "y": 6,
    "z": -2,
@@ -12967,15 +12751,6 @@
   },
   {
    "x": 5,
-   "y": 6,
-   "z": -2,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
    "y": 6,
    "z": -2,
    "reg": "Ztones:tile.bittBlock",
@@ -13065,15 +12840,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 6,
-   "z": -1,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
    "x": -4,
    "y": 6,
    "z": -1,
@@ -13237,33 +13003,6 @@
   },
   {
    "x": -7,
-   "y": 6,
-   "z": 0,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 6,
-   "z": 0,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": 0,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
    "y": 6,
    "z": 0,
    "reg": "Ztones:tile.bittBlock",
@@ -13678,15 +13417,6 @@
   },
   {
    "x": 2,
-   "y": 6,
-   "z": 2,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
    "y": 6,
    "z": 2,
    "reg": "Ztones:tile.bittBlock",
@@ -13857,24 +13587,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 6,
-   "z": 3,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": 3,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
    "x": 4,
    "y": 6,
    "z": 3,
@@ -14001,33 +13713,6 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 6,
-   "z": 4,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": 4,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": 4,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 6,
    "z": 4,
@@ -14127,15 +13812,6 @@
    "shape": "cube"
   },
   {
-   "x": -4,
-   "y": 6,
-   "z": 5,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
    "x": -3,
    "y": 6,
    "z": 5,
@@ -14146,24 +13822,6 @@
   },
   {
    "x": -2,
-   "y": 6,
-   "z": 5,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": 5,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
    "y": 6,
    "z": 5,
    "reg": "Ztones:tile.bittBlock",
@@ -14200,15 +13858,6 @@
   },
   {
    "x": 4,
-   "y": 6,
-   "z": 5,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
    "y": 6,
    "z": 5,
    "reg": "Ztones:tile.bittBlock",
@@ -14290,33 +13939,6 @@
   },
   {
    "x": -3,
-   "y": 6,
-   "z": 6,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": 6,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": 6,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
    "y": 6,
    "z": 6,
    "reg": "Ztones:tile.bittBlock",
@@ -14452,15 +14074,6 @@
   },
   {
    "x": 1,
-   "y": 6,
-   "z": 7,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
    "y": 6,
    "z": 7,
    "reg": "Ztones:tile.bittBlock",
@@ -16856,30 +16469,6 @@
    }
   },
   {
-   "x": -4,
-   "y": 5,
-   "z": 0,
-   "reg": "etfuturum:amethyst_block",
-   "meta": 0,
-   "role": "ceiling mural hanging pixel under y6 orbitRing cell at (-4,6",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "etfuturum:amethyst_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
    "x": -1,
    "y": 5,
    "z": 7,
@@ -16916,78 +16505,6 @@
    }
   },
   {
-   "x": 0,
-   "y": 5,
-   "z": -4,
-   "reg": "etfuturum:amethyst_block",
-   "meta": 0,
-   "role": "ceiling mural hanging pixel under y6 orbitRing cell at (0,6,",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "etfuturum:amethyst_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 4,
-   "reg": "etfuturum:amethyst_block",
-   "meta": 0,
-   "role": "ceiling mural hanging pixel under y6 orbitRing cell at (0,6,",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     {
-      "reg": "etfuturum:amethyst_block",
-      "meta": 0
-     },
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 6,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling mural hanging pixel under y6 spiralArm cell at (0,6,",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
    "x": 1,
    "y": 5,
    "z": -7,
@@ -17020,105 +16537,6 @@
       "meta": 0
      },
      null
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 3,
-   "reg": "etfuturum:amethyst_block",
-   "meta": 0,
-   "role": "ceiling mural hanging pixel under y6 orbitRing cell at (3,6,",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "etfuturum:amethyst_block",
-      "meta": 0
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": -6,
-   "reg": "etfuturum:amethyst_block",
-   "meta": 0,
-   "role": "floor inlay pixel echoing ceiling spiral arm, low contrast o",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": 6,
-   "reg": "etfuturum:amethyst_block",
-   "meta": 0,
-   "role": "floor inlay pixel echoing ceiling spiral arm, low contrast o",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 6,
-   "role": "customMicroCornersList",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 6
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 6
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 6
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 6
-     }
     ]
    }
   },
@@ -17456,45 +16874,6 @@
    }
   },
   {
-   "x": -7,
-   "y": 5,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 6,
-   "role": "customMicroCornersList",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 6
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 6
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
    "x": 7,
    "y": 5,
    "z": -2,
@@ -17822,39 +17201,6 @@
       "reg": "Thaumcraft:blockCosmeticSolid",
       "meta": 6
      },
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 6
-     },
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 6,
-   "role": "customMicroCornersList",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
      null,
      {
       "reg": "Thaumcraft:blockCosmeticSolid",
@@ -18560,51 +17906,6 @@
    "reg": "gregtech:gt.blockmetal1",
    "meta": 15,
    "role": "brass pin trim on pilaster face at y2 trim row",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 6,
-   "reg": "etfuturum:amethyst_block",
-   "meta": 0,
-   "role": "floor inlay pixel echoing ceiling spiral arm, low contrast o",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor inlay pixel echoing ceiling spiral arm, low contrast o",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 3,
-   "reg": "etfuturum:amethyst_block",
-   "meta": 0,
-   "role": "floor inlay pixel echoing ceiling spiral arm, low contrast o",
    "part": {
     "type": "cover",
     "thicknessEighths": 2,
@@ -20063,72 +19364,6 @@
    }
   },
   {
-   "x": -5,
-   "y": 5,
-   "z": 0,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "hanging micro star pixel under ceiling mural field (r>3.4, c",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": 5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "hanging micro star pixel under ceiling mural field (r>3.4, c",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
    "x": 5,
    "y": 3,
    "z": 6,
@@ -20190,746 +19425,6 @@
      "dx": 0,
      "dz": -1
     }
-   }
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 0,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (field field tiny, size1) corner slot14 (+x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 1,
-      "idx": 7,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": -1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "ceiling star (field field tiny, size2) corner slot14 (+x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 5,
-   "z": 5,
-   "reg": "minecraft:lapis_block",
-   "meta": 0,
-   "role": "ceiling star (field field tiny, size1) corner slot12 (+x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 1,
-      "idx": 5,
-      "reg": "minecraft:lapis_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": -2,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (arm small, size3) corner slot14 (+x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 7,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": 6,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "ceiling star (arm large, size7) corner slot12 (+x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 7,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": -5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (arm medium, size5) corner slot14 (+x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 5,
-      "idx": 7,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": -4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (arm small, size3) corner slot14 (+x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 7,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": 6,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (arm large, size7) corner slot12 (+x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 7,
-      "idx": 5,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": -6,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (arm medium, size5) corner slot14 (+x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 5,
-      "idx": 7,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": -5,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "ceiling star (arm medium, size5) corner slot14 (+x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 5,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (arm large, size7) corner slot12 (+x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 7,
-      "idx": 5,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": -6,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "ceiling star (arm medium, size5) corner slot10 (-x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 5,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": -5,
-   "reg": "minecraft:lapis_block",
-   "meta": 0,
-   "role": "ceiling star (field field tiny, size1) corner slot10 (-x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 1,
-      "idx": 3,
-      "reg": "minecraft:lapis_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": 4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (arm large, size7) corner slot8 (-x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 7,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": -7,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (arm medium, size5) corner slot10 (-x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 5,
-      "idx": 3,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "ceiling star (arm small, size3) corner slot10 (-x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 3,
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "ceiling star (arm tiny, size2) corner slot8 (-x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": 4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (arm large, size7) corner slot8 (-x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 7,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": 7,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (field field tiny, size1) corner slot8 (-x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 2,
-   "reg": "gregtech:gt.blockmetal1",
-   "meta": 15,
-   "role": "ceiling star (arm tiny, size2) corner slot8 (-x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 1,
-      "reg": "gregtech:gt.blockmetal1",
-      "meta": 15
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 5,
-   "z": 6,
-   "reg": "minecraft:lapis_block",
-   "meta": 0,
-   "role": "ceiling star (field field tiny, size1) corner slot8 (-x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:lapis_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": 5,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "ceiling star (field field tiny, size1) corner slot8 (-x,+y,-z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 1,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": -2,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "ceiling star (field field tiny, size1) corner slot10 (-x,+y,+z) hanging under bitt@9 field",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 1,
-      "idx": 3,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -2,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "centre-disc floor carving: top face plate (face slot1=+y, size2) inlay on agon@7 disc, spiral arm reaching centre at floor level only (no y1-5 design in disc)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 2,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "centre-disc floor carving: top face plate (face slot1=+y, size2) inlay on agon@7 disc, spiral arm reaching centre at floor level only (no y1-5 design in disc)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 7,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 6,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -6,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 5,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 6,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 4,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 5,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -7,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 4,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "floor spiral echo: top face plate size2 on quartz floor (face slot1=+y), faint arm continuation of centre carving",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
    }
   },
   {
@@ -22105,146 +20600,6 @@
    }
   },
   {
-   "x": -7,
-   "y": 4,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "pilaster capital: thaumium face plate size2 slot4 on RG3 face of pilaster (-8,-2) - layered relief",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "pilaster capital: thaumium face plate size2 slot3 on RG3 face of pilaster (-3,7) - layered relief",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "pilaster base: thaumium face plate size2 slot3 on RG3 face of pilaster (-3,7) - layered relief",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "pilaster capital: thaumium face plate size2 slot2 on RG3 face of pilaster (0,-9) - layered relief",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 2,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "pilaster base: thaumium face plate size2 slot2 on RG3 face of pilaster (0,-9) - layered relief",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 2,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": 5,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "pilaster capital: thaumium face plate size2 slot4 on RG3 face of pilaster (6,6) - layered relief",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "pilaster base: thaumium face plate size2 slot4 on RG3 face of pilaster (6,6) - layered relief",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
    "x": 5,
    "y": 5,
    "z": -3,
@@ -22533,33 +20888,6 @@
    }
   },
   {
-   "x": 4,
-   "y": 6,
-   "z": 6,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "pass2.1 embedded ceiling star size7 intersecting ceiling slab",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 5,
-      "idx": 1,
-      "reg": "Ztones:tile.bittBlock",
-      "meta": 9
-     },
-     {
-      "kind": "corner",
-      "size": 7,
-      "idx": 3,
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
    "x": -7,
    "y": 6,
    "z": -3,
@@ -22582,6 +20910,2695 @@
       "idx": 4,
       "reg": "gregtech:gt.blockmetal1",
       "meta": 15
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 0,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (tiny stud corner size1 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "flush in-ceiling star (tiny stud corner size2 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star etfuturum:smooth_quartz@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 0,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 0,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star Ztones:tile.crayBlock@9",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 5,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (tiny stud corner size1 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:lapis_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -2,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (small centre-facing quadrant flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 6,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "flush in-ceiling star (large 4-quadrant flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star etfuturum:smooth_quartz@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -5,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -4,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (small centre-facing quadrant flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 5,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 6,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (large 4-quadrant flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -6,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star etfuturum:smooth_quartz@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star Ztones:tile.crayBlock@9",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star Ztones:tile.crayBlock@9",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 5,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (large 4-quadrant flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 6,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -6,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star etfuturum:smooth_quartz@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -5,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (tiny stud corner size1 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:lapis_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 2,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 4,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (large 4-quadrant flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -7,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "flush in-ceiling star (small centre-facing quadrant flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star chisel:bronzeblock@5",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "flush in-ceiling star (tiny stud corner size2 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star etfuturum:smooth_quartz@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 4,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (large 4-quadrant flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 7,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (tiny stud corner size1 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 2,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "flush in-ceiling star (tiny stud corner size2 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star gregtech:gt.blockmetal1@15",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "gregtech:gt.blockmetal1",
+      "meta": 15
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 3,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "flush in-ceiling star (medium diagonal-pair flush star) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star Ztones:tile.crayBlock@9",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 6,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (tiny stud corner size1 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:lapis_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "flush in-ceiling star (tiny stud corner size1 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star etfuturum:smooth_quartz@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -2,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "flush in-ceiling star (tiny stud corner size1 on substrate quadrants (stud exception)) carved into y6 bitt@9 slab: face1 size6 substrate + underside quadrant tiling, star minecraft:quartz_block@0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lantern suspension rod: thaumium vertical edge size3 at (-x,-z) corner (idx0, Y-parallel edge) chaining lamp at y3 to ceiling underside y6",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lantern suspension rod: thaumium vertical edge size3 at (-x,-z) corner (idx0, Y-parallel edge) chaining lamp at y3 to ceiling underside y6",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lantern suspension rod: thaumium vertical edge size3 at (-x,-z) corner (idx0, Y-parallel edge) chaining lamp at y3 to ceiling underside y6",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lantern suspension rod: thaumium vertical edge size3 at (-x,-z) corner (idx0, Y-parallel edge) chaining lamp at y3 to ceiling underside y6",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lantern suspension rod: thaumium vertical edge size3 at (+x,+z) corner (idx3, Y-parallel edge) chaining lamp at y3 to ceiling underside y6",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lantern suspension rod: thaumium vertical edge size3 at (+x,+z) corner (idx3, Y-parallel edge) chaining lamp at y3 to ceiling underside y6",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lantern suspension rod: thaumium vertical edge size3 at (-x,+z) corner (idx2, Y-parallel edge) chaining lamp at y3 to ceiling underside y6",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "lantern suspension rod: thaumium vertical edge size3 at (-x,+z) corner (idx2, Y-parallel edge) chaining lamp at y3 to ceiling underside y6",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pilaster base block: thaumium lower corners size4 facing pilaster (6,6), sitting on y0 skirting toe and merging pilaster shaft into skirting board line",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pilaster base block: thaumium lower corners size4 facing pilaster (-3,7), sitting on y0 skirting toe and merging pilaster shaft into skirting board line",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pilaster base block: thaumium lower corners size4 facing pilaster (0,-9), sitting on y0 skirting toe and merging pilaster shaft into skirting board line",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot3 (+z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot3 (+z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot3 (+z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot3 (+z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot3 (+z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 9,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot3 (+z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot2 (-z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot2 (-z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot2 (-z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot2 (-z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -8,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot2 (-z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot2 (-z outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot5 (+x outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 9,
+   "role": "RG1 thin isolation panel replacing full cray@9 block: face size2 slot5 (+x outer face) opaque panel by window glass; rest of RG1 cell air (cable cavity volume freed)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 9
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -2,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case ISO, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on Ztones:tile.agonBlock@7 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Ztones:tile.agonBlock",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Ztones:tile.agonBlock",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Ztones:tile.agonBlock",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Ztones:tile.agonBlock",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case B, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on Ztones:tile.agonBlock@7 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Ztones:tile.agonBlock",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "Ztones:tile.agonBlock",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 3,
+      "reg": "Ztones:tile.agonBlock",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -4,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case D, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 7,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case D, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -5,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case D, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 6,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case E, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -6,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case D, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "layered floor carving (case E, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam etfuturum:smooth_quartz@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 6,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case E, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "layered floor carving (case E, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam etfuturum:smooth_quartz@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 5,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case E, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -7,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case ISO, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "layered floor carving (case E, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam etfuturum:smooth_quartz@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "layered floor carving (case E, flush top y=8/8): face0 size6 substrate slab + exact top-layer tiling, seam minecraft:quartz_block@0 on minecraft:quartz_block@0 substrate - replaces raised face size2 slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
      }
     ]
    }

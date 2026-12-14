@@ -1,7 +1,7 @@
 {
  "room": "04-eldritch-archive",
  "totalBlocks": 1780,
- "microblockParts": 24,
+ "microblockParts": 22,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -16,7 +16,7 @@
    "meta": 0,
    "material": null,
    "display": "Obsidian",
-   "count": 220,
+   "count": 223,
    "stacks": 4
   },
   {
@@ -24,7 +24,7 @@
    "meta": 6,
    "material": null,
    "display": "Obsidian",
-   "count": 212,
+   "count": 214,
    "stacks": 4
   },
   {
@@ -48,15 +48,15 @@
    "meta": 10,
    "material": null,
    "display": "Hempcrete",
-   "count": 74,
-   "stacks": 2
+   "count": 61,
+   "stacks": 1
   },
   {
    "reg": "gregtech:gt.blockgranites",
    "meta": 1,
    "material": null,
    "display": "Black Granite Cobblestone",
-   "count": 59,
+   "count": 47,
    "stacks": 1
   },
   {
@@ -64,7 +64,7 @@
    "meta": 11,
    "material": null,
    "display": "Bookshelf",
-   "count": 30,
+   "count": 28,
    "stacks": 1
   },
   {
@@ -76,6 +76,14 @@
    "stacks": 1
   },
   {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 0,
+   "material": null,
+   "display": "Black Granite",
+   "count": 22,
+   "stacks": 1
+  },
+  {
    "reg": "chisel:hardened_clay_black",
    "meta": 10,
    "material": null,
@@ -84,11 +92,11 @@
    "stacks": 1
   },
   {
-   "reg": "gregtech:gt.blockgranites",
+   "reg": "thaumicbases:voidBlock",
    "meta": 0,
    "material": null,
-   "display": "Black Granite",
-   "count": 21,
+   "display": "Void Metal Block",
+   "count": 22,
    "stacks": 1
   },
   {
@@ -104,7 +112,7 @@
    "meta": 8,
    "material": null,
    "display": "Bookshelf",
-   "count": 18,
+   "count": 17,
    "stacks": 1
   },
   {
@@ -124,27 +132,19 @@
    "stacks": 1
   },
   {
+   "reg": "ForgeMicroblock:chisel_hardened_clay_black",
+   "meta": 10,
+   "material": "microblock cover x2/8 material chisel:hardened_clay_black@10",
+   "display": "ForgeMicroblock:chisel_hardened_clay_black",
+   "count": 10,
+   "stacks": 1
+  },
+  {
    "reg": "Thaumcraft:blockCrystal",
    "meta": 5,
    "material": null,
    "display": "Entropy Crystal Cluster",
    "count": 8,
-   "stacks": 1
-  },
-  {
-   "reg": "ForgeMicroblock:chisel_obsidian",
-   "meta": 3,
-   "material": "microblock cover x2/8 material chisel:obsidian@3",
-   "display": "ForgeMicroblock:chisel_obsidian",
-   "count": 6,
-   "stacks": 1
-  },
-  {
-   "reg": "ForgeMicroblock:chisel_hardened_clay_black",
-   "meta": 10,
-   "material": "microblock cover x2/8 material chisel:hardened_clay_black@10",
-   "display": "ForgeMicroblock:chisel_hardened_clay_black",
-   "count": 6,
    "stacks": 1
   },
   {
@@ -180,14 +180,6 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:minecraft_obsidian",
-   "meta": 0,
-   "material": "microblock cover x2/8 material minecraft:obsidian@0",
-   "display": "ForgeMicroblock:minecraft_obsidian",
-   "count": 3,
-   "stacks": 1
-  },
-  {
    "reg": "ForgeMicroblock:chisel_obsidian",
    "meta": 6,
    "material": "microblock cover x2/8 material chisel:obsidian@6",
@@ -204,6 +196,14 @@
    "stacks": 1
   },
   {
+   "reg": "ForgeMicroblock:chisel_obsidian",
+   "meta": 3,
+   "material": "microblock cover x2/8 material chisel:obsidian@3",
+   "display": "ForgeMicroblock:chisel_obsidian",
+   "count": 2,
+   "stacks": 1
+  },
+  {
    "reg": "OpenBlocks:elevator",
    "meta": 10,
    "material": null,
@@ -216,6 +216,14 @@
    "meta": 0,
    "material": null,
    "display": "Chandelier",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:minecraft_obsidian",
+   "meta": 0,
+   "material": "microblock cover x2/8 material minecraft:obsidian@0",
+   "display": "ForgeMicroblock:minecraft_obsidian",
    "count": 1,
    "stacks": 1
   },

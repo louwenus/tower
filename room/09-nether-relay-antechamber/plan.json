@@ -56,7 +56,7 @@
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
-   "cells": 6
+   "cells": 4
   },
   {
    "name": "niche",
@@ -622,6 +622,15 @@
    "shape": "cube"
   },
   {
+   "x": 2,
+   "y": 0,
+   "z": -6,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
    "x": 3,
    "y": 0,
    "z": -6,
@@ -718,15 +727,6 @@
    "reg": "chisel:nether_brick",
    "meta": 9,
    "role": "floorOuterBand",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -5,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
    "shape": "cube"
   },
   {
@@ -757,13 +757,31 @@
    "shape": "cube"
   },
   {
-   "x": 3,
+   "x": 1,
    "y": 0,
    "z": -5,
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
    "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -5,
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "meta": 0,
+   "role": "underfloorTrapdoor",
+   "shape": "flat",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "minecraft:nether_brick",
+    "meta": 0
+   },
+   "facing": {
+    "dx": 0,
+    "dz": 1
+   }
   },
   {
    "x": 4,
@@ -847,7 +865,7 @@
    "shape": "cube"
   },
   {
-   "x": -3,
+   "x": -5,
    "y": 0,
    "z": -4,
    "reg": "minecraft:nether_brick",
@@ -856,9 +874,261 @@
    "shape": "cube"
   },
   {
-   "x": -2,
+   "x": -4,
    "y": 0,
    "z": -4,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -4,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -4,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -4,
+   "reg": "chisel:nether_brick",
+   "meta": 9,
+   "role": "floorOuterBand",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -4,
+   "reg": "chisel:nether_brick",
+   "meta": 9,
+   "role": "floorOuterBand",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -4,
+   "reg": "chisel:netherrack",
+   "meta": 2,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -3,
+   "reg": "chisel:netherrack",
+   "meta": 2,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -3,
+   "reg": "chisel:netherrack",
+   "meta": 2,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -3,
+   "reg": "chisel:nether_brick",
+   "meta": 9,
+   "role": "floorOuterBand",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -3,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -3,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -3,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -3,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -3,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "ritual outer ring r5-6 chiseled red",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -3,
+   "reg": "chisel:nether_brick",
+   "meta": 9,
+   "role": "floorOuterBand",
+   "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -3,
+   "reg": "chisel:netherrack",
+   "meta": 2,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -3,
+   "reg": "chisel:netherrack",
+   "meta": 2,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -2,
+   "reg": "chisel:netherrack",
+   "meta": 2,
+   "role": "wallBase",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -2,
+   "reg": "chisel:nether_brick",
+   "meta": 9,
+   "role": "floorOuterBand",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -2,
+   "reg": "chisel:nether_brick",
+   "meta": 9,
+   "role": "floorOuterBand",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -2,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -2,
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
@@ -867,280 +1137,28 @@
   {
    "x": -1,
    "y": 0,
-   "z": -4,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
+   "z": -2,
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -2,
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
-   "z": -4,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -4,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -4,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -4,
-   "reg": "chisel:nether_brick",
-   "meta": 9,
-   "role": "floorOuterBand",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": -4,
-   "reg": "chisel:nether_brick",
-   "meta": 9,
-   "role": "floorOuterBand",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 0,
-   "z": -4,
-   "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 0,
-   "z": -3,
-   "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 0,
-   "z": -3,
-   "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 0,
-   "z": -3,
-   "reg": "chisel:nether_brick",
-   "meta": 9,
-   "role": "floorOuterBand",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": -3,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -3,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -3,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -3,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "ritual outer ring r5-6 chiseled red",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": -3,
-   "reg": "chisel:nether_brick",
-   "meta": 9,
-   "role": "floorOuterBand",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 0,
-   "z": -3,
-   "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 0,
-   "z": -3,
-   "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 0,
-   "z": -2,
-   "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 0,
-   "z": -2,
-   "reg": "chisel:nether_brick",
-   "meta": 9,
-   "role": "floorOuterBand",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 0,
-   "z": -2,
-   "reg": "chisel:nether_brick",
-   "meta": 9,
-   "role": "floorOuterBand",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": -2,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -2,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
    "z": -2,
    "reg": "etfuturum:red_netherbrick",
    "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -2,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1243,30 +1261,21 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -2,
    "y": 0,
    "z": -1,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
-   "x": -4,
+   "x": 2,
    "y": 0,
    "z": -1,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -1,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1351,15 +1360,6 @@
    "shape": "cube"
   },
   {
-   "x": -6,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "ritual outer ring r5-6 chiseled red",
-   "shape": "cube"
-  },
-  {
    "x": -5,
    "y": 0,
    "z": 0,
@@ -1375,6 +1375,15 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 0,
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1388,16 +1397,25 @@
    "dye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)"
   },
   {
-   "x": 3,
+   "x": 2,
    "y": 0,
    "z": 0,
    "reg": "etfuturum:red_netherbrick",
    "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 4,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
    "y": 0,
    "z": 0,
    "reg": "minecraft:nether_brick",
@@ -1487,30 +1505,21 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -2,
    "y": 0,
    "z": 1,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
-   "x": -4,
+   "x": 2,
    "y": 0,
    "z": 1,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 1,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1613,21 +1622,39 @@
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 0,
+   "z": 2,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 2,
+   "role": "centreDisc",
+   "shape": "cube"
+  },
+  {
    "x": 1,
    "y": 0,
    "z": 2,
    "reg": "etfuturum:red_netherbrick",
    "meta": 2,
    "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 2,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1730,7 +1757,16 @@
    "shape": "cube"
   },
   {
-   "x": -3,
+   "x": -5,
+   "y": 0,
+   "z": 3,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
    "y": 0,
    "z": 3,
    "reg": "minecraft:nether_brick",
@@ -1748,25 +1784,7 @@
    "shape": "cube"
   },
   {
-   "x": -1,
-   "y": 0,
-   "z": 3,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 3,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
+   "x": 2,
    "y": 0,
    "z": 3,
    "reg": "minecraft:nether_brick",
@@ -1883,43 +1901,7 @@
    "shape": "cube"
   },
   {
-   "x": -3,
-   "y": 0,
-   "z": 4,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 4,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 4,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
    "x": 0,
-   "y": 0,
-   "z": 4,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
    "y": 0,
    "z": 4,
    "reg": "minecraft:nether_brick",
@@ -2027,15 +2009,6 @@
    "shape": "cube"
   },
   {
-   "x": -3,
-   "y": 0,
-   "z": 5,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "ritual outer ring r5-6 chiseled red",
-   "shape": "cube"
-  },
-  {
    "x": -2,
    "y": 0,
    "z": 5,
@@ -2063,7 +2036,16 @@
    "shape": "cube"
   },
   {
-   "x": 3,
+   "x": 1,
+   "y": 0,
+   "z": 5,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
    "y": 0,
    "z": 5,
    "reg": "minecraft:nether_brick",
@@ -2207,6 +2189,15 @@
    "shape": "cube"
   },
   {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
    "x": 3,
    "y": 0,
    "z": 6,
@@ -3065,28 +3056,19 @@
    "x": 1,
    "y": 1,
    "z": -8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "pitFrame",
+   "reg": "chisel:netherrack",
+   "meta": 2,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 1,
    "z": -8,
-   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "etfuturum:red_netherbrick",
-    "meta": 0
-   },
-   "facing": {
-    "dx": 0,
-    "dz": 1
-   }
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "pitFrame",
+   "shape": "cube"
   },
   {
    "x": 3,
@@ -4568,19 +4550,10 @@
    "x": 2,
    "y": 2,
    "z": -8,
-   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
-   "meta": 0,
-   "role": "cablePitDoor",
-   "shape": "thin",
-   "textureViaMaterial": true,
-   "material": {
-    "reg": "etfuturum:red_netherbrick",
-    "meta": 0
-   },
-   "facing": {
-    "dx": 0,
-    "dz": 1
-   }
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "pitFrame",
+   "shape": "cube"
   },
   {
    "x": 3,
@@ -16177,102 +16150,6 @@
    }
   },
   {
-   "x": 4,
-   "y": 2,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "brazier cage bars around niche core at (4,7) y2 angle 60deg",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "brazier cage bars around niche core at (4,7) y3 angle 60deg",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": -6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "brazier cage bars around niche core at (-4,-7) y2 angle 240d",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": -6,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "brazier cage bars around niche core at (-4,-7) y3 angle 240d",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
    "x": 3,
    "y": 4,
    "z": -6,
@@ -17482,486 +17359,6 @@
   },
   {
    "x": 3,
-   "y": 2,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (4,7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (4,7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (4,7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (4,7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (4,7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (4,7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": -7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
    "y": 4,
    "z": -8,
    "reg": "etfuturum:magma",
@@ -18021,12 +17418,12 @@
    }
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 0,
-   "z": -4,
+   "z": 0,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case D: size6 face0 substrate slab + exact top-layer tiling); TIP",
    "part": {
     "type": "parts",
     "parts": [
@@ -18035,13 +17432,6 @@
       "size": 6,
       "idx": 0,
       "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
      {
@@ -18054,21 +17444,21 @@
      {
       "kind": "corner",
       "size": 4,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
       "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
       "reg": "minecraft:nether_brick",
       "meta": 0
      }
@@ -18078,367 +17468,10 @@
   {
    "x": -5,
    "y": 0,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": -4,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": -2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 0,
    "z": -1,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -18474,67 +17507,115 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
       "reg": "minecraft:nether_brick",
       "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
      }
     ]
    }
   },
   {
-   "x": -3,
+   "x": -5,
    "y": 0,
    "z": 1,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -18578,711 +17659,59 @@
   },
   {
    "x": -3,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -4,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 3,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
    "y": 0,
    "z": -5,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); TIP",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case C: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19297,6 +17726,47 @@
       "kind": "edge",
       "size": 2,
       "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -19317,34 +17787,20 @@
      {
       "kind": "corner",
       "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
       "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      }
     ]
    }
   },
   {
-   "x": 1,
+   "x": -3,
    "y": 0,
    "z": -2,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); obsidian knot stud replaces centre-facing quadrant",
    "part": {
     "type": "parts",
     "parts": [
@@ -19353,33 +17809,26 @@
       "size": 6,
       "idx": 0,
       "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
+      "reg": "minecraft:obsidian",
       "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -19387,26 +17836,19 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      }
     ]
    }
   },
   {
-   "x": 1,
+   "x": -3,
    "y": 0,
-   "z": 1,
+   "z": -1,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19418,9 +17860,9 @@
       "meta": 0
      },
      {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -19441,7 +17883,809 @@
      {
       "kind": "corner",
       "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 0,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); obsidian knot stud replaces centre-facing quadrant",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case C: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); TIP",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); obsidian knot stud replaces centre-facing quadrant",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); obsidian knot stud replaces centre-facing quadrant",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -19451,12 +18695,101 @@
       "idx": 1,
       "reg": "minecraft:nether_brick",
       "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
       "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      }
     ]
@@ -19468,55 +18801,7 @@
    "z": 4,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 5,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19553,102 +18838,6 @@
       "size": 4,
       "idx": 1,
       "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -6,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -5,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case C: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
       "meta": 0
      }
     ]
@@ -19660,7 +18849,7 @@
    "z": -4,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19672,8 +18861,8 @@
       "meta": 0
      },
      {
-      "kind": "edge",
-      "size": 2,
+      "kind": "corner",
+      "size": 4,
       "idx": 7,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
@@ -19681,48 +18870,7 @@
      {
       "kind": "corner",
       "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 3,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
+      "idx": 5,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -19735,16 +18883,9 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
       "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 3,
-      "reg": "minecraft:nether_brick",
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      }
     ]
@@ -19756,7 +18897,7 @@
    "z": -2,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19785,7 +18926,7 @@
       "kind": "corner",
       "size": 4,
       "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
+      "reg": "minecraft:nether_brick",
       "meta": 0
      },
      {
@@ -19793,164 +18934,6 @@
       "size": 4,
       "idx": 1,
       "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case C: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
       "meta": 0
      }
     ]
@@ -19962,7 +18945,7 @@
    "z": 2,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -19974,16 +18957,9 @@
       "meta": 0
      },
      {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
       "kind": "corner",
       "size": 4,
-      "idx": 1,
+      "idx": 7,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -19996,47 +18972,6 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
       "size": 4,
       "idx": 3,
       "reg": "etfuturum:smooth_quartz",
@@ -20044,15 +18979,8 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
       "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 3,
       "reg": "minecraft:nether_brick",
       "meta": 0
      }
@@ -20065,7 +18993,7 @@
    "z": 4,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -20108,12 +19036,12 @@
    }
   },
   {
-   "x": 2,
+   "x": 3,
    "y": 0,
-   "z": 5,
+   "z": -5,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); TIP",
    "part": {
     "type": "parts",
     "parts": [
@@ -20135,7 +19063,7 @@
       "kind": "corner",
       "size": 4,
       "idx": 5,
-      "reg": "etfuturum:smooth_quartz",
+      "reg": "minecraft:nether_brick",
       "meta": 0
      },
      {
@@ -20149,19 +19077,19 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
+      "reg": "minecraft:nether_brick",
       "meta": 0
      }
     ]
    }
   },
   {
-   "x": 2,
+   "x": 3,
    "y": 0,
-   "z": 6,
+   "z": -4,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case C: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -20175,7 +19103,62 @@
      {
       "kind": "edge",
       "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
       "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -20185,11 +19168,45 @@
       "idx": 1,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); obsidian knot stud replaces centre-facing quadrant",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "minecraft:obsidian",
       "meta": 0
      },
@@ -20197,14 +19214,7 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 3,
-      "reg": "minecraft:nether_brick",
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      }
     ]
@@ -20216,7 +19226,7 @@
    "z": -1,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -20225,123 +19235,6 @@
       "size": 6,
       "idx": 0,
       "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "etfuturum:smooth_quartz",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
      {
@@ -20354,27 +19247,226 @@
      {
       "kind": "corner",
       "size": 4,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      }
     ]
    }
   },
   {
-   "x": 4,
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
    "y": 0,
    "z": 1,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); obsidian knot stud replaces centre-facing quadrant",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case C: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -20393,9 +19485,9 @@
       "meta": 0
      },
      {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -20405,12 +19497,149 @@
       "idx": 1,
       "reg": "minecraft:nether_brick",
       "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling); TIP",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 5,
+      "size": 4,
+      "idx": 7,
       "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      }
     ]
@@ -20419,10 +19648,10 @@
   {
    "x": 5,
    "y": 0,
-   "z": 0,
+   "z": -1,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case E-thinned strip mode: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
    "part": {
     "type": "parts",
     "parts": [
@@ -20434,9 +19663,23 @@
       "meta": 0
      },
      {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -20444,6 +19687,40 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass3 hexagram chord carving (layered carving, case E: size6 face0 substrate slab + exact top-layer tiling)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
@@ -20456,16 +19733,9 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
       "size": 4,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      }
     ]
@@ -20477,7 +19747,7 @@
    "z": 0,
    "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pass2 thin-carved pentagram chord (layered carving v4, case A: base slab + exact top-layer tiling)",
+   "role": "pass3 hexagram chord carving (layered carving, case D: size6 face0 substrate slab + exact top-layer tiling); TIP",
    "part": {
     "type": "parts",
     "parts": [
@@ -20489,43 +19759,43 @@
       "meta": 0
      },
      {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "etfuturum:smooth_quartz",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
       "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 6,
-      "idx": 5,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 7,
-      "reg": "minecraft:obsidian",
+      "reg": "etfuturum:smooth_quartz",
       "meta": 0
      }
     ]
    }
   },
   {
-   "x": -1,
+   "x": 1,
    "y": 0,
-   "z": -1,
+   "z": 0,
    "reg": "minecraft:obsidian",
    "meta": 0,
-   "role": "pass2 elevator ring stud (thin carve)",
+   "role": "pass3 elevator medallion ring stud (layered carving, isolated-cell quadrant tiling: stud quadrant toward elevator)",
    "part": {
     "type": "parts",
     "parts": [
@@ -20537,16 +19807,30 @@
       "meta": 0
      },
      {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
       "reg": "minecraft:nether_brick",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 2,
-      "idx": 7,
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "minecraft:obsidian",
       "meta": 0
      }
@@ -20559,7 +19843,7 @@
    "z": 0,
    "reg": "minecraft:obsidian",
    "meta": 0,
-   "role": "pass2 elevator ring stud (thin carve)",
+   "role": "pass3 elevator medallion ring stud (layered carving, isolated-cell quadrant tiling: stud quadrant toward elevator)",
    "part": {
     "type": "parts",
     "parts": [
@@ -20571,17 +19855,223 @@
       "meta": 0
      },
      {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
       "reg": "minecraft:nether_brick",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 2,
-      "idx": 7,
+      "size": 4,
+      "idx": 5,
       "reg": "minecraft:obsidian",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass3 elevator medallion ring stud (layered carving, isolated-cell quadrant tiling: stud quadrant toward elevator)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass3 elevator medallion ring stud (layered carving, isolated-cell quadrant tiling: stud quadrant toward elevator)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass3 elevator medallion ring stud (layered carving, isolated-cell quadrant tiling: stud quadrant toward elevator)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass3 elevator medallion ring stud (layered carving, isolated-cell quadrant tiling: stud quadrant toward elevator)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
       "meta": 0
      }
     ]
@@ -20593,7 +20083,7 @@
    "z": 1,
    "reg": "minecraft:obsidian",
    "meta": 0,
-   "role": "pass2 elevator ring stud (thin carve)",
+   "role": "pass3 elevator medallion ring stud (layered carving, isolated-cell quadrant tiling: stud quadrant toward elevator)",
    "part": {
     "type": "parts",
     "parts": [
@@ -20605,29 +20095,43 @@
       "meta": 0
      },
      {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
       "reg": "minecraft:nether_brick",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 2,
+      "size": 4,
       "idx": 5,
       "reg": "minecraft:obsidian",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
       "meta": 0
      }
     ]
    }
   },
   {
-   "x": 0,
+   "x": -1,
    "y": 0,
    "z": -1,
    "reg": "minecraft:obsidian",
    "meta": 0,
-   "role": "pass2 elevator ring stud (thin carve)",
+   "role": "pass3 elevator medallion ring stud (layered carving, isolated-cell quadrant tiling: stud quadrant toward elevator)",
    "part": {
     "type": "parts",
     "parts": [
@@ -20639,120 +20143,728 @@
       "meta": 0
      },
      {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
       "kind": "corner",
-      "size": 2,
+      "size": 4,
       "idx": 7,
       "reg": "minecraft:obsidian",
       "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 1,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pass2 elevator ring stud (thin carve)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 2,
+      "size": 4,
       "idx": 5,
-      "reg": "minecraft:obsidian",
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
       "meta": 0
      }
     ]
    }
   },
   {
-   "x": 1,
-   "y": 0,
-   "z": -1,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pass2 elevator ring stud (thin carve)",
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pass3 thaumium brazier cage post pair on niche core cell (centre-facing edge corners), replaces offset single-corner notch; angle 60deg",
    "part": {
     "type": "parts",
     "parts": [
      {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
      },
      {
       "kind": "corner",
-      "size": 2,
-      "idx": 3,
-      "reg": "minecraft:obsidian",
-      "meta": 0
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
      }
     ]
    }
   },
   {
-   "x": 1,
-   "y": 0,
-   "z": 0,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pass2 elevator ring stud (thin carve)",
+   "x": 4,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pass3 thaumium brazier cage post pair on niche core cell (centre-facing edge corners), replaces offset single-corner notch; angle 60deg",
    "part": {
     "type": "parts",
     "parts": [
      {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
-      "reg": "minecraft:nether_brick",
-      "meta": 0
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
      },
      {
       "kind": "corner",
-      "size": 2,
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pass3 thaumium brazier cage post pair on niche core cell (centre-facing edge corners), replaces offset single-corner notch; angle 240deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 3,
-      "reg": "minecraft:obsidian",
-      "meta": 0
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pass3 thaumium brazier cage post pair on niche core cell (centre-facing edge corners), replaces offset single-corner notch; angle 240deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pass3 thaumium brazier cage post pair on niche core cell (centre-facing edge corners), replaces offset single-corner notch; angle 159deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pass3 thaumium brazier cage post pair on niche core cell (centre-facing edge corners), replaces offset single-corner notch; angle 159deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pass3 thaumium brazier cage post pair on niche core cell (centre-facing edge corners), replaces offset single-corner notch; angle 339deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "role": "pass3 thaumium brazier cage post pair on niche core cell (centre-facing edge corners), replaces offset single-corner notch; angle 339deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3) - pass3 alignment fix: top-corner post (idx+1) instead of bottom-corner notch",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
      }
     ]
    }

@@ -293,44 +293,58 @@
     }
    },
    {
-    "x": -2,
-    "y": 0,
-    "z": -2,
-    "material": "minecraft:quartz_block@0",
+    "x": -15,
+    "y": 1,
+    "z": 6,
+    "material": "Thaumcraft:blockCosmeticSolid@4",
     "part": {
      "type": "parts",
      "parts": [
       {
-       "kind": "face",
+       "kind": "corner",
+       "size": 6,
+       "idx": 0,
+       "reg": "Thaumcraft:blockCosmeticSolid",
+       "meta": 4
+      },
+      {
+       "kind": "corner",
        "size": 2,
        "idx": 1,
-       "reg": "minecraft:quartz_block",
-       "meta": 0
+       "reg": "gregtech:gt.blockmetal1",
+       "meta": 15
       }
      ]
     }
    },
    {
-    "x": 2,
-    "y": 0,
-    "z": 2,
-    "material": "minecraft:quartz_block@0",
+    "x": -15,
+    "y": 1,
+    "z": 7,
+    "material": "Thaumcraft:blockCosmeticSolid@4",
     "part": {
      "type": "parts",
      "parts": [
       {
-       "kind": "face",
+       "kind": "corner",
+       "size": 6,
+       "idx": 2,
+       "reg": "Thaumcraft:blockCosmeticSolid",
+       "meta": 4
+      },
+      {
+       "kind": "corner",
        "size": 2,
-       "idx": 1,
-       "reg": "minecraft:quartz_block",
-       "meta": 0
+       "idx": 3,
+       "reg": "gregtech:gt.blockmetal1",
+       "meta": 15
       }
      ]
     }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 197,
+  "microExportedAsCorners": 206,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

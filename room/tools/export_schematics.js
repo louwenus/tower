@@ -104,7 +104,7 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   for (const b of plan.blocks) {
     const sx = b.x - X0, sy = b.y - Y0, sz = b.z - Z0;
     if (isHatch(b)) {
-      T.setCarpenterHatch(res0, sx, sy, sz, { material: b.material, type: 'panel', facing: dirName(b.facing) });
+      T.setCarpenterHatch(res0, sx, sy, sz, { material: b.material, type: 'panel', facing: dirName(b.facing), high: true });
       occupied.add(idx(b.x, b.y, b.z));
     } else if (isDoor(b)) {
       const k = b.x + ',' + b.z;

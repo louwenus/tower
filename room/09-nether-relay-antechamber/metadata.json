@@ -310,7 +310,7 @@
  "lightingAudit": {
   "minLightAnyAir": 0,
   "minLightSpawnable": 0,
-  "spawnableDarkCells": 102,
+  "spawnableDarkCells": 99,
   "darkSample": [
    [
     0,
@@ -355,6 +355,12 @@
     6
    ],
    [
+    2,
+    1,
+    -6,
+    5
+   ],
+   [
     3,
     1,
     -6,
@@ -377,12 +383,6 @@
     1,
     -5,
     6
-   ],
-   [
-    3,
-    1,
-    -5,
-    5
    ]
   ],
   "chandelier": {
@@ -428,8 +428,8 @@
   ]
  },
  "counts": {
-  "blocks": 1718,
-  "microblockParts": 171,
+  "blocks": 1716,
+  "microblockParts": 177,
   "gtPipes": 0,
   "openings": [
    {
@@ -466,7 +466,7 @@
     "widthCells": 2,
     "yLo": 1,
     "yHi": 2,
-    "cells": 6
+    "cells": 4
    },
    {
     "name": "niche",

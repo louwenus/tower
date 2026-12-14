@@ -47,16 +47,7 @@
    "widthCells": 1,
    "yLo": 1,
    "yHi": 2,
-   "cells": 4
-  },
-  {
-   "name": "niche",
-   "relAngleDeg": 285,
-   "angleDeg": 285,
-   "widthCells": 2,
-   "yLo": 2,
-   "yHi": 4,
-   "cells": 9
+   "cells": 2
   }
  ],
  "noBuildSpokes": [
@@ -3875,9 +3866,9 @@
    "x": 7,
    "y": 1,
    "z": -4,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "pitFrame",
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -4538,6 +4529,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 1,
+   "z": 8,
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "south wall restore: (0,8) y1 wallLower (column was AIR in plan - slit punch)",
+   "shape": "cube"
+  },
+  {
    "x": 1,
    "y": 1,
    "z": 8,
@@ -4970,15 +4970,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 2,
-   "z": -10,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "nicheBack",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 2,
    "z": -10,
@@ -5057,15 +5048,6 @@
    "reg": "Natura:Natura.bookshelf",
    "meta": 11,
    "role": "bookshelfBay",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": -9,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "nicheBack",
    "shape": "cube"
   },
   {
@@ -6113,6 +6095,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 2,
+   "z": 8,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 0,
+   "role": "south wall restore: (0,8) y2 wallY2 flat black granite",
+   "shape": "cube"
+  },
+  {
    "x": 1,
    "y": 2,
    "z": 8,
@@ -6500,15 +6491,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 3,
-   "z": -10,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "nicheBack",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 3,
    "z": -10,
@@ -6590,15 +6572,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 3,
-   "z": -9,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "nicheBack",
-   "shape": "cube"
-  },
-  {
    "x": 5,
    "y": 3,
    "z": -9,
@@ -6674,18 +6647,18 @@
    "x": 1,
    "y": 3,
    "z": -8,
-   "reg": "Natura:Natura.bookshelf",
-   "meta": 11,
-   "role": "bookshelfBay",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal shelf end-cap bracket on top shelf row (replaces bookshelf cell at bay end column)",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 3,
    "z": -8,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)",
    "shape": "cube"
   },
   {
@@ -6755,9 +6728,9 @@
    "x": -3,
    "y": 3,
    "z": -7,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)",
    "shape": "cube"
   },
   {
@@ -6890,9 +6863,9 @@
    "x": -6,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)",
    "shape": "cube"
   },
   {
@@ -6998,9 +6971,9 @@
    "x": -8,
    "y": 3,
    "z": -3,
-   "reg": "Natura:Natura.bookshelf",
-   "meta": 11,
-   "role": "bookshelfBay",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal shelf end-cap bracket on top shelf row (replaces bookshelf cell at bay end column)",
    "shape": "cube"
   },
   {
@@ -7061,9 +7034,9 @@
    "x": -8,
    "y": 3,
    "z": -2,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)",
    "shape": "cube"
   },
   {
@@ -7322,9 +7295,9 @@
    "x": 7,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)",
    "shape": "cube"
   },
   {
@@ -7376,9 +7349,9 @@
    "x": 7,
    "y": 3,
    "z": 4,
-   "reg": "Natura:Natura.bookshelf",
-   "meta": 8,
-   "role": "bookshelfBay",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal shelf end-cap bracket on top shelf row (replaces bookshelf cell at bay end column)",
    "shape": "cube"
   },
   {
@@ -7601,9 +7574,9 @@
    "x": 4,
    "y": 3,
    "z": 7,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)",
    "shape": "cube"
   },
   {
@@ -7801,7 +7774,7 @@
    "z": 9,
    "reg": "chisel:obsidian",
    "meta": 7,
-   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)",
+   "role": "sealedBacking: full opaque block behind shutter at RG2 outer (0,9) y3 - blocks daylight shaft (precedence over window punch)",
    "shape": "cube"
   },
   {
@@ -7810,7 +7783,7 @@
    "z": 9,
    "reg": "chisel:hardened_clay_black",
    "meta": 10,
-   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)",
+   "role": "sealedBacking: full opaque block at (1,9) y3 (83deg radial) - blocks daylight shaft",
    "shape": "cube"
   },
   {
@@ -8066,15 +8039,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 4,
-   "z": -10,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "nicheBack",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 4,
    "z": -10,
@@ -8156,12 +8120,12 @@
    "shape": "cube"
   },
   {
-   "x": 2,
+   "x": 1,
    "y": 4,
    "z": -9,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 1,
-   "role": "nicheBack",
+   "reg": "chisel:hempcrete",
+   "meta": 10,
+   "role": "RELOCATED nicheLintel panel: cornice-row panel restored at (1,-9) y4 (was floating at y5)",
    "shape": "cube"
   },
   {
@@ -8231,9 +8195,27 @@
    "x": -1,
    "y": 4,
    "z": -8,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
@@ -8242,7 +8224,7 @@
    "z": -8,
    "reg": "chisel:hempcrete",
    "meta": 10,
-   "role": "nicheJamb",
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -8285,9 +8267,9 @@
    "x": -5,
    "y": 4,
    "z": -7,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
@@ -8303,9 +8285,9 @@
    "x": -3,
    "y": 4,
    "z": -7,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
@@ -8314,7 +8296,7 @@
    "z": -7,
    "reg": "chisel:hempcrete",
    "meta": 10,
-   "role": "nicheJamb",
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
@@ -8438,18 +8420,18 @@
    "x": -7,
    "y": 4,
    "z": -5,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 4,
    "z": -5,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
@@ -8555,9 +8537,9 @@
    "x": -8,
    "y": 4,
    "z": -3,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
@@ -8681,9 +8663,9 @@
    "x": -8,
    "y": 4,
    "z": -1,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
@@ -8897,9 +8879,9 @@
    "x": 7,
    "y": 4,
    "z": 3,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
@@ -9014,9 +8996,9 @@
    "x": 7,
    "y": 4,
    "z": 5,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
@@ -9167,18 +9149,18 @@
    "x": 4,
    "y": 4,
    "z": 7,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 4,
    "z": 7,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "wallTrim",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)",
    "shape": "cube"
   },
   {
@@ -9331,7 +9313,7 @@
    "z": 9,
    "reg": "chisel:hempcrete",
    "meta": 10,
-   "role": "wallTrim",
+   "role": "sealedBacking + cornice: full block at (0,9) y4 behind shutter, DO NOT punch for window",
    "shape": "cube"
   },
   {
@@ -9340,7 +9322,7 @@
    "z": 9,
    "reg": "chisel:hempcrete",
    "meta": 10,
-   "role": "wallTrim",
+   "role": "sealedBacking + cornice: full block at (1,9) y4 (83deg radial), DO NOT punch for window",
    "shape": "cube"
   },
   {
@@ -9716,9 +9698,9 @@
    "x": 1,
    "y": 5,
    "z": -9,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "nicheLintel",
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "y5 frieze restored after lintel relocation (wallUpper material)",
    "shape": "cube"
   },
   {
@@ -9815,9 +9797,9 @@
    "x": 2,
    "y": 5,
    "z": -8,
-   "reg": "chisel:hempcrete",
-   "meta": 10,
-   "role": "nicheLintel",
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "y5 frieze restored after lintel relocation (wallUpper material)",
    "shape": "cube"
   },
   {
@@ -10763,6 +10745,15 @@
    "reg": "minecraft:obsidian",
    "meta": 0,
    "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 8,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "south wall restore: (0,8) y5 frieze",
    "shape": "cube"
   },
   {
@@ -16114,27 +16105,6 @@
  ],
  "microblocks": [
   {
-   "x": 0,
-   "y": 2,
-   "z": 8,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    },
-    "against": [
-     1,
-     2,
-     8
-    ]
-   }
-  },
-  {
    "x": 2,
    "y": 2,
    "z": 7,
@@ -16152,27 +16122,6 @@
      2,
      2,
      8
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": 8,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    },
-    "against": [
-     0,
-     2,
-     9
     ]
    }
   },
@@ -16208,26 +16157,6 @@
   },
   {
    "x": -7,
-   "y": 3,
-   "z": -2,
-   "reg": "chisel:obsidian",
-   "meta": 3,
-   "role": "pilaster capital cover at interior cell of pilaster (-8,-2) y3 - replaces TC@1 capital micro, chisel micro verified",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "chisel:obsidian",
-      "meta": 3
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
    "y": 1,
    "z": -2,
    "reg": "chisel:hardened_clay_black",
@@ -16242,26 +16171,6 @@
       "idx": 5,
       "reg": "chisel:hardened_clay_black",
       "meta": 10
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -5,
-   "reg": "chisel:obsidian",
-   "meta": 3,
-   "role": "pilaster capital cover at interior cell of pilaster (-6,-5) y3 - replaces TC@1 capital micro, chisel micro verified",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "chisel:obsidian",
-      "meta": 3
      }
     ]
    }
@@ -16288,26 +16197,6 @@
   },
   {
    "x": -3,
-   "y": 3,
-   "z": -6,
-   "reg": "chisel:obsidian",
-   "meta": 3,
-   "role": "pilaster capital cover at interior cell of pilaster (-3,-7) y3 - replaces TC@1 capital micro, chisel micro verified",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "chisel:obsidian",
-      "meta": 3
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
    "y": 1,
    "z": -6,
    "reg": "chisel:hardened_clay_black",
@@ -16322,26 +16211,6 @@
       "idx": 3,
       "reg": "chisel:hardened_clay_black",
       "meta": 10
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": -7,
-   "reg": "chisel:obsidian",
-   "meta": 3,
-   "role": "pilaster capital cover at interior cell of pilaster (2,-8) y3 - replaces TC@1 capital micro, chisel micro verified",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "chisel:obsidian",
-      "meta": 3
      }
     ]
    }
@@ -16665,6 +16534,86 @@
       "idx": 3,
       "reg": "chisel:obsidian",
       "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "SLIT SHUTTER panel just inside glass: 7/8-thick FMP face plate (max legal face size) on room-facing (north) face of RG2 inner cell (0,8) y3 - bookshelf-toned dark shutter, blocks exterior view; non-emissive, light-blocking delegated to backing block at (0,9)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 7,
+      "idx": 2,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 8,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "SLIT SHUTTER panel (0,8) y4 - upper half of sealed slit, same construction",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 7,
+      "idx": 2,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 8,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "SLIT SHUTTER panel (1,8) y3 - 83deg radial companion cell, full-face north plate (idx2 = -z face, confirmed against existing sill micro (1,3,7) idx2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 7,
+      "idx": 2,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 8,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "SLIT SHUTTER panel (1,8) y4 - upper half, same construction",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 7,
+      "idx": 2,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
      }
     ]
    }

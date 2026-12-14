@@ -1,7 +1,7 @@
 {
  "room": "12-tallow-ossuary",
- "totalBlocks": 1808,
- "microblockParts": 115,
+ "totalBlocks": 1810,
+ "microblockParts": 118,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -16,7 +16,7 @@
    "meta": 11,
    "material": null,
    "display": "Ancient Stone",
-   "count": 301,
+   "count": 291,
    "stacks": 5
   },
   {
@@ -24,7 +24,7 @@
    "meta": 12,
    "material": null,
    "display": "Ancient Rock",
-   "count": 227,
+   "count": 225,
    "stacks": 4
   },
   {
@@ -32,7 +32,7 @@
    "meta": 5,
    "material": null,
    "display": "Tallow Block",
-   "count": 180,
+   "count": 170,
    "stacks": 3
   },
   {
@@ -56,7 +56,7 @@
    "meta": 4,
    "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
    "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "count": 35,
+   "count": 44,
    "stacks": 1
   },
   {
@@ -68,10 +68,10 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "meta": 5,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@5",
-   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 14,
+   "material": null,
+   "display": "Crusted Stone",
    "count": 24,
    "stacks": 1
   },
@@ -81,6 +81,14 @@
    "material": null,
    "display": "Ancient Stone Pedestal",
    "count": 19,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "meta": 5,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@5",
+   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "count": 18,
    "stacks": 1
   },
   {
@@ -100,18 +108,18 @@
    "stacks": 1
   },
   {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 14,
-   "material": null,
-   "display": "Crusted Stone",
-   "count": 10,
-   "stacks": 1
-  },
-  {
    "reg": "Thaumcraft:blockCandle",
    "meta": 0,
    "material": null,
    "display": "White Tallow Candle",
+   "count": 12,
+   "stacks": 1
+  },
+  {
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "material": null,
+   "display": "Bone Block",
    "count": 10,
    "stacks": 1
   },
@@ -140,14 +148,6 @@
    "stacks": 1
   },
   {
-   "reg": "CarpentersBlocks:blockCarpentersDoor",
-   "meta": 0,
-   "material": "cablePitDoor copies Thaumcraft:blockCosmeticSolid@4",
-   "display": "Carpenter's Door",
-   "count": 6,
-   "stacks": 1
-  },
-  {
    "reg": "minecraft:leaves",
    "meta": 0,
    "material": null,
@@ -169,6 +169,14 @@
    "material": "microblock cover x2/8 material chisel:boneBlock@0",
    "display": "ForgeMicroblock:chisel_boneBlock",
    "count": 5,
+   "stacks": 1
+  },
+  {
+   "reg": "CarpentersBlocks:blockCarpentersDoor",
+   "meta": 0,
+   "material": "cablePitDoor copies Thaumcraft:blockCosmeticSolid@4",
+   "display": "Carpenter's Door",
+   "count": 4,
    "stacks": 1
   },
   {

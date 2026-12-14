@@ -1,7 +1,7 @@
 {
  "room": "13-mv-grid",
- "totalBlocks": 1807,
- "microblockParts": 54,
+ "totalBlocks": 1836,
+ "microblockParts": 30,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -16,63 +16,39 @@
    "meta": 5,
    "material": null,
    "display": "Polished Basalt",
-   "count": 465,
-   "stacks": 8
+   "count": 419,
+   "stacks": 7
   },
   {
    "reg": "gregtech:gt.blockcasings2",
    "meta": 0,
    "material": null,
    "display": "Solid Steel Machine Casing",
-   "count": 172,
-   "stacks": 3
+   "count": 234,
+   "stacks": 4
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "material": null,
+   "display": "Steel Pipe Casing",
+   "count": 69,
+   "stacks": 2
   },
   {
    "reg": "minecraft:quartz_block",
    "meta": 1,
    "material": null,
    "display": "Chiseled Quartz Block",
-   "count": 106,
+   "count": 65,
    "stacks": 2
-  },
-  {
-   "reg": "ForgeMicroblock:gregtech_gt.blockmetal6",
-   "meta": 13,
-   "material": "microblock cover x2/8 material gregtech:gt.blockmetal6@13",
-   "display": "ForgeMicroblock:gregtech_gt.blockmetal6",
-   "count": 42,
-   "stacks": 1
-  },
-  {
-   "reg": "chisel:laboratoryblock",
-   "meta": 11,
-   "material": null,
-   "display": "Laboratory Block",
-   "count": 40,
-   "stacks": 1
-  },
-  {
-   "reg": "gregtech:gt.blocktintedglass",
-   "meta": 1,
-   "material": null,
-   "display": "Tinted Industrial Glass (Light Gray)",
-   "count": 30,
-   "stacks": 1
   },
   {
    "reg": "gregtech:gt.blockmetal6",
    "meta": 13,
    "material": null,
    "display": "Block of Steel",
-   "count": 29,
-   "stacks": 1
-  },
-  {
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
-   "material": null,
-   "display": "MV Machine Casing",
-   "count": 28,
+   "count": 33,
    "stacks": 1
   },
   {
@@ -84,11 +60,51 @@
    "stacks": 1
   },
   {
-   "reg": "chisel:laboratoryblock",
-   "meta": 12,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
    "material": null,
-   "display": "Laboratory Block",
-   "count": 23,
+   "display": "MV Machine Casing",
+   "count": 26,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blocktintedglass",
+   "meta": 1,
+   "material": null,
+   "display": "Tinted Industrial Glass (Light Gray)",
+   "count": 24,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "material": null,
+   "display": "Steel Gear Box Casing",
+   "count": 20,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "material": null,
+   "display": "Long Distance Item Pipeline Pipe",
+   "count": 19,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:gregtech_gt.blockmetal6",
+   "meta": 13,
+   "material": "microblock cover x2/8 material gregtech:gt.blockmetal6@13",
+   "display": "ForgeMicroblock:gregtech_gt.blockmetal6",
+   "count": 18,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "material": null,
+   "display": "HV Machine Casing",
+   "count": 16,
    "stacks": 1
   },
   {
@@ -124,14 +140,6 @@
    "stacks": 1
   },
   {
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 13,
-   "material": null,
-   "display": "Steel Pipe Casing",
-   "count": 6,
-   "stacks": 1
-  },
-  {
    "reg": "gregtech:gt.blockcasings3",
    "meta": 10,
    "material": null,
@@ -148,6 +156,14 @@
    "stacks": 1
   },
   {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 7,
+   "material": null,
+   "display": "Data Drive Machine Casing",
+   "count": 4,
+   "stacks": 1
+  },
+  {
    "reg": "minecraft:leaves",
    "meta": 0,
    "material": null,
@@ -160,14 +176,6 @@
    "meta": 11,
    "material": null,
    "display": "Motor Machine Casing",
-   "count": 2,
-   "stacks": 1
-  },
-  {
-   "reg": "chisel:laboratoryblock",
-   "meta": 4,
-   "material": null,
-   "display": "Laboratory Block",
    "count": 2,
    "stacks": 1
   },
@@ -200,6 +208,14 @@
    "meta": 4,
    "material": null,
    "display": "MV-Transformer",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "chisel:laboratoryblock",
+   "meta": 11,
+   "material": null,
+   "display": "Laboratory Block",
    "count": 1,
    "stacks": 1
   },

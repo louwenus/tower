@@ -212,27 +212,6 @@
     ]
    },
    {
-    "x": -8,
-    "y": 1,
-    "z": 1,
-    "reg": "CarpentersBlocks:blockCarpentersDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "Botania:livingwood",
-     "meta": 1
-    },
-    "facing": {
-     "dx": 1,
-     "dz": 0
-    },
-    "planCell": [
-     10,
-     2,
-     19
-    ]
-   },
-   {
     "x": -9,
     "y": 2,
     "z": 1,
@@ -252,31 +231,10 @@
      3,
      19
     ]
-   },
-   {
-    "x": -8,
-    "y": 2,
-    "z": 1,
-    "reg": "CarpentersBlocks:blockCarpentersDoor",
-    "meta": 0,
-    "role": "cablePitDoor",
-    "material": {
-     "reg": "Botania:livingwood",
-     "meta": 1
-    },
-    "facing": {
-     "dx": 1,
-     "dz": 0
-    },
-    "planCell": [
-     10,
-     3,
-     19
-    ]
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 12,
+  "floorSkinCount": 97,
   "floorSkinSample": [
    {
     "x": -5,

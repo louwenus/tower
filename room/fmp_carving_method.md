@@ -36,7 +36,9 @@ unambiguous.
 
 Parts are stored as `{kind, size, idx, reg, meta}` and exported with
 `shape = (size << 4) | idx` (class `face→mcr_face`, `edge→mcr_edge`,
-`corner→mcr_cnr`). Substrate material = the cell's original `face0` part;
+`corner→mcr_cnr`). **`size` must be 1..7**; size 8 is not a microblock and
+becomes a negative bounds index (`0x82` -> -126) that crashes the client during
+pasting. The builder, exporter and `check_fmp.py` reject it. Substrate material = the cell's original `face0` part;
 seam material = the entry's top-level `reg/meta`.
 
 - **Corners** — `idx` bits: bit2 = `+x`, bit1 = `+z`, bit0 = `+y`. The four top

@@ -83,7 +83,7 @@
    "widthCells": 2,
    "yLo": 1,
    "yHi": 2,
-   "cells": 6
+   "cells": 4
   }
  ],
  "noBuildSpokes": [
@@ -1746,18 +1746,18 @@
    "x": -9,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:brick_block",
+   "reg": "gregtech:gt.blockcasings2",
    "meta": 0,
-   "role": "wallBase",
+   "role": "pass3 west niche steel plinth in wall base",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 0,
    "z": 0,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "westNiche steel plinth",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -3952,10 +3952,14 @@
    "x": -4,
    "y": 1,
    "z": -7,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "fireboxWallArc bronze firebox casing wall y1",
-   "shape": "cube"
+   "reg": "minecraft:lit_furnace",
+   "meta": 2,
+   "role": "pass3 firebox mouth moved into RG2 wall arc (was protruding inner row)",
+   "shape": "cube",
+   "facing": {
+    "dx": 0,
+    "dz": 1
+   }
   },
   {
    "x": -3,
@@ -4057,24 +4061,6 @@
    "shape": "cube"
   },
   {
-   "x": -4,
-   "y": 1,
-   "z": -6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox casing y1",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox casing y1",
-   "shape": "cube"
-  },
-  {
    "x": 5,
    "y": 1,
    "z": -6,
@@ -4141,44 +4127,13 @@
    "x": -6,
    "y": 1,
    "z": -5,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "fireboxWallArc bronze firebox casing wall y1",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -5,
    "reg": "minecraft:lit_furnace",
    "meta": 2,
-   "role": "fireboxArc lit furnace mouth (firebox front)",
+   "role": "pass3 firebox mouth moved into RG2 wall arc (was protruding inner row)",
    "shape": "cube",
    "facing": {
     "dx": 1,
     "dz": 0
-   }
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": -5,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox casing y1",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -5,
-   "reg": "minecraft:lit_furnace",
-   "meta": 2,
-   "role": "fireboxArc lit furnace mouth (firebox front)",
-   "shape": "cube",
-   "facing": {
-    "dx": 0,
-    "dz": 1
    }
   },
   {
@@ -4254,24 +4209,6 @@
    "shape": "cube"
   },
   {
-   "x": -6,
-   "y": 1,
-   "z": -4,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox casing (cast-iron feed junction)",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -4,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox casing y1",
-   "shape": "cube"
-  },
-  {
    "x": 7,
    "y": 1,
    "z": -4,
@@ -4335,24 +4272,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 1,
-   "z": -3,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox casing y1",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -3,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "haloSupportPost solid-steel casing y1",
-   "shape": "cube"
-  },
-  {
    "x": 7,
    "y": 1,
    "z": -3,
@@ -4446,18 +4365,18 @@
    "x": -9,
    "y": 1,
    "z": -1,
-   "reg": "minecraft:brick_block",
-   "meta": 0,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "pass3 west niche bronze gearbox pillar in wall",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 1,
    "z": -1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "westNiche bronze gearbox pillar",
+   "reg": "minecraft:brick_block",
+   "meta": 0,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -4497,21 +4416,21 @@
    "shape": "cube"
   },
   {
-   "x": -9,
+   "x": -10,
    "y": 1,
    "z": 0,
    "reg": "chisel:copperblock",
    "meta": 5,
-   "role": "westNiche bolted-copper back plate",
+   "role": "pass3 west niche bolted-copper back plate RG1 y1 (flattened behind stack, RG=1)",
    "shape": "cube"
   },
   {
-   "x": -8,
+   "x": -9,
    "y": 1,
    "z": 0,
    "reg": "Forestry:engine",
    "meta": 4,
-   "role": "westNiche clockwork engine (Forestry)",
+   "role": "pass3 west niche clockwork engine in RG2 wall (flattened from x=-8)",
    "shape": "cube"
   },
   {
@@ -4554,18 +4473,18 @@
    "x": -9,
    "y": 1,
    "z": 1,
-   "reg": "minecraft:brick_block",
-   "meta": 0,
-   "role": "wallLower",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "pass3 west niche bronze gearbox pillar in wall",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 1,
    "z": 1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "westNiche bronze gearbox pillar",
+   "reg": "minecraft:brick_block",
+   "meta": 0,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -4677,21 +4596,12 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 1,
-   "z": 3,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "haloSupportPost solid-steel casing y1",
-   "shape": "cube"
-  },
-  {
    "x": 7,
    "y": 1,
    "z": 3,
-   "reg": "gregtech:gt.blockcasings2",
+   "reg": "minecraft:brick_block",
    "meta": 0,
-   "role": "standpipe post solid-steel casing y1",
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -4740,15 +4650,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 1,
-   "z": 4,
-   "reg": "Railcraft:anvil",
-   "meta": 0,
-   "role": "anvil on floor SW of halo (Railcraft steel anvil)",
-   "shape": "cube"
-  },
-  {
    "x": 7,
    "y": 1,
    "z": 4,
@@ -4803,24 +4704,6 @@
    "shape": "cube"
   },
   {
-   "x": -3,
-   "y": 1,
-   "z": 5,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner gearbox casing y1",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 5,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "haloSupportPost solid-steel casing y1",
-   "shape": "cube"
-  },
-  {
    "x": 6,
    "y": 1,
    "z": 5,
@@ -4905,36 +4788,9 @@
    "x": -4,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner gearbox casing y1",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 6,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 10,
-   "role": "gearboxArcSW inner gearbox casing y1 (grate front)",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner gearbox casing y1",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner gearbox casing y1",
+   "reg": "Railcraft:anvil",
+   "meta": 0,
+   "role": "pass3 steel anvil against SW gearbox wall arc (was free-standing at (-5,1,4))",
    "shape": "cube"
   },
   {
@@ -5031,9 +4887,9 @@
    "x": -4,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxWallArcSW bronze gearbox casing wall y1",
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "pass3 grate vent in SW gearbox wall arc y1 (was inner-row grate)",
    "shape": "cube"
   },
   {
@@ -5043,33 +4899,6 @@
    "reg": "gregtech:gt.blockcasings2",
    "meta": 2,
    "role": "gearboxWallArcSW bronze gearbox casing wall y1",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 7,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 10,
-   "role": "gearboxArcSW inner gearbox casing y1 (grate front)",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner gearbox casing y1",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "bronzeEngineNiche gearbox side pillar",
    "shape": "cube"
   },
   {
@@ -5085,9 +4914,9 @@
    "x": 4,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "bronzeEngineNiche gearbox side pillar",
+   "reg": "minecraft:brick_block",
+   "meta": 0,
+   "role": "wallLower",
    "shape": "cube"
   },
   {
@@ -5175,9 +5004,9 @@
    "x": -2,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxWallArcSW bronze gearbox casing wall y1",
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "pass3 grate vent in SW gearbox wall arc y1 (was inner-row grate)",
    "shape": "cube"
   },
   {
@@ -5193,9 +5022,9 @@
    "x": 2,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 1,
-   "role": "jamb",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "pass3 SE niche gearbox pillar flattened to wall z=8",
    "shape": "cube"
   },
   {
@@ -5205,6 +5034,15 @@
    "reg": "chisel:copperblock",
    "meta": 5,
    "role": "bronzeEngineNiche copper back plate",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "pass3 SE niche gearbox pillar flattened to wall z=8",
    "shape": "cube"
   },
   {
@@ -5734,8 +5572,8 @@
    "y": 2,
    "z": -7,
    "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "fireboxWallArc bronze firebox casing wall y2",
+   "meta": 10,
+   "role": "pass3 grate vent in firebox wall arc y2 (was inner-row grate)",
    "shape": "cube"
   },
   {
@@ -5815,8 +5653,8 @@
    "y": 2,
    "z": -6,
    "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "fireboxWallArc bronze firebox casing wall y2",
+   "meta": 10,
+   "role": "pass3 grate vent in firebox wall arc y2 (was inner-row grate)",
    "shape": "cube"
   },
   {
@@ -5824,26 +5662,8 @@
    "y": 2,
    "z": -6,
    "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "fireboxWallArc bronze firebox casing wall y2",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": -6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox casing y2",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -6,
-   "reg": "gregtech:gt.blockcasings3",
    "meta": 10,
-   "role": "fireboxArc grate vent band y2",
+   "role": "pass3 grate vent in firebox wall arc y2 (was inner-row grate)",
    "shape": "cube"
   },
   {
@@ -5906,44 +5726,32 @@
    "z": -5,
    "reg": "gregtech:gt.blockcasings3",
    "meta": 13,
-   "role": "fireboxWallArc bronze firebox casing wall y2",
+   "role": "pass3 cast-iron feed junction: firebox wall cell (-7,-5) gains pipeConnect (reg unchanged)",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 2,
    "z": -5,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 13,
-   "role": "fireboxWallArc bronze firebox casing wall y2",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": -5,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox lintel over furnace",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": -5,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 10,
-   "role": "fireboxArc grate vent band y2",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -5,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox lintel over furnace",
-   "shape": "cube"
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 feedFirebox cast-iron run south into wall-arc junction cell (2/2, replaces one firebox casing block in wall)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5261,
+    "kind": "fluid",
+    "material": "CastIron",
+    "size": "small",
+    "name": "Small Cast Iron Fluid Pipe",
+    "display": "Small Cast Iron Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 24,
+    "sides": [
+     "south",
+     "west"
+    ]
+   }
   },
   {
    "x": 6,
@@ -6012,20 +5820,49 @@
    "x": -6,
    "y": 2,
    "z": -4,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 12,
-   "role": "fireboxArc feed junction block (pipeConnect target)",
-   "shape": "cube",
-   "pipeConnect": true
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 feedFirebox cast-iron run west (1/2)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5261,
+    "kind": "fluid",
+    "material": "CastIron",
+    "size": "small",
+    "name": "Small Cast Iron Fluid Pipe",
+    "display": "Small Cast Iron Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 36,
+    "sides": [
+     "north",
+     "east"
+    ]
+   }
   },
   {
    "x": -5,
    "y": 2,
    "z": -4,
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 10,
-   "role": "fireboxArc grate vent band y2",
-   "shape": "cube"
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 feedFirebox cast-iron drop from halo NW cell (-5,-4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5261,
+    "kind": "fluid",
+    "material": "CastIron",
+    "size": "small",
+    "name": "Small Cast Iron Fluid Pipe",
+    "display": "Small Cast Iron Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 18,
+    "sides": [
+     "up",
+     "west"
+    ]
+   }
   },
   {
    "x": 7,
@@ -6070,24 +5907,6 @@
    "reg": "gregtech:gt.blocktintedglass",
    "meta": 4,
    "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": -3,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "fireboxArc inner gearbox casing y2",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -3,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "haloSupportPost solid-steel casing y2 (carries y3 ring)",
    "shape": "cube"
   },
   {
@@ -6202,18 +6021,18 @@
    "x": -9,
    "y": 2,
    "z": -1,
-   "reg": "chisel:iron_block",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "pass3 west niche bronze gearbox pillar in wall",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 2,
    "z": -1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "westNiche bronze gearbox pillar",
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -6253,31 +6072,31 @@
    "shape": "cube"
   },
   {
-   "x": -9,
+   "x": -10,
    "y": 2,
    "z": 0,
    "reg": "chisel:copperblock",
    "meta": 5,
-   "role": "westNiche bolted-copper back plate",
+   "role": "pass3 west niche bolted-copper back plate RG1 y2 (flattened behind stack, RG=1)",
    "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "pass3 west niche junction casing (pipeConnect, feeds from west run)",
+   "shape": "cube",
+   "pipeConnect": true
   },
   {
    "x": -8,
    "y": 2,
    "z": 0,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "westNiche junction casing above engine (pipeConnect)",
-   "shape": "cube",
-   "pipeConnect": true
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": 0,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "feedWest bronze run to west-niche junction",
+   "role": "pass3 feedWest run west at y2 to niche junction (2/2)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -6297,12 +6116,12 @@
    }
   },
   {
-   "x": -6,
+   "x": -7,
    "y": 2,
    "z": 0,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "feedWest bronze run west at y2",
+   "role": "pass3 feedWest run west at y2 (1/2)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -6321,12 +6140,12 @@
    }
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 2,
    "z": 0,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "feedWest bronze drop from halo y3 west edge",
+   "role": "pass3 feedWest drop from halo west edge (-6,3,0)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -6395,16 +6214,16 @@
    "z": 1,
    "reg": "gregtech:gt.blockcasings2",
    "meta": 2,
-   "role": "wallLowerPanel",
+   "role": "pass3 west niche bronze gearbox pillar in wall",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 2,
    "z": 1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "westNiche bronze gearbox pillar",
+   "reg": "minecraft:brick_block",
+   "meta": 0,
+   "role": "wallLowerBacking",
    "shape": "cube"
   },
   {
@@ -6516,21 +6335,12 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 2,
-   "z": 3,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "haloSupportPost solid-steel casing y2 (carries y3 ring)",
-   "shape": "cube"
-  },
-  {
    "x": 7,
    "y": 2,
    "z": 3,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "standpipe post solid-steel casing y2",
+   "meta": 2,
+   "role": "wallLowerPanel",
    "shape": "cube"
   },
   {
@@ -6633,24 +6443,6 @@
    "shape": "cube"
   },
   {
-   "x": -3,
-   "y": 2,
-   "z": 5,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner bronze gearbox casing y2",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": 5,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "haloSupportPost solid-steel casing y2 (carries y3 ring)",
-   "shape": "cube"
-  },
-  {
    "x": 6,
    "y": 2,
    "z": 5,
@@ -6729,42 +6521,6 @@
    "reg": "gregtech:gt.blocktintedglass",
    "meta": 4,
    "role": "windowGlass",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner bronze gearbox casing y2",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner bronze gearbox casing y2",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner bronze gearbox casing y2",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner bronze gearbox casing y2",
    "shape": "cube"
   },
   {
@@ -6858,48 +6614,21 @@
    "shape": "cube"
   },
   {
-   "x": -2,
-   "y": 2,
-   "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner bronze gearbox casing y2",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "gearboxArcSW inner bronze gearbox casing y2",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 12,
-   "role": "bronzeEngineNiche bronze-pipe-casing lintel",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 2,
    "z": 7,
    "reg": "gregtech:gt.blockcasings2",
-   "meta": 12,
-   "role": "bronzeEngineNiche bronze-pipe-casing lintel",
+   "meta": 2,
+   "role": "wallLowerPanel",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 2,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 12,
-   "role": "bronzeEngineNiche bronze-pipe-casing lintel",
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -6969,18 +6698,27 @@
    "x": 2,
    "y": 2,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 1,
-   "role": "jamb",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "pass3 SE niche pipe-casing lintel flattened to wall z=8 (replaces inner backplate top cell)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 2,
    "z": 8,
-   "reg": "chisel:copperblock",
-   "meta": 5,
-   "role": "bronzeEngineNiche copper back plate",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "pass3 SE niche pipe-casing lintel flattened to wall z=8 (replaces inner backplate top cell)",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "pass3 SE niche pipe-casing lintel flattened to wall z=8 (replaces inner backplate top cell)",
    "shape": "cube"
   },
   {
@@ -7626,10 +7364,119 @@
    "x": -3,
    "y": 3,
    "z": -6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "pass2 firebox arc relief tier: bronze gearbox block stepping inner row to y3 (proud layer)",
-   "shape": "cube"
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 40,
+    "sides": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 16,
+    "sides": [
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 32,
+    "sides": [
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 24,
+    "sides": [
+     "south",
+     "west"
+    ]
+   }
   },
   {
    "x": 5,
@@ -7707,18 +7554,9 @@
    "x": -4,
    "y": 3,
    "z": -5,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "pass2 firebox arc relief tier: bronze gearbox block stepping inner row to y3 (proud layer)",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -7737,12 +7575,12 @@
    }
   },
   {
-   "x": -2,
+   "x": -3,
    "y": 3,
    "z": -5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -7753,56 +7591,10 @@
     "display": "Bronze Fluid Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 6,
-    "connections": 16,
+    "connections": 20,
     "sides": [
+     "north",
      "west"
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": -5,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5122,
-    "kind": "fluid",
-    "material": "Bronze",
-    "size": "medium",
-    "name": "Bronze Fluid Pipe",
-    "display": "Bronze Fluid Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 6,
-    "connections": 32,
-    "sides": [
-     "east"
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": -5,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5122,
-    "kind": "fluid",
-    "material": "Bronze",
-    "size": "medium",
-    "name": "Bronze Fluid Pipe",
-    "display": "Bronze Fluid Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 6,
-    "connections": 48,
-    "sides": [
-     "west",
-     "east"
     ]
    }
   },
@@ -7812,7 +7604,31 @@
    "z": -5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 36,
+    "sides": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -5,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -7894,61 +7710,12 @@
    "shape": "cube"
   },
   {
-   "x": -6,
-   "y": 3,
-   "z": -4,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 6,
-   "role": "feedFirebox cast-iron downcomer head over arc junction",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5261,
-    "kind": "fluid",
-    "material": "CastIron",
-    "size": "small",
-    "name": "Small Cast Iron Fluid Pipe",
-    "display": "Small Cast Iron Fluid Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 6,
-    "connections": 33,
-    "sides": [
-     "down",
-     "east"
-    ]
-   }
-  },
-  {
    "x": -5,
    "y": 3,
    "z": -4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "feedFirebox cast-iron run west at halo level y3",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5261,
-    "kind": "fluid",
-    "material": "CastIron",
-    "size": "small",
-    "name": "Small Cast Iron Fluid Pipe",
-    "display": "Small Cast Iron Fluid Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 6,
-    "connections": 56,
-    "sides": [
-     "south",
-     "west",
-     "east"
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": -4,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -7959,21 +7726,21 @@
     "display": "Bronze Fluid Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 6,
-    "connections": 56,
+    "connections": 41,
     "sides": [
+     "down",
      "south",
-     "west",
      "east"
     ]
    }
   },
   {
-   "x": -3,
+   "x": -4,
    "y": 3,
    "z": -4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -7992,12 +7759,12 @@
    }
   },
   {
-   "x": 3,
+   "x": 4,
    "y": 3,
    "z": -4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8016,12 +7783,12 @@
    }
   },
   {
-   "x": 4,
+   "x": 5,
    "y": 3,
    "z": -4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8036,29 +7803,6 @@
     "sides": [
      "south",
      "west"
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": -4,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 6,
-   "role": "riserNE bronze step east off halo",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5122,
-    "kind": "fluid",
-    "material": "Bronze",
-    "size": "medium",
-    "name": "Bronze Fluid Pipe",
-    "display": "Bronze Fluid Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 6,
-    "connections": 2,
-    "sides": [
-     "up"
     ]
    }
   },
@@ -8108,12 +7852,12 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 3,
    "z": -3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8124,21 +7868,20 @@
     "display": "Bronze Fluid Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 6,
-    "connections": 44,
+    "connections": 40,
     "sides": [
-     "north",
      "south",
      "east"
     ]
    }
   },
   {
-   "x": -4,
+   "x": -5,
    "y": 3,
    "z": -3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8157,12 +7900,12 @@
    }
   },
   {
-   "x": 4,
+   "x": 5,
    "y": 3,
    "z": -3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8181,12 +7924,12 @@
    }
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 3,
    "z": -3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8197,8 +7940,9 @@
     "display": "Bronze Fluid Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 6,
-    "connections": 24,
+    "connections": 26,
     "sides": [
+     "up",
      "south",
      "west"
     ]
@@ -8277,12 +8021,12 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 3,
    "z": -2,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8301,12 +8045,12 @@
    }
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 3,
    "z": -2,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8363,27 +8107,27 @@
    "x": -9,
    "y": 3,
    "z": -1,
-   "reg": "chisel:iron_block",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "pass3 west niche bronze gearbox pillar in wall",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 3,
    "z": -1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "westNiche bronze gearbox pillar",
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "role": "jamb",
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 3,
    "z": -1,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8438,30 +8182,35 @@
    "shape": "cube"
   },
   {
-   "x": -9,
+   "x": -10,
    "y": 3,
    "z": 0,
    "reg": "chisel:copperblock",
    "meta": 5,
-   "role": "westNiche bolted-copper back plate",
+   "role": "pass3 west niche bolted-copper back plate RG1 y3 (flattened behind stack, RG=1)",
    "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 0,
+   "reg": "BiblioCraft:BiblioClock",
+   "meta": 6,
+   "role": "pass3 west niche FRAMED CLOCK pressure gauge REVERSED: dial faces east into room (facing +x)",
+   "shape": "cube",
+   "facing": {
+    "dx": 1,
+    "dz": 0
+   },
+   "pipeConnect": true
   },
   {
    "x": -8,
    "y": 3,
    "z": 0,
-   "reg": "BiblioCraft:BiblioClock",
-   "meta": 6,
-   "role": "westNiche FRAMED CLOCK pressure gauge (single clock, pipeCon",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 0,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "capillary copper-small gauge line to framed clock",
+   "role": "pass3 capillary copper-small to reversed framed clock",
    "shape": "pipe",
    "pipe": {
     "id": 5111,
@@ -8480,12 +8229,12 @@
    }
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 3,
    "z": 0,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8535,27 +8284,27 @@
    "x": -9,
    "y": 3,
    "z": 1,
-   "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "pass3 west niche bronze gearbox pillar in wall",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 3,
    "z": 1,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
-   "role": "westNiche bronze gearbox pillar",
+   "reg": "chisel:brickCustom",
+   "meta": 5,
+   "role": "wallUpper",
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 3,
    "z": 1,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8574,12 +8323,12 @@
    }
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 3,
    "z": 1,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8642,12 +8391,12 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 3,
    "z": 2,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8666,12 +8415,12 @@
    }
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 3,
    "z": 2,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8744,12 +8493,12 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 3,
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8768,12 +8517,12 @@
    }
   },
   {
-   "x": -4,
+   "x": -5,
    "y": 3,
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8792,12 +8541,12 @@
    }
   },
   {
-   "x": 4,
+   "x": 5,
    "y": 3,
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8816,12 +8565,12 @@
    }
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 3,
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8843,11 +8592,10 @@
    "x": 7,
    "y": 3,
    "z": 3,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 12,
-   "role": "standpipe junction bronze pipe casing (pipeConnect)",
-   "shape": "cube",
-   "pipeConnect": true
+   "reg": "chisel:brickCustom",
+   "meta": 5,
+   "role": "wallUpper",
+   "shape": "cube"
   },
   {
    "x": 8,
@@ -8895,12 +8643,12 @@
    "shape": "cube"
   },
   {
-   "x": -4,
+   "x": -5,
    "y": 3,
    "z": 4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8919,12 +8667,12 @@
    }
   },
   {
-   "x": -3,
+   "x": -4,
    "y": 3,
    "z": 4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8943,12 +8691,12 @@
    }
   },
   {
-   "x": 3,
+   "x": 4,
    "y": 3,
    "z": 4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -8967,12 +8715,12 @@
    }
   },
   {
-   "x": 4,
+   "x": 5,
    "y": 3,
    "z": 4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -9045,12 +8793,12 @@
    "shape": "cube"
   },
   {
-   "x": -3,
+   "x": -4,
    "y": 3,
    "z": 5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -9069,12 +8817,12 @@
    }
   },
   {
-   "x": -2,
+   "x": -3,
    "y": 3,
    "z": 5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -9085,56 +8833,10 @@
     "display": "Bronze Fluid Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 6,
-    "connections": 48,
+    "connections": 24,
     "sides": [
-     "west",
-     "east"
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 5,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5122,
-    "kind": "fluid",
-    "material": "Bronze",
-    "size": "medium",
-    "name": "Bronze Fluid Pipe",
-    "display": "Bronze Fluid Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 6,
-    "connections": 16,
-    "sides": [
+     "south",
      "west"
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": 5,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5122,
-    "kind": "fluid",
-    "material": "Bronze",
-    "size": "medium",
-    "name": "Bronze Fluid Pipe",
-    "display": "Bronze Fluid Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 6,
-    "connections": 32,
-    "sides": [
-     "east"
     ]
    }
   },
@@ -9144,7 +8846,31 @@
    "z": 5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 6,
-   "role": "haloLower bronze fluid ring y3",
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 40,
+    "sides": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 5,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
    "shape": "pipe",
    "pipe": {
     "id": 5122,
@@ -9247,10 +8973,119 @@
    "x": -3,
    "y": 3,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "pass2 gearbox arc relief tier: solid-steel top rail stepping inner row to y3",
-   "shape": "cube"
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 36,
+    "sides": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 16,
+    "sides": [
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 32,
+    "sides": [
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 20,
+    "sides": [
+     "north",
+     "west"
+    ]
+   }
   },
   {
    "x": 5,
@@ -9340,15 +9175,6 @@
    "reg": "gregtech:gt.blockcasings2",
    "meta": 0,
    "role": "gearboxWallArcSW solid-steel top rail in wall y3",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "pass2 gearbox arc relief tier: solid-steel top rail stepping inner row to y3",
    "shape": "cube"
   },
   {
@@ -10149,6 +9975,174 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 40,
+    "sides": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 24,
+    "sides": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
    "x": 5,
    "y": 4,
    "z": -6,
@@ -10226,12 +10220,12 @@
    "shape": "cube"
   },
   {
-   "x": -3,
+   "x": -4,
    "y": 4,
    "z": -5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10250,12 +10244,12 @@
    }
   },
   {
-   "x": -2,
+   "x": -3,
    "y": 4,
    "z": -5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10266,56 +10260,10 @@
     "display": "Brass Item Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 5,
-    "connections": 16,
+    "connections": 20,
     "sides": [
+     "north",
      "west"
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": -5,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 5,
-   "role": "haloUpper brass item ring y4",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5602,
-    "kind": "item",
-    "material": "Brass",
-    "size": "medium",
-    "name": "Brass Item Pipe",
-    "display": "Brass Item Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 5,
-    "connections": 32,
-    "sides": [
-     "east"
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 4,
-   "z": -5,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 5,
-   "role": "haloUpper brass item ring y4",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5602,
-    "kind": "item",
-    "material": "Brass",
-    "size": "medium",
-    "name": "Brass Item Pipe",
-    "display": "Brass Item Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 5,
-    "connections": 48,
-    "sides": [
-     "west",
-     "east"
     ]
    }
   },
@@ -10325,7 +10273,31 @@
    "z": -5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 36,
+    "sides": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -5,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10416,12 +10388,12 @@
    "shape": "cube"
   },
   {
-   "x": -4,
+   "x": -5,
    "y": 4,
    "z": -4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10440,12 +10412,12 @@
    }
   },
   {
-   "x": -3,
+   "x": -4,
    "y": 4,
    "z": -4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10464,12 +10436,12 @@
    }
   },
   {
-   "x": 3,
+   "x": 4,
    "y": 4,
    "z": -4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10488,12 +10460,12 @@
    }
   },
   {
-   "x": 4,
+   "x": 5,
    "y": 4,
    "z": -4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10508,30 +10480,6 @@
     "sides": [
      "south",
      "west"
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": -4,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 6,
-   "role": "riserNE bronze vertical y4 (bypasses brass ring)",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5122,
-    "kind": "fluid",
-    "material": "Bronze",
-    "size": "medium",
-    "name": "Bronze Fluid Pipe",
-    "display": "Bronze Fluid Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 6,
-    "connections": 3,
-    "sides": [
-     "down",
-     "up"
     ]
    }
   },
@@ -10599,12 +10547,12 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 4,
    "z": -3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10623,12 +10571,12 @@
    }
   },
   {
-   "x": -4,
+   "x": -5,
    "y": 4,
    "z": -3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10647,36 +10595,12 @@
    }
   },
   {
-   "x": 4,
-   "y": 4,
-   "z": -3,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 5,
-   "role": "haloUpper brass item ring y4",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5602,
-    "kind": "item",
-    "material": "Brass",
-    "size": "medium",
-    "name": "Brass Item Pipe",
-    "display": "Brass Item Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 5,
-    "connections": 36,
-    "sides": [
-     "north",
-     "east"
-    ]
-   }
-  },
-  {
    "x": 5,
    "y": 4,
    "z": -3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10687,10 +10611,33 @@
     "display": "Brass Item Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 5,
-    "connections": 24,
+    "connections": 4,
     "sides": [
-     "south",
-     "west"
+     "north"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -3,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 haloY4 NE corner taken by bronze riser (brass ring breaks here, riser rises to ceiling)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 3,
+    "sides": [
+     "down",
+     "up"
     ]
    }
   },
@@ -10776,12 +10723,12 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 4,
    "z": -2,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10800,12 +10747,12 @@
    }
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 4,
    "z": -2,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10816,9 +10763,9 @@
     "display": "Brass Item Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 5,
-    "connections": 4,
+    "connections": 8,
     "sides": [
-     "north"
+     "south"
     ]
    }
   },
@@ -10862,27 +10809,51 @@
    "x": -9,
    "y": 4,
    "z": -1,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass3 west niche brass lintel in wall (trim row)",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 4,
    "z": -1,
-   "reg": "gregtech:gt.blockmetal1",
-   "meta": 15,
-   "role": "westNiche brass lintel left",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 1,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 4,
    "z": -1,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 12,
+    "sides": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -1,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -10940,27 +10911,42 @@
    "x": -9,
    "y": 4,
    "z": 0,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 0,
    "reg": "gregtech:gt.blockmetal1",
    "meta": 15,
-   "role": "westNiche brass lintel crown over clock",
+   "role": "pass3 west niche brass lintel in wall (trim row)",
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 4,
    "z": 0,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 12,
+    "sides": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11009,27 +10995,27 @@
    "x": -9,
    "y": 4,
    "z": 1,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass3 west niche brass lintel in wall (trim row)",
    "shape": "cube"
   },
   {
    "x": -8,
    "y": 4,
    "z": 1,
-   "reg": "gregtech:gt.blockmetal1",
-   "meta": 15,
-   "role": "westNiche brass lintel right",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 1,
+   "role": "wallTrim",
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 4,
    "z": 1,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11048,12 +11034,12 @@
    }
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 4,
    "z": 1,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11064,8 +11050,9 @@
     "display": "Brass Item Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 5,
-    "connections": 8,
+    "connections": 12,
     "sides": [
+     "north",
      "south"
     ]
    }
@@ -11134,12 +11121,12 @@
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -6,
    "y": 4,
    "z": 2,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11158,12 +11145,12 @@
    }
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 4,
    "z": 2,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11241,7 +11228,7 @@
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "riserSW brass step west off halo y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11252,9 +11239,10 @@
     "display": "Brass Item Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 5,
-    "connections": 34,
+    "connections": 38,
     "sides": [
      "up",
+     "north",
      "east"
     ]
    }
@@ -11265,32 +11253,7 @@
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5602,
-    "kind": "item",
-    "material": "Brass",
-    "size": "medium",
-    "name": "Brass Item Pipe",
-    "display": "Brass Item Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 5,
-    "connections": 52,
-    "sides": [
-     "north",
-     "west",
-     "east"
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 4,
-   "z": 3,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11309,12 +11272,12 @@
    }
   },
   {
-   "x": 4,
+   "x": 5,
    "y": 4,
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11333,12 +11296,12 @@
    }
   },
   {
-   "x": 5,
+   "x": 6,
    "y": 4,
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11358,12 +11321,12 @@
    }
   },
   {
-   "x": 6,
+   "x": 7,
    "y": 4,
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "feedStandpipe brass run east from halo y4",
+   "role": "pass3 feedEast brass step east from halo y4 to wall junction cell (8,4,3)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11382,36 +11345,12 @@
    }
   },
   {
-   "x": 7,
-   "y": 4,
-   "z": 3,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 5,
-   "role": "feedStandpipe brass run to standpipe junction",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5602,
-    "kind": "item",
-    "material": "Brass",
-    "size": "medium",
-    "name": "Brass Item Pipe",
-    "display": "Brass Item Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 5,
-    "connections": 17,
-    "sides": [
-     "down",
-     "west"
-    ]
-   }
-  },
-  {
    "x": 8,
    "y": 4,
    "z": 3,
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 1,
-   "role": "wallTrim",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "pass3 brass standpipe feed endpoint: wall cell becomes steel junction (pipeConnect)",
    "shape": "cube"
   },
   {
@@ -11451,12 +11390,12 @@
    "shape": "cube"
   },
   {
-   "x": -4,
+   "x": -5,
    "y": 4,
    "z": 4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11475,12 +11414,12 @@
    }
   },
   {
-   "x": -3,
+   "x": -4,
    "y": 4,
    "z": 4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11499,12 +11438,12 @@
    }
   },
   {
-   "x": 3,
+   "x": 4,
    "y": 4,
    "z": 4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11523,12 +11462,12 @@
    }
   },
   {
-   "x": 4,
+   "x": 5,
    "y": 4,
    "z": 4,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11610,12 +11549,12 @@
    "shape": "cube"
   },
   {
-   "x": -3,
+   "x": -4,
    "y": 4,
    "z": 5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11634,12 +11573,12 @@
    }
   },
   {
-   "x": -2,
+   "x": -3,
    "y": 4,
    "z": 5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11650,56 +11589,10 @@
     "display": "Brass Item Pipe",
     "block": "gregtech:gt.blockmachines",
     "blockMeta": 5,
-    "connections": 48,
+    "connections": 24,
     "sides": [
-     "west",
-     "east"
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": 5,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 5,
-   "role": "haloUpper brass item ring y4",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5602,
-    "kind": "item",
-    "material": "Brass",
-    "size": "medium",
-    "name": "Brass Item Pipe",
-    "display": "Brass Item Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 5,
-    "connections": 16,
-    "sides": [
+     "south",
      "west"
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 4,
-   "z": 5,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 5,
-   "role": "haloUpper brass item ring y4",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5602,
-    "kind": "item",
-    "material": "Brass",
-    "size": "medium",
-    "name": "Brass Item Pipe",
-    "display": "Brass Item Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 5,
-    "connections": 32,
-    "sides": [
-     "east"
     ]
    }
   },
@@ -11709,7 +11602,31 @@
    "z": 5,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "haloUpper brass item ring y4",
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 40,
+    "sides": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 5,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -11807,6 +11724,174 @@
    "meta": 5,
    "role": "lintel",
    "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 36,
+    "sides": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 48,
+    "sides": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 6,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5602,
+    "kind": "item",
+    "material": "Brass",
+    "size": "medium",
+    "name": "Brass Item Pipe",
+    "display": "Brass Item Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 5,
+    "connections": 20,
+    "sides": [
+     "north",
+     "west"
+    ]
+   }
   },
   {
    "x": 5,
@@ -12881,30 +12966,6 @@
    "shape": "cube"
   },
   {
-   "x": 6,
-   "y": 5,
-   "z": -4,
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 6,
-   "role": "riserNE bronze vertical y5 to ceiling",
-   "shape": "pipe",
-   "pipe": {
-    "id": 5122,
-    "kind": "fluid",
-    "material": "Bronze",
-    "size": "medium",
-    "name": "Bronze Fluid Pipe",
-    "display": "Bronze Fluid Pipe",
-    "block": "gregtech:gt.blockmachines",
-    "blockMeta": 6,
-    "connections": 3,
-    "sides": [
-     "down",
-     "up"
-    ]
-   }
-  },
-  {
    "x": 7,
    "y": 5,
    "z": -4,
@@ -12957,6 +13018,30 @@
    "meta": 5,
    "role": "wallUpper",
    "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -3,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 6,
+   "role": "pass3 riserNE bronze vertical y5 to ceiling",
+   "shape": "pipe",
+   "pipe": {
+    "id": 5122,
+    "kind": "fluid",
+    "material": "Bronze",
+    "size": "medium",
+    "name": "Bronze Fluid Pipe",
+    "display": "Bronze Fluid Pipe",
+    "block": "gregtech:gt.blockmachines",
+    "blockMeta": 6,
+    "connections": 3,
+    "sides": [
+     "down",
+     "up"
+    ]
+   }
   },
   {
    "x": 7,
@@ -13252,7 +13337,7 @@
    "z": 3,
    "reg": "gregtech:gt.blockmachines",
    "meta": 5,
-   "role": "riserSW brass vertical y5 to ceiling",
+   "role": "pass3 riserSW brass vertical y5 above halo SW corner to ceiling",
    "shape": "pipe",
    "pipe": {
     "id": 5602,
@@ -14795,11 +14880,10 @@
    "x": 6,
    "y": 6,
    "z": -4,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 0,
-   "role": "ceiling cap solid-steel plate over bronze riser (pipeConnect)",
-   "shape": "cube",
-   "pipeConnect": true
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "role": "ceiling",
+   "shape": "cube"
   },
   {
    "x": 7,
@@ -14967,10 +15051,11 @@
    "x": 6,
    "y": 6,
    "z": -3,
-   "reg": "chisel:iron_block",
-   "meta": 5,
-   "role": "ceiling",
-   "shape": "cube"
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "pass3 ceiling cap over NE bronze riser (pipeConnect)",
+   "shape": "cube",
+   "pipeConnect": true
   },
   {
    "x": 7,
@@ -15986,7 +16071,7 @@
    "z": 3,
    "reg": "gregtech:gt.blockcasings2",
    "meta": 0,
-   "role": "ceiling cap solid-steel plate over brass riser (pipeConnect)",
+   "role": "pass3 ceiling cap over SW brass riser (pipeConnect)",
    "shape": "cube",
    "pipeConnect": true
   },
@@ -19059,30 +19144,9 @@
    }
   },
   {
-   "x": -6,
-   "y": 4,
-   "z": -3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "microTrim",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    },
-    "against": [
-     -7,
-     4,
-     -3
-    ]
-   }
-  },
-  {
    "x": 6,
    "y": 4,
-   "z": -3,
+   "z": -4,
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "microTrim",
@@ -19096,7 +19160,7 @@
     "against": [
      7,
      4,
-     -3
+     -4
     ]
    }
   },
@@ -19160,6 +19224,27 @@
      -8,
      4,
      -1
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -9,
+     4,
+     0
     ]
    }
   },
@@ -19565,6 +19650,27 @@
   {
    "x": -6,
    "y": 1,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "microTrim",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "dx": -1,
+     "dz": 0
+    },
+    "against": [
+     -7,
+     1,
+     -4
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
    "z": -3,
    "reg": "chisel:bronzeblock",
    "meta": 5,
@@ -19728,772 +19834,6 @@
    }
   },
   {
-   "x": -7,
-   "y": 1,
-   "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "westNiche pillar rivet stud cover against bronze-gearbox pillar",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 1,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "westNiche pillar rivet stud cover against bronze-gearbox pillar",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 1,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "westNiche pillar rivet stud cover against bronze-gearbox pillar",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 1,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "westNiche pillar rivet stud cover against bronze-gearbox pillar",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 1,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 south+west face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 3,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 corner cap: size3 outer corner (top 1.375 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 3,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 3,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 3,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 cap: size3 corner (top 1.375 above deck), varied by cell parity",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 3,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 3,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 3,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 cap: size3 corner (top 1.375 above deck), varied by cell parity",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 3,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 south+east face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 3,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 5,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 corner cap: size3 outer corner (top 1.375 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 12,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 west face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 12,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 corner cap: size3 outer corner (top 1.375 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 13,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 west face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 13,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 2,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 12,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 east face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 5,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": 12,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 corner cap: size3 outer corner (top 1.375 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 13,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y1 band: size6 east face plate(s) + bottom corner posts (top 1.0 above deck)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 5,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": 13,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "pass2 barrier y2 cap: size3 corner (top 1.375 above deck), varied by cell parity",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 3,
-      "idx": 4,
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
    "x": 2,
    "y": 3,
    "z": -7,
@@ -20536,26 +19876,6 @@
       "idx": 4,
       "reg": "chisel:iron_block",
       "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "pass2 wall relief panel: size2 east face skin on wall cell (-7,3) - layered panel over field, bay rhythm",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "chisel:bronzeblock",
-      "meta": 5
      }
     ]
    }
@@ -20839,6 +20159,656 @@
     "parts": [
      {
       "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + rail only (sparse span) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + rail only (sparse span) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + rail only (sparse span) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + rail only (sparse span) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 12,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 13,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 12,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 13,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass3 west niche rivet stud (face-west size1) against flattened pillar at x=-9",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass3 west niche rivet stud (face-west size1) against flattened pillar at x=-9",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass3 west niche rivet stud (face-west size1) against flattened pillar at x=-9",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass3 west niche rivet stud (face-west size1) against flattened pillar at x=-9",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 firebox arc relief skin: size2 west face panel in flattened inner-row air against wall arc cell (-6,-5)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 firebox arc relief skin: size2 west face panel in flattened inner-row air against wall arc cell (-5,-6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass3 firebox arc relief skin: size2 west face panel in flattened inner-row air against wall arc cell (-3,-7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 SW gearbox arc relief skin: size2 south face panel in flattened inner-row air against wall arc cell (-4,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 7,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 SW gearbox arc relief skin: size2 west face panel in flattened inner-row air against wall arc cell (-3,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
       "size": 2,
       "idx": 4,
       "reg": "chisel:iron_block",
