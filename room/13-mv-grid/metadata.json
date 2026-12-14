@@ -222,6 +222,13 @@
    "display": "tile.notGate @5",
    "shape": "small",
    "texture": "minecraft:redstone_torch_off"
+  },
+  "redstoneBlock": {
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "display": "Block of Redstone",
+   "shape": "cube",
+   "texture": "minecraft:redstone_block"
   }
  },
  "lighting": [],

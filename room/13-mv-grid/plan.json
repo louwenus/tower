@@ -4471,7 +4471,7 @@
    "z": 6,
    "reg": "IC2:blockElectric",
    "meta": 4,
-   "role": "LV->MV transformer (MV-Transformer) fed by ceiling solar",
+   "role": "MV-Transformer (LV->MV) in functional corner",
    "shape": "cube"
   },
   {
@@ -6314,19 +6314,19 @@
    "x": -3,
    "y": 2,
    "z": 9,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 3,
-   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": -2,
    "y": 2,
    "z": 9,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 3,
-   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": -1,
@@ -6377,19 +6377,19 @@
    "x": 2,
    "y": 2,
    "z": 9,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 3,
-   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": 3,
    "y": 2,
    "z": 9,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 3,
-   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": 5,
@@ -7952,10 +7952,10 @@
    "x": -2,
    "y": 3,
    "z": 9,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 3,
-   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": -1,
@@ -7988,10 +7988,10 @@
    "x": 2,
    "y": 3,
    "z": 9,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 3,
-   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": 5,
@@ -9653,19 +9653,19 @@
    "x": -1,
    "y": 4,
    "z": 10,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 3,
-   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": 0,
    "y": 4,
    "z": 10,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 3,
-   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": 3,
@@ -14828,19 +14828,19 @@
    "x": -4,
    "y": 7,
    "z": -4,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 5,
-   "role": "ceilingLampFeedTorch plenum (standing on lit lamp)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": 4,
    "y": 7,
    "z": -4,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 5,
-   "role": "ceilingLampFeedTorch plenum (standing on lit lamp)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": 10,
@@ -15089,19 +15089,19 @@
    "x": -4,
    "y": 7,
    "z": 4,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 5,
-   "role": "ceilingLampFeedTorch plenum (standing on lit lamp)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": 4,
    "y": 7,
    "z": 4,
-   "reg": "minecraft:unlit_redstone_torch",
-   "meta": 5,
-   "role": "ceilingLampFeedTorch plenum (standing on lit lamp)",
-   "shape": "small"
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)",
+   "shape": "cube"
   },
   {
    "x": 10,

@@ -7,193 +7,193 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
+   "display": "Greatwood Log",
    "count": 757,
-   "stacks": 12,
-   "display": "Greatwood Log"
+   "stacks": 12
   },
   {
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "material": null,
+   "display": "Block of Bronze",
    "count": 280,
-   "stacks": 5,
-   "display": "Block of Bronze"
+   "stacks": 5
   },
   {
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "material": null,
+   "display": "Seared Bricks",
    "count": 272,
-   "stacks": 5,
-   "display": "Seared Bricks"
+   "stacks": 5
   },
   {
    "reg": "minecraft:stained_glass",
    "meta": 4,
    "material": null,
+   "display": "Yellow Stained Glass",
    "count": 124,
-   "stacks": 2,
-   "display": "Yellow Stained Glass"
+   "stacks": 2
   },
   {
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "material": null,
+   "display": "Fancy Seared Bricks",
    "count": 122,
-   "stacks": 2,
-   "display": "Fancy Seared Bricks"
+   "stacks": 2
   },
   {
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "material": null,
+   "display": "Seared Stone",
    "count": 116,
-   "stacks": 2,
-   "display": "Seared Stone"
+   "stacks": 2
   },
   {
    "reg": "Automagy:blockTranslucent",
    "meta": 0,
    "material": null,
+   "display": "Glowing Amber",
    "count": 62,
-   "stacks": 1,
-   "display": "Glowing Amber"
+   "stacks": 1
   },
   {
    "reg": "ForgeMicroblock:chisel_bronzeblock",
    "meta": 5,
    "material": "microblock cover x2/8 material chisel:bronzeblock@5",
+   "display": "ForgeMicroblock:chisel_bronzeblock",
    "count": 48,
-   "stacks": 1,
-   "display": "ForgeMicroblock:chisel_bronzeblock"
+   "stacks": 1
   },
   {
    "reg": "TConstruct:Smeltery",
    "meta": 6,
    "material": null,
+   "display": "Seared Paver",
    "count": 26,
-   "stacks": 1,
-   "display": "Seared Paver"
+   "stacks": 1
   },
   {
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "material": null,
+   "display": "Amber Block",
    "count": 21,
-   "stacks": 1,
-   "display": "Amber Block"
+   "stacks": 1
   },
   {
    "reg": "minecraft:leaves",
    "meta": 0,
    "material": null,
+   "display": "Oak Leaves",
    "count": 9,
-   "stacks": 1,
-   "display": "Oak Leaves"
+   "stacks": 1
   },
   {
    "reg": "Automagy:blockTranslucent",
    "meta": 1,
    "material": null,
+   "display": "Glowing Amber Bricks",
    "count": 6,
-   "stacks": 1,
-   "display": "Glowing Amber Bricks"
+   "stacks": 1
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
    "material": "cablePitDoor copies Thaumcraft:blockCosmeticOpaque@0",
+   "display": "Carpenter's Door",
    "count": 6,
-   "stacks": 1,
-   "display": "Carpenter's Door"
+   "stacks": 1
   },
   {
    "reg": "BiomesOPlenty:gemOre",
    "meta": 15,
    "material": null,
+   "display": "Block of Amber",
    "count": 5,
-   "stacks": 1,
-   "display": "Block of Amber"
+   "stacks": 1
   },
   {
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 7,
    "material": null,
+   "display": "Arcane Lamp",
    "count": 4,
-   "stacks": 1,
-   "display": "Arcane Lamp"
+   "stacks": 1
   },
   {
    "reg": "ForgeMicroblock:Automagy_blockTranslucent",
    "meta": 0,
    "material": "microblock cover x2/8 material Automagy:blockTranslucent@0",
+   "display": "ForgeMicroblock:Automagy_blockTranslucent",
    "count": 4,
-   "stacks": 1,
-   "display": "ForgeMicroblock:Automagy_blockTranslucent"
+   "stacks": 1
   },
   {
    "reg": "gregtech:gt.blockgem1",
    "meta": 1,
    "material": null,
+   "display": "Block of Amber",
    "count": 2,
-   "stacks": 1,
-   "display": "Block of Amber"
+   "stacks": 1
   },
   {
    "reg": "BiomesOPlenty:gemOre",
    "meta": 14,
    "material": null,
+   "display": "Amber Ore",
    "count": 2,
-   "stacks": 1,
-   "display": "Amber Ore"
+   "stacks": 1
   },
   {
    "reg": "TConstruct:SearedBlock",
    "meta": 2,
    "material": null,
+   "display": "Casting Basin",
    "count": 2,
-   "stacks": 1,
-   "display": "Casting Basin"
+   "stacks": 1
   },
   {
    "reg": "CarpentersBlocks:blockCarpentersHatch",
    "meta": 0,
    "material": "underfloorTrapdoor copies chisel:bronzeblock@5",
+   "display": "Carpenter's Hatch",
    "count": 1,
-   "stacks": 1,
-   "display": "Carpenter's Hatch"
+   "stacks": 1
   },
   {
    "reg": "Thaumcraft:blockCustomOre",
    "meta": 7,
    "material": null,
+   "display": "Amber Bearing Stone",
    "count": 1,
-   "stacks": 1,
-   "display": "Amber Bearing Stone"
+   "stacks": 1
   },
   {
    "reg": "OpenBlocks:elevator",
    "meta": 10,
    "material": null,
+   "display": "Elevator",
    "count": 1,
-   "stacks": 1,
-   "display": "Elevator"
+   "stacks": 1
   },
   {
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 0,
    "material": null,
+   "display": "Crucible",
    "count": 1,
-   "stacks": 1,
-   "display": "Crucible"
+   "stacks": 1
   },
   {
    "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "material": null,
+   "display": "Chandelier",
    "count": 1,
-   "stacks": 1,
-   "display": "Chandelier"
+   "stacks": 1
   }
  ]
 }
