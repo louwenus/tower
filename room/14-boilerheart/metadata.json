@@ -1,0 +1,618 @@
+{
+ "id": "14-boilerheart",
+ "name": "The Boilerheart",
+ "theme": "Steampunk engine room wrapped around the elevator: riveted bronze-and-brass machine architecture - a bronze firebox casing wall arc (NW) with lit furnace mouths and flue chimneys, a bronze gearbox casing wall arc (SW), bolted-copper engine niches (west clockwork engine + single framed-clock pressure gauge with copper capillary, SE bronze engine), a double pipe halo (bronze fluid ring y3 + brass item ring y4, octagonal radius ~5-5.8) broken at every no-build spoke, cast-iron/bronze feeds and two ceiling risers, grated vent fronts throughout; creosote wood, sooty brick and iron plate shell; exterior tangential gantry balcony (south) with hand-crafted FMP microblock barrier. Rigid bolted geometry throughout - deliberately unlike the amber foundry's organic veins.",
+ "mood": "Warm, dense, mechanical: amber factory glass, lantern sconces, dark sooty brick and bronze casing panels, twin pipe rings circling the purple elevator. Architecture, not clutter - every machine block is part of a wall arc, niche, bench or pipe run.",
+ "balcony": {
+  "present": true,
+  "relAngleDeg": 90,
+  "widthCells": 2,
+  "heightCells": 2,
+  "passageLook": null
+ },
+ "windows": {
+  "count": 4,
+  "relAnglesDeg": [
+   45,
+   135,
+   200,
+   315
+  ],
+  "widthCells": 3,
+  "heightCells": 2,
+  "sillY": 2
+ },
+ "cablePit": {
+  "relAngleDeg": 0,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersGarageDoor",
+  "material": "pitDoorMaterial",
+  "frame": "pitFrame"
+ },
+ "underfloorTrapdoor": {
+  "relAngleDeg": 180,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "bark": {
+  "material": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "display": "Greatwood Log",
+   "shape": "cube",
+   "texture": "thaumcraft:greatwoodside"
+  },
+  "accent": "wallTrim",
+  "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
+ },
+ "tunnel": {
+  "angleDeg": 270,
+  "relAngleDeg": 0,
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
+  "stairWall": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "display": "Bronze Plated Bricks",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_BRONZEPLATEDBRICKS"
+  },
+  "patchEasiness": "medium: rotate room by delta to align; jambs/lining are parametric per angle"
+ },
+ "materials": {
+  "bark": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "display": "Greatwood Log",
+   "shape": "cube",
+   "texture": "thaumcraft:greatwoodside"
+  },
+  "floorBrick": {
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "display": "Brick Block",
+   "shape": "cube",
+   "texture": "chisel:brickCustom/sooty"
+  },
+  "floorBronze": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "display": "Bronze Plated Bricks",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_BRONZEPLATEDBRICKS"
+  },
+  "discIron": {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "ceilingIron": {
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-plates-side"
+  },
+  "ceilingSteel": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "display": "Solid Steel Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_SOLID_STEEL"
+  },
+  "wallUpper": {
+   "reg": "chisel:brickCustom",
+   "meta": 5,
+   "display": "Brick Block",
+   "shape": "cube",
+   "texture": "chisel:brickCustom/aged-v4"
+  },
+  "wallLowerBack": {
+   "reg": "minecraft:brick_block",
+   "meta": 0,
+   "display": "Bricks",
+   "shape": "cube",
+   "texture": "minecraft:brick"
+  },
+  "wallPanel": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "display": "Bronze Gear Box Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_GEARBOX_BRONZE"
+  },
+  "wallTrim": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 1,
+   "display": "LV Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_LV_SIDE"
+  },
+  "pilaster": {
+   "reg": "Railcraft:cube",
+   "meta": 8,
+   "display": "Creosote Wood Block",
+   "shape": "cube",
+   "texture": "railcraft:post.wood"
+  },
+  "windowFrame": {
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-plates-side"
+  },
+  "windowGlass": {
+   "reg": "gregtech:gt.blocktintedglass",
+   "meta": 4,
+   "display": "Tinted Industrial Glass (Brown)",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/GLASS_TINTED_INDUSTRIAL_BROWN"
+  },
+  "stairWall": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "display": "Bronze Plated Bricks",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_BRONZEPLATEDBRICKS"
+  },
+  "pitDoorMaterial": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "display": "Bronze Gear Box Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_GEARBOX_BRONZE"
+  },
+  "pitFrame": {
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-plates-side"
+  },
+  "trapdoorMaterial": {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "cableIso": {
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-plates-side"
+  },
+  "beam": {
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "display": "Dark Oak Planks",
+   "shape": "cube",
+   "texture": "minecraft:planks_big_oak"
+  },
+  "balconyDeck": {
+   "reg": "Railcraft:cube",
+   "meta": 8,
+   "display": "Creosote Wood Block",
+   "shape": "cube",
+   "texture": "railcraft:post.wood"
+  },
+  "balconyThreshold": {
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "display": "Dark Oak Planks",
+   "shape": "cube",
+   "texture": "minecraft:planks_big_oak"
+  },
+  "light": {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 5,
+   "display": "Steel Lantern",
+   "shape": "cube",
+   "texture": "railcraft:cube.steel"
+  },
+  "lightCeiling": {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "display": "Copper Lantern",
+   "shape": "cube",
+   "texture": "railcraft:cube.copper"
+  },
+  "lightFloor": {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "display": "Glowstone",
+   "shape": "cube",
+   "texture": "minecraft:glowstone"
+  },
+  "microTrim": {
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "display": "Block of Bronze",
+   "shape": "cube",
+   "texture": "chisel:metals/bronze/bolted"
+  },
+  "barrierIron": {
+   "reg": "minecraft:iron_block",
+   "meta": 0,
+   "display": "Block of Iron",
+   "shape": "cube",
+   "texture": "minecraft:iron_block"
+  },
+  "firebrick": {
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "display": "Firebricks",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_DENSEBRICKS"
+  },
+  "brassBlock": {
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "display": "Block of Brass",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/BLOCK_BRASS"
+  },
+  "chisel_iron_block_6": {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-rivets-side"
+  }
+ },
+ "lighting": [
+  {
+   "type": "sconce",
+   "mat": "light",
+   "y": 3,
+   "relAnglesDeg": [
+    22,
+    112,
+    168,
+    235,
+    292,
+    338
+   ],
+   "description": "Steel Railcraft lanterns replacing RG2 wall cells at y3, at midpoints between windows/features (builder skips any cell claimed by an opening)."
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "lightCeiling",
+   "y": 6,
+   "radius": 5,
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "description": "Copper Railcraft lanterns inset in the ceiling ring above the halo corners."
+  },
+  {
+   "type": "floorInset",
+   "mat": "lightFloor",
+   "radius": 6,
+   "relAnglesDeg": [
+    22,
+    338
+   ],
+   "description": "Glowstone floor insets NE/SE of the halo, clear of spokes (pit spoke z=-1,0 avoided), trapdoor (-6,0) and arc plinths."
+  }
+ ],
+ "patterns": {
+  "floor": {
+   "mode": "rings",
+   "field": "floorBrick",
+   "accent": "floorBronze",
+   "accentRadii": [
+    [
+     4.6,
+     5.4
+    ],
+    [
+     7.6,
+     8.4
+    ]
+   ],
+   "segmented": true
+  },
+  "ceiling": {
+   "mode": "ringsWithStars",
+   "field": "ceilingIron",
+   "accent": "ceilingSteel",
+   "accentRadii": [
+    [
+     5.5,
+     6.5
+    ]
+   ],
+   "rune": {
+    "radii": [
+     [
+      3.5,
+      4.5
+     ]
+    ],
+    "spokes": 8,
+    "tickDeg": 8,
+    "mat": "brassBlock"
+   },
+   "starMat": "microTrim",
+   "starMod": {
+    "a": 1,
+    "b": 1,
+    "m": 4
+   },
+   "starR": [
+    6.5,
+    9.5
+   ]
+  },
+  "wall": {
+   "lower": "wallLowerBack",
+   "lowerH": 1,
+   "upper": "wallUpper",
+   "trim": "wallTrim",
+   "trimRows": [
+    4
+   ],
+   "pilasterAnglesDeg": [
+    22,
+    67,
+    112,
+    158,
+    203,
+    248,
+    293,
+    338
+   ],
+   "pilaster": "pilaster",
+   "segmentedLower": {
+    "rows": [
+     2
+    ],
+    "mat": "wallPanel",
+    "backing": "wallLowerBack"
+   }
+  }
+ },
+ "noBuildSpokes": [
+  {
+   "type": "tunnel",
+   "relAngleDeg": 270,
+   "widthCells": 2
+  },
+  {
+   "type": "balcony",
+   "relAngleDeg": 90,
+   "widthCells": 2
+  },
+  {
+   "type": "service",
+   "relAngleDeg": 0,
+   "widthCells": 2
+  }
+ ],
+ "centreKeepClear": {
+  "discRadius": 3,
+  "cells": 29,
+  "discMaterial": {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "display": "Iron Block",
+   "shape": "cube",
+   "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
+ },
+ "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
+ "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
+ "lightingAudit": {
+  "minLightAnyAir": 3,
+  "minLightSpawnable": 3,
+  "spawnableDarkCells": 51,
+  "darkSample": [
+   [
+    0,
+    1,
+    -8,
+    7
+   ],
+   [
+    1,
+    1,
+    -7,
+    7
+   ],
+   [
+    2,
+    1,
+    -7,
+    6
+   ],
+   [
+    2,
+    1,
+    -6,
+    7
+   ],
+   [
+    3,
+    1,
+    -6,
+    7
+   ],
+   [
+    -6,
+    1,
+    -3,
+    7
+   ],
+   [
+    1,
+    1,
+    -3,
+    7
+   ],
+   [
+    -6,
+    1,
+    -2,
+    7
+   ],
+   [
+    0,
+    1,
+    -2,
+    7
+   ],
+   [
+    -5,
+    1,
+    -1,
+    7
+   ],
+   [
+    -1,
+    1,
+    -1,
+    7
+   ],
+   [
+    0,
+    1,
+    -1,
+    6
+   ]
+  ],
+  "chandelier": {
+   "cell": [
+    0,
+    8,
+    0
+   ],
+   "cells": [
+    [
+     0,
+     3,
+     13
+    ],
+    [
+     0,
+     8,
+     0
+    ]
+   ],
+   "block": "ExtraUtilities:chandelier",
+   "radius": 16,
+   "maxSpawnableDist": 13.96,
+   "uncoveredSpawnableCells": 0
+  },
+  "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
+ },
+ "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
+ "progression": {
+  "tier": "MV-era GT casings (LV/MV machine casings, solid-steel casing sparingly) + Forestry engines/clock basics + Railcraft basics (creosote wood, steel/copper lanterns, steel anvil) + BiblioCraft framed clock + Chisel variants + vanilla iron/brick/glowstone. Bronze and brass rationed (arcs, niches, pipe rings, micro trim).",
+  "explicitlyExcluded": "No HV-tier machine/pump casings (no gt.blockcasings2@10 pump casing, no HV circuits), no infusion/progress-gated items, no prismarine/sea lanterns, no Labyrinth/Twilight-tier blocks, no Botania/Thaumcraft working blocks (bark is the tower-standard greatwood log shell only, as in sibling rooms).",
+  "pushes": [
+   "Bronze supply: firebox/gearbox arcs (~21 firebox + 38 gearbox casing blocks) plus 44 bronze fluid pipes and bronze-bolted micro trim - build arcs after bronze plates are available; fallback swap wall arcs to LV casing if bronze lags.",
+   "Brass supply: 38 brass item pipes (y4 halo + feeds/riser) - the y4 ring is the single largest brass spend; fallback is a second bronze fluid ring.",
+   "Forestry clockwork engine needs clockwork/clock components; the framed clock and engines are single blocks - do not duplicate the clock (single gauge rule)."
+  ]
+ },
+ "textureCheck": {
+  "ok": true,
+  "missing": [],
+  "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "angle crowding: tunnel@0 vs cablePit@0 = 0deg (< 45)"
+  ]
+ },
+ "counts": {
+  "blocks": 1929,
+  "microblockParts": 74,
+  "gtPipes": 85,
+  "openings": [
+   {
+    "name": "stairTunnel",
+    "relAngleDeg": 270,
+    "angleDeg": 270,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "balcony",
+    "relAngleDeg": 90,
+    "angleDeg": 90,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "window45",
+    "relAngleDeg": 45,
+    "angleDeg": 45,
+    "widthCells": 3,
+    "yLo": 2,
+    "yHi": 3,
+    "cells": 15
+   },
+   {
+    "name": "window135",
+    "relAngleDeg": 135,
+    "angleDeg": 135,
+    "widthCells": 3,
+    "yLo": 2,
+    "yHi": 3,
+    "cells": 15
+   },
+   {
+    "name": "window200",
+    "relAngleDeg": 200,
+    "angleDeg": 200,
+    "widthCells": 3,
+    "yLo": 2,
+    "yHi": 3,
+    "cells": 12
+   },
+   {
+    "name": "window315",
+    "relAngleDeg": 315,
+    "angleDeg": 315,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 3,
+    "cells": 9
+   },
+   {
+    "name": "cablePit",
+    "relAngleDeg": 0,
+    "angleDeg": 0,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 6
+   }
+  ]
+ },
+ "integration": [
+  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
+  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.",
+  "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
+  "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
+ ],
+ "notes": "Redesign round new room (subagent proposal, ID 14-boilerheart). Geometry: floor disc RG>=3 (centre dist<=3 y1-y5 empty - halo min radius 5.0, posts/feeds all dist>3); y1-y5 usable, y6 ceiling, hidden EU chandelier (0,8,0) builder default; windows punch RG0-2 with glass in RG1 (builder handles cavity isolation); no-build spokes at tunnel 270 / balcony 90 / pit 0 (2-wide, interior y1-y5) contain zero customCells/customMicro (generator-asserted). Wall-arc customs intentionally overwrite RG2 wall segments (firebox/gearbox/bench) - they are the wall there, backed by RG1 cavity/bark as usual."
+}

@@ -1,0 +1,335 @@
+{
+ "room": "14-boilerheart",
+ "totalBlocks": 1929,
+ "microblockParts": 74,
+ "items": [
+  {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "material": null,
+   "display": "Greatwood Log",
+   "count": 685,
+   "stacks": 11
+  },
+  {
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "material": null,
+   "display": "Iron Block",
+   "count": 328,
+   "stacks": 6
+  },
+  {
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "material": null,
+   "display": "Brick Block",
+   "count": 133,
+   "stacks": 3
+  },
+  {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 1,
+   "material": null,
+   "display": "LV Machine Casing",
+   "count": 111,
+   "stacks": 2
+  },
+  {
+   "reg": "chisel:brickCustom",
+   "meta": 5,
+   "material": null,
+   "display": "Brick Block",
+   "count": 82,
+   "stacks": 2
+  },
+  {
+   "reg": "gregtech:gt.blocktintedglass",
+   "meta": 4,
+   "material": null,
+   "display": "Tinted Industrial Glass (Brown)",
+   "count": 74,
+   "stacks": 2
+  },
+  {
+   "reg": "minecraft:brick_block",
+   "meta": 0,
+   "material": null,
+   "display": "Bricks",
+   "count": 65,
+   "stacks": 2
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "material": null,
+   "display": "Solid Steel Machine Casing",
+   "count": 58,
+   "stacks": 1
+  },
+  {
+   "reg": "Railcraft:cube",
+   "meta": 8,
+   "material": null,
+   "display": "Creosote Wood Block",
+   "count": 47,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "material": null,
+   "display": "Bronze Gear Box Casing",
+   "count": 45,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5122,
+   "material": "GT fluid pipe: Bronze Fluid Pipe [medium]",
+   "display": "Bronze Fluid Pipe",
+   "count": 44,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "material": null,
+   "display": "Bronze Plated Bricks",
+   "count": 43,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:chisel_bronzeblock",
+   "meta": 5,
+   "material": "microblock cover x2/8 material chisel:bronzeblock@5",
+   "display": "ForgeMicroblock:chisel_bronzeblock",
+   "count": 43,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5602,
+   "material": "GT item pipe: Brass Item Pipe [medium]",
+   "display": "Brass Item Pipe",
+   "count": 38,
+   "stacks": 1
+  },
+  {
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "material": null,
+   "display": "Iron Block",
+   "count": 28,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:chisel_iron_block",
+   "meta": 6,
+   "material": "microblock cover x2/8 material chisel:iron_block@6",
+   "display": "ForgeMicroblock:chisel_iron_block",
+   "count": 27,
+   "stacks": 1
+  },
+  {
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "material": null,
+   "display": "Block of Bronze",
+   "count": 26,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "material": null,
+   "display": "Bronze Firebox Casing",
+   "count": 21,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:planks",
+   "meta": 5,
+   "material": null,
+   "display": "Dark Oak Planks",
+   "count": 20,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "material": null,
+   "display": "Block of Brass",
+   "count": 15,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "material": null,
+   "display": "Firebricks",
+   "count": 11,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "material": null,
+   "display": "Bronze Pipe Casing",
+   "count": 9,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "display": "Oak Leaves",
+   "count": 7,
+   "stacks": 1
+  },
+  {
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "material": null,
+   "display": "Block of Copper",
+   "count": 5,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "material": null,
+   "display": "Grate Machine Casing",
+   "count": 5,
+   "stacks": 1
+  },
+  {
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "material": "cablePitDoor copies gregtech:gt.blockcasings2@2",
+   "display": "Carpenter's Garage Door",
+   "count": 4,
+   "stacks": 1
+  },
+  {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 5,
+   "material": null,
+   "display": "Steel Lantern",
+   "count": 4,
+   "stacks": 1
+  },
+  {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2,
+   "material": null,
+   "display": "Copper Lantern",
+   "count": 4,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:chisel_bronzeblock",
+   "meta": 5,
+   "material": "microblock cover x1/8 material chisel:bronzeblock@5",
+   "display": "ForgeMicroblock:chisel_bronzeblock",
+   "count": 4,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "display": "Glowstone",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:lit_furnace",
+   "meta": 2,
+   "material": null,
+   "display": "Furnace",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:coal_block",
+   "meta": 0,
+   "material": null,
+   "display": "Block of Coal",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5261,
+   "material": "GT fluid pipe: Small Cast Iron Fluid Pipe [small]",
+   "display": "Small Cast Iron Fluid Pipe",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "display": "Chandelier",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "meta": 0,
+   "material": "underfloorTrapdoor copies chisel:iron_block@6",
+   "display": "Carpenter's Hatch",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "OpenBlocks:elevator",
+   "meta": 10,
+   "material": null,
+   "display": "Elevator",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "Forestry:engine",
+   "meta": 4,
+   "material": null,
+   "display": "Clockwork Engine",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "Railcraft:anvil",
+   "meta": 0,
+   "material": null,
+   "display": "Steel Anvil",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "Forestry:engine",
+   "meta": 2,
+   "material": null,
+   "display": "Biogas Engine",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "BiblioCraft:BiblioClock",
+   "meta": 6,
+   "material": null,
+   "display": "Framed Clock",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5111,
+   "material": "GT fluid pipe: Small Copper Fluid Pipe [small]",
+   "display": "Small Copper Fluid Pipe",
+   "count": 1,
+   "stacks": 1
+  }
+ ]
+}
