@@ -43,7 +43,12 @@ function exportHall(propPath, outDir) {
   const res0 = { W, H, L, vox, met, microMaterials, microPartLists };
   const isDoor = b => /CarpentersDoor/.test(b.reg), isGarage = b => /GarageDoor/.test(b.reg), isHatch = b => /CarpentersHatch/.test(b.reg);
   const dirName = f => !f ? 'north' : (f.dx > 0 ? 'east' : f.dx < 0 ? 'west' : f.dz > 0 ? 'south' : 'north');
-  const cmat = b => b.material ? { name: b.material.reg || b.material.name, meta: b.material.meta | 0 } : { name: b.reg, meta: b.meta | 0 };
+  // NEVER use a CarpentersBlocks block as its own cover material (recursive texture crashes the client).
+  const cmat = b => {
+    const m = b.material ? { name: b.material.reg || b.material.name, meta: b.material.meta | 0 } : { name: b.reg, meta: b.meta | 0 };
+    if (/^CarpentersBlocks:/.test(m.name)) { console.warn('WARN carpenter cell without material at', b.x, b.y, b.z, '- falling back to Thaumium cover'); return { name: 'Thaumcraft:blockCosmeticSolid', meta: 4 }; }
+    return m;
+  };
   for (const b of cells) {
     const i = idx(b.x, b.y, b.z);
     if (isDoor(b) || isGarage(b) || isHatch(b)) continue;
