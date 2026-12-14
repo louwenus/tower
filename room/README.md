@@ -81,3 +81,8 @@ in 01 (Ztones Cray) and 05 (microblock floor skin over arcane bricks); metal pan
 into Chisel bolted pieces (02/06); lit furnaces removed from 06 floors (glowstone grates instead);
 silverwood leaves hung below a plain ceiling (03); rune-segmented carving (01/04/05/11);
 new mixed room 11 Essentia Relay; densified audit lighting reverted in favour of the plenum chandelier.
+
+Entrance halls (entrance-A Root Cathedral, entrance-B merged Arcane Atrium): user decision —
+the merged large entrance (B) is picked, and it does NOT need to fit the generator trunk:
+it serves as a standalone player base with arbitrarily decided dimensions (Ø39, 12 high).
+No generator integration constraints apply to entrance-B.
