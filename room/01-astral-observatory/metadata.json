@@ -319,11 +319,11 @@
    "texture": "minecraft:amethyst_cluster"
   },
   "ceilingField": {
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "display": "Black Granite",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "display": "Basalt",
    "shape": "cube",
-   "texture": "gregtech:iconsets/GRANITE_BLACK_STONE"
+   "texture": "botania:stone1"
   }
  },
  "lighting": [],
@@ -501,8 +501,8 @@
   "warnings": []
  },
  "counts": {
-  "blocks": 1672,
-  "microblockParts": 373,
+  "blocks": 1766,
+  "microblockParts": 279,
   "gtPipes": 0,
   "openings": [
    {
