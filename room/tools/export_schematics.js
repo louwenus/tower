@@ -156,7 +156,19 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
     const x = (ii % W) + X0, z = (Math.floor(ii / W) % L) + Z0, y = Math.floor(ii / (W * L)) + Y0;
     if (!(x >= 0 && z >= 0 && y >= 1)) microCut.set(ii, arr);
   }
-  const gzCut = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxCut, met: metCut, microMaterials: microCut }, pal).nbt));
+  // Tile entities (carpenter + GT pipes) must survive into the cut/plan variants, filtered to kept cells;
+  // dropping them left pipe top faces magenta-checker in floorplan views (full schematic was correct in-world).
+  const sliceTiles = keep => {
+    const te = new Map(), bo = new Map();
+    for (const [ii, t] of (res0.tileEntities || [])) {
+      const x = (ii % W) + X0, z = (Math.floor(ii / W) % L) + Z0, y = Math.floor(ii / (W * L)) + Y0;
+      if (!keep(x, y, z)) continue;
+      te.set(ii, t);
+      if (res0.blockOverrides && res0.blockOverrides.has(ii)) bo.set(ii, res0.blockOverrides.get(ii));
+    }
+    return { tileEntities: te, blockOverrides: bo };
+  };
+  const gzCut = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxCut, met: metCut, microMaterials: microCut, ...sliceTiles((x, y, z) => !(x >= 0 && z >= 0 && y >= 1)) }, pal).nbt));
   fs.writeFileSync(path.join(ROOMDIR, roomId, 'room-cut.schematic'), gzCut);
   // plan schematic: ceiling+plenum removed (plan y>=6), for the in-game floorplan view from above
   const voxPlan = vox.slice(), metPlan = met.slice();
@@ -164,7 +176,7 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
     if (j + Y0 < 6) continue;
     for (let k = 0; k < L; k++) for (let i = 0; i < W; i++) { const ii = j * L * W + k * W + i; voxPlan[ii] = 0; metPlan[ii] = 255; }
   }
-  const gzPlan = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxPlan, met: metPlan, microMaterials }, pal).nbt));
+  const gzPlan = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxPlan, met: metPlan, microMaterials, ...sliceTiles((x, y, z) => y < 6) }, pal).nbt));
   fs.writeFileSync(path.join(ROOMDIR, roomId, 'room-plan.schematic'), gzPlan);
   // roundtrip validation with the tower's own parser
   const root = T.parseNBT(new Uint8Array(zlib.gunzipSync(gz)));
