@@ -200,6 +200,13 @@
    "display": "Thaumium Block",
    "shape": "cube",
    "texture": "thaumcraft:thaumiumblock"
+  },
+  "minecraft:skull@0": {
+   "reg": "minecraft:skull",
+   "meta": 0,
+   "display": "tile.skull",
+   "shape": "slab",
+   "texture": "minecraft:soul_sand"
   }
  },
  "lighting": [],
@@ -253,8 +260,14 @@
  "lightingAudit": {
   "minLightAnyAir": 3,
   "minLightSpawnable": 3,
-  "spawnableDarkCells": 126,
+  "spawnableDarkCells": 133,
   "darkSample": [
+   [
+    -3,
+    1,
+    -6,
+    6
+   ],
    [
     -2,
     1,
@@ -268,10 +281,16 @@
     7
    ],
    [
+    -4,
+    1,
+    -5,
+    4
+   ],
+   [
     -3,
     1,
     -5,
-    7
+    5
    ],
    [
     -2,
@@ -304,28 +323,16 @@
     7
    ],
    [
-    -4,
+    -5,
     1,
     -4,
-    7
+    4
    ],
    [
-    -3,
+    -4,
     1,
     -4,
-    6
-   ],
-   [
-    -2,
-    1,
-    -4,
-    5
-   ],
-   [
-    -1,
-    1,
-    -4,
-    6
+    3
    ]
   ],
   "chandelier": {
@@ -367,6 +374,7 @@
  "counts": {
   "blocks": 1808,
   "microblockParts": 115,
+  "gtPipes": 0,
   "openings": [
    {
     "name": "stairTunnel",

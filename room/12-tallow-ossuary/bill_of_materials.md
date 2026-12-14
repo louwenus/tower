@@ -17,8 +17,8 @@ Total plan blocks: **1808** · microblock trim parts: **115**
 | `Thaumcraft:blockCosmeticSolid@15` | Ancient Stone Pedestal | 19 | 1 |  |
 | `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 17 | 1 |  |
 | `ForgeMicroblock:minecraft_iron_block@0` | ForgeMicroblock:minecraft_iron_block | 16 | 1 | microblock cover x2/8 material minecraft:iron_block@0 |
-| `Thaumcraft:blockCandle@0` | White Tallow Candle | 12 | 1 |  |
 | `Thaumcraft:blockCosmeticSolid@14` | Crusted Stone | 10 | 1 |  |
+| `Thaumcraft:blockCandle@0` | White Tallow Candle | 10 | 1 |  |
 | `Botania:manaGlass@0` | Managlass | 10 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 6 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@4 |
 | `minecraft:leaves@0` | Oak Leaves | 6 | 1 |  |
@@ -28,9 +28,11 @@ Total plan blocks: **1808** · microblock trim parts: **115**
 | `Thaumcraft:blockJar@0` | Warded Jar | 4 | 1 |  |
 | `Thaumcraft:blockMetalDevice@8` | Lamp of Growth | 4 | 1 |  |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 3 | 1 |  |
+| `minecraft:skull@0` | tile.skull | 2 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies Thaumcraft:blockCosmeticSolid@11 |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 
 Carpenter's blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.
 Microblock covers: one Forge microblock item per part (Schematica-Plus printer supported, see ../MICROBLOCKS.md).
+GT pipes: one gt.blockmachines item per pipe cell, with item damage = the listed meta tile entity id. The placed block meta and the BaseMetaPipeEntity mConnections bitmask are written by the exporter; use the GT pipe Schematica patch (../Schematica-GTNH) so printed pipes connect in the saved directions.

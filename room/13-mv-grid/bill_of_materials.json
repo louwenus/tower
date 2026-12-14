@@ -1,6 +1,6 @@
 {
  "room": "13-mv-grid",
- "totalBlocks": 1793,
+ "totalBlocks": 1807,
  "microblockParts": 18,
  "items": [
   {
@@ -52,19 +52,19 @@
    "stacks": 1
   },
   {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "material": null,
+   "display": "MV Machine Casing",
+   "count": 28,
+   "stacks": 1
+  },
+  {
    "reg": "gregtech:gt.blockcasings2",
    "meta": 6,
    "material": null,
    "display": "Processor Machine Casing",
    "count": 27,
-   "stacks": 1
-  },
-  {
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "material": null,
-   "display": "Pump Machine Casing",
-   "count": 18,
    "stacks": 1
   },
   {
@@ -100,11 +100,11 @@
    "stacks": 1
   },
   {
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 2,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
    "material": null,
-   "display": "MV Machine Casing",
-   "count": 10,
+   "display": "tile.notGate @3",
+   "count": 8,
    "stacks": 1
   },
   {
@@ -148,6 +148,14 @@
    "stacks": 1
   },
   {
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 5,
+   "material": null,
+   "display": "tile.notGate @5",
+   "count": 4,
+   "stacks": 1
+  },
+  {
    "reg": "gregtech:gt.blockcasings2",
    "meta": 11,
    "material": null,
@@ -168,6 +176,22 @@
    "meta": 0,
    "material": "underfloorTrapdoor copies gregtech:gt.blockcasings2@0",
    "display": "Carpenter's Hatch",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "IC2:blockElectric",
+   "meta": 7,
+   "material": null,
+   "display": "CESU",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "IC2:blockElectric",
+   "meta": 4,
+   "material": null,
+   "display": "MV-Transformer",
    "count": 1,
    "stacks": 1
   },

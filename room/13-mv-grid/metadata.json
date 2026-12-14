@@ -187,6 +187,41 @@
    "display": "Smooth Quartz",
    "shape": "cube",
    "texture": "minecraft:quartz_block_bottom"
+  },
+  "IC2:blockElectric@4_MVTransformer": {
+   "reg": "IC2:blockElectric",
+   "meta": 4,
+   "display": "MV-Transformer",
+   "shape": "cube",
+   "texture": null
+  },
+  "IC2:blockElectric@7_CESU": {
+   "reg": "IC2:blockElectric",
+   "meta": 7,
+   "display": "CESU",
+   "shape": "cube",
+   "texture": null
+  },
+  "IC2:blockGenerator@3_Solar": {
+   "reg": "IC2:blockGenerator",
+   "meta": 3,
+   "display": "Solar Panel",
+   "shape": "cube",
+   "texture": null
+  },
+  "minecraft:unlit_redstone_torch@3": {
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
+   "display": "tile.notGate @3",
+   "shape": "small",
+   "texture": "minecraft:redstone_torch_off"
+  },
+  "minecraft:unlit_redstone_torch@5": {
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 5,
+   "display": "tile.notGate @5",
+   "shape": "small",
+   "texture": "minecraft:redstone_torch_off"
   }
  },
  "lighting": [],
@@ -354,7 +389,7 @@
   ]
  },
  "counts": {
-  "blocks": 1793,
+  "blocks": 1807,
   "microblockParts": 18,
   "gtPipes": 0,
   "openings": [

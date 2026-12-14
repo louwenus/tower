@@ -79,11 +79,13 @@ function pipeEntry(pipe, explicit) {
   };
 }
 
+const TE_MODEL_BLOCKS = new Set(['IC2:blockElectric', 'IC2:blockGenerator']); // TESR-model blocks: no flat icon in dump, render via tile-entity models
 function texCheck(reg, meta) {
   const key = reg + '|' + (meta & 15) === reg ? '' : '';
   const m = META[reg];
   if (!m) return { ok: false, icon: null, why: 'no GTNH_META entry' };
   const icon = m.icons && m.icons[meta & 15];
+  if (!icon && TE_MODEL_BLOCKS.has(reg)) return { ok: true, icon: null };
   if (!icon) return { ok: false, icon: null, why: 'empty icon in gtnh_meta' };
   if (!(icon in TEX)) return { ok: false, icon, why: 'icon missing in gtnh_textures.js' };
   return { ok: true, icon };

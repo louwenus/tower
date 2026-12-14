@@ -1,6 +1,6 @@
 # Bill of material — 13-mv-grid (MV Grid Control)
 
-Total plan blocks: **1793** · microblock trim parts: **18**
+Total plan blocks: **1807** · microblock trim parts: **18**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
@@ -10,21 +10,24 @@ Total plan blocks: **1793** · microblock trim parts: **18**
 | `minecraft:quartz_block@1` | Chiseled Quartz Block | 106 | 2 |  |
 | `chisel:laboratoryblock@11` | Laboratory Block | 65 | 2 |  |
 | `gregtech:gt.blocktintedglass@1` | Tinted Industrial Glass (Light Gray) | 32 | 1 |  |
+| `gregtech:gt.blockcasings@2` | MV Machine Casing | 28 | 1 |  |
 | `gregtech:gt.blockcasings2@6` | Processor Machine Casing | 27 | 1 |  |
-| `gregtech:gt.blockcasings2@10` | Pump Machine Casing | 18 | 1 |  |
 | `minecraft:lit_redstone_lamp@0` | tile.redstoneLight | 12 | 1 |  |
 | `minecraft:redstone_lamp@0` | Redstone Lamp | 12 | 1 |  |
 | `ForgeMicroblock:etfuturum_smooth_quartz@0` | ForgeMicroblock:etfuturum_smooth_quartz | 12 | 1 | microblock cover x2/8 material etfuturum:smooth_quartz@0 |
 | `gregtech:gt.blockmetal6@13` | Block of Steel | 11 | 1 |  |
-| `gregtech:gt.blockcasings@2` | MV Machine Casing | 10 | 1 |  |
+| `minecraft:unlit_redstone_torch@3` | tile.notGate @3 | 8 | 1 |  |
 | `gregtech:gt.blockcasings2@13` | Steel Pipe Casing | 6 | 1 |  |
 | `gregtech:gt.blockcasings3@10` | Grate Machine Casing | 6 | 1 |  |
 | `ForgeMicroblock:gregtech_gt.blockmetal6@13` | ForgeMicroblock:gregtech_gt.blockmetal6 | 6 | 1 | microblock cover x2/8 material gregtech:gt.blockmetal6@13 |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 4 | 1 | cablePitDoor copies gregtech:gt.blockcasings2@0 |
 | `minecraft:leaves@0` | Oak Leaves | 4 | 1 |  |
+| `minecraft:unlit_redstone_torch@5` | tile.notGate @5 | 4 | 1 |  |
 | `gregtech:gt.blockcasings2@11` | Motor Machine Casing | 2 | 1 |  |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies gregtech:gt.blockcasings2@0 |
+| `IC2:blockElectric@7` | CESU | 1 | 1 |  |
+| `IC2:blockElectric@4` | MV-Transformer | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 
 Carpenter's blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.

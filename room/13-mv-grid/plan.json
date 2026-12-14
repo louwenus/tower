@@ -4424,54 +4424,72 @@
    "x": -6,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 6,
+   "reg": "IC2:blockElectric",
+   "meta": 7,
+   "role": "CESU battery (MV storage); bar-graph header = level/consumption indicator",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "west operator desk body (Pump casing), angle117, m",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "east operator desk body (Pump casing) facing the c",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 6,
+   "reg": "IC2:blockElectric",
+   "meta": 4,
+   "role": "LV->MV transformer (MV-Transformer) fed by ceiling solar",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 1,
    "z": 6,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
@@ -4505,54 +4523,54 @@
    "x": -5,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 1,
    "z": 7,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
@@ -4604,45 +4622,45 @@
    "x": -3,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
    "z": 8,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
@@ -4694,9 +4712,9 @@
    "x": -1,
    "y": 1,
    "z": 9,
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 10,
-   "role": "consolePumpRow",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly)",
    "shape": "cube"
   },
   {
@@ -6293,6 +6311,24 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
+   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
+   "shape": "small"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
+   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
+   "shape": "small"
+  },
+  {
    "x": -1,
    "y": 2,
    "z": 9,
@@ -6336,6 +6372,24 @@
     "dx": 0,
     "dz": -1
    }
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
+   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
+   "shape": "small"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
+   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
+   "shape": "small"
   },
   {
    "x": 5,
@@ -7895,6 +7949,15 @@
    "shape": "cube"
   },
   {
+   "x": -2,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
+   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
+   "shape": "small"
+  },
+  {
    "x": -1,
    "y": 3,
    "z": 9,
@@ -7920,6 +7983,15 @@
    "meta": 6,
    "role": "consoleScreens",
    "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
+   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
+   "shape": "small"
   },
   {
    "x": 5,
@@ -9576,6 +9648,24 @@
    "meta": 0,
    "role": "bark",
    "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
+   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
+   "shape": "small"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3,
+   "role": "lampFeedTorch RG1 cavity (powers lit lamp cell)",
+   "shape": "small"
   },
   {
    "x": 3,
@@ -14735,6 +14825,24 @@
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 7,
+   "z": -4,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 5,
+   "role": "ceilingLampFeedTorch plenum (standing on lit lamp)",
+   "shape": "small"
+  },
+  {
+   "x": 4,
+   "y": 7,
+   "z": -4,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 5,
+   "role": "ceilingLampFeedTorch plenum (standing on lit lamp)",
+   "shape": "small"
+  },
+  {
    "x": 10,
    "y": 7,
    "z": -4,
@@ -14976,6 +15084,24 @@
    "meta": 0,
    "role": "bark",
    "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 7,
+   "z": 4,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 5,
+   "role": "ceilingLampFeedTorch plenum (standing on lit lamp)",
+   "shape": "small"
+  },
+  {
+   "x": 4,
+   "y": 7,
+   "z": 4,
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 5,
+   "role": "ceilingLampFeedTorch plenum (standing on lit lamp)",
+   "shape": "small"
   },
   {
    "x": 10,
