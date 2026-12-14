@@ -1,11 +1,11 @@
 # Bill of material — 01-astral-observatory (Astral Observatory)
 
-Total plan blocks: **1618** · microblock trim parts: **427**
+Total plan blocks: **1590** · microblock trim parts: **519**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
 | `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 795 | 13 |  |
-| `ForgeMicroblock:gregtech_gt.blockgranites@0` | ForgeMicroblock:gregtech_gt.blockgranites | 225 | 4 | microblock cover x2/8 material gregtech:gt.blockgranites@0 |
+| `ForgeMicroblock:gregtech_gt.blockgranites@0` | ForgeMicroblock:gregtech_gt.blockgranites | 317 | 5 | microblock cover x2/8 material gregtech:gt.blockgranites@0 |
 | `minecraft:quartz_block@0` | Block of Quartz | 217 | 4 |  |
 | `Ztones:tile.crayBlock@9` | Cray ⑨ | 190 | 3 |  |
 | `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 121 | 2 |  |
@@ -16,7 +16,6 @@ Total plan blocks: **1618** · microblock trim parts: **427**
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 37 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
 | `ForgeMicroblock:Ztones_tile.crayBlock@9` | ForgeMicroblock:Ztones_tile.crayBlock | 34 | 1 | microblock cover x2/8 material Ztones:tile.crayBlock@9 |
 | `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 32 | 1 |  |
-| `Botania:stone@1` | Basalt | 28 | 1 |  |
 | `ForgeMicroblock:Ztones_tile.bittBlock@9` | ForgeMicroblock:Ztones_tile.bittBlock | 21 | 1 | microblock cover x2/8 material Ztones:tile.bittBlock@9 |
 | `etfuturum:amethyst_block@0` | Amethyst Block | 20 | 1 |  |
 | `minecraft:bookshelf@0` | Bookshelf | 17 | 1 |  |

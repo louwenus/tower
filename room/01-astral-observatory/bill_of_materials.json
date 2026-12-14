@@ -1,7 +1,7 @@
 {
  "room": "01-astral-observatory",
- "totalBlocks": 1618,
- "microblockParts": 427,
+ "totalBlocks": 1590,
+ "microblockParts": 519,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -16,8 +16,8 @@
    "meta": 0,
    "material": "microblock cover x2/8 material gregtech:gt.blockgranites@0",
    "display": "ForgeMicroblock:gregtech_gt.blockgranites",
-   "count": 225,
-   "stacks": 4
+   "count": 317,
+   "stacks": 5
   },
   {
    "reg": "minecraft:quartz_block",
@@ -97,14 +97,6 @@
    "material": null,
    "display": "Arcane Stone Bricks",
    "count": 32,
-   "stacks": 1
-  },
-  {
-   "reg": "Botania:stone",
-   "meta": 1,
-   "material": null,
-   "display": "Basalt",
-   "count": 28,
    "stacks": 1
   },
   {
