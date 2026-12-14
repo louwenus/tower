@@ -1278,9 +1278,9 @@
    "x": 0,
    "y": 0,
    "z": -3,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze studs dist3 orthogonal (disc rim) (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -1440,9 +1440,9 @@
    "x": -2,
    "y": 0,
    "z": -2,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "pass2 disc floor carving y0: sooty accents dist 2sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -1458,9 +1458,9 @@
    "x": 0,
    "y": 0,
    "z": -2,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze ring dist2 orthogonal (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -1476,9 +1476,9 @@
    "x": 2,
    "y": 0,
    "z": -2,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "pass2 disc floor carving y0: sooty accents dist 2sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -1630,17 +1630,17 @@
    "y": 0,
    "z": -1,
    "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "meta": 5,
+   "role": "pass2 disc floor carving y0: iron-plate diagonals dist sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -1,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2 disc floor carving y0: brass cross dist1 (GT brass block) (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -1648,8 +1648,8 @@
    "y": 0,
    "z": -1,
    "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "meta": 5,
+   "role": "pass2 disc floor carving y0: iron-plate diagonals dist sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -1809,27 +1809,27 @@
    "x": -3,
    "y": 0,
    "z": 0,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze studs dist3 orthogonal (disc rim) (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 0,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze ring dist2 orthogonal (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 0,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2 disc floor carving y0: brass cross dist1 (GT brass block) (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -1846,27 +1846,27 @@
    "x": 1,
    "y": 0,
    "z": 0,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2 disc floor carving y0: brass cross dist1 (GT brass block) (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 0,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze ring dist2 orthogonal (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": 0,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze studs dist3 orthogonal (disc rim) (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -2018,17 +2018,17 @@
    "y": 0,
    "z": 1,
    "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "meta": 5,
+   "role": "pass2 disc floor carving y0: iron-plate diagonals dist sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 1,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2 disc floor carving y0: brass cross dist1 (GT brass block) (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -2036,8 +2036,8 @@
    "y": 0,
    "z": 1,
    "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "meta": 5,
+   "role": "pass2 disc floor carving y0: iron-plate diagonals dist sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -2188,9 +2188,9 @@
    "x": -2,
    "y": 0,
    "z": 2,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "pass2 disc floor carving y0: sooty accents dist 2sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -2206,9 +2206,9 @@
    "x": 0,
    "y": 0,
    "z": 2,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze ring dist2 orthogonal (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -2224,9 +2224,9 @@
    "x": 2,
    "y": 0,
    "z": 2,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "pass2 disc floor carving y0: sooty accents dist 2sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -2386,9 +2386,9 @@
    "x": 0,
    "y": 0,
    "z": 3,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "centreDisc",
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze studs dist3 orthogonal (disc rim) (elevator (0,0,0) untouched; no y1-5 intrusion)",
    "shape": "cube"
   },
   {
@@ -7623,6 +7623,15 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "pass2 firebox arc relief tier: bronze gearbox block stepping inner row to y3 (proud layer)",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 3,
    "z": -6,
@@ -7692,6 +7701,15 @@
    "reg": "gregtech:gt.blockcasings3",
    "meta": 13,
    "role": "fireboxWallArc bronze firebox casing wall y3",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "pass2 firebox arc relief tier: bronze gearbox block stepping inner row to y3 (proud layer)",
    "shape": "cube"
   },
   {
@@ -9226,6 +9244,15 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "pass2 gearbox arc relief tier: solid-steel top rail stepping inner row to y3",
+   "shape": "cube"
+  },
+  {
    "x": 5,
    "y": 3,
    "z": 6,
@@ -9316,12 +9343,21 @@
    "shape": "cube"
   },
   {
+   "x": -2,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "pass2 gearbox arc relief tier: solid-steel top rail stepping inner row to y3",
+   "shape": "cube"
+  },
+  {
    "x": 3,
    "y": 3,
    "z": 7,
-   "reg": "chisel:brickCustom",
+   "reg": "chisel:iron_block",
    "meta": 5,
-   "role": "wallUpper",
+   "role": "pass2 texture variety: iron-plate panel bay (same-family variant) in aged-brick upper wall, SE zone",
    "shape": "cube"
   },
   {
@@ -12443,8 +12479,8 @@
    "y": 5,
    "z": -9,
    "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "meta": 9,
+   "role": "pass2 soot gradient mid step: brown brick y5 north wall over tunnel mouth",
    "shape": "cube"
   },
   {
@@ -12461,8 +12497,8 @@
    "y": 5,
    "z": -9,
    "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "meta": 9,
+   "role": "pass2 soot gradient mid step: brown brick y5 north wall over tunnel mouth",
    "shape": "cube"
   },
   {
@@ -12524,8 +12560,8 @@
    "y": 5,
    "z": -8,
    "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "meta": 9,
+   "role": "pass2 soot gradient mid step: brown brick y5 north wall over tunnel mouth",
    "shape": "cube"
   },
   {
@@ -12551,8 +12587,8 @@
    "y": 5,
    "z": -8,
    "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "meta": 9,
+   "role": "pass2 soot gradient mid step: brown brick y5 north wall over tunnel mouth",
    "shape": "cube"
   },
   {
@@ -12605,8 +12641,8 @@
    "y": 5,
    "z": -7,
    "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "meta": 13,
+   "role": "pass2 soot gradient top step: y5 sooty brick above firebox arc (heat-darkened)",
    "shape": "cube"
   },
   {
@@ -12614,8 +12650,8 @@
    "y": 5,
    "z": -7,
    "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "meta": 13,
+   "role": "pass2 soot gradient top step: y5 sooty brick above firebox arc (heat-darkened)",
    "shape": "cube"
   },
   {
@@ -12700,8 +12736,8 @@
    "y": 5,
    "z": -6,
    "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "meta": 13,
+   "role": "pass2 soot gradient top step: y5 sooty brick above firebox arc (heat-darkened)",
    "shape": "cube"
   },
   {
@@ -12709,8 +12745,8 @@
    "y": 5,
    "z": -6,
    "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "meta": 13,
+   "role": "pass2 soot gradient top step: y5 sooty brick above firebox arc (heat-darkened)",
    "shape": "cube"
   },
   {
@@ -12786,8 +12822,8 @@
    "y": 5,
    "z": -5,
    "reg": "chisel:brickCustom",
-   "meta": 5,
-   "role": "wallUpper",
+   "meta": 13,
+   "role": "pass2 soot gradient top step: y5 sooty brick above firebox arc (heat-darkened)",
    "shape": "cube"
   },
   {
@@ -19590,864 +19626,6 @@
    }
   },
   {
-   "x": -4,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier corner post y1 twin diagonal columns mask90 (bits1,3,4,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier corner post y2 twin diagonal columns mask90 (bits1,3,4,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier front/side band y1 top-slab mask204 (bits2,3,6,7) continuous",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier y2 twin diagonal post columns mask90 (bits1,3,4,6) over y1 band",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier front/side band y1 top-slab mask204 (bits2,3,6,7) continuous",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier y2 twin diagonal post columns mask90 (bits1,3,4,6) over y1 band",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier front/side band y1 top-slab mask204 (bits2,3,6,7) continuous",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier y2 twin diagonal post columns mask90 (bits1,3,4,6) over y1 band",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier front/side band y1 top-slab mask204 (bits2,3,6,7) continuous",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier y2 twin diagonal post columns mask90 (bits1,3,4,6) over y1 band",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier front/side band y1 top-slab mask204 (bits2,3,6,7) continuous",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier y2 twin diagonal post columns mask90 (bits1,3,4,6) over y1 band",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier front/side band y1 top-slab mask204 (bits2,3,6,7) continuous",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier y2 twin diagonal post columns mask90 (bits1,3,4,6) over y1 band",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier front/side band y1 top-slab mask204 (bits2,3,6,7) continuous",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier y2 twin diagonal post columns mask90 (bits1,3,4,6) over y1 band",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier corner post y1 twin diagonal columns mask90 (bits1,3,4,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": 14,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier corner post y2 twin diagonal columns mask90 (bits1,3,4,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 12,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier corner post y1 twin diagonal columns mask90 (bits1,3,4,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 12,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier corner post y2 twin diagonal columns mask90 (bits1,3,4,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 13,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier front/side band y1 top-slab mask204 (bits2,3,6,7) continuous",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 13,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier y2 twin diagonal post columns mask90 (bits1,3,4,6) over y1 band",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 12,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier corner post y1 twin diagonal columns mask90 (bits1,3,4,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": 12,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier corner post y2 twin diagonal columns mask90 (bits1,3,4,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 13,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier front/side band y1 top-slab mask204 (bits2,3,6,7) continuous",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": 13,
-   "reg": "chisel:iron_block",
-   "meta": 6,
-   "role": "balconyBarrier y2 twin diagonal post columns mask90 (bits1,3,4,6) over y1 band",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null,
-     {
-      "reg": "chisel:iron_block",
-      "meta": 6
-     },
-     null
-    ]
-   }
-  },
-  {
    "x": 0,
    "y": 3,
    "z": 12,
@@ -20611,6 +19789,1062 @@
      "dx": -1,
      "dz": 0
     }
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 south+west face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 corner cap: size3 outer corner (top 1.375 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 cap: size3 corner (top 1.375 above deck), varied by cell parity",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 cap: size3 corner (top 1.375 above deck), varied by cell parity",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 south face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 south+east face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 corner cap: size3 outer corner (top 1.375 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 12,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 west face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 12,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 corner cap: size3 outer corner (top 1.375 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 13,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 west face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 13,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 cap: size2 corner (top 1.250 above deck), varied by cell parity",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 12,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 east face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 12,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 corner cap: size3 outer corner (top 1.375 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 13,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y1 band: size6 east face plate(s) + bottom corner posts (top 1.0 above deck)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 13,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 barrier y2 cap: size3 corner (top 1.375 above deck), varied by cell parity",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -7,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 wall relief panel: size2 south face skin on wall cell (2,-8) - layered panel over field, bay rhythm + second relief face (merged same-cell entry)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 2,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 wall relief panel: size2 west face skin on wall cell (8,2) - layered panel over field, bay rhythm",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 wall relief panel: size2 east face skin on wall cell (-7,3) - layered panel over field, bay rhythm",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 wall relief panel: size2 west face skin on wall cell (3,7) - layered panel over field, bay rhythm + second relief face (merged same-cell entry)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@22deg wall cell (8, 3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 pilaster base skirt: size2 corner stud toward pilaster@22deg wall cell (8, 3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@67deg wall cell (3, 8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@112deg wall cell (-3, 8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@158deg wall cell (-8, 3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 pilaster base skirt: size2 corner stud toward pilaster@158deg wall cell (-8, 3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@203deg wall cell (-8, -3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@248deg wall cell (-3, -8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 pilaster base skirt: size2 corner stud toward pilaster@248deg wall cell (-3, -8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@293deg wall cell (3, -8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 pilaster base skirt: size2 corner stud toward pilaster@293deg wall cell (3, -8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@338deg wall cell (8, -3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -2,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 pilaster base skirt: size2 corner stud toward pilaster@338deg wall cell (8, -3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
    }
   }
  ]

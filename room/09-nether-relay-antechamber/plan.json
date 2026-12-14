@@ -607,27 +607,27 @@
    "x": 0,
    "y": 0,
    "z": -6,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -6,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -6,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 1,
-   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [0, 4] smooth-quartz carving TIP node",
    "shape": "cube"
   },
   {
@@ -733,63 +733,63 @@
    "x": -3,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -5,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "ritual outer ring r5-6 chiseled red",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [4] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:soul_sand",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": -5,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -877,49 +877,22 @@
    "x": -5,
    "y": 0,
    "z": -4,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 1,
-   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [1, 2] smooth-quartz carving TIP node",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 0,
    "z": -4,
-   "reg": "minecraft:soul_sand",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "pentagram chord(s) [2] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": -3,
-   "y": 0,
-   "z": -4,
-   "reg": "minecraft:soul_sand",
-   "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -4,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -4,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
    "y": 0,
    "z": -4,
    "reg": "minecraft:nether_brick",
@@ -928,39 +901,66 @@
    "shape": "cube"
   },
   {
+   "x": -2,
+   "y": 0,
+   "z": -4,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -4,
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [4] smooth-quartz carving",
+   "shape": "cube"
+  },
+  {
    "x": 1,
    "y": 0,
    "z": -4,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -4,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": -4,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": -4,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1048,54 +1048,54 @@
    "x": -5,
    "y": 0,
    "z": -3,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 0,
    "z": -3,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "ritual outer ring r5-6 chiseled red",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [1] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": -3,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [2] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": -3,
-   "reg": "minecraft:nether_brick",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "floor",
+   "role": "pentagram chord(s) [2] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": -3,
-   "reg": "minecraft:nether_brick",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "floor",
+   "role": "pentagram chord(s) [2] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -3,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [4] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -1111,27 +1111,27 @@
    "x": 2,
    "y": 0,
    "z": -3,
-   "reg": "minecraft:nether_brick",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "floor",
+   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": -3,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": -3,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1228,18 +1228,18 @@
    "x": -5,
    "y": 0,
    "z": -2,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 0,
    "z": -2,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [1] smooth-quartz carving",
    "shape": "cube"
   },
   {
@@ -1264,36 +1264,36 @@
    "x": -1,
    "y": 0,
    "z": -2,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [4] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -2,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [2] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -2,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [2] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -2,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [0] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -1309,18 +1309,18 @@
    "x": 4,
    "y": 0,
    "z": -2,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": -2,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1408,22 +1408,13 @@
    "x": -5,
    "y": 0,
    "z": -1,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -4,
-   "y": 0,
-   "z": -1,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
    "y": 0,
    "z": -1,
    "reg": "minecraft:nether_brick",
@@ -1432,12 +1423,21 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [1] smooth-quartz carving",
+   "shape": "cube"
+  },
+  {
    "x": -2,
    "y": 0,
    "z": -1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [4] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -1471,13 +1471,31 @@
    "x": 2,
    "y": 0,
    "z": -1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [0, 2] smooth-quartz carving inner-pentagon KNOT crossing (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
    "x": 3,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [2] smooth-quartz carving",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [2] smooth-quartz carving",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
    "y": 0,
    "z": -1,
    "reg": "minecraft:nether_brick",
@@ -1486,30 +1504,12 @@
    "shape": "cube"
   },
   {
-   "x": 4,
-   "y": 0,
-   "z": -1,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -1,
-   "reg": "minecraft:soul_sand",
-   "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
-   "shape": "cube"
-  },
-  {
    "x": 6,
    "y": 0,
    "z": -1,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1597,9 +1597,9 @@
    "x": -5,
    "y": 0,
    "z": 0,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1615,18 +1615,18 @@
    "x": -3,
    "y": 0,
    "z": 0,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [4] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 0,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [1] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -1661,9 +1661,9 @@
    "x": 2,
    "y": 0,
    "z": 0,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [0] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -1688,18 +1688,18 @@
    "x": 5,
    "y": 0,
    "z": 0,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "ritual outer ring r5-6 chiseled red",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [2, 3] smooth-quartz carving inner-pentagon KNOT crossing",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 0,
    "z": 0,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 1,
-   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [2, 3] smooth-quartz carving TIP node",
    "shape": "cube"
   },
   {
@@ -1787,22 +1787,13 @@
    "x": -5,
    "y": 0,
    "z": 1,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -4,
-   "y": 0,
-   "z": 1,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
    "y": 0,
    "z": 1,
    "reg": "minecraft:nether_brick",
@@ -1811,12 +1802,21 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [4] smooth-quartz carving",
+   "shape": "cube"
+  },
+  {
    "x": -2,
    "y": 0,
    "z": 1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [1] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -1841,22 +1841,40 @@
    "x": 1,
    "y": 0,
    "z": 1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [3] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [0, 3] smooth-quartz carving inner-pentagon KNOT crossing (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
    "x": 3,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [3] smooth-quartz carving",
+   "shape": "cube"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [3] smooth-quartz carving",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
    "y": 0,
    "z": 1,
    "reg": "minecraft:nether_brick",
@@ -1865,30 +1883,12 @@
    "shape": "cube"
   },
   {
-   "x": 4,
-   "y": 0,
-   "z": 1,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 1,
-   "reg": "minecraft:soul_sand",
-   "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
-   "shape": "cube"
-  },
-  {
    "x": 6,
    "y": 0,
    "z": 1,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1976,54 +1976,54 @@
    "x": -5,
    "y": 0,
    "z": 2,
-   "reg": "minecraft:soul_sand",
-   "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 2,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 2,
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [4] smooth-quartz carving",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [3] smooth-quartz carving",
+   "shape": "cube"
+  },
+  {
    "x": -2,
    "y": 0,
    "z": 2,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [3] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 2,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [1, 3] smooth-quartz carving inner-pentagon KNOT crossing (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 2,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [3] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -2039,9 +2039,9 @@
    "x": 2,
    "y": 0,
    "z": 2,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [0] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -2057,18 +2057,18 @@
    "x": 4,
    "y": 0,
    "z": 2,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": 2,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2156,27 +2156,27 @@
    "x": -5,
    "y": 0,
    "z": 3,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 1,
-   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [3, 4] smooth-quartz carving TIP node",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 0,
    "z": 3,
-   "reg": "minecraft:soul_sand",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "pentagram chord(s) [3] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": 3,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2201,9 +2201,9 @@
    "x": 0,
    "y": 0,
    "z": 3,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [1] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -2219,27 +2219,27 @@
    "x": 2,
    "y": 0,
    "z": 3,
-   "reg": "minecraft:nether_brick",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "floor",
+   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": 3,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": 3,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2336,36 +2336,36 @@
    "x": -4,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 4,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "minecraft:nether_brick",
+   "meta": 0,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2381,36 +2381,36 @@
    "x": 1,
    "y": 0,
    "z": 4,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [1] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 4,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ritual inner ring r4.1-4.9 carved blood rune",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": 4,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2525,45 +2525,45 @@
    "x": -1,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:soul_sand",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "pentagram chord(s) [1] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:soul_sand",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": 5,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2696,18 +2696,18 @@
    "x": 1,
    "y": 0,
    "z": 6,
-   "reg": "minecraft:soul_sand",
+   "reg": "minecraft:nether_brick",
    "meta": 0,
-   "role": "pentagon edge soul-sand line (overrides rings)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 6,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 1,
-   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pentagram chord(s) [0, 1] smooth-quartz carving TIP node",
    "shape": "cube"
   },
   {
@@ -4973,9 +4973,9 @@
    "x": 0,
    "y": 2,
    "z": -9,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
@@ -5144,9 +5144,9 @@
    "x": -5,
    "y": 2,
    "z": -7,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
@@ -5252,9 +5252,9 @@
    "x": 5,
    "y": 2,
    "z": -6,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
@@ -5360,9 +5360,9 @@
    "x": -7,
    "y": 2,
    "z": -4,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
@@ -5585,18 +5585,18 @@
    "x": -9,
    "y": 2,
    "z": 0,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
    "x": 9,
    "y": 2,
    "z": 0,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
@@ -5639,9 +5639,9 @@
    "x": -8,
    "y": 2,
    "z": 1,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
@@ -5855,9 +5855,9 @@
    "x": -6,
    "y": 2,
    "z": 5,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
@@ -5945,9 +5945,9 @@
    "x": 6,
    "y": 2,
    "z": 6,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
@@ -6197,9 +6197,9 @@
    "x": 1,
    "y": 2,
    "z": 9,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "wallY2",
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "wall y2 texture variety: gutsdark mottled patch in plain nether-brick field (scattered weathering, same hue family)",
    "shape": "cube"
   },
   {
@@ -7610,18 +7610,18 @@
    "x": -3,
    "y": 3,
    "z": 8,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "portal lintel trim over tunnel mouth (110deg): obsidian band row y3 continuity",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 3,
    "z": 8,
-   "reg": "minecraft:nether_brick",
-   "meta": 0,
-   "role": "lintel",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "portal lintel trim over tunnel mouth (110deg)",
    "shape": "cube"
   },
   {
@@ -8232,8 +8232,8 @@
    "y": 4,
    "z": -8,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -8267,9 +8267,9 @@
    "x": 3,
    "y": 4,
    "z": -8,
-   "reg": "chisel:bloodRune",
-   "meta": 2,
-   "role": "ALTAR CENTRE carved blood rune eye (BM blood_stone removed: Blood Magic not started)",
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "ALTAR CENTRE pale quartz eye (replaces chisel:bloodRune@2 BM cell; ties altar to pentagram chords)",
    "shape": "cube"
   },
   {
@@ -8322,8 +8322,8 @@
    "y": 4,
    "z": -7,
    "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "niche cap/back bloodrock above light slot",
+   "meta": 9,
+   "role": "niche back/cap gutsdark darker recess behind glowstone core angle 240deg",
    "shape": "cube"
   },
   {
@@ -8475,8 +8475,8 @@
    "y": 4,
    "z": -5,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -8484,8 +8484,8 @@
    "y": 4,
    "z": -5,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -8619,8 +8619,8 @@
    "y": 4,
    "z": -3,
    "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "niche cap/back bloodrock above light slot",
+   "meta": 9,
+   "role": "niche back/cap gutsdark darker recess behind glowstone core angle 339deg",
    "shape": "cube"
   },
   {
@@ -8708,9 +8708,9 @@
    "x": -8,
    "y": 4,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
+   "reg": "etfuturum:red_netherbrick",
    "meta": 1,
-   "role": "jamb",
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -8718,8 +8718,8 @@
    "y": 4,
    "z": -1,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -8889,8 +8889,8 @@
    "y": 4,
    "z": 3,
    "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "niche cap/back bloodrock above light slot",
+   "meta": 9,
+   "role": "niche back/cap gutsdark darker recess behind glowstone core angle 159deg",
    "shape": "cube"
   },
   {
@@ -8952,8 +8952,8 @@
    "y": 4,
    "z": 4,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -9033,8 +9033,8 @@
    "y": 4,
    "z": 5,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -9078,8 +9078,8 @@
    "y": 4,
    "z": 6,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -9168,8 +9168,8 @@
    "y": 4,
    "z": 7,
    "reg": "chisel:netherrack",
-   "meta": 2,
-   "role": "niche cap/back bloodrock above light slot",
+   "meta": 9,
+   "role": "niche back/cap gutsdark darker recess behind glowstone core angle 60deg",
    "shape": "cube"
   },
   {
@@ -9222,8 +9222,8 @@
    "y": 4,
    "z": 8,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 2,
+   "role": "portal glyph centre over tunnel mouth: chiseled red (mirrors altar opposite pit)",
    "shape": "cube"
   },
   {
@@ -9232,7 +9232,7 @@
    "z": 8,
    "reg": "etfuturum:red_netherbrick",
    "meta": 0,
-   "role": "wallUpper",
+   "role": "portal lintel flank over tunnel mouth",
    "shape": "cube"
   },
   {
@@ -9258,8 +9258,8 @@
    "y": 4,
    "z": 8,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -9348,8 +9348,8 @@
    "y": 4,
    "z": 9,
    "reg": "etfuturum:red_netherbrick",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 texture variety: cracked red weather patch in plain red field",
    "shape": "cube"
   },
   {
@@ -16729,30 +16729,6 @@
    }
   },
   {
-   "x": -7,
-   "y": 3,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "brazier cage bars around niche core at (-8,3) y3 angle 159de",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
    "x": -4,
    "y": 2,
    "z": -6,
@@ -16793,30 +16769,6 @@
       "meta": 4
      },
      null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "brazier cage bars around niche core at (8,-3) y3 angle 339de",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     {
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     },
      null,
      null,
      null,
@@ -16869,6 +16821,2046 @@
      null,
      null,
      null
+    ]
+   }
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": -1,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -3,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -1,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -5,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -4,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -3,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 3,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 4,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 5,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -5,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 5,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 7,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 7,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -9,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 8,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 9,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -9,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 9,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -9,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 8,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 9,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 7,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -7,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 7,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -5,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 5,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -5,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -4,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -3,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 4,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 5,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -2,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -1,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -1,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:nether_brick",
+   "meta": 4,
+   "role": "skirting shadow-gap ledge: protruding scuffed base cover at floor-wall junction, rhythm around full ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:nether_brick",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (4,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-8,3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (-4,-7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "niche jamb pilaster relief column flanking niche (8,-3)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -8,
+   "reg": "etfuturum:magma",
+   "meta": 0,
+   "role": "altar ember pupil pixel centred in pale quartz eye (above pit door)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "etfuturum:magma",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "altar frame corner left",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "altar frame corner right",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 2,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -2,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -6,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 3,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -4,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
     ]
    }
   }

@@ -276,19 +276,19 @@
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 2,
+  "floorSkinCount": 12,
   "floorSkinSample": [
    {
     "x": -5,
     "y": 1,
     "z": -6,
-    "material": "Thaumcraft:blockMagicalLog@1",
+    "material": "Thaumcraft:blockWoodenDevice@7",
     "part": {
      "type": "corners",
      "corners": [
       {
-       "reg": "Thaumcraft:blockMagicalLog",
-       "meta": 1
+       "reg": "Thaumcraft:blockWoodenDevice",
+       "meta": 7
       },
       null,
       null,
@@ -304,13 +304,13 @@
     "x": -5,
     "y": 1,
     "z": 6,
-    "material": "Thaumcraft:blockMagicalLog@1",
+    "material": "Thaumcraft:blockWoodenDevice@7",
     "part": {
      "type": "corners",
      "corners": [
       {
-       "reg": "Thaumcraft:blockMagicalLog",
-       "meta": 1
+       "reg": "Thaumcraft:blockWoodenDevice",
+       "meta": 7
       },
       null,
       null,
@@ -321,10 +321,64 @@
       null
      ]
     }
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "z": 0,
+    "material": "Thaumcraft:blockWoodenDevice@7",
+    "part": {
+     "type": "parts",
+     "parts": [
+      {
+       "kind": "face",
+       "size": 2,
+       "idx": 1,
+       "reg": "Thaumcraft:blockWoodenDevice",
+       "meta": 7
+      }
+     ]
+    }
+   },
+   {
+    "x": -2,
+    "y": 0,
+    "z": 0,
+    "material": "Thaumcraft:blockWoodenDevice@7",
+    "part": {
+     "type": "parts",
+     "parts": [
+      {
+       "kind": "face",
+       "size": 2,
+       "idx": 1,
+       "reg": "Thaumcraft:blockWoodenDevice",
+       "meta": 7
+      }
+     ]
+    }
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "z": 2,
+    "material": "Thaumcraft:blockWoodenDevice@7",
+    "part": {
+     "type": "parts",
+     "parts": [
+      {
+       "kind": "face",
+       "size": 2,
+       "idx": 1,
+       "reg": "Thaumcraft:blockWoodenDevice",
+       "meta": 7
+      }
+     ]
+    }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 24,
+  "microExportedAsCorners": 27,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

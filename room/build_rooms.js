@@ -794,6 +794,17 @@ function buildRoom(spec, tower) {
       part = { type: 'corners', corners };
     } else if (mc.part && mc.part.type === 'cover') {
       part = { type: 'cover', thicknessEighths: mc.part.thicknessEighths || 2, face: mc.part.face || { up: true } };
+    } else if (mc.part && mc.part.type === 'parts') {
+      // Generic FMP part list (face/edge/corner, variable size). Each part:
+      // {kind:'face'|'edge'|'corner', size:1..7 (face/corner; edge 1..7 too), idx:
+      //  face slot 0-5 | edge slot-15 0-11 | corner slot-7 0-7, reg?, meta?}
+      // Missing reg/meta defaults to the cell material. Exporter encodes shape=(size<<4)|idx.
+      const parts = (mc.part.parts || []).map(p => ({
+        kind: p.kind, size: p.size | 0, idx: p.idx | 0,
+        reg: p.reg || m.reg, meta: (p.meta != null ? p.meta : m.meta) | 0 }));
+      if (!parts.length || parts.some(p => !['face', 'edge', 'corner'].includes(p.kind) || p.size < 1 || p.size > 8))
+        { errors.push('customMicro bad parts list at ' + JSON.stringify(mc)); continue; }
+      part = { type: 'parts', parts };
     } else { errors.push('customMicro bad part at ' + JSON.stringify(mc)); continue; }
     for (let i = micro.length - 1; i >= 0; i--) if (micro[i].x === mc.x && micro[i].y === mc.y && micro[i].z === mc.z) micro.splice(i, 1);
     micro.push({ x: mc.x, y: mc.y, z: mc.z, reg: m.reg, meta: m.meta | 0, role: mc.role || 'customMicro', part });
@@ -900,7 +911,7 @@ function buildRoom(spec, tower) {
   }
   for (const mc of micro) {
     if (mc.y >= 1 && mc.y <= 5 && Math.hypot(mc.x, mc.z) <= 3) errors.push('micro in centre disc');
-    if (mc.y >= 1 && RG(mc.x, mc.z) >= 3 && inSpoke(mc.x, mc.z)) errors.push('micro in no-build spoke');
+    if (mc.y >= 1 && mc.y <= 5 && RG(mc.x, mc.z) >= 3 && inSpoke(mc.x, mc.z)) errors.push('micro in no-build spoke at ' + mc.x + ',' + mc.y + ',' + mc.z + ' (' + mc.role + ')');
   }
   // angular separation report (features vs tunnel=0)
   const feats = [{ n: 'tunnel', a: 0 }];

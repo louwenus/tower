@@ -99,11 +99,11 @@
    "texture": "tinker:searedbrickfancy"
   },
   "wallUpper": {
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "display": "Amber Block",
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "display": "Chiseled Seared Bricks",
    "shape": "cube",
-   "texture": "thaumcraft:amberblock"
+   "texture": "tinker:searedbricksquare"
   },
   "wallTrim": {
    "reg": "chisel:bronzeblock",
@@ -287,83 +287,10 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 6,
-  "minLightSpawnable": 7,
-  "spawnableDarkCells": 16,
-  "darkSample": [
-   [
-    0,
-    1,
-    -8,
-    7
-   ],
-   [
-    -1,
-    1,
-    -7,
-    7
-   ],
-   [
-    1,
-    1,
-    -7,
-    7
-   ],
-   [
-    -4,
-    1,
-    -6,
-    7
-   ],
-   [
-    -5,
-    1,
-    -5,
-    7
-   ],
-   [
-    -1,
-    1,
-    -5,
-    7
-   ],
-   [
-    -6,
-    1,
-    -4,
-    7
-   ],
-   [
-    -2,
-    1,
-    -4,
-    7
-   ],
-   [
-    -1,
-    1,
-    -4,
-    7
-   ],
-   [
-    -3,
-    1,
-    -3,
-    7
-   ],
-   [
-    -2,
-    1,
-    -3,
-    7
-   ],
-   [
-    -4,
-    1,
-    -2,
-    7
-   ]
-  ],
+  "minLightAnyAir": 7,
+  "minLightSpawnable": 8,
+  "spawnableDarkCells": 0,
+  "darkSample": [],
   "chandelier": {
    "cell": [
     0,
@@ -406,8 +333,8 @@
   ]
  },
  "counts": {
-  "blocks": 1821,
-  "microblockParts": 52,
+  "blocks": 1822,
+  "microblockParts": 68,
   "gtPipes": 0,
   "openings": [
    {

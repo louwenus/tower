@@ -276,8 +276,155 @@
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 0,
-  "floorSkinSample": [],
+  "floorSkinCount": 31,
+  "floorSkinSample": [
+   {
+    "x": 10,
+    "y": 1,
+    "z": 5,
+    "material": "minecraft:quartz_block@0",
+    "part": {
+     "type": "parts",
+     "parts": [
+      {
+       "kind": "edge",
+       "size": 3,
+       "idx": 1,
+       "reg": "minecraft:quartz_block",
+       "meta": 0
+      },
+      {
+       "kind": "edge",
+       "size": 3,
+       "idx": 3,
+       "reg": "minecraft:quartz_block",
+       "meta": 0
+      },
+      {
+       "kind": "face",
+       "size": 2,
+       "idx": 1,
+       "reg": "etfuturum:smooth_quartz",
+       "meta": 0
+      }
+     ]
+    }
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "z": 10,
+    "material": "minecraft:quartz_block@0",
+    "part": {
+     "type": "parts",
+     "parts": [
+      {
+       "kind": "edge",
+       "size": 3,
+       "idx": 0,
+       "reg": "minecraft:quartz_block",
+       "meta": 0
+      },
+      {
+       "kind": "edge",
+       "size": 3,
+       "idx": 1,
+       "reg": "minecraft:quartz_block",
+       "meta": 0
+      },
+      {
+       "kind": "face",
+       "size": 2,
+       "idx": 1,
+       "reg": "etfuturum:smooth_quartz",
+       "meta": 0
+      }
+     ]
+    }
+   },
+   {
+    "x": 8,
+    "y": 2,
+    "z": -1,
+    "material": "etfuturum:smooth_quartz@0",
+    "part": {
+     "type": "parts",
+     "parts": [
+      {
+       "kind": "face",
+       "size": 2,
+       "idx": 4,
+       "reg": "etfuturum:smooth_quartz",
+       "meta": 0
+      },
+      {
+       "kind": "corner",
+       "size": 3,
+       "idx": 3,
+       "reg": "minecraft:quartz_block",
+       "meta": 0
+      }
+     ]
+    }
+   },
+   {
+    "x": 8,
+    "y": 4,
+    "z": -1,
+    "material": "etfuturum:smooth_quartz@0",
+    "part": {
+     "type": "parts",
+     "parts": [
+      {
+       "kind": "face",
+       "size": 2,
+       "idx": 4,
+       "reg": "etfuturum:smooth_quartz",
+       "meta": 0
+      },
+      {
+       "kind": "corner",
+       "size": 3,
+       "idx": 3,
+       "reg": "minecraft:quartz_block",
+       "meta": 0
+      },
+      {
+       "kind": "corner",
+       "size": 1,
+       "idx": 7,
+       "reg": "minecraft:lapis_block",
+       "meta": 0
+      }
+     ]
+    }
+   },
+   {
+    "x": 8,
+    "y": 2,
+    "z": 3,
+    "material": "etfuturum:smooth_quartz@0",
+    "part": {
+     "type": "parts",
+     "parts": [
+      {
+       "kind": "face",
+       "size": 2,
+       "idx": 4,
+       "reg": "etfuturum:smooth_quartz",
+       "meta": 0
+      },
+      {
+       "kind": "corner",
+       "size": 3,
+       "idx": 3,
+       "reg": "minecraft:quartz_block",
+       "meta": 0
+      }
+     ]
+    }
+   }
+  ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
   "microExportedAsCorners": 17,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."

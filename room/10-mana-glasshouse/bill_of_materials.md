@@ -1,28 +1,31 @@
 # Bill of material — 10-mana-glasshouse (Mana Glasshouse)
 
-Total plan blocks: **1866** · microblock trim parts: **17**
+Total plan blocks: **1865** · microblock trim parts: **48**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 646 | 11 |  |
-| `Botania:livingrock@0` | Livingrock | 242 | 4 |  |
-| `Botania:livingwood@0` | Livingwood | 219 | 4 |  |
-| `Botania:livingwood@1` | Livingwood Planks | 213 | 4 |  |
+| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 648 | 11 |  |
+| `Botania:livingrock@0` | Livingrock | 238 | 4 |  |
+| `Botania:livingwood@1` | Livingwood Planks | 219 | 4 |  |
+| `Botania:livingwood@0` | Livingwood | 208 | 4 |  |
 | `minecraft:quartz_block@0` | Block of Quartz | 170 | 3 |  |
 | `Botania:manaGlass@0` | Managlass | 167 | 3 |  |
-| `Botania:livingrock@1` | Livingrock Brick | 146 | 3 |  |
-| `Botania:quartzTypeMana@0` | Block of Mana Quartz | 24 | 1 |  |
-| `ForgeMicroblock:minecraft_quartz_block@0` | ForgeMicroblock:minecraft_quartz_block | 12 | 1 | microblock cover x2/8 material minecraft:quartz_block@0 |
+| `Botania:livingrock@1` | Livingrock Brick | 123 | 2 |  |
+| `Botania:quartzTypeMana@0` | Block of Mana Quartz | 43 | 1 |  |
+| `ForgeMicroblock:etfuturum_smooth_quartz@0` | ForgeMicroblock:etfuturum_smooth_quartz | 32 | 1 | microblock cover x2/8 material etfuturum:smooth_quartz@0 |
+| `ForgeMicroblock:minecraft_quartz_block@0` | ForgeMicroblock:minecraft_quartz_block | 15 | 1 | microblock cover x2/8 material minecraft:quartz_block@0 |
 | `Botania:livingwood@5` | Glimmering Livingwood | 8 | 1 |  |
-| `Botania:petalBlock@13` | Green Petal Block | 7 | 1 |  |
+| `Botania:livingrock@2` | Mossy Livingrock Brick | 6 | 1 |  |
+| `Botania:petalBlock@13` | Green Petal Block | 5 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 5 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 4 | 1 | cablePitDoor copies Botania:livingwood@1 |
-| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 4 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
+| `etfuturum:smooth_quartz@0` | Smooth Quartz | 4 | 1 |  |
 | `Botania:shinyFlower@3` | Glimmering Light Blue Flower | 3 | 1 |  |
 | `Botania:shinyFlower@9` | Glimmering Cyan Flower | 3 | 1 |  |
 | `minecraft:glowstone@0` | Glowstone | 3 | 1 |  |
 | `minecraft:quartz_block@2` | Quartz Pillar | 2 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 2 | 1 |  |
+| `minecraft:quartz_block@1` | Chiseled Quartz Block | 2 | 1 |  |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `Botania:blazeBlock@0` | Blaze Lamp | 1 | 1 |  |
 | `ForgeMicroblock:minecraft_lapis_block@0` | ForgeMicroblock:minecraft_lapis_block | 1 | 1 | microblock cover x2/8 material minecraft:lapis_block@0 |

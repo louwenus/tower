@@ -74,7 +74,8 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   const isDoor = b => b.reg === 'CarpentersBlocks:blockCarpentersDoor';
   const isGarage = b => b.reg === 'CarpentersBlocks:blockCarpentersGarageDoor';
   const isHatch = b => b.reg === 'CarpentersBlocks:blockCarpentersHatch';
-  const res0 = { W, H, L, vox, met, microMaterials };
+  const microPartLists = new Map();
+  const res0 = { W, H, L, vox, met, microMaterials, microPartLists };
   for (const b of plan.blocks) {
     if (isDoor(b) || isGarage(b) || isHatch(b)) continue;   // placed via Carpenter tile helpers below
     const i = idx(b.x, b.y, b.z);
@@ -129,6 +130,17 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   for (const mc of (plan.microblocks || [])) {
     const i = idx(mc.x, mc.y, mc.z);
     if (occupied.has(i)) { floorSkin.push(mc); continue; }
+    if (mc.part.type === 'parts') {
+      // Generic FMP parts (face/edge/corner, variable size) via res.microPartLists;
+      // met bit0 set only to mark the cell occupied (tower bypass reads the part list).
+      const CLS = { face: 'mcr_face', edge: 'mcr_edge', corner: 'mcr_cnr' };
+      const list = mc.part.parts.map(p => ({ cls: CLS[p.kind], shape: ((p.size & 15) << 4) | (p.idx & 15),
+        material: { name: p.reg, meta: p.meta | 0 } }));
+      vox[i] = MICRO_SLOT; met[i] = 1; occupied.add(i);
+      microPartLists.set(i, list);
+      microExported.push(mc);
+      continue;
+    }
     let mask; const arr = new Array(8).fill(null);
     if (mc.part.type === 'corners') {
       mask = 0;
@@ -156,6 +168,14 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
     const x = (ii % W) + X0, z = (Math.floor(ii / W) % L) + Z0, y = Math.floor(ii / (W * L)) + Y0;
     if (!(x >= 0 && z >= 0 && y >= 1)) microCut.set(ii, arr);
   }
+  const sliceParts = keep => {
+    const m = new Map();
+    for (const [ii, list] of microPartLists) {
+      const x = (ii % W) + X0, z = (Math.floor(ii / W) % L) + Z0, y = Math.floor(ii / (W * L)) + Y0;
+      if (keep(x, y, z)) m.set(ii, list);
+    }
+    return m;
+  };
   // Tile entities (carpenter + GT pipes) must survive into the cut/plan variants, filtered to kept cells;
   // dropping them left pipe top faces magenta-checker in floorplan views (full schematic was correct in-world).
   const sliceTiles = keep => {
@@ -168,7 +188,7 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
     }
     return { tileEntities: te, blockOverrides: bo };
   };
-  const gzCut = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxCut, met: metCut, microMaterials: microCut, ...sliceTiles((x, y, z) => !(x >= 0 && z >= 0 && y >= 1)) }, pal).nbt));
+  const gzCut = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxCut, met: metCut, microMaterials: microCut, microPartLists: sliceParts((x, y, z) => !(x >= 0 && z >= 0 && y >= 1)), ...sliceTiles((x, y, z) => !(x >= 0 && z >= 0 && y >= 1)) }, pal).nbt));
   fs.writeFileSync(path.join(ROOMDIR, roomId, 'room-cut.schematic'), gzCut);
   // plan schematic: ceiling+plenum removed (plan y>=6), for the in-game floorplan view from above
   const voxPlan = vox.slice(), metPlan = met.slice();
@@ -176,12 +196,14 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
     if (j + Y0 < 6) continue;
     for (let k = 0; k < L; k++) for (let i = 0; i < W; i++) { const ii = j * L * W + k * W + i; voxPlan[ii] = 0; metPlan[ii] = 255; }
   }
-  const gzPlan = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxPlan, met: metPlan, microMaterials, ...sliceTiles((x, y, z) => y < 6) }, pal).nbt));
+  const gzPlan = zlib.gzipSync(Buffer.from(T.buildSchematic({ W, H, L, vox: voxPlan, met: metPlan, microMaterials, microPartLists: sliceParts((x, y, z) => y < 6), ...sliceTiles((x, y, z) => y < 6) }, pal).nbt));
   fs.writeFileSync(path.join(ROOMDIR, roomId, 'room-plan.schematic'), gzPlan);
   // roundtrip validation with the tower's own parser
   const root = T.parseNBT(new Uint8Array(zlib.gunzipSync(gz)));
   const tiles = (root.TileEntities || []).length;
-  let nonAir = 0; for (const v of root.Blocks) if (v) nonAir++;
+  let nonAir = 0; const AB = root.AddBlocks;
+  for (let v = 0; v < root.Blocks.length; v++)
+    if (root.Blocks[v] || (AB && ((AB[v >> 1] >> ((v & 1) ? 0 : 4)) & 15))) nonAir++;
   const ok = root.Width === W && root.Height === H && root.Length === L && nonAir === occupied.size;
   if (!ok) { failures++; console.log('FAIL', roomId, { w: root.Width, h: root.Height, l: root.Length, nonAir, expect: occupied.size }); }
   const detailOp = (plan.openings || []).find(o => o.name === 'balcony') || (plan.openings || []).find(o => o.name.startsWith('window')) || (plan.openings || [])[0];

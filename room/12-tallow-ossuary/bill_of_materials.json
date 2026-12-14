@@ -1,7 +1,7 @@
 {
  "room": "12-tallow-ossuary",
  "totalBlocks": 1808,
- "microblockParts": 115,
+ "microblockParts": 152,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -16,7 +16,7 @@
    "meta": 11,
    "material": null,
    "display": "Ancient Stone",
-   "count": 292,
+   "count": 295,
    "stacks": 5
   },
   {
@@ -24,15 +24,15 @@
    "meta": 12,
    "material": null,
    "display": "Ancient Rock",
-   "count": 227,
-   "stacks": 4
+   "count": 183,
+   "stacks": 3
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 5,
+   "meta": 14,
    "material": null,
-   "display": "Tallow Block",
-   "count": 177,
+   "display": "Crusted Stone",
+   "count": 176,
    "stacks": 3
   },
   {
@@ -40,24 +40,8 @@
    "meta": 0,
    "material": null,
    "display": "Bone Block",
-   "count": 75,
-   "stacks": 2
-  },
-  {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "material": null,
-   "display": "Arcane Stone Bricks",
-   "count": 69,
-   "stacks": 2
-  },
-  {
-   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "meta": 4,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
-   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "count": 35,
-   "stacks": 1
+   "count": 153,
+   "stacks": 3
   },
   {
    "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
@@ -68,11 +52,35 @@
    "stacks": 1
   },
   {
+   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "meta": 4,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
+   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "count": 33,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:gregtech_gt.blockmetal7",
+   "meta": 4,
+   "material": "microblock cover x2/8 material gregtech:gt.blockmetal7@4",
+   "display": "ForgeMicroblock:gregtech_gt.blockmetal7",
+   "count": 31,
+   "stacks": 1
+  },
+  {
    "reg": "chisel:boneBlock",
-   "meta": 1,
+   "meta": 5,
    "material": null,
    "display": "Bone Block",
-   "count": 28,
+   "count": 24,
+   "stacks": 1
+  },
+  {
+   "reg": "chisel:boneBlock",
+   "meta": 2,
+   "material": null,
+   "display": "Bone Block",
+   "count": 24,
    "stacks": 1
   },
   {
@@ -85,18 +93,18 @@
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 15,
+   "meta": 5,
    "material": null,
-   "display": "Ancient Stone Pedestal",
-   "count": 19,
+   "display": "Tallow Block",
+   "count": 20,
    "stacks": 1
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
+   "meta": 15,
    "material": null,
-   "display": "Thaumium Block",
-   "count": 17,
+   "display": "Ancient Stone Pedestal",
+   "count": 19,
    "stacks": 1
   },
   {
@@ -109,10 +117,10 @@
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 14,
+   "meta": 4,
    "material": null,
-   "display": "Crusted Stone",
-   "count": 10,
+   "display": "Thaumium Block",
+   "count": 12,
    "stacks": 1
   },
   {
@@ -124,11 +132,35 @@
    "stacks": 1
   },
   {
+   "reg": "chisel:boneBlock",
+   "meta": 1,
+   "material": null,
+   "display": "Bone Block",
+   "count": 8,
+   "stacks": 1
+  },
+  {
    "reg": "Botania:manaGlass",
    "meta": 0,
    "material": null,
    "display": "Managlass",
-   "count": 10,
+   "count": 8,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:etfuturum_smooth_quartz",
+   "meta": 0,
+   "material": "microblock cover x2/8 material etfuturum:smooth_quartz@0",
+   "display": "ForgeMicroblock:etfuturum_smooth_quartz",
+   "count": 8,
+   "stacks": 1
+  },
+  {
+   "reg": "chisel:boneBlock",
+   "meta": 3,
+   "material": null,
+   "display": "Bone Block",
+   "count": 6,
    "stacks": 1
   },
   {
@@ -161,14 +193,6 @@
    "material": "microblock cover x2/8 material chisel:boneBlock@0",
    "display": "ForgeMicroblock:chisel_boneBlock",
    "count": 5,
-   "stacks": 1
-  },
-  {
-   "reg": "chisel:boneBlock",
-   "meta": 3,
-   "material": null,
-   "display": "Bone Block",
-   "count": 4,
    "stacks": 1
   },
   {

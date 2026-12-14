@@ -415,7 +415,7 @@
  "lightingAudit": {
   "minLightAnyAir": 3,
   "minLightSpawnable": 3,
-  "spawnableDarkCells": 51,
+  "spawnableDarkCells": 50,
   "darkSample": [
    [
     0,
@@ -538,8 +538,8 @@
   ]
  },
  "counts": {
-  "blocks": 1929,
-  "microblockParts": 74,
+  "blocks": 1933,
+  "microblockParts": 91,
   "gtPipes": 85,
   "openings": [
    {

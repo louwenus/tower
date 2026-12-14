@@ -195,13 +195,6 @@
    "shape": "cube",
    "texture": "minecraft:soul_sand"
   },
-  "blood_stone_3": {
-   "reg": "BloodArsenal:blood_stone",
-   "meta": 3,
-   "display": "Demonic Blood Stone",
-   "shape": "cube",
-   "texture": "bloodarsenal:blood_stone_4"
-  },
   "bloodRune_2": {
    "reg": "chisel:bloodRune",
    "meta": 2,
@@ -215,13 +208,6 @@
    "display": "Magma Block",
    "shape": "cube",
    "texture": "minecraft:magma"
-  },
-  "blood_infused_glowstone_0": {
-   "reg": "BloodArsenal:blood_infused_glowstone",
-   "meta": 0,
-   "display": "Blood Infused Glowstone",
-   "shape": "cube",
-   "texture": "bloodarsenal:blood_infused_glowstone"
   },
   "netherrack_1": {
    "reg": "chisel:netherrack",
@@ -443,7 +429,7 @@
  },
  "counts": {
   "blocks": 1774,
-  "microblockParts": 32,
+  "microblockParts": 132,
   "gtPipes": 0,
   "openings": [
    {

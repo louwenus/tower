@@ -1,7 +1,7 @@
 {
  "room": "01-astral-observatory",
- "totalBlocks": 1864,
- "microblockParts": 169,
+ "totalBlocks": 1857,
+ "microblockParts": 219,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -12,12 +12,20 @@
    "stacks": 13
   },
   {
+   "reg": "Ztones:tile.bittBlock",
+   "meta": 9,
+   "material": null,
+   "display": "Bitt ⑨",
+   "count": 253,
+   "stacks": 4
+  },
+  {
    "reg": "minecraft:quartz_block",
    "meta": 0,
    "material": null,
    "display": "Block of Quartz",
-   "count": 283,
-   "stacks": 5
+   "count": 226,
+   "stacks": 4
   },
   {
    "reg": "Ztones:tile.crayBlock",
@@ -32,7 +40,7 @@
    "meta": 4,
    "material": null,
    "display": "Thaumium Block",
-   "count": 121,
+   "count": 116,
    "stacks": 2
   },
   {
@@ -44,27 +52,19 @@
    "stacks": 2
   },
   {
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "material": null,
-   "display": "Bitt ⑨",
-   "count": 93,
-   "stacks": 2
-  },
-  {
-   "reg": "etfuturum:amethyst_block",
+   "reg": "ForgeMicroblock:minecraft_quartz_block",
    "meta": 0,
-   "material": null,
-   "display": "Amethyst Block",
-   "count": 74,
-   "stacks": 2
+   "material": "microblock cover x2/8 material minecraft:quartz_block@0",
+   "display": "ForgeMicroblock:minecraft_quartz_block",
+   "count": 55,
+   "stacks": 1
   },
   {
    "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
    "meta": 6,
    "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@6",
    "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "count": 59,
+   "count": 51,
    "stacks": 1
   },
   {
@@ -76,11 +76,11 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:minecraft_quartz_block",
-   "meta": 0,
-   "material": "microblock cover x2/8 material minecraft:quartz_block@0",
-   "display": "ForgeMicroblock:minecraft_quartz_block",
-   "count": 40,
+   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "meta": 4,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
+   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "count": 33,
    "stacks": 1
   },
   {
@@ -92,34 +92,26 @@
    "stacks": 1
   },
   {
-   "reg": "Ztones:tile.agonBlock",
-   "meta": 7,
-   "material": null,
-   "display": "Agon ⑦",
-   "count": 28,
+   "reg": "ForgeMicroblock:Ztones_tile.bittBlock",
+   "meta": 9,
+   "material": "microblock cover x2/8 material Ztones:tile.bittBlock@9",
+   "display": "ForgeMicroblock:Ztones_tile.bittBlock",
+   "count": 21,
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "meta": 4,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
-   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "count": 27,
-   "stacks": 1
-  },
-  {
-   "reg": "minecraft:glowstone",
+   "reg": "etfuturum:amethyst_block",
    "meta": 0,
    "material": null,
-   "display": "Glowstone",
-   "count": 25,
+   "display": "Amethyst Block",
+   "count": 20,
    "stacks": 1
   },
   {
-   "reg": "minecraft:quartz_block",
-   "meta": 1,
-   "material": null,
-   "display": "Chiseled Quartz Block",
+   "reg": "ForgeMicroblock:Ztones_tile.crayBlock",
+   "meta": 9,
+   "material": "microblock cover x2/8 material Ztones:tile.crayBlock@9",
+   "display": "ForgeMicroblock:Ztones_tile.crayBlock",
    "count": 20,
    "stacks": 1
   },
@@ -128,15 +120,23 @@
    "meta": 0,
    "material": null,
    "display": "Bookshelf",
-   "count": 15,
+   "count": 17,
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:gregtech_gt.blockmetal1",
-   "meta": 15,
-   "material": "microblock cover x2/8 material gregtech:gt.blockmetal1@15",
-   "display": "ForgeMicroblock:gregtech_gt.blockmetal1",
-   "count": 15,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "material": null,
+   "display": "Smooth Quartz",
+   "count": 12,
+   "stacks": 1
+  },
+  {
+   "reg": "Ztones:tile.agonBlock",
+   "meta": 7,
+   "material": null,
+   "display": "Agon ⑦",
+   "count": 12,
    "stacks": 1
   },
   {
@@ -144,7 +144,7 @@
    "meta": 0,
    "material": "microblock cover x2/8 material etfuturum:amethyst_block@0",
    "display": "ForgeMicroblock:etfuturum_amethyst_block",
-   "count": 13,
+   "count": 12,
    "stacks": 1
   },
   {
@@ -164,11 +164,27 @@
    "stacks": 1
   },
   {
+   "reg": "ForgeMicroblock:gregtech_gt.blockmetal1",
+   "meta": 15,
+   "material": "microblock cover x2/8 material gregtech:gt.blockmetal1@15",
+   "display": "ForgeMicroblock:gregtech_gt.blockmetal1",
+   "count": 8,
+   "stacks": 1
+  },
+  {
    "reg": "minecraft:leaves",
    "meta": 0,
    "material": null,
    "display": "Oak Leaves",
    "count": 6,
+   "stacks": 1
+  },
+  {
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "material": null,
+   "display": "Cray ⑩",
+   "count": 4,
    "stacks": 1
   },
   {
@@ -188,10 +204,10 @@
    "stacks": 1
   },
   {
-   "reg": "gregtech:gt.blockgem1",
-   "meta": 2,
-   "material": null,
-   "display": "Block of Amethyst",
+   "reg": "ForgeMicroblock:minecraft_lapis_block",
+   "meta": 0,
+   "material": "microblock cover x2/8 material minecraft:lapis_block@0",
+   "display": "ForgeMicroblock:minecraft_lapis_block",
    "count": 3,
    "stacks": 1
   },
@@ -220,22 +236,6 @@
    "stacks": 1
   },
   {
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "material": null,
-   "display": "Livingwood",
-   "count": 2,
-   "stacks": 1
-  },
-  {
-   "reg": "TwilightForest:tile.TFLeaves",
-   "meta": 0,
-   "material": null,
-   "display": "Twilight Oak Leaves",
-   "count": 2,
-   "stacks": 1
-  },
-  {
    "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "material": null,
@@ -244,10 +244,10 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:gregtech_gt.blockgem1",
-   "meta": 2,
-   "material": "microblock cover x2/8 material gregtech:gt.blockgem1@2",
-   "display": "ForgeMicroblock:gregtech_gt.blockgem1",
+   "reg": "ForgeMicroblock:chisel_copperblock",
+   "meta": 5,
+   "material": "microblock cover x2/8 material chisel:copperblock@5",
+   "display": "ForgeMicroblock:chisel_copperblock",
    "count": 2,
    "stacks": 1
   },
@@ -260,10 +260,10 @@
    "stacks": 1
   },
   {
-   "reg": "Ztones:tile.solsBlock",
-   "meta": 1,
-   "material": null,
-   "display": "Sols ①",
+   "reg": "ForgeMicroblock:chisel_bronzeblock",
+   "meta": 5,
+   "material": "microblock cover x2/8 material chisel:bronzeblock@5",
+   "display": "ForgeMicroblock:chisel_bronzeblock",
    "count": 1,
    "stacks": 1
   }

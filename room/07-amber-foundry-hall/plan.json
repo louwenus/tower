@@ -958,27 +958,27 @@
    "x": -1,
    "y": 0,
    "z": -4,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run7 north seam z=-4 glow cell joining Run6 top (-2,-4)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -4,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run7 north seam z=-4 raw cell due north of disc (floor only)",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -4,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run7 north seam z=-4 glow cell east of centre",
    "shape": "cube"
   },
   {
@@ -1012,9 +1012,9 @@
    "x": 5,
    "y": 0,
    "z": -4,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run2 N-S seam x=5 completion (replaces pass1 micro corner at this cell); joins (5,-5) sett to (5,-3) pool",
    "shape": "cube"
   },
   {
@@ -1129,9 +1129,9 @@
    "x": -2,
    "y": 0,
    "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run6 N-S seam x=-2 north disc cell raw rhythm",
    "shape": "cube"
   },
   {
@@ -1327,9 +1327,9 @@
    "x": -2,
    "y": 0,
    "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run6 disc cell glow (dist2.83), crosses Run1 latitude",
    "shape": "cube"
   },
   {
@@ -1354,18 +1354,18 @@
    "x": 1,
    "y": 0,
    "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run1 terminus at disc (dist2.24), raw tip meets halo ring inlay (1,-1)",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run1 E-W lava seam z=-2 into disc (dist2.83): glow rhythm cell",
    "shape": "cube"
   },
   {
@@ -1525,9 +1525,9 @@
    "x": -2,
    "y": 0,
    "z": -1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run6 disc cell raw rhythm west of elevator",
    "shape": "cube"
   },
   {
@@ -1570,18 +1570,18 @@
    "x": 3,
    "y": 0,
    "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "V1 taper tip raw amber (stops at centre-disc edge, dist 3.2)",
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": -1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 1,
-   "role": "V1 bend sett: glowing amber bricks (1 of only 6 cut-amber cells in room)",
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1696,36 +1696,36 @@
    "x": -5,
    "y": 0,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run10 west radial raw taper tip (floor only)",
    "shape": "cube"
   },
   {
    "x": -4,
    "y": 0,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run10 west radial glow cell leading toward tunnel threshold",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run10 west radial disc-edge cell (dist3.0) raw, floor only (tunnel spoke is y1+)",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run6 west-of-elevator seam cell (dist2.0), floor only",
    "shape": "cube"
   },
   {
@@ -1760,27 +1760,27 @@
    "x": 2,
    "y": 0,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run9 east radial z=0 raw rhythm cell in disc (dist2.0)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run9 disc-edge cell (dist3.0) glow",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run9 z=0 glow cell (replaces pass1 micro corner at this cell); joins Run2 at GT chunk (5,0)",
    "shape": "cube"
   },
   {
@@ -1913,18 +1913,18 @@
    "x": -2,
    "y": 0,
    "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run6 disc cell raw rhythm",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run4 terminus SW diagonal neighbour of elevator (dist1.41); continues halo ring",
    "shape": "cube"
   },
   {
@@ -1940,9 +1940,9 @@
    "x": 1,
    "y": 0,
    "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run3 terminus SE diagonal neighbour of elevator (dist1.41); continues halo ring",
    "shape": "cube"
   },
   {
@@ -1976,9 +1976,9 @@
    "x": 5,
    "y": 0,
    "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run2 x=5 raw rhythm cell between GT chunk (5,0) and SE pool",
    "shape": "cube"
   },
   {
@@ -2093,45 +2093,45 @@
    "x": -2,
    "y": 0,
    "z": 2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run4 diagonal S->centre into disc (dist2.83); also on x=-2 seam",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run4 disc cell (dist2.24) raw rhythm",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run8 south radial x=0 raw rhythm cell in disc",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run3 disc cell (dist2.24) raw rhythm",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run3 diagonal SE->centre into disc (dist2.83)",
    "shape": "cube"
   },
   {
@@ -2156,9 +2156,9 @@
    "x": 5,
    "y": 0,
    "z": 2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run2 x=5 glow cell below (5,1), above pool core (5,3)",
    "shape": "cube"
   },
   {
@@ -2264,9 +2264,9 @@
    "x": -3,
    "y": 0,
    "z": 3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "V3 inward vein",
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2291,9 +2291,9 @@
    "x": 0,
    "y": 0,
    "z": 3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "centreDisc",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run8 disc-edge cell (dist3.0) glow",
    "shape": "cube"
   },
   {
@@ -2318,9 +2318,9 @@
    "x": 3,
    "y": 0,
    "z": 3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 1,
-   "role": "V2 bend sett: glowing amber bricks",
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2633,18 +2633,18 @@
    "x": 0,
    "y": 0,
    "z": 5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run8 x=0 raw cell between existing chunk (0,4) and Run5 junction (0,6)",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 5,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 14,
-   "role": "random chunk: BoP amber ore singleton SE",
+   "reg": "TConstruct:Smeltery",
+   "meta": 4,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2795,27 +2795,27 @@
    "x": 0,
    "y": 0,
    "z": 6,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run5 south seam z=6, junction with x=0 seam",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 6,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 Run5 z=6 raw rhythm cell",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 6,
-   "reg": "TConstruct:Smeltery",
-   "meta": 4,
-   "role": "floor",
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 Run5 z=6 glow cell (replaces pass1 micro corner at this cell); joins sett (3,6)",
    "shape": "cube"
   },
   {
@@ -3569,9 +3569,9 @@
    "x": -2,
    "y": 1,
    "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "pitFrame",
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: north plinth segment west (RG2)",
    "shape": "cube"
   },
   {
@@ -3597,8 +3597,8 @@
    "y": 1,
    "z": -8,
    "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: north plinth segment (RG2)",
    "shape": "cube"
   },
   {
@@ -4101,8 +4101,8 @@
    "y": 1,
    "z": -1,
    "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: east flank of NE climb at plinth (RG2)",
    "shape": "cube"
   },
   {
@@ -4173,8 +4173,8 @@
    "y": 1,
    "z": 0,
    "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: east plinth below window10/crucible (RG2)",
    "shape": "cube"
   },
   {
@@ -4226,9 +4226,9 @@
    "x": 9,
    "y": 1,
    "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: east plinth below window10 south jamb (RG2)",
    "shape": "cube"
   },
   {
@@ -4479,8 +4479,8 @@
    "y": 1,
    "z": 5,
    "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: west flank of S climb at plinth (RG2)",
    "shape": "cube"
   },
   {
@@ -4551,8 +4551,8 @@
    "y": 1,
    "z": 6,
    "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: west flank of SE climb at plinth (replaces pass1 micro corner) (RG2)",
    "shape": "cube"
   },
   {
@@ -4595,9 +4595,9 @@
    "x": -5,
    "y": 1,
    "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "nicheSill",
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: east flank of S climb at plinth (replaces pass1 micro corner) (RG2)",
    "shape": "cube"
   },
   {
@@ -4739,18 +4739,18 @@
    "x": 2,
    "y": 1,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: south plinth east of pilaster (0,9) (RG2)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 1,
    "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: south plinth below window70 approach (RG2)",
    "shape": "cube"
   },
   {
@@ -5307,8 +5307,8 @@
    "y": 2,
    "z": -8,
    "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "meta": 5,
+   "role": "PASS2 wall mid panel y2 Seared Cobblestone@5 inset: north panel between NE climb and pit arc (RG2)",
    "shape": "cube"
   },
   {
@@ -5775,8 +5775,8 @@
    "y": 2,
    "z": -1,
    "reg": "TConstruct:Smeltery",
-   "meta": 9,
-   "role": "wallLower",
+   "meta": 5,
+   "role": "PASS2 wall mid panel y2 Seared Cobblestone@5 inset: east wall panel above wall chunk, south of NE climb (RG2)",
    "shape": "cube"
   },
   {
@@ -6350,9 +6350,9 @@
    "x": 1,
    "y": 2,
    "z": 8,
-   "reg": "minecraft:stained_glass",
-   "meta": 4,
-   "role": "windowGlass",
+   "reg": "TConstruct:Smeltery",
+   "meta": 5,
+   "role": "PASS2 wall mid panel y2 Seared Cobblestone@5 inset: south-east panel east of pilaster (0,9) (RG2)",
    "shape": "cube"
   },
   {
@@ -8843,9 +8843,9 @@
    "x": 8,
    "y": 4,
    "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 wall amber seam NE climb raw continuation y4: raw tip dies below chiseled y5 band; glow vent at y6 above (RG2)",
    "shape": "cube"
   },
   {
@@ -9248,9 +9248,9 @@
    "x": 6,
    "y": 4,
    "z": 5,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "wallUpper",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 wall amber seam SE climb raw continuation y4: raw tip dies below chiseled y5 band; glow vent at y6 above (RG2)",
    "shape": "cube"
   },
   {
@@ -9314,6 +9314,15 @@
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 7,
    "role": "light",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 wall amber seam S climb raw continuation y4: raw tip dies below chiseled y5 band; glow vent at y6 above (RG2)",
    "shape": "cube"
   },
   {
@@ -10355,9 +10364,9 @@
    "x": 7,
    "y": 5,
    "z": -3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 NE climb west tributary top (RG2, below bronze cornice y6)",
    "shape": "cube"
   },
   {
@@ -10365,8 +10374,8 @@
    "y": 5,
    "z": -3,
    "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "wallUpper",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 above NE climb (RG2, below bronze cornice y6)",
    "shape": "cube"
   },
   {
@@ -10779,8 +10788,8 @@
    "y": 5,
    "z": 5,
    "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "wallUpper",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 above SE climb (RG2, below bronze cornice y6)",
    "shape": "cube"
   },
   {
@@ -10788,8 +10797,8 @@
    "y": 5,
    "z": 5,
    "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "wallUpper",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 SE climb east tributary top (RG2, below bronze cornice y6)",
    "shape": "cube"
   },
   {
@@ -10832,9 +10841,9 @@
    "x": -5,
    "y": 5,
    "z": 6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "nicheLintel",
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 above S climb (RG2, below bronze cornice y6)",
    "shape": "cube"
   },
   {
@@ -17386,30 +17395,6 @@
    }
   },
   {
-   "x": 5,
-   "y": 0,
-   "z": -4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "pool NE rim smoothing + V1 north junction taper on field cel",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     null
-    ]
-   }
-  },
-  {
    "x": 4,
    "y": 0,
    "z": -3,
@@ -17482,174 +17467,6 @@
    }
   },
   {
-   "x": -2,
-   "y": 0,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "pool S east rim + V3 inward vein edge taper",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "vein edge taper at V1 inward bend (4,-1), glowing corner pix",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "Automagy:blockTranslucent",
-      "meta": 0
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 6,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "vein edge taper at V2 south sett (3,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     {
-      "reg": "Automagy:blockTranslucent",
-      "meta": 0
-     },
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "vein edge taper at V3 east sett (-1,6)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "Automagy:blockTranslucent",
-      "meta": 0
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "vein taper pixel softening V1 inward tip at (3,-2)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "Automagy:blockTranslucent",
-      "meta": 0
-     },
-     null
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "framing corner on RG2 wall cell (5,6) y1, west flank of W-SE",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "framing corner on RG2 wall cell (-5,7) y1, east flank of W-S",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     {
-      "reg": "chisel:bronzeblock",
-      "meta": 5
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   }
-  },
-  {
    "x": 5,
    "y": 6,
    "z": -2,
@@ -17670,6 +17487,486 @@
      null,
      null,
      null
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 centre halo ring floor inlay at (1,-1) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Automagy:blockTranslucent",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 centre halo ring floor inlay at (0,-1) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 centre halo ring floor inlay at (-1,-1) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Automagy:blockTranslucent",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 centre halo ring floor inlay at (-1,0) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 centre halo ring floor inlay at (1,0) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Automagy:blockTranslucent",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 centre halo ring floor inlay at (0,1) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -3,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 hairline crack inlay linking Run1 (3,-2) to Run7 (2,-4) east end (replaces pass1 corner micro)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Automagy:blockTranslucent",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 hairline inlay x=2 north spur: joins Run3 taper (2,3) toward Run5",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Automagy:blockTranslucent",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 hairline inlay x=2 south spur raw rhythm, ends at Run5 (2,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 hairline inlay NW of disc linking Run6 (-2,-1) to Run10 (-3,0)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -5,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 hairline inlay spur north from Run7 (0,-4) toward north wall apron",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Automagy:blockTranslucent",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 2,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 hairline inlay spur west from Run4 (-3,4 sett latitude) toward S pool west apron",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Automagy:blockTranslucent",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "PASS2 wall relief panel y2 west flank of SE pilaster/climb: paver cover proud of fancy-brick field",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "TConstruct:Smeltery",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "PASS2 wall relief panel y2 east flank of S climb: paver cover proud of field",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "TConstruct:Smeltery",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 shadow-gap strip y2 just below bronze trim y3, east wall segment (dark cracked cover)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "TConstruct:Smeltery",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 shadow-gap strip y2 below trim, south wall segment west of window70",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "TConstruct:Smeltery",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "PASS2 amber seam accent y2: BoP amber cover hairline on east wall south of NE climb (sparingly, micro only)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "BiomesOPlenty:gemOre",
+      "meta": 15
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -3,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 wall amber hairline y4: NE climb west tributary dies as thin glowing cover above chiseled band base",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Automagy:blockTranslucent",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 5,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "PASS2 wall amber hairline y4: SE climb east tributary thin glowing cover",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Automagy:blockTranslucent",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 wall amber hairline y4: S climb east tributary thin raw cover tip",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "PASS2 sill relief: bronze cover strip at y1 below window10 (east wall RG2 cell (9,0)), shadow line under sill over heat-cracked plinth",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "PASS2 pilaster relief: bronze corner cap pixel on RG2 cell (5,7) at y3 trim junction, SW flank of SE pilaster (6,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "PASS2 top-band corner: bronze corner pixel east of NE chiseled y5 cell (8,-3,5), frames climb head",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "PASS2 top-band corner: bronze corner pixel west of S chiseled flanks, frames climb head zone",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
     ]
    }
   }

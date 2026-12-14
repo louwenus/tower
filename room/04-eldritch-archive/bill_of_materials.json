@@ -1,7 +1,7 @@
 {
  "room": "04-eldritch-archive",
  "totalBlocks": 1780,
- "microblockParts": 9,
+ "microblockParts": 24,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -12,36 +12,52 @@
    "stacks": 14
   },
   {
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "material": null,
+   "display": "Obsidian",
+   "count": 220,
+   "stacks": 4
+  },
+  {
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "material": null,
+   "display": "Obsidian",
+   "count": 212,
+   "stacks": 4
+  },
+  {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 12,
    "material": null,
    "display": "Ancient Rock",
-   "count": 320,
-   "stacks": 5
-  },
-  {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "material": null,
-   "display": "Obsidian Tile",
-   "count": 219,
-   "stacks": 4
+   "count": 106,
+   "stacks": 2
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 11,
    "material": null,
    "display": "Ancient Stone",
-   "count": 188,
-   "stacks": 3
+   "count": 77,
+   "stacks": 2
   },
   {
-   "reg": "Ztones:tile.crayBlock",
+   "reg": "chisel:hempcrete",
    "meta": 10,
    "material": null,
-   "display": "Cray ⑩",
-   "count": 95,
+   "display": "Hempcrete",
+   "count": 74,
    "stacks": 2
+  },
+  {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "material": null,
+   "display": "Black Granite Cobblestone",
+   "count": 59,
+   "stacks": 1
   },
   {
    "reg": "Natura:Natura.bookshelf",
@@ -52,11 +68,35 @@
    "stacks": 1
   },
   {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 14,
+   "reg": "chisel:obsidian",
+   "meta": 7,
    "material": null,
-   "display": "Crusted Stone",
-   "count": 24,
+   "display": "Obsidian",
+   "count": 23,
+   "stacks": 1
+  },
+  {
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "material": null,
+   "display": "Black Terracotta",
+   "count": 22,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 0,
+   "material": null,
+   "display": "Black Granite",
+   "count": 21,
+   "stacks": 1
+  },
+  {
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "material": null,
+   "display": "Cray ⑩",
+   "count": 20,
    "stacks": 1
   },
   {
@@ -68,10 +108,18 @@
    "stacks": 1
   },
   {
-   "reg": "Automagy:blockBookshelfEnchanted",
-   "meta": 1,
+   "reg": "chisel:obsidian",
+   "meta": 12,
    "material": null,
-   "display": "Ensorcelled Bookshelf",
+   "display": "Obsidian",
+   "count": 12,
+   "stacks": 1
+  },
+  {
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "material": null,
+   "display": "Enchanting Bookshelf",
    "count": 12,
    "stacks": 1
   },
@@ -84,11 +132,19 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "meta": 1,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1",
-   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "count": 8,
+   "reg": "ForgeMicroblock:chisel_obsidian",
+   "meta": 3,
+   "material": "microblock cover x2/8 material chisel:obsidian@3",
+   "display": "ForgeMicroblock:chisel_obsidian",
+   "count": 6,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:chisel_hardened_clay_black",
+   "meta": 10,
+   "material": "microblock cover x2/8 material chisel:hardened_clay_black@10",
+   "display": "ForgeMicroblock:chisel_hardened_clay_black",
+   "count": 6,
    "stacks": 1
   },
   {
@@ -116,9 +172,33 @@
    "stacks": 1
   },
   {
+   "reg": "ForgeMicroblock:chisel_obsidian",
+   "meta": 12,
+   "material": "microblock cover x2/8 material chisel:obsidian@12",
+   "display": "ForgeMicroblock:chisel_obsidian",
+   "count": 4,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:minecraft_obsidian",
+   "meta": 0,
+   "material": "microblock cover x2/8 material minecraft:obsidian@0",
+   "display": "ForgeMicroblock:minecraft_obsidian",
+   "count": 3,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:chisel_obsidian",
+   "meta": 6,
+   "material": "microblock cover x2/8 material chisel:obsidian@6",
+   "display": "ForgeMicroblock:chisel_obsidian",
+   "count": 3,
+   "stacks": 1
+  },
+  {
    "reg": "CarpentersBlocks:blockCarpentersDoor",
    "meta": 0,
-   "material": "cablePitDoor copies Thaumcraft:blockCosmeticSolid@1",
+   "material": "cablePitDoor copies minecraft:obsidian@0",
    "display": "Carpenter's Door",
    "count": 2,
    "stacks": 1
@@ -140,10 +220,18 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:Ztones_tile.crayBlock",
+   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "meta": 1,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1",
+   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:chisel_hempcrete",
    "meta": 10,
-   "material": "microblock cover x2/8 material Ztones:tile.crayBlock@10",
-   "display": "ForgeMicroblock:Ztones_tile.crayBlock",
+   "material": "microblock cover x2/8 material chisel:hempcrete@10",
+   "display": "ForgeMicroblock:chisel_hempcrete",
    "count": 1,
    "stacks": 1
   }

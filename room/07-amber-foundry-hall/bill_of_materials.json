@@ -1,7 +1,7 @@
 {
  "room": "07-amber-foundry-hall",
- "totalBlocks": 1821,
- "microblockParts": 52,
+ "totalBlocks": 1822,
+ "microblockParts": 68,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -16,7 +16,7 @@
    "meta": 5,
    "material": null,
    "display": "Block of Bronze",
-   "count": 280,
+   "count": 273,
    "stacks": 5
   },
   {
@@ -24,7 +24,7 @@
    "meta": 2,
    "material": null,
    "display": "Seared Bricks",
-   "count": 272,
+   "count": 267,
    "stacks": 5
   },
   {
@@ -32,7 +32,7 @@
    "meta": 4,
    "material": null,
    "display": "Yellow Stained Glass",
-   "count": 124,
+   "count": 123,
    "stacks": 2
   },
   {
@@ -40,7 +40,7 @@
    "meta": 9,
    "material": null,
    "display": "Fancy Seared Bricks",
-   "count": 122,
+   "count": 115,
    "stacks": 2
   },
   {
@@ -48,7 +48,7 @@
    "meta": 4,
    "material": null,
    "display": "Seared Stone",
-   "count": 116,
+   "count": 90,
    "stacks": 2
   },
   {
@@ -56,8 +56,8 @@
    "meta": 0,
    "material": null,
    "display": "Glowing Amber",
-   "count": 62,
-   "stacks": 1
+   "count": 78,
+   "stacks": 2
   },
   {
    "reg": "ForgeMicroblock:chisel_bronzeblock",
@@ -65,6 +65,14 @@
    "material": "microblock cover x2/8 material chisel:bronzeblock@5",
    "display": "ForgeMicroblock:chisel_bronzeblock",
    "count": 48,
+   "stacks": 1
+  },
+  {
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "material": null,
+   "display": "Amber Block",
+   "count": 37,
    "stacks": 1
   },
   {
@@ -76,11 +84,11 @@
    "stacks": 1
   },
   {
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
    "material": null,
-   "display": "Amber Block",
-   "count": 21,
+   "display": "Cracked Seared Bricks",
+   "count": 10,
    "stacks": 1
   },
   {
@@ -92,11 +100,11 @@
    "stacks": 1
   },
   {
-   "reg": "Automagy:blockTranslucent",
-   "meta": 1,
-   "material": null,
-   "display": "Glowing Amber Bricks",
-   "count": 6,
+   "reg": "ForgeMicroblock:Automagy_blockTranslucent",
+   "meta": 0,
+   "material": "microblock cover x2/8 material Automagy:blockTranslucent@0",
+   "display": "ForgeMicroblock:Automagy_blockTranslucent",
+   "count": 9,
    "stacks": 1
   },
   {
@@ -104,6 +112,14 @@
    "meta": 0,
    "material": "cablePitDoor copies Thaumcraft:blockCosmeticOpaque@0",
    "display": "Carpenter's Door",
+   "count": 6,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticOpaque",
+   "meta": 0,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticOpaque@0",
+   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticOpaque",
    "count": 6,
    "stacks": 1
   },
@@ -116,6 +132,22 @@
    "stacks": 1
   },
   {
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "material": null,
+   "display": "Chiseled Seared Bricks",
+   "count": 5,
+   "stacks": 1
+  },
+  {
+   "reg": "Automagy:blockTranslucent",
+   "meta": 1,
+   "material": null,
+   "display": "Glowing Amber Bricks",
+   "count": 4,
+   "stacks": 1
+  },
+  {
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 7,
    "material": null,
@@ -124,11 +156,11 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:Automagy_blockTranslucent",
-   "meta": 0,
-   "material": "microblock cover x2/8 material Automagy:blockTranslucent@0",
-   "display": "ForgeMicroblock:Automagy_blockTranslucent",
-   "count": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 5,
+   "material": null,
+   "display": "Seared Cobblestone",
+   "count": 3,
    "stacks": 1
   },
   {
@@ -140,18 +172,26 @@
    "stacks": 1
   },
   {
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 14,
-   "material": null,
-   "display": "Amber Ore",
-   "count": 2,
-   "stacks": 1
-  },
-  {
    "reg": "TConstruct:SearedBlock",
    "meta": 2,
    "material": null,
    "display": "Casting Basin",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:TConstruct_Smeltery",
+   "meta": 6,
+   "material": "microblock cover x2/8 material TConstruct:Smeltery@6",
+   "display": "ForgeMicroblock:TConstruct_Smeltery",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:TConstruct_Smeltery",
+   "meta": 7,
+   "material": "microblock cover x2/8 material TConstruct:Smeltery@7",
+   "display": "ForgeMicroblock:TConstruct_Smeltery",
    "count": 2,
    "stacks": 1
   },
@@ -188,10 +228,26 @@
    "stacks": 1
   },
   {
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 14,
+   "material": null,
+   "display": "Amber Ore",
+   "count": 1,
+   "stacks": 1
+  },
+  {
    "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "material": null,
    "display": "Chandelier",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:BiomesOPlenty_gemOre",
+   "meta": 15,
+   "material": "microblock cover x2/8 material BiomesOPlenty:gemOre@15",
+   "display": "ForgeMicroblock:BiomesOPlenty_gemOre",
    "count": 1,
    "stacks": 1
   }

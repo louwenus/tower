@@ -45,70 +45,70 @@
   "relAngleDeg": 0,
   "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
   "stairWall": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 12,
-   "display": "Ancient Rock",
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "display": "Obsidian",
    "shape": "cube",
-   "texture": "thaumcraft:er_1"
+   "texture": "chisel:obsidian/chunks"
   },
   "patchEasiness": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth"
  },
  "materials": {
   "floor": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "display": "Obsidian Tile",
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "display": "Obsidian",
    "shape": "cube",
-   "texture": "thaumcraft:obsidiantile"
+   "texture": "minecraft:obsidian"
   },
   "floorAccent": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "display": "Ancient Stone",
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "display": "Black Granite Cobblestone",
    "shape": "cube",
-   "texture": "thaumcraft:es_1"
+   "texture": "gregtech:iconsets/GRANITE_BLACK_COBBLE"
   },
   "ceiling": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 12,
-   "display": "Ancient Rock",
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "display": "Obsidian",
    "shape": "cube",
-   "texture": "thaumcraft:er_1"
+   "texture": "chisel:obsidian/chunks"
   },
   "ceilingAccent": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "display": "Obsidian Tile",
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "display": "Obsidian",
    "shape": "cube",
-   "texture": "thaumcraft:obsidiantile"
+   "texture": "minecraft:obsidian"
   },
   "beam": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "display": "Ancient Stone",
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "display": "Black Granite Cobblestone",
    "shape": "cube",
-   "texture": "thaumcraft:es_1"
+   "texture": "gregtech:iconsets/GRANITE_BLACK_COBBLE"
   },
   "wallLower": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "display": "Ancient Stone",
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 0,
+   "display": "Black Granite",
    "shape": "cube",
-   "texture": "thaumcraft:es_1"
+   "texture": "gregtech:iconsets/GRANITE_BLACK_STONE"
   },
   "wallUpper": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "display": "Obsidian Tile",
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "display": "Obsidian",
    "shape": "cube",
-   "texture": "thaumcraft:obsidiantile"
+   "texture": "minecraft:obsidian"
   },
   "wallTrim": {
-   "reg": "Ztones:tile.crayBlock",
+   "reg": "chisel:hempcrete",
    "meta": 10,
-   "display": "Cray ⑩",
+   "display": "Hempcrete",
    "shape": "cube",
-   "texture": "ztones:sets/cray/cray_ (10)"
+   "texture": "chisel:hempCrete/concrete/purple"
   },
   "windowGlass": {
    "reg": "minecraft:stained_glass",
@@ -118,25 +118,25 @@
    "texture": "minecraft:glass_purple"
   },
   "windowFrame": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "display": "Obsidian Tile",
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "display": "Obsidian",
    "shape": "cube",
-   "texture": "thaumcraft:obsidiantile"
+   "texture": "minecraft:obsidian"
   },
   "stairWall": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 12,
-   "display": "Ancient Rock",
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "display": "Obsidian",
    "shape": "cube",
-   "texture": "thaumcraft:er_1"
+   "texture": "chisel:obsidian/chunks"
   },
   "pitDoorMaterial": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "display": "Obsidian Tile",
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "display": "Obsidian",
    "shape": "cube",
-   "texture": "thaumcraft:obsidiantile"
+   "texture": "minecraft:obsidian"
   },
   "trapdoorMaterial": {
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -154,17 +154,17 @@
   },
   "lightAccent": {
    "reg": "Thaumcraft:blockCrystal",
-   "meta": 2,
-   "display": "Water Crystal Cluster",
+   "meta": 5,
+   "display": "Entropy Crystal Cluster",
    "shape": "cube",
    "texture": "thaumcraft:crystal"
   },
   "microTrim": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 1,
-   "display": "Obsidian Tile",
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "display": "Obsidian",
    "shape": "cube",
-   "texture": "thaumcraft:obsidiantile"
+   "texture": "minecraft:obsidian"
   },
   "bark": {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -174,11 +174,11 @@
    "texture": "thaumcraft:greatwoodside"
   },
   "blockCosmeticSolid_14": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 14,
-   "display": "Crusted Stone",
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "display": "Black Terracotta",
    "shape": "cube",
-   "texture": "thaumcraft:crust"
+   "texture": "chisel:hardenedclay/black/cracked"
   },
   "Natura_bookshelf_11": {
    "reg": "Natura:Natura.bookshelf",
@@ -189,10 +189,10 @@
   },
   "blockBookshelfEnchanted_1": {
    "reg": "Automagy:blockBookshelfEnchanted",
-   "meta": 1,
-   "display": "Ensorcelled Bookshelf",
+   "meta": 0,
+   "display": "Enchanting Bookshelf",
    "shape": "cube",
-   "texture": "automagy:blockBookshelfEnchantedSilverwood"
+   "texture": "automagy:blockBookshelfEnchanted"
   },
   "Natura_bookshelf_8": {
    "reg": "Natura:Natura.bookshelf",
@@ -277,11 +277,11 @@
   "discRadius": 3,
   "cells": 29,
   "discMaterial": {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "display": "Ancient Stone",
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "display": "Black Granite Cobblestone",
    "shape": "cube",
-   "texture": "thaumcraft:es_1"
+   "texture": "gregtech:iconsets/GRANITE_BLACK_COBBLE"
   },
   "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
  },
@@ -407,7 +407,7 @@
  },
  "counts": {
   "blocks": 1780,
-  "microblockParts": 9,
+  "microblockParts": 24,
   "gtPipes": 0,
   "openings": [
    {

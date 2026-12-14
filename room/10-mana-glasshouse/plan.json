@@ -1269,9 +1269,9 @@
    "x": 0,
    "y": 0,
    "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
@@ -1280,7 +1280,7 @@
    "z": -3,
    "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floor",
+   "role": "centre disc y0 quartz petal-ring cell between streams (dist~3)",
    "shape": "cube"
   },
   {
@@ -1440,9 +1440,9 @@
    "x": -2,
    "y": 0,
    "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "centre disc y0 quartz petal-ring cell between streams (dist~3)",
    "shape": "cube"
   },
   {
@@ -1458,9 +1458,9 @@
    "x": 0,
    "y": 0,
    "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
@@ -1476,9 +1476,9 @@
    "x": 2,
    "y": 0,
    "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "centre disc y0 quartz petal-ring cell between streams (dist~3)",
    "shape": "cube"
   },
   {
@@ -1613,7 +1613,7 @@
    "z": -1,
    "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floor",
+   "role": "centre disc y0 quartz petal-ring cell between streams (dist~3)",
    "shape": "cube"
   },
   {
@@ -1629,27 +1629,27 @@
    "x": -1,
    "y": 0,
    "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana halo ring around elevator (all 8 neighbours)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana halo ring around elevator (all 8 neighbours)",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana halo ring around elevator (all 8 neighbours)",
    "shape": "cube"
   },
   {
@@ -1667,7 +1667,7 @@
    "z": -1,
    "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floor",
+   "role": "centre disc y0 quartz petal-ring cell between streams (dist~3)",
    "shape": "cube"
   },
   {
@@ -1800,27 +1800,27 @@
    "x": -3,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana halo ring around elevator (all 8 neighbours)",
    "shape": "cube"
   },
   {
@@ -1837,27 +1837,27 @@
    "x": 1,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana halo ring around elevator (all 8 neighbours)",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
@@ -1999,45 +1999,45 @@
    "x": -3,
    "y": 0,
    "z": 1,
-   "reg": "minecraft:quartz_block",
+   "reg": "Botania:quartzTypeMana",
    "meta": 0,
-   "role": "floor",
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana halo ring around elevator (all 8 neighbours)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana halo ring around elevator (all 8 neighbours)",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana halo ring around elevator (all 8 neighbours)",
    "shape": "cube"
   },
   {
@@ -2055,7 +2055,7 @@
    "z": 1,
    "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floor",
+   "role": "centre disc y0 quartz petal-ring cell between streams (dist~3)",
    "shape": "cube"
   },
   {
@@ -2188,9 +2188,9 @@
    "x": -2,
    "y": 0,
    "z": 2,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
@@ -2206,9 +2206,9 @@
    "x": 0,
    "y": 0,
    "z": 2,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
@@ -2224,9 +2224,9 @@
    "x": 2,
    "y": 0,
    "z": 2,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "centre disc y0 quartz petal-ring cell between streams (dist~3)",
    "shape": "cube"
   },
   {
@@ -2379,16 +2379,16 @@
    "z": 3,
    "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floor",
+   "role": "centre disc y0 quartz petal-ring cell between streams (dist~3)",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 3,
-   "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "centreDisc",
+   "reg": "Botania:quartzTypeMana",
+   "meta": 0,
+   "role": "centre disc y0 mana-stream extension halo->r3 (continues existing r4-r7 streams)",
    "shape": "cube"
   },
   {
@@ -2397,7 +2397,7 @@
    "z": 3,
    "reg": "minecraft:quartz_block",
    "meta": 0,
-   "role": "floor",
+   "role": "centre disc y0 quartz petal-ring cell between streams (dist~3)",
    "shape": "cube"
   },
   {
@@ -3256,6 +3256,15 @@
    "shape": "cube"
   },
   {
+   "x": 12,
+   "y": 0,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "balcony deck front nosing plank (overrides livingrock deck cell)",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 0,
    "z": 9,
@@ -3364,6 +3373,15 @@
    "shape": "cube"
   },
   {
+   "x": 11,
+   "y": 0,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "balcony deck front nosing plank (overrides livingrock deck cell)",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 0,
    "z": 10,
@@ -3457,9 +3475,9 @@
    "x": 10,
    "y": 0,
    "z": 10,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "balconyDeckGen",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "balcony deck front nosing plank (overrides livingrock deck cell)",
    "shape": "cube"
   },
   {
@@ -3574,9 +3592,9 @@
    "x": 9,
    "y": 0,
    "z": 11,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "deck front nosing cell centre (r14,52deg) — keep y3..4 above this cell clear for lantern",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "balcony deck front nosing plank (overrides livingrock deck cell)",
    "shape": "cube"
   },
   {
@@ -3619,9 +3637,9 @@
    "x": 7,
    "y": 0,
    "z": 12,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "balconyDeckGen",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "balcony deck front nosing plank (overrides livingrock deck cell)",
    "shape": "cube"
   },
   {
@@ -3631,6 +3649,15 @@
    "reg": "Botania:livingrock",
    "meta": 0,
    "role": "deck front nosing cell SW end (r14,70deg)",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 13,
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "balcony deck front nosing plank (overrides livingrock deck cell)",
    "shape": "cube"
   },
   {
@@ -4322,8 +4349,8 @@
    "y": 1,
    "z": -2,
    "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "meta": 2,
+   "role": "wall base y1 342deg pier damp accent: mossy livingrock",
    "shape": "cube"
   },
   {
@@ -4474,9 +4501,9 @@
    "x": -8,
    "y": 1,
    "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall base y1 170deg pier damp accent: mossy livingrock",
    "shape": "cube"
   },
   {
@@ -4627,9 +4654,9 @@
    "x": 8,
    "y": 1,
    "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall base y1 20deg pier damp accent: mossy livingrock",
    "shape": "cube"
   },
   {
@@ -4726,9 +4753,9 @@
    "x": -6,
    "y": 1,
    "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall base y1 140deg pier damp accent: mossy livingrock",
    "shape": "cube"
   },
   {
@@ -4753,9 +4780,9 @@
    "x": 10,
    "y": 1,
    "z": 5,
-   "reg": "Botania:livingwood",
+   "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
-   "role": "balcony wall-end post, 30deg return (full block)",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -4930,15 +4957,6 @@
    "shape": "cube"
   },
   {
-   "x": 12,
-   "y": 1,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony front corner post NE (full block; manasteel cap cover at y2 in microblocks)",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 1,
    "z": 8,
@@ -4978,9 +4996,9 @@
    "x": -3,
    "y": 1,
    "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "jamb",
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall base y1 110deg pier damp accent: mossy livingrock",
    "shape": "cube"
   },
   {
@@ -5015,8 +5033,8 @@
    "y": 1,
    "z": 8,
    "reg": "Botania:livingrock",
-   "meta": 1,
-   "role": "wallLower",
+   "meta": 2,
+   "role": "wall base y1 72deg pier damp accent: mossy livingrock",
    "shape": "cube"
   },
   {
@@ -5185,9 +5203,9 @@
    "x": 4,
    "y": 1,
    "z": 10,
-   "reg": "Botania:livingwood",
+   "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
-   "role": "balcony wall-end post, 70deg return (full block)",
+   "role": "bark",
    "shape": "cube"
   },
   {
@@ -5242,15 +5260,6 @@
    "reg": "Botania:livingwood",
    "meta": 1,
    "role": "planter box inside SW corner rail",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 13,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony front corner post SW (full block; manasteel cap at y2)",
    "shape": "cube"
   },
   {
@@ -6649,15 +6658,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 2,
-   "z": 8,
-   "reg": "Botania:petalBlock",
-   "meta": 13,
-   "role": "NE planter foliage (green petal block)",
-   "shape": "cube"
-  },
-  {
    "x": -4,
    "y": 2,
    "z": 9,
@@ -6853,15 +6853,6 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": 12,
-   "reg": "Botania:petalBlock",
-   "meta": 13,
-   "role": "SW planter foliage",
    "shape": "cube"
   },
   {
@@ -7750,9 +7741,9 @@
    "x": -8,
    "y": 3,
    "z": 1,
-   "reg": "Botania:livingwood",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "jamb",
+   "role": "wall y3 170deg pier inset band: smooth quartz full block",
    "shape": "cube"
   },
   {
@@ -7876,9 +7867,9 @@
    "x": 8,
    "y": 3,
    "z": 3,
-   "reg": "Botania:livingwood",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "jamb",
+   "role": "wall y3 20deg pier inset band: smooth quartz full block",
    "shape": "cube"
   },
   {
@@ -7966,9 +7957,9 @@
    "x": -6,
    "y": 3,
    "z": 5,
-   "reg": "Botania:livingwood",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "jamb",
+   "role": "wall y3 140deg pier inset band: smooth quartz full block",
    "shape": "cube"
   },
   {
@@ -8227,9 +8218,9 @@
    "x": -3,
    "y": 3,
    "z": 8,
-   "reg": "Botania:livingwood",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "jamb",
+   "role": "wall y3 110deg pier inset band: smooth quartz full block",
    "shape": "cube"
   },
   {
@@ -9236,8 +9227,8 @@
    "y": 4,
    "z": -2,
    "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 342deg pier centre: chiseled quartz FULL block diamond (never micro)",
    "shape": "cube"
   },
   {
@@ -9874,9 +9865,9 @@
    "x": 1,
    "y": 4,
    "z": 8,
-   "reg": "Botania:livingrock",
+   "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "72deg pier lozenge inner pixel cell (approx; builder snaps to solid RG2 pier face)",
+   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -9884,8 +9875,8 @@
    "y": 4,
    "z": 8,
    "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "wallUpper",
+   "meta": 1,
+   "role": "wall y4 72deg pier centre: chiseled quartz FULL block diamond (never micro)",
    "shape": "cube"
   },
   {
@@ -16965,393 +16956,12 @@
  ],
  "microblocks": [
   {
-   "x": 12,
-   "y": 1,
-   "z": 8,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "front baluster, 34deg arc cell",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 9,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "front baluster, 40deg arc cell",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 10,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "front baluster, 46deg arc cell",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "front baluster, 52deg arc cell (under lantern, rail only at ",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 12,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "front baluster, 58deg arc cell",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 13,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "front baluster, 64deg arc cell",
-   "part": {
-    "type": "corners",
-    "corners": [
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     null
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 6,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "NE side-return baluster (radial run to wall)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 6,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "NE side-return baluster",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 11,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "SW side-return baluster (radial run to wall)",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 12,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "SW side-return baluster",
-   "part": {
-    "type": "corners",
-    "corners": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     },
-     null,
-     {
-      "reg": "minecraft:quartz_block",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 12,
-   "y": 2,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "manasteel cap on NE corner post",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": 13,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "manasteel cap on SW corner post",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": 11,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "manasteel handrail plate, front centre (repeat on every balu",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
    "x": 5,
    "y": 1,
    "z": 0,
    "reg": "minecraft:lapis_block",
    "meta": 0,
    "role": "deep-blue pixel at r5 node of 5deg mana stream (repeat at (0",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": 12,
-   "y": 2,
-   "z": 8,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "manasteel handrail plate on front baluster (repeat y2 on all",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": 7,
-   "reg": "minecraft:quartz_block",
-   "meta": 0,
-   "role": "lozenge inner pixel, livingrock brick centre (repeat diamond",
    "part": {
     "type": "cover",
     "thicknessEighths": 2,
@@ -17387,6 +16997,1430 @@
       "meta": 0
      },
      {
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 8,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony front barrier motif A, height 1.0 above deck, no y2 part",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 9,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony front barrier motif B, height 1.0 above deck, no y2 part",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony front barrier motif C, height 1.0 above deck, no y2 part",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony front barrier motif D, height 1.0 above deck, no y2 part",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:iron_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 12,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony front barrier motif A, height 1.0 above deck, no y2 part",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 13,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony front barrier motif C, height 1.0 above deck, no y2 part",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 6,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony side-return barrier motif C, height 1.0, return closes to wall-end post",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 6,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony side-return barrier motif A, height 1.0, return closes to wall-end post",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony side-return barrier motif B, height 1.0, return closes to wall-end post",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 12,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "balcony side-return barrier motif D, height 1.0, return closes to wall-end post",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:iron_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "NE front corner post: micro post assembly (4 vertical edges size3 + smooth face size3 + iron face size2 sliver), height 1.0, replaces full post + removed y2 cap",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:iron_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 13,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "SW front corner post: micro post assembly (4 vertical edges size3 + smooth face size3 + iron face size2 sliver), height 1.0, replaces full post + removed y2 cap",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:iron_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 5,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "NE wall-end post 30deg return: 2 vertical edges + smooth top face, height 1.0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "SW wall-end post 70deg return: 2 vertical edges + smooth top face, height 1.0",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "5deg window left jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "5deg window left jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "5deg window right jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "5deg window right jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "5deg window outer-left outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "5deg window outer-right outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "95deg window left jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "95deg window left jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "95deg window right jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "95deg window right jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "95deg window outer-left outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "95deg window outer-right outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "125deg window right jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "125deg window right jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "125deg window outer-left outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "125deg window outer-right outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "155deg window right jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "155deg window right jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 6,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "155deg window outer-left outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "155deg window outer-right outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "185deg window left jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "185deg window left jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "185deg window right jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "185deg window right jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "185deg window outer-left outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "185deg window outer-right outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "275deg window left jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "275deg window left jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "275deg window right jamb relief frame y2 (smooth face panel + quartz corner step; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "275deg window right jamb relief frame y4 (smooth face panel + quartz corner step, lapis size1 head bead; builder snaps to interior jamb-pier face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "275deg window outer-left outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -8,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "275deg window outer-right outer frame step y3 (size1 smooth face + size2 quartz corner shadow step)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 3,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
       "reg": "minecraft:quartz_block",
       "meta": 0
      }
