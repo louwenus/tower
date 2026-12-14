@@ -317,6 +317,13 @@
    "display": "Amethyst Cluster",
    "shape": "cube",
    "texture": "minecraft:amethyst_cluster"
+  },
+  "ceilingField": {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 0,
+   "display": "Black Granite",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/GRANITE_BLACK_STONE"
   }
  },
  "lighting": [],
@@ -327,7 +334,7 @@
   },
   "ceiling": {
    "mode": "field",
-   "field": "tile_bittBlock_9"
+   "field": "ceilingField"
   },
   "wall": {
    "lower": "blockCosmeticSolid_6",
@@ -494,8 +501,8 @@
   "warnings": []
  },
  "counts": {
-  "blocks": 1808,
-  "microblockParts": 237,
+  "blocks": 1672,
+  "microblockParts": 373,
   "gtPipes": 0,
   "openings": [
    {
