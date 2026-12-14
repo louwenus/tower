@@ -1,12 +1,10 @@
 # Schematica 1.13.4-GTNH — GT pipe patch (UNUSED / OPTIONAL)
 
-> **Status 2026-12-14: this patch is not used by the current pipeline.** Normal
-> builds are exported as `.schematic` and rendered by **ScreenshotJob**, which
-> loads the pipe tile NBT directly. Nothing here is required for that path. The
-> installed `Schematica-1.13.4-GTNH.jar` is intentionally untouched. This
-> directory (source patch, coremod source and built jar) is reference-only and
-> can be deleted during cleanup. The coremod was also removed from the live
-> GTNH instance mods directory.
+> **Status 2026-12-14: re-installed for rooms with GT pipes during design.** The
+> coremod jar is back in the live GTNH `mods/` directory. `ScreenshotJob` remains
+> the active renderer for normal builds and loads pipe tile NBT directly, so this
+> patch is only relevant when a pipe schematic is printed with Schematica. The
+> installed `Schematica-1.13.4-GTNH.jar` itself is intentionally untouched.
 
 Small source patch on top of **GTNewHorizons/Schematica `1.13.4-GTNH`** (the
 Schematica build already used by this pack). It is deliberately *not* the unused

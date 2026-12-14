@@ -1,10 +1,10 @@
 # Forge Microblocks in GT:NH schematics — findings, exporter and historical patch
 
 Status: **2026-12-14.** The active export/render path is `view.html` -> `.schematic` ->
-**ScreenshotJob**. The `Schematica-Plus/` port and the `Schematica-GTNH/` GT-pipe
-printer patch are **not part of the current pipeline**; they are reference/optional
-and can be cleaned up. See the status block in `Schematica-GTNH/README.md` and
-`GT_PIPES.md`.
+**ScreenshotJob**. The `Schematica-Plus/` port is **unused/reference only**. The `Schematica-GTNH/`
+GT-pipe printer coremod is **installed again for rooms with GT pipes during
+design**; ScreenshotJob remains the active renderer for normal builds. See
+`Schematica-GTNH/README.md` and `GT_PIPES.md`.
 
 For the exact legal combinations of parts in one block (corner/face/edge
 occlusion, entity collision, 250-part cap, survival consumption), see

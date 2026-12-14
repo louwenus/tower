@@ -12,9 +12,10 @@ creative world into a render service:
 
 It is installed as a normal mod jar in the GT:NH instance and exposes a localhost HTTP API.
 
-**Status 2026-12-14: this is the active build/render pipeline.** `Schematica`,
-`Schematica-Plus` and the optional `Schematica-GTNH/` pipe-printer patch are not
-used for normal work. `render_schematic.py` now identifies the game window by its
+**Status 2026-12-14: this is the active build/render pipeline.** `Schematica` and
+`Schematica-Plus` are not used for normal work. The `Schematica-GTNH/` GT-pipe
+coremod is installed for rooms with GT pipes during design; ScreenshotJob remains
+the active renderer. `render_schematic.py` now identifies the game window by its
 XWayland class (`com.gtnewhorizons.Lwjgl3ifyMinecraft`) and excludes Firefox,
 Chromium and PrismLauncher, so a GTNH Discord tab or the Prism console cannot be
 mistaken for the game.

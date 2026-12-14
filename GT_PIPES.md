@@ -108,14 +108,15 @@ T.setGtPipe(res, x, y, z, { name: 'Small Copper Fluid Pipe' }, { facing: ['north
 entity. If `connections` is omitted, `buildSchematic` computes it from adjacent
 pipe tiles and `gregtech:gt.blockmachines` cells.
 
-## Schematica printing (optional, currently unused)
+## Schematica printing (installed for pipe-room design)
 
-**Status: the current build/render pipeline uses ScreenshotJob, not Schematica.**
-The `Schematica-GTNH/` patch/coremod is kept as an optional reference and can be
-deleted; it is not installed or needed for normal exports. ScreenshotJob loads the
-exported `BaseMetaPipeEntity` NBT directly and renders the saved `mConnections`.
+**Status: the GT-pipe coremod is installed again for rooms with GT pipes during
+design.** The coremod jar is in the live GTNH `mods/` directory. ScreenshotJob
+remains the active renderer for normal builds and loads the exported
+`BaseMetaPipeEntity` NBT directly; this patch only matters when a pipe schematic
+is printed with Schematica.
 
-If a Schematica survival printer is ever used again: Schematica 1.13.4-GTNH compares block
+Schematica 1.13.4-GTNH compares block
 metadata/item stacks but not tile entities.
 A freshly placed pipe may point somewhere else because GT connected it to the
 clicked support. `Schematica-GTNH/gtpipe-schematica-patch-1.0.0.jar` is a
