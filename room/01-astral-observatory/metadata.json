@@ -310,6 +310,13 @@
    "display": "Smooth Quartz",
    "shape": "cube",
    "texture": "minecraft:quartz_block_bottom"
+  },
+  "etfuturum_amethyst_cluster_2_6": {
+   "reg": "etfuturum:amethyst_cluster_2",
+   "meta": 6,
+   "display": "Amethyst Cluster",
+   "shape": "cube",
+   "texture": "minecraft:amethyst_cluster"
   }
  },
  "lighting": [],
@@ -487,7 +494,7 @@
   "warnings": []
  },
  "counts": {
-  "blocks": 1861,
+  "blocks": 1864,
   "microblockParts": 169,
   "gtPipes": 0,
   "openings": [

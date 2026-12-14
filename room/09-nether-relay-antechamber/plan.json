@@ -625,9 +625,9 @@
    "x": 2,
    "y": 0,
    "z": -6,
-   "reg": "BloodArsenal:blood_stone",
-   "meta": 3,
-   "role": "pentagon tip demonic blood stone r~6",
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 1,
+   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
    "shape": "cube"
   },
   {
@@ -877,9 +877,9 @@
    "x": -5,
    "y": 0,
    "z": -4,
-   "reg": "BloodArsenal:blood_stone",
-   "meta": 3,
-   "role": "pentagon tip demonic blood stone r~6",
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 1,
+   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
    "shape": "cube"
   },
   {
@@ -1697,9 +1697,9 @@
    "x": 6,
    "y": 0,
    "z": 0,
-   "reg": "BloodArsenal:blood_stone",
-   "meta": 3,
-   "role": "pentagon tip demonic blood stone r~6",
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 1,
+   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
    "shape": "cube"
   },
   {
@@ -2156,9 +2156,9 @@
    "x": -5,
    "y": 0,
    "z": 3,
-   "reg": "BloodArsenal:blood_stone",
-   "meta": 3,
-   "role": "pentagon tip demonic blood stone r~6",
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 1,
+   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
    "shape": "cube"
   },
   {
@@ -2705,9 +2705,9 @@
    "x": 2,
    "y": 0,
    "z": 6,
-   "reg": "BloodArsenal:blood_stone",
-   "meta": 3,
-   "role": "pentagon tip demonic blood stone r~6",
+   "reg": "etfuturum:red_netherbrick",
+   "meta": 1,
+   "role": "pentagon tip (BM blood_stone removed: Blood Magic not started)",
    "shape": "cube"
   },
   {
@@ -6719,7 +6719,7 @@
    "x": -4,
    "y": 3,
    "z": -7,
-   "reg": "BloodArsenal:blood_infused_glowstone",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -6989,7 +6989,7 @@
    "x": 8,
    "y": 3,
    "z": -3,
-   "reg": "BloodArsenal:blood_infused_glowstone",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -7286,7 +7286,7 @@
    "x": -8,
    "y": 3,
    "z": 3,
-   "reg": "BloodArsenal:blood_infused_glowstone",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -7556,7 +7556,7 @@
    "x": 4,
    "y": 3,
    "z": 7,
-   "reg": "BloodArsenal:blood_infused_glowstone",
+   "reg": "minecraft:glowstone",
    "meta": 0,
    "role": "light",
    "shape": "cube"
@@ -8267,9 +8267,9 @@
    "x": 3,
    "y": 4,
    "z": -8,
-   "reg": "BloodArsenal:blood_stone",
-   "meta": 3,
-   "role": "ALTAR CENTRE demonic blood stone eye (single block, wall only y4)",
+   "reg": "chisel:bloodRune",
+   "meta": 2,
+   "role": "ALTAR CENTRE carved blood rune eye (BM blood_stone removed: Blood Magic not started)",
    "shape": "cube"
   },
   {

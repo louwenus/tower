@@ -1,6 +1,6 @@
 {
  "room": "01-astral-observatory",
- "totalBlocks": 1861,
+ "totalBlocks": 1864,
  "microblockParts": 169,
  "items": [
   {
@@ -177,6 +177,14 @@
    "material": "microblock cover x2/8 material Ztones:tile.crayBlock@10",
    "display": "ForgeMicroblock:Ztones_tile.crayBlock",
    "count": 4,
+   "stacks": 1
+  },
+  {
+   "reg": "etfuturum:amethyst_cluster_2",
+   "meta": 6,
+   "material": null,
+   "display": "Amethyst Cluster",
+   "count": 3,
    "stacks": 1
   },
   {

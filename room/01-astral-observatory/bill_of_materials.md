@@ -1,6 +1,6 @@
 # Bill of material — 01-astral-observatory (Astral Observatory)
 
-Total plan blocks: **1861** · microblock trim parts: **169**
+Total plan blocks: **1864** · microblock trim parts: **169**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
@@ -26,6 +26,7 @@ Total plan blocks: **1861** · microblock trim parts: **169**
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 8 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 6 | 1 |  |
 | `ForgeMicroblock:Ztones_tile.crayBlock@10` | ForgeMicroblock:Ztones_tile.crayBlock | 4 | 1 | microblock cover x2/8 material Ztones:tile.crayBlock@10 |
+| `etfuturum:amethyst_cluster_2@6` | Amethyst Cluster | 3 | 1 |  |
 | `gregtech:gt.blockgem1@2` | Block of Amethyst | 3 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 2 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@4 |
 | `Thaumcraft:blockTable@15` | Arcane Worktable | 2 | 1 |  |

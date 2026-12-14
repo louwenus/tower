@@ -303,15 +303,15 @@
     "x": -7,
     "y": 3,
     "z": 3,
-    "material": "minecraft:iron_block@0",
+    "material": "Thaumcraft:blockCosmeticSolid@4",
     "part": {
      "type": "corners",
      "corners": [
       null,
       null,
       {
-       "reg": "minecraft:iron_block",
-       "meta": 0
+       "reg": "Thaumcraft:blockCosmeticSolid",
+       "meta": 4
       },
       null,
       null,
@@ -325,7 +325,7 @@
     "x": 7,
     "y": 3,
     "z": -3,
-    "material": "minecraft:iron_block@0",
+    "material": "Thaumcraft:blockCosmeticSolid@4",
     "part": {
      "type": "corners",
      "corners": [
@@ -333,8 +333,8 @@
       null,
       null,
       {
-       "reg": "minecraft:iron_block",
-       "meta": 0
+       "reg": "Thaumcraft:blockCosmeticSolid",
+       "meta": 4
       },
       null,
       null,
