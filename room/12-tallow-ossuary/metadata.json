@@ -63,10 +63,10 @@
   },
   "wallTrim": {
    "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 14,
-   "display": "Crusted Stone",
+   "meta": 5,
+   "display": "Tallow Block",
    "shape": "cube",
-   "texture": "thaumcraft:crust"
+   "texture": "thaumcraft:tallowblock"
   },
   "pitDoorMaterial": {
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -104,11 +104,11 @@
    "texture": "thaumcraft:er_1"
   },
   "blockCosmeticSolid_7": {
-   "reg": "chisel:boneBlock",
-   "meta": 0,
-   "display": "Bone Block",
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "display": "Arcane Stone Bricks",
    "shape": "cube",
-   "texture": "chisel:bone/bone_block"
+   "texture": "thaumcraft:arcane_stone"
   },
   "blockCosmeticSolid_14": {
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -373,7 +373,7 @@
  },
  "counts": {
   "blocks": 1808,
-  "microblockParts": 152,
+  "microblockParts": 115,
   "gtPipes": 0,
   "openings": [
    {

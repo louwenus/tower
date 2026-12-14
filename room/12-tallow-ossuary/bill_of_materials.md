@@ -1,28 +1,25 @@
 # Bill of material — 12-tallow-ossuary (Tallow Ossuary)
 
-Total plan blocks: **1808** · microblock trim parts: **152**
+Total plan blocks: **1808** · microblock trim parts: **115**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
 | `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 837 | 14 |  |
-| `Thaumcraft:blockCosmeticSolid@11` | Ancient Stone | 295 | 5 |  |
-| `Thaumcraft:blockCosmeticSolid@12` | Ancient Rock | 183 | 3 |  |
-| `Thaumcraft:blockCosmeticSolid@14` | Crusted Stone | 176 | 3 |  |
-| `chisel:boneBlock@0` | Bone Block | 153 | 3 |  |
+| `Thaumcraft:blockCosmeticSolid@11` | Ancient Stone | 301 | 5 |  |
+| `Thaumcraft:blockCosmeticSolid@12` | Ancient Rock | 227 | 4 |  |
+| `Thaumcraft:blockCosmeticSolid@5` | Tallow Block | 180 | 3 |  |
+| `chisel:boneBlock@0` | Bone Block | 81 | 2 |  |
+| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 69 | 2 |  |
+| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 35 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@6` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 35 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@6 |
-| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 33 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
-| `ForgeMicroblock:gregtech_gt.blockmetal7@4` | ForgeMicroblock:gregtech_gt.blockmetal7 | 31 | 1 | microblock cover x2/8 material gregtech:gt.blockmetal7@4 |
-| `chisel:boneBlock@5` | Bone Block | 24 | 1 |  |
-| `chisel:boneBlock@2` | Bone Block | 24 | 1 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@5` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 24 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@5 |
-| `Thaumcraft:blockCosmeticSolid@5` | Tallow Block | 20 | 1 |  |
 | `Thaumcraft:blockCosmeticSolid@15` | Ancient Stone Pedestal | 19 | 1 |  |
+| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 17 | 1 |  |
 | `ForgeMicroblock:minecraft_iron_block@0` | ForgeMicroblock:minecraft_iron_block | 16 | 1 | microblock cover x2/8 material minecraft:iron_block@0 |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 12 | 1 |  |
+| `Thaumcraft:blockCosmeticSolid@14` | Crusted Stone | 10 | 1 |  |
 | `Thaumcraft:blockCandle@0` | White Tallow Candle | 10 | 1 |  |
+| `Botania:manaGlass@0` | Managlass | 10 | 1 |  |
 | `chisel:boneBlock@1` | Bone Block | 8 | 1 |  |
-| `Botania:manaGlass@0` | Managlass | 8 | 1 |  |
-| `ForgeMicroblock:etfuturum_smooth_quartz@0` | ForgeMicroblock:etfuturum_smooth_quartz | 8 | 1 | microblock cover x2/8 material etfuturum:smooth_quartz@0 |
 | `chisel:boneBlock@3` | Bone Block | 6 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 6 | 1 | cablePitDoor copies Thaumcraft:blockCosmeticSolid@4 |
 | `minecraft:leaves@0` | Oak Leaves | 6 | 1 |  |
