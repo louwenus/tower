@@ -7,10 +7,11 @@ Total plan blocks: **1766** · microblock trim parts: **279**
 | `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 795 | 13 |  |
 | `minecraft:quartz_block@0` | Block of Quartz | 217 | 4 |  |
 | `Ztones:tile.crayBlock@9` | Cray ⑨ | 190 | 3 |  |
-| `Botania:stone@1` | Basalt | 176 | 3 |  |
 | `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 121 | 2 |  |
 | `Thaumcraft:blockCosmeticSolid@6` | Arcane Stone Block | 102 | 2 |  |
+| `gregtech:gt.blockgranites@0` | Black Granite | 94 | 2 |  |
 | `ForgeMicroblock:minecraft_quartz_block@0` | ForgeMicroblock:minecraft_quartz_block | 89 | 2 | microblock cover x2/8 material minecraft:quartz_block@0 |
+| `Botania:stone@1` | Basalt | 82 | 2 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@6` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 48 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@6 |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 45 | 1 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 37 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
