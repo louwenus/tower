@@ -17397,7 +17397,7 @@
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17426,6 +17426,20 @@
       "kind": "corner",
       "size": 6,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17438,7 +17452,7 @@
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17467,6 +17481,20 @@
       "kind": "corner",
       "size": 6,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17479,7 +17507,7 @@
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17499,15 +17527,36 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 6,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17520,7 +17569,7 @@
    "z": -3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17540,6 +17589,13 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
@@ -17547,7 +17603,14 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -17561,7 +17624,7 @@
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17590,6 +17653,20 @@
       "kind": "corner",
       "size": 6,
       "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17602,7 +17679,7 @@
    "z": -1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17617,6 +17694,13 @@
       "kind": "edge",
       "size": 2,
       "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
@@ -17633,6 +17717,20 @@
       "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
      }
     ]
    }
@@ -17643,7 +17741,7 @@
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17670,7 +17768,28 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -17684,7 +17803,7 @@
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17711,8 +17830,29 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17725,7 +17865,7 @@
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17752,8 +17892,29 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17766,7 +17927,186 @@
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17797,86 +18137,18 @@
       "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
+      "size": 4,
       "idx": 7,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17886,10 +18158,10 @@
   {
    "x": 0,
    "y": 0,
-   "z": -4,
+   "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17908,50 +18180,23 @@
       "meta": 0
      },
      {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
       "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
      {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
@@ -17959,6 +18204,20 @@
       "kind": "corner",
       "size": 6,
       "idx": 1,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -17971,7 +18230,7 @@
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -17991,6 +18250,20 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
@@ -17998,7 +18271,14 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -18012,7 +18292,7 @@
    "z": 5,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18032,15 +18312,36 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 6,
       "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18053,7 +18354,7 @@
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18080,8 +18381,29 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18094,7 +18416,7 @@
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18123,6 +18445,20 @@
       "kind": "corner",
       "size": 6,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18135,7 +18471,7 @@
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18164,6 +18500,20 @@
       "kind": "corner",
       "size": 6,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18176,7 +18526,7 @@
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18196,15 +18546,29 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18217,7 +18581,7 @@
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18244,7 +18608,28 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -18258,7 +18643,7 @@
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18278,14 +18663,28 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -18299,7 +18698,7 @@
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18330,6 +18729,20 @@
       "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
      }
     ]
    }
@@ -18340,7 +18753,7 @@
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18360,6 +18773,13 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
@@ -18367,7 +18787,14 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -18381,7 +18808,7 @@
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18400,6 +18827,20 @@
       "meta": 0
      },
      {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
       "kind": "corner",
       "size": 6,
       "idx": 1,
@@ -18408,8 +18849,22 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18422,7 +18877,7 @@
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18441,6 +18896,13 @@
       "meta": 0
      },
      {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
       "kind": "corner",
       "size": 6,
       "idx": 1,
@@ -18449,8 +18911,22 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18463,7 +18939,7 @@
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18492,6 +18968,20 @@
       "kind": "corner",
       "size": 6,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18504,7 +18994,7 @@
    "z": 0,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18524,15 +19014,36 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 6,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18545,7 +19056,7 @@
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18557,7 +19068,14 @@
       "meta": 4
      },
      {
-      "kind": "corner",
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
       "size": 2,
       "idx": 7,
       "reg": "Thaumcraft:blockCosmeticOpaque",
@@ -18565,21 +19083,28 @@
      },
      {
       "kind": "corner",
-      "size": 7,
-      "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 7,
+      "size": 4,
       "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      },
      {
       "kind": "corner",
-      "size": 2,
+      "size": 4,
+      "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -18593,7 +19118,7 @@
    "z": 1,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18607,7 +19132,21 @@
      {
       "kind": "edge",
       "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
       "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
@@ -18620,7 +19159,21 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -18634,7 +19187,7 @@
    "z": 2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill",
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18654,6 +19207,20 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
@@ -18661,8 +19228,8 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 3,
+      "size": 4,
+      "idx": 7,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18675,7 +19242,7 @@
    "z": 4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18694,16 +19261,37 @@
       "meta": 0
      },
      {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 5,
+      "size": 4,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18716,7 +19304,7 @@
    "z": 4,
    "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18735,16 +19323,37 @@
       "meta": 1
      },
      {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 5,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18757,7 +19366,7 @@
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18777,6 +19386,20 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
@@ -18784,8 +19407,8 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 3,
+      "size": 4,
+      "idx": 7,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18798,7 +19421,7 @@
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18817,16 +19440,37 @@
       "meta": 0
      },
      {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 5,
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18839,7 +19483,7 @@
    "z": 6,
    "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18866,8 +19510,29 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18880,7 +19545,7 @@
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18907,8 +19572,36 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -18921,7 +19614,7 @@
    "z": 4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18952,6 +19645,20 @@
       "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
      }
     ]
    }
@@ -18962,7 +19669,7 @@
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -18989,8 +19696,36 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -19003,7 +19738,7 @@
    "z": 3,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19023,15 +19758,29 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 6,
       "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -19044,7 +19793,7 @@
    "z": 7,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19064,6 +19813,20 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
@@ -19071,7 +19834,14 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -19085,7 +19855,7 @@
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19116,6 +19886,20 @@
       "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
      }
     ]
    }
@@ -19126,7 +19910,7 @@
    "z": 4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19138,29 +19922,43 @@
       "meta": 4
      },
      {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
       "kind": "corner",
-      "size": 3,
+      "size": 4,
       "idx": 1,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 3,
+      "size": 4,
       "idx": 7,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 7,
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
       "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      },
      {
       "kind": "corner",
-      "size": 7,
+      "size": 4,
       "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -19174,7 +19972,7 @@
    "z": 6,
    "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19194,6 +19992,20 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
@@ -19201,8 +20013,8 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 5,
+      "size": 4,
+      "idx": 7,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -19215,7 +20027,7 @@
    "z": -6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19228,17 +20040,17 @@
      },
      {
       "kind": "corner",
-      "size": 3,
+      "size": 5,
       "idx": 7,
       "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      },
      {
       "kind": "corner",
-      "size": 3,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
+      "size": 7,
+      "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
      },
      {
       "kind": "corner",
@@ -19249,8 +20061,8 @@
      },
      {
       "kind": "corner",
-      "size": 7,
-      "idx": 3,
+      "size": 2,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -19263,7 +20075,7 @@
    "z": -2,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19283,15 +20095,36 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 6,
       "idx": 5,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -19304,7 +20137,7 @@
    "z": 6,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19323,6 +20156,20 @@
       "meta": 0
      },
      {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
       "kind": "corner",
       "size": 6,
       "idx": 1,
@@ -19331,8 +20178,15 @@
      },
      {
       "kind": "corner",
-      "size": 6,
-      "idx": 5,
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -19345,7 +20199,7 @@
    "z": -5,
    "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19365,15 +20219,29 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      },
      {
       "kind": "corner",
       "size": 6,
       "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
      }
@@ -19386,7 +20254,7 @@
    "z": 0,
    "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19413,7 +20281,28 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -19427,7 +20316,7 @@
    "z": -4,
    "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19446,15 +20335,36 @@
       "meta": 0
      },
      {
-      "kind": "corner",
-      "size": 6,
-      "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
@@ -19468,7 +20378,7 @@
    "z": 1,
    "reg": "gregtech:gt.blockgem1",
    "meta": 1,
-   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill",
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2) + seared fill corners-v3",
    "part": {
     "type": "parts",
     "parts": [
@@ -19488,6 +20398,20 @@
      },
      {
       "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
       "size": 6,
       "idx": 1,
       "reg": "TConstruct:Smeltery",
@@ -19495,7 +20419,14 @@
      },
      {
       "kind": "corner",
-      "size": 6,
+      "size": 4,
+      "idx": 7,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 4,
       "idx": 5,
       "reg": "TConstruct:Smeltery",
       "meta": 4
