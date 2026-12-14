@@ -1,4 +1,4 @@
-# Schematica 1.13.4-GTNH — GT pipe patch (UNUSED / OPTIONAL)
+# Schematica 1.13.4-GTNH — GT pipe patch (installed for pipe-room design)
 
 > **Status 2026-12-14: re-installed for rooms with GT pipes during design.** The
 > coremod jar is back in the live GTNH `mods/` directory. `ScreenshotJob` remains
