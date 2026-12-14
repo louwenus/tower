@@ -11963,7 +11963,7 @@
    "z": -7,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12033,9 +12033,9 @@
    "x": -5,
    "y": 6,
    "z": -6,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12045,15 +12045,6 @@
    "reg": "Botania:stone",
    "meta": 1,
    "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": -6,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
    "shape": "cube"
   },
   {
@@ -12071,7 +12062,7 @@
    "z": -6,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12081,15 +12072,6 @@
    "reg": "Botania:stone",
    "meta": 1,
    "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -6,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
    "shape": "cube"
   },
   {
@@ -12107,16 +12089,16 @@
    "z": -6,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 6,
    "z": -6,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12165,15 +12147,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 6,
-   "z": -5,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
    "x": -4,
    "y": 6,
    "z": -5,
@@ -12204,36 +12177,27 @@
    "x": 2,
    "y": 6,
    "z": -5,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 6,
    "z": -5,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": -5,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 6,
    "z": -5,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12287,16 +12251,16 @@
    "z": -4,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 6,
    "z": -4,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12305,7 +12269,7 @@
    "z": -4,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12314,16 +12278,16 @@
    "z": -4,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 6,
    "z": -4,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12332,16 +12296,16 @@
    "z": -4,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 6,
    "z": -4,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12431,7 +12395,7 @@
    "z": -3,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12449,7 +12413,7 @@
    "z": -3,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12458,25 +12422,16 @@
    "z": -3,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": -3,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 6,
    "z": -3,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12486,15 +12441,6 @@
    "reg": "Botania:stone",
    "meta": 1,
    "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 6,
-   "z": -3,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
    "shape": "cube"
   },
   {
@@ -12557,7 +12503,7 @@
    "z": -2,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12588,48 +12534,12 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 6,
-   "z": -2,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -2,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -2,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 6,
    "z": -2,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 6,
-   "z": -2,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12699,9 +12609,9 @@
    "x": -6,
    "y": 6,
    "z": -1,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12719,16 +12629,7 @@
    "z": -1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -1,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12737,7 +12638,7 @@
    "z": -1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12746,7 +12647,7 @@
    "z": -1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12755,7 +12656,7 @@
    "z": -1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12831,15 +12732,6 @@
    "shape": "cube"
   },
   {
-   "x": -6,
-   "y": 6,
-   "z": 0,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
    "x": -4,
    "y": 6,
    "z": 0,
@@ -12854,7 +12746,7 @@
    "z": 0,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12863,7 +12755,7 @@
    "z": 0,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12872,7 +12764,7 @@
    "z": 0,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12881,7 +12773,7 @@
    "z": 0,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12890,7 +12782,7 @@
    "z": 0,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12908,16 +12800,16 @@
    "z": 0,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 6,
    "z": 0,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12926,7 +12818,7 @@
    "z": 0,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12966,21 +12858,12 @@
    "shape": "cube"
   },
   {
-   "x": -7,
-   "y": 6,
-   "z": 1,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 6,
    "z": 1,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -12989,7 +12872,7 @@
    "z": 1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -12998,7 +12881,7 @@
    "z": 1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13007,16 +12890,7 @@
    "z": 1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": 1,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13025,7 +12899,7 @@
    "z": 1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13034,25 +12908,7 @@
    "z": 1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": 1,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": 1,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13070,7 +12926,7 @@
    "z": 1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13079,16 +12935,16 @@
    "z": 1,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 6,
    "z": 1,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13124,7 +12980,7 @@
    "z": 2,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13133,16 +12989,7 @@
    "z": 2,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": 2,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13151,7 +12998,7 @@
    "z": 2,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13160,7 +13007,7 @@
    "z": 2,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13169,7 +13016,7 @@
    "z": 2,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13178,16 +13025,16 @@
    "z": 2,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 6,
    "z": 2,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13241,16 +13088,16 @@
    "z": 3,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 6,
    "z": 3,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13259,7 +13106,7 @@
    "z": 3,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13268,7 +13115,7 @@
    "z": 3,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13277,16 +13124,7 @@
    "z": 3,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": 3,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13295,7 +13133,7 @@
    "z": 3,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13304,16 +13142,7 @@
    "z": 3,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": 3,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13356,9 +13185,9 @@
    "x": -7,
    "y": 6,
    "z": 4,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13367,34 +13196,25 @@
    "z": 4,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 6,
    "z": 4,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": 4,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 6,
    "z": 4,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13407,21 +13227,12 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 6,
-   "z": 4,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 6,
    "z": 4,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13488,15 +13299,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 6,
-   "z": 5,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
    "x": -2,
    "y": 6,
    "z": 5,
@@ -13527,9 +13329,9 @@
    "x": 4,
    "y": 6,
    "z": 5,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13596,15 +13398,6 @@
    "shape": "cube"
   },
   {
-   "x": -2,
-   "y": 6,
-   "z": 6,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
    "x": 0,
    "y": 6,
    "z": 6,
@@ -13617,18 +13410,9 @@
    "x": 1,
    "y": 6,
    "z": 6,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": 6,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13691,7 +13475,7 @@
    "z": 7,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -13707,9 +13491,9 @@
    "x": 0,
    "y": 6,
    "z": 7,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13734,9 +13518,9 @@
    "x": 4,
    "y": 6,
    "z": 7,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13799,16 +13583,16 @@
    "z": 8,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 6,
    "z": 8,
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "reg": "Botania:stone",
+   "meta": 1,
+   "role": "ceiling",
    "shape": "cube"
   },
   {
@@ -13817,7 +13601,7 @@
    "z": 8,
    "reg": "gregtech:gt.blockgranites",
    "meta": 0,
-   "role": "spiral trail granite cell: basalt-field replacement whose purple 1px texture corner reads as single-pixel star along spiral arm",
+   "role": "spiral trail speck cell (black granite): purple 1px corner = single-pixel star, sparse subset",
    "shape": "cube"
   },
   {
@@ -25209,6 +24993,1326 @@
       "idx": 6,
       "reg": "minecraft:quartz_block",
       "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 0,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 3,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 1,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 6,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -3,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 3,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -3,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "spiral trail inset pinprick: size1 corner stud inset in obsidian quadrant (smallest FMP star)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
      }
     ]
    }

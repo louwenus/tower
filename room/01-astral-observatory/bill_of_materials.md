@@ -1,6 +1,6 @@
 # Bill of material — 01-astral-observatory (Astral Observatory)
 
-Total plan blocks: **1766** · microblock trim parts: **279**
+Total plan blocks: **1742** · microblock trim parts: **303**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
@@ -8,15 +8,16 @@ Total plan blocks: **1766** · microblock trim parts: **279**
 | `minecraft:quartz_block@0` | Block of Quartz | 217 | 4 |  |
 | `Ztones:tile.crayBlock@9` | Cray ⑨ | 190 | 3 |  |
 | `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 121 | 2 |  |
+| `Botania:stone@1` | Basalt | 105 | 2 |  |
 | `Thaumcraft:blockCosmeticSolid@6` | Arcane Stone Block | 102 | 2 |  |
-| `gregtech:gt.blockgranites@0` | Black Granite | 94 | 2 |  |
 | `ForgeMicroblock:minecraft_quartz_block@0` | ForgeMicroblock:minecraft_quartz_block | 89 | 2 | microblock cover x2/8 material minecraft:quartz_block@0 |
-| `Botania:stone@1` | Basalt | 82 | 2 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@6` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 48 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@6 |
+| `gregtech:gt.blockgranites@0` | Black Granite | 47 | 1 |  |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 45 | 1 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 37 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
 | `ForgeMicroblock:Ztones_tile.crayBlock@9` | ForgeMicroblock:Ztones_tile.crayBlock | 34 | 1 | microblock cover x2/8 material Ztones:tile.crayBlock@9 |
 | `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 32 | 1 |  |
+| `ForgeMicroblock:Ztones_tile.crayBlock@10` | ForgeMicroblock:Ztones_tile.crayBlock | 30 | 1 | microblock cover x2/8 material Ztones:tile.crayBlock@10 |
 | `ForgeMicroblock:minecraft_lapis_block@0` | ForgeMicroblock:minecraft_lapis_block | 26 | 1 | microblock cover x2/8 material minecraft:lapis_block@0 |
 | `ForgeMicroblock:Ztones_tile.bittBlock@9` | ForgeMicroblock:Ztones_tile.bittBlock | 21 | 1 | microblock cover x2/8 material Ztones:tile.bittBlock@9 |
 | `etfuturum:amethyst_block@0` | Amethyst Block | 20 | 1 |  |
@@ -26,7 +27,6 @@ Total plan blocks: **1766** · microblock trim parts: **279**
 | `ForgeMicroblock:gregtech_gt.blockmetal1@15` | ForgeMicroblock:gregtech_gt.blockmetal1 | 9 | 1 | microblock cover x2/8 material gregtech:gt.blockmetal1@15 |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 7 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 6 | 1 |  |
-| `ForgeMicroblock:Ztones_tile.crayBlock@10` | ForgeMicroblock:Ztones_tile.crayBlock | 6 | 1 | microblock cover x2/8 material Ztones:tile.crayBlock@10 |
 | `ForgeMicroblock:etfuturum_amethyst_block@0` | ForgeMicroblock:etfuturum_amethyst_block | 4 | 1 | microblock cover x2/8 material etfuturum:amethyst_block@0 |
 | `ForgeMicroblock:etfuturum_smooth_quartz@0` | ForgeMicroblock:etfuturum_smooth_quartz | 4 | 1 | microblock cover x2/8 material etfuturum:smooth_quartz@0 |
 | `etfuturum:amethyst_cluster_2@6` | Amethyst Cluster | 3 | 1 |  |
