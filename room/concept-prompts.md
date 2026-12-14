@@ -35,3 +35,29 @@ Library alcoves, candle shrines and crystal clusters around the walls, purple ca
 from the entrance to the central round dais with a glowing purple elevator platform. Majestic scale,
 people-free, cinematic wide shot.
 ```
+
+## 4. Entrance passageway / arch (voxel-portable)
+```
+Voxel block-built architecture, Minecraft-style cubic blocks only, crisp orthogonal shapes, limited
+palette of grey stone, dark purple metal trim and warm gold lantern light, three-quarter view from
+outside: a grand entrance passageway in a round stone hall wall. A tall open archway in the centre,
+three blocks wide and four blocks tall, completely open with no door, a raised iron portcullis grille
+hoisted up under the stone lintel above the opening, clear glass panel sidelights on both sides of the
+arch at eye height glowing softly, heavy thaumium-purple metal arch frame with brass corner rivets,
+wide stone steps leading up to the threshold, a deep purple carpet runner going through the arch into
+the hall, hanging lanterns on either side of the arch, crystal clusters on pedestals flanking the
+steps, blocky stone brick walls, a mezzanine gallery visible above the arch inside. Clean geometric
+blocky forms, flat shading, no organic curves, no statues, no people.
+```
+Negative: `organic twisted shapes, smooth curves, statues, realistic painting, photorealistic,
+blurry, watermark, text, people, modern objects`
+
+Interior variant (from inside, looking out through the arch):
+```
+Voxel block-built architecture, Minecraft-style cubic blocks, interior view from inside a grand hall
+looking toward the entrance passageway: tall open stone archway with raised iron portcullis overhead,
+clear glass sidelight panels glowing with daylight, purple carpet runner leading out through the arch,
+lanterns hanging beside the arch, thaumium purple metal trim and brass rivets on the arch frame,
+grey stone block walls, mezzanine gallery railing visible at frame edges. Blocky orthogonal forms,
+flat shading, limited palette, no people.
+```
