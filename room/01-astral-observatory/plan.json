@@ -12111,15 +12111,6 @@
    "shape": "cube"
   },
   {
-   "x": -2,
-   "y": 6,
-   "z": -7,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 6,
    "z": -7,
@@ -12444,15 +12435,6 @@
    "shape": "cube"
   },
   {
-   "x": 3,
-   "y": 6,
-   "z": -5,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
    "x": 4,
    "y": 6,
    "z": -5,
@@ -12688,15 +12670,6 @@
   },
   {
    "x": -8,
-   "y": 6,
-   "z": -3,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
    "y": 6,
    "z": -3,
    "reg": "Ztones:tile.bittBlock",
@@ -13650,15 +13623,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 6,
-   "z": 2,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
    "x": -4,
    "y": 6,
    "z": 2,
@@ -13921,15 +13885,6 @@
   },
   {
    "x": 5,
-   "y": 6,
-   "z": 3,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
    "y": 6,
    "z": 3,
    "reg": "Ztones:tile.bittBlock",
@@ -14389,15 +14344,6 @@
   },
   {
    "x": 3,
-   "y": 6,
-   "z": 6,
-   "reg": "Ztones:tile.bittBlock",
-   "meta": 9,
-   "role": "ceiling",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
    "y": 6,
    "z": 6,
    "reg": "Ztones:tile.bittBlock",
@@ -22474,6 +22420,168 @@
       "idx": 7,
       "reg": "minecraft:lapis_block",
       "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -5,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "pass2.1 embedded ceiling star size7 intersecting ceiling slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 7,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2.1 embedded ceiling star size6 intersecting ceiling slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 2,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 3,
+   "reg": "Ztones:tile.solsBlock",
+   "meta": 1,
+   "role": "pass2.1 embedded ceiling star size7 intersecting ceiling slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 7,
+      "idx": 1,
+      "reg": "Ztones:tile.solsBlock",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -7,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass2.1 embedded ceiling star size6 intersecting ceiling slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 5,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 6,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "pass2.1 embedded ceiling star size7 intersecting ceiling slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 7,
+      "idx": 3,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -3,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2.1 embedded ceiling star size6 intersecting ceiling slab",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 1,
+      "reg": "Ztones:tile.bittBlock",
+      "meta": 9
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 4,
+      "reg": "gregtech:gt.blockmetal1",
+      "meta": 15
      }
     ]
    }

@@ -676,15 +676,6 @@
    "shape": "cube"
   },
   {
-   "x": 4,
-   "y": 0,
-   "z": -6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "V1 north taper tip raw (floor only, below window 310 sill)",
-   "shape": "cube"
-  },
-  {
    "x": 5,
    "y": 0,
    "z": -6,
@@ -838,15 +829,6 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 0,
-   "z": -5,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 1,
-   "role": "V1 north bend sett: glowing amber bricks",
-   "shape": "cube"
-  },
-  {
    "x": 6,
    "y": 0,
    "z": -5,
@@ -955,33 +937,6 @@
    "shape": "cube"
   },
   {
-   "x": -1,
-   "y": 0,
-   "z": -4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run7 north seam z=-4 glow cell joining Run6 top (-2,-4)",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run7 north seam z=-4 raw cell due north of disc (floor only)",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run7 north seam z=-4 glow cell east of centre",
-   "shape": "cube"
-  },
-  {
    "x": 2,
    "y": 0,
    "z": -4,
@@ -1006,24 +961,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run2 N-S seam x=5 completion (replaces pass1 micro corner at this cell); joins (5,-5) sett to (5,-3) pool",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": -4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "V1 north branch",
    "shape": "cube"
   },
   {
@@ -1123,15 +1060,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run6 N-S seam x=-2 north disc cell raw rhythm",
    "shape": "cube"
   },
   {
@@ -1324,15 +1252,6 @@
    "shape": "cube"
   },
   {
-   "x": -2,
-   "y": 0,
-   "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run6 disc cell glow (dist2.83), crosses Run1 latitude",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 0,
    "z": -2,
@@ -1348,42 +1267,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "centreDisc",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run1 terminus at disc (dist2.24), raw tip meets halo ring inlay (1,-1)",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run1 E-W lava seam z=-2 into disc (dist2.83): glow rhythm cell",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "V1 taper tip SW spur",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "V1 NE->centre inward vein",
    "shape": "cube"
   },
   {
@@ -1519,15 +1402,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run6 disc cell raw rhythm west of elevator",
    "shape": "cube"
   },
   {
@@ -1693,42 +1567,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run10 west radial raw taper tip (floor only)",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run10 west radial glow cell leading toward tunnel threshold",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run10 west radial disc-edge cell (dist3.0) raw, floor only (tunnel spoke is y1+)",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run6 west-of-elevator seam cell (dist2.0), floor only",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 0,
    "z": 0,
@@ -1754,42 +1592,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "centreDisc",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run9 east radial z=0 raw rhythm cell in disc (dist2.0)",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run9 disc-edge cell (dist3.0) glow",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run9 z=0 glow cell (replaces pass1 micro corner at this cell); joins Run2 at GT chunk (5,0)",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 0,
-   "reg": "gregtech:gt.blockgem1",
-   "meta": 1,
-   "role": "random chunk: GT amber block singleton east",
    "shape": "cube"
   },
   {
@@ -1910,39 +1712,12 @@
    "shape": "cube"
   },
   {
-   "x": -2,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run6 disc cell raw rhythm",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run4 terminus SW diagonal neighbour of elevator (dist1.41); continues halo ring",
-   "shape": "cube"
-  },
-  {
    "x": 0,
    "y": 0,
    "z": 1,
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "centreDisc",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run3 terminus SE diagonal neighbour of elevator (dist1.41); continues halo ring",
    "shape": "cube"
   },
   {
@@ -1970,24 +1745,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run2 x=5 raw rhythm cell between GT chunk (5,0) and SE pool",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": 1,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
-   "role": "random chunk: BoP amber block singleton, by crucible",
    "shape": "cube"
   },
   {
@@ -2090,51 +1847,6 @@
    "shape": "cube"
   },
   {
-   "x": -2,
-   "y": 0,
-   "z": 2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run4 diagonal S->centre into disc (dist2.83); also on x=-2 seam",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run4 disc cell (dist2.24) raw rhythm",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run8 south radial x=0 raw rhythm cell in disc",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run3 disc cell (dist2.24) raw rhythm",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run3 diagonal SE->centre into disc (dist2.83)",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 0,
    "z": 2,
@@ -2150,15 +1862,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 2,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run2 x=5 glow cell below (5,1), above pool core (5,3)",
    "shape": "cube"
   },
   {
@@ -2270,15 +1973,6 @@
    "shape": "cube"
   },
   {
-   "x": -2,
-   "y": 0,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "V3 taper tip raw (dist 3.6)",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 0,
    "z": 3,
@@ -2288,30 +1982,12 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 0,
-   "z": 3,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run8 disc-edge cell (dist3.0) glow",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 0,
    "z": 3,
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 3,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "V2 taper tip raw (dist 3.6, outside centre disc)",
    "shape": "cube"
   },
   {
@@ -2432,24 +2108,6 @@
    "shape": "cube"
   },
   {
-   "x": -4,
-   "y": 0,
-   "z": 4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "V3 S->centre inward vein",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 1,
-   "role": "V3 bend sett: glowing amber bricks",
-   "shape": "cube"
-  },
-  {
    "x": -2,
    "y": 0,
    "z": 4,
@@ -2468,15 +2126,6 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 0,
-   "z": 4,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "random chunk: raw amber block singleton just south of centre disc",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 0,
    "z": 4,
@@ -2492,15 +2141,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 4,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "V2 SE->centre inward vein",
    "shape": "cube"
   },
   {
@@ -2627,15 +2267,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 4,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 5,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run8 x=0 raw cell between existing chunk (0,4) and Run5 junction (0,6)",
    "shape": "cube"
   },
   {
@@ -2774,69 +2405,6 @@
    "shape": "cube"
   },
   {
-   "x": -2,
-   "y": 0,
-   "z": 6,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "V3 east branch",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 6,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 1,
-   "role": "V3 east bend sett: glowing amber bricks",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 6,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run5 south seam z=6, junction with x=0 seam",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 6,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 Run5 z=6 raw rhythm cell",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 6,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 Run5 z=6 glow cell (replaces pass1 micro corner at this cell); joins sett (3,6)",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 6,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 1,
-   "role": "V2 south bend sett: glowing amber bricks",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": 6,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "V2 south branch",
-   "shape": "cube"
-  },
-  {
    "x": 5,
    "y": 0,
    "z": 6,
@@ -2927,39 +2495,12 @@
    "shape": "cube"
   },
   {
-   "x": -1,
-   "y": 0,
-   "z": 7,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "V3 east vein",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "V3 east taper tip raw at south wall apron",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 0,
    "z": 7,
    "reg": "TConstruct:Smeltery",
    "meta": 6,
    "role": "floorApron",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 7,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "V2 south taper tip raw near south wall (floor only)",
    "shape": "cube"
   },
   {
@@ -17491,130 +17032,10 @@
    }
   },
   {
-   "x": 1,
-   "y": 0,
-   "z": -1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 centre halo ring floor inlay at (1,-1) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Automagy:blockTranslucent",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 centre halo ring floor inlay at (0,-1) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -1,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 centre halo ring floor inlay at (-1,-1) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Automagy:blockTranslucent",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 centre halo ring floor inlay at (-1,0) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 0,
-   "reg": "Automagy:blockTranslucent",
-   "meta": 0,
-   "role": "PASS2 centre halo ring floor inlay at (1,0) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Automagy:blockTranslucent",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockCosmeticOpaque",
-   "meta": 0,
-   "role": "PASS2 centre halo ring floor inlay at (0,1) dist1.41/1.0 around elevator (0,0): thin cover strip on disc floor, y0 only",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticOpaque",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
    "x": 3,
    "y": 0,
    "z": -3,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "PASS2 hairline crack inlay linking Run1 (3,-2) to Run7 (2,-4) east end (replaces pass1 corner micro)",
    "part": {
@@ -17624,7 +17045,7 @@
       "kind": "face",
       "size": 2,
       "idx": 1,
-      "reg": "Automagy:blockTranslucent",
+      "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      }
     ]
@@ -17634,7 +17055,7 @@
    "x": 2,
    "y": 0,
    "z": 4,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "PASS2 hairline inlay x=2 north spur: joins Run3 taper (2,3) toward Run5",
    "part": {
@@ -17644,7 +17065,7 @@
       "kind": "face",
       "size": 2,
       "idx": 1,
-      "reg": "Automagy:blockTranslucent",
+      "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      }
     ]
@@ -17694,7 +17115,7 @@
    "x": 0,
    "y": 0,
    "z": -5,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "PASS2 hairline inlay spur north from Run7 (0,-4) toward north wall apron",
    "part": {
@@ -17704,7 +17125,7 @@
       "kind": "face",
       "size": 2,
       "idx": 1,
-      "reg": "Automagy:blockTranslucent",
+      "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      }
     ]
@@ -17714,7 +17135,7 @@
    "x": -4,
    "y": 0,
    "z": 2,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "PASS2 hairline inlay spur west from Run4 (-3,4 sett latitude) toward S pool west apron",
    "part": {
@@ -17724,7 +17145,7 @@
       "kind": "face",
       "size": 2,
       "idx": 1,
-      "reg": "Automagy:blockTranslucent",
+      "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      }
     ]
@@ -17814,8 +17235,8 @@
    "x": 9,
    "y": 2,
    "z": -1,
-   "reg": "BiomesOPlenty:gemOre",
-   "meta": 15,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
    "role": "PASS2 amber seam accent y2: BoP amber cover hairline on east wall south of NE climb (sparingly, micro only)",
    "part": {
     "type": "parts",
@@ -17824,8 +17245,8 @@
       "kind": "face",
       "size": 1,
       "idx": 4,
-      "reg": "BiomesOPlenty:gemOre",
-      "meta": 15
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      }
     ]
    }
@@ -17834,7 +17255,7 @@
    "x": 7,
    "y": 4,
    "z": -3,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "PASS2 wall amber hairline y4: NE climb west tributary dies as thin glowing cover above chiseled band base",
    "part": {
@@ -17844,7 +17265,7 @@
       "kind": "face",
       "size": 1,
       "idx": 4,
-      "reg": "Automagy:blockTranslucent",
+      "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      }
     ]
@@ -17854,7 +17275,7 @@
    "x": 7,
    "y": 4,
    "z": 5,
-   "reg": "Automagy:blockTranslucent",
+   "reg": "Thaumcraft:blockCosmeticOpaque",
    "meta": 0,
    "role": "PASS2 wall amber hairline y4: SE climb east tributary thin glowing cover",
    "part": {
@@ -17864,7 +17285,7 @@
       "kind": "face",
       "size": 1,
       "idx": 4,
-      "reg": "Automagy:blockTranslucent",
+      "reg": "Thaumcraft:blockCosmeticOpaque",
       "meta": 0
      }
     ]
@@ -17966,6 +17387,1481 @@
       "idx": 0,
       "reg": "chisel:bronzeblock",
       "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pass2 thin-carved seam (substrate+edge inlay) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 4,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 6,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 6,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -5,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 1,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "thin-carved vein (pass1 vein converted) (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "TConstruct:Smeltery",
+      "meta": 4
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
      }
     ]
    }

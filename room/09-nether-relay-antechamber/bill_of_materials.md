@@ -1,6 +1,6 @@
 # Bill of material — 09-nether-relay-antechamber (Nether Relay Antechamber)
 
-Total plan blocks: **1774** · microblock trim parts: **132**
+Total plan blocks: **1718** · microblock trim parts: **171**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
@@ -8,16 +8,16 @@ Total plan blocks: **1774** · microblock trim parts: **132**
 | `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 237 | 4 |  |
 | `minecraft:nether_brick@0` | Nether Bricks | 200 | 4 |  |
 | `chisel:netherrack@2` | Netherrack | 122 | 2 |  |
-| `etfuturum:red_netherbrick@2` | Chiseled Nether Bricks | 112 | 2 |  |
 | `etfuturum:red_netherbrick@0` | Red Nether Bricks | 110 | 2 |  |
+| `etfuturum:red_netherbrick@2` | Chiseled Nether Bricks | 105 | 2 |  |
 | `chisel:nether_brick@9` | Nether Brick | 61 | 1 |  |
 | `ForgeMicroblock:chisel_nether_brick@4` | ForgeMicroblock:chisel_nether_brick | 58 | 1 | microblock cover x2/8 material chisel:nether_brick@4 |
-| `etfuturum:smooth_quartz@0` | Smooth Quartz | 50 | 1 |  |
+| `ForgeMicroblock:etfuturum_smooth_quartz@0` | ForgeMicroblock:etfuturum_smooth_quartz | 49 | 1 | microblock cover x2/8 material etfuturum:smooth_quartz@0 |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 28 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 28 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
-| `ForgeMicroblock:minecraft_obsidian@0` | ForgeMicroblock:minecraft_obsidian | 17 | 1 | microblock cover x2/8 material minecraft:obsidian@0 |
 | `chisel:nether_brick@4` | Nether Brick | 10 | 1 |  |
 | `etfuturum:red_netherbrick@1` | Cracked Nether Bricks | 10 | 1 |  |
+| `ForgeMicroblock:minecraft_obsidian@0` | ForgeMicroblock:minecraft_obsidian | 7 | 1 | microblock cover x2/8 material minecraft:obsidian@0 |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 6 | 1 | cablePitDoor copies etfuturum:red_netherbrick@0 |
 | `etfuturum:magma@0` | Magma Block | 6 | 1 |  |
 | `Ztones:tile.glaxx@8` | Tinted Glass ⑧ | 5 | 1 |  |
@@ -29,6 +29,7 @@ Total plan blocks: **1774** · microblock trim parts: **132**
 | `Thaumcraft:blockCandle@14` | Red Tallow Candle | 2 | 1 |  |
 | `chisel:netherrack@1` | Netherrack | 2 | 1 |  |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
+| `etfuturum:smooth_quartz@0` | Smooth Quartz | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 | `ForgeMicroblock:etfuturum_magma@0` | ForgeMicroblock:etfuturum_magma | 1 | 1 | microblock cover x2/8 material etfuturum:magma@0 |
 

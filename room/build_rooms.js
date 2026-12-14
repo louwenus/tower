@@ -807,6 +807,9 @@ function buildRoom(spec, tower) {
       part = { type: 'parts', parts };
     } else { errors.push('customMicro bad part at ' + JSON.stringify(mc)); continue; }
     for (let i = micro.length - 1; i >= 0; i--) if (micro[i].x === mc.x && micro[i].y === mc.y && micro[i].z === mc.z) micro.splice(i, 1);
+    // removeBlock: the micro cell REPLACES any full block at this coord (embedded
+    // ceiling stars, carved floor cells) instead of exporting as a floorSkin cover.
+    if (mc.removeBlock) del(mc.x, mc.y, mc.z);
     micro.push({ x: mc.x, y: mc.y, z: mc.z, reg: m.reg, meta: m.meta | 0, role: mc.role || 'customMicro', part });
   }
 

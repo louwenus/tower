@@ -622,15 +622,6 @@
    "shape": "cube"
   },
   {
-   "x": 2,
-   "y": 0,
-   "z": -6,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0, 4] smooth-quartz carving TIP node",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 0,
    "z": -6,
@@ -766,24 +757,6 @@
    "shape": "cube"
   },
   {
-   "x": 1,
-   "y": 0,
-   "z": -5,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [4] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -5,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 0,
    "z": -5,
@@ -874,24 +847,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 0,
-   "z": -4,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1, 2] smooth-quartz carving TIP node",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": -4,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
    "x": -3,
    "y": 0,
    "z": -4,
@@ -919,30 +874,12 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 0,
-   "z": -4,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [4] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 0,
    "z": -4,
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -4,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
@@ -1054,66 +991,12 @@
    "shape": "cube"
   },
   {
-   "x": -4,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [4] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 0,
    "z": -3,
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
@@ -1234,15 +1117,6 @@
    "shape": "cube"
   },
   {
-   "x": -4,
-   "y": 0,
-   "z": -2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
    "x": -3,
    "y": 0,
    "z": -2,
@@ -1258,42 +1132,6 @@
    "reg": "etfuturum:red_netherbrick",
    "meta": 2,
    "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [4] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -1420,78 +1258,6 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [4] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0, 2] smooth-quartz carving inner-pentagon KNOT crossing (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2] smooth-quartz carving",
    "shape": "cube"
   },
   {
@@ -1609,33 +1375,6 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [4] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
    "shape": "cube"
   },
   {
@@ -1649,24 +1388,6 @@
    "dye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)"
   },
   {
-   "x": 1,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 0,
    "z": 0,
@@ -1682,24 +1403,6 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2, 3] smooth-quartz carving inner-pentagon KNOT crossing",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": 0,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [2, 3] smooth-quartz carving TIP node",
    "shape": "cube"
   },
   {
@@ -1799,78 +1502,6 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [4] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:red_netherbrick",
-   "meta": 2,
-   "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [3] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0, 3] smooth-quartz carving inner-pentagon KNOT crossing (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [3] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": 1,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [3] smooth-quartz carving",
    "shape": "cube"
   },
   {
@@ -1982,66 +1613,12 @@
    "shape": "cube"
   },
   {
-   "x": -4,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [4] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [3] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [3] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1, 3] smooth-quartz carving inner-pentagon KNOT crossing (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [3] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 0,
    "z": 2,
    "reg": "etfuturum:red_netherbrick",
    "meta": 2,
    "role": "centreDisc chiseled red (elevator cell 0,0,0 excluded, builder disc)",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 2,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0] smooth-quartz carving (inside centre disc, floor y0 only)",
    "shape": "cube"
   },
   {
@@ -2153,24 +1730,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 0,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [3, 4] smooth-quartz carving TIP node",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [3] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
    "x": -3,
    "y": 0,
    "z": 3,
@@ -2198,30 +1757,12 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 0,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1] smooth-quartz carving (inside centre disc, floor y0 only)",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 0,
    "z": 3,
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 3,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
@@ -2375,24 +1916,6 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 4,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 4,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
@@ -2537,24 +2060,6 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 5,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [1] smooth-quartz carving",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 5,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0] smooth-quartz carving",
    "shape": "cube"
   },
   {
@@ -2699,15 +2204,6 @@
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "role": "floor",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 6,
-   "reg": "etfuturum:smooth_quartz",
-   "meta": 0,
-   "role": "pentagram chord(s) [0, 1] smooth-quartz carving TIP node",
    "shape": "cube"
   },
   {
@@ -18525,299 +18021,33 @@
    }
   },
   {
-   "x": 2,
+   "x": -5,
    "y": 0,
-   "z": -1,
-   "reg": "minecraft:obsidian",
+   "z": -4,
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
    "part": {
     "type": "parts",
     "parts": [
      {
       "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 1,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 2,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 0,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -2,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pentagram knot stud: dark obsidian inlay pixel at inner-pentagon vertex (chord crossing)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 0,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 0,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 1,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -1,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 1,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -1,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -1,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "centre medallion ring: obsidian floor inlay pixel around elevator cell (floor y0 inside disc only)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -6,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": 0,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "minecraft:obsidian",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 6,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "corner",
-      "size": 4,
+      "size": 6,
       "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 1,
       "reg": "minecraft:obsidian",
       "meta": 0
      }
@@ -18828,16 +18058,30 @@
    "x": -5,
    "y": 0,
    "z": 3,
-   "reg": "minecraft:obsidian",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
    "part": {
     "type": "parts",
     "parts": [
      {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
       "kind": "corner",
-      "size": 4,
-      "idx": 4,
+      "size": 2,
+      "idx": 3,
       "reg": "minecraft:obsidian",
       "meta": 0
      }
@@ -18845,19 +18089,1737 @@
    }
   },
   {
-   "x": -5,
+   "x": -4,
    "y": 0,
    "z": -4,
-   "reg": "minecraft:obsidian",
+   "reg": "etfuturum:smooth_quartz",
    "meta": 0,
-   "role": "pentagram tip node stud: dark corner pixel toward centre on quartz tip",
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
    "part": {
     "type": "parts",
     "parts": [
      {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 0,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 0,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
       "kind": "corner",
-      "size": 4,
-      "idx": 6,
+      "size": 3,
+      "idx": 7,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -6,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 5,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 0,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 0,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "pass2 thin-carved pentagram chord (recessed carve v2)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass2 elevator ring stud (thin carve)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass2 elevator ring stud (thin carve)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass2 elevator ring stud (thin carve)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 5,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass2 elevator ring stud (thin carve)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass2 elevator ring stud (thin carve)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 5,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass2 elevator ring stud (thin carve)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 3,
+      "reg": "minecraft:obsidian",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "pass2 elevator ring stud (thin carve)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "minecraft:nether_brick",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 3,
       "reg": "minecraft:obsidian",
       "meta": 0
      }
