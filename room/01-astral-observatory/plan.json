@@ -20183,66 +20183,6 @@
    }
   },
   {
-   "x": 3,
-   "y": 5,
-   "z": 1,
-   "reg": "gregtech:gt.blockmetal1",
-   "meta": 15,
-   "role": "brass tick pixel marking inner orbit ring at 4 diagonal poin",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": 3,
-   "reg": "gregtech:gt.blockmetal1",
-   "meta": 15,
-   "role": "brass tick pixel marking inner orbit ring at 4 diagonal poin",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": -1,
-   "reg": "gregtech:gt.blockmetal1",
-   "meta": 15,
-   "role": "brass tick pixel marking inner orbit ring at 4 diagonal poin",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": -3,
-   "reg": "gregtech:gt.blockmetal1",
-   "meta": 15,
-   "role": "brass tick pixel marking inner orbit ring at 4 diagonal poin",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "up": true
-    }
-   }
-  },
-  {
    "x": 5,
    "y": 3,
    "z": 6,
@@ -20782,46 +20722,6 @@
       "idx": 1,
       "reg": "minecraft:quartz_block",
       "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -1,
-   "reg": "chisel:copperblock",
-   "meta": 5,
-   "role": "centre-disc floor carving: top face plate (face slot1=+y, size2) inlay on agon@7 disc, spiral arm reaching centre at floor level only (no y1-5 design in disc)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "chisel:copperblock",
-      "meta": 5
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 1,
-   "reg": "chisel:copperblock",
-   "meta": 5,
-   "role": "centre-disc floor carving: top face plate (face slot1=+y, size2) inlay on agon@7 disc, spiral arm reaching centre at floor level only (no y1-5 design in disc)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "chisel:copperblock",
-      "meta": 5
      }
     ]
    }
@@ -22394,6 +22294,186 @@
       "idx": 4,
       "reg": "Thaumcraft:blockCosmeticSolid",
       "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -3,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "pass2.1 bright ceiling star size6 (minecraft:quartz_block@0)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 7,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -7,
+   "reg": "Ztones:tile.solsBlock",
+   "meta": 1,
+   "role": "pass2.1 bright ceiling star size5 (Ztones:tile.solsBlock@1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 5,
+      "idx": 6,
+      "reg": "Ztones:tile.solsBlock",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2.1 bright ceiling star size5 (gregtech:gt.blockmetal1@15)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 5,
+      "idx": 1,
+      "reg": "gregtech:gt.blockmetal1",
+      "meta": 15
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -3,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "pass2.1 bright ceiling star size5 (Ztones:tile.crayBlock@10)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 5,
+      "idx": 7,
+      "reg": "Ztones:tile.crayBlock",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 7,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "pass2.1 bright ceiling star size4 (minecraft:quartz_block@0)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 5,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass2.1 bright ceiling star size4 (minecraft:lapis_block@0)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -5,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2.1 bright ceiling star size4 (gregtech:gt.blockmetal1@15)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "gregtech:gt.blockmetal1",
+      "meta": 15
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -8,
+   "reg": "minecraft:quartz_block",
+   "meta": 0,
+   "role": "pass2.1 bright ceiling star size5 (minecraft:quartz_block@0)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 5,
+      "idx": 2,
+      "reg": "minecraft:quartz_block",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 8,
+   "reg": "minecraft:lapis_block",
+   "meta": 0,
+   "role": "pass2.1 bright ceiling star size4 (minecraft:lapis_block@0)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "minecraft:lapis_block",
+      "meta": 0
      }
     ]
    }

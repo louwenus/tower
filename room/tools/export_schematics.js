@@ -221,7 +221,10 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
     ...(balOp ? [Object.assign(camPair('balcony', [Math.cos(bRad) * 21, 5, Math.sin(bRad) * 21], [Math.cos(bRad) * 11, 1.8, Math.sin(bRad) * 11]), { fov: 55 })] : []),
     Object.assign(camPair('exterior-window', [Math.cos(wRad) * 17, wMidY, Math.sin(wRad) * 17], [Math.cos(wRad) * 10, wMidY - 0.5, Math.sin(wRad) * 10]), { fov: 50 }),
     Object.assign(camPair('window-closeup', [Math.cos(wRad - 0.21) * 16, wMidY + 0.4, Math.sin(wRad - 0.21) * 16], [Math.cos(wRad) * 10, wMidY - 0.3, Math.sin(wRad) * 10]), { fov: 50 }),
-    Object.assign(camPair('interior', [-2.6, 3.4, 4.2], [9, 1.9, -1.2]), { fov: 70 }),
+    // 12-tallow-ossuary: default eye sits inside the NW bell lobe; use a centre-south eye across to the NE shrine.
+    ...(roomId === '12-tallow-ossuary'
+      ? [Object.assign(camPair('interior', [-1, 3.6, 3], [6, 1.6, -4.5]), { fov: 70 })]
+      : [Object.assign(camPair('interior', [-2.6, 3.4, 4.2], [9, 1.9, -1.2]), { fov: 70 })]),
     Object.assign(camPair('floorplan', [0.5, 26, 0.5], [0.5, 0.5, 0.6]), { fov: 60 }),
     Object.assign(camPair('ceiling', [0.5, 34, 0.02], [0.5, 7, 0.5]), { fov: 55 }),
     Object.assign(camPair('detail', [Math.cos(da) * 1.8, 3.1, Math.sin(da) * 1.8], [Math.cos(da) * 12, 2.3, Math.sin(da) * 12]), { fov: 60 }),
