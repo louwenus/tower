@@ -22,6 +22,8 @@ sandbox.window = sandbox; sandbox.globalThis = sandbox; sandbox.document = undef
 vm.createContext(sandbox);
 vm.runInContext(core, sandbox, { filename: 'view.html:inline-core' });
 vm.runInContext(fs.readFileSync(path.join(ROOT, 'gtnh_ids.js'), 'utf8'), sandbox, { filename: 'gtnh_ids.js' });
+if (fs.existsSync(path.join(ROOT, 'gtnh_pipes.js')))
+  vm.runInContext(fs.readFileSync(path.join(ROOT, 'gtnh_pipes.js'), 'utf8'), sandbox, { filename: 'gtnh_pipes.js' });
 vm.runInContext(fs.readFileSync(path.join(ROOT, 'stair_generator.js'), 'utf8'), sandbox, { filename: 'stair_generator.js' });
 vm.runInContext(fs.readFileSync(path.join(ROOT, 'generate_v2.js'), 'utf8'), sandbox, { filename: 'generate_v2.js' });
 const T = sandbox.TowerGen;
@@ -72,13 +74,29 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   const isDoor = b => b.reg === 'CarpentersBlocks:blockCarpentersDoor';
   const isGarage = b => b.reg === 'CarpentersBlocks:blockCarpentersGarageDoor';
   const isHatch = b => b.reg === 'CarpentersBlocks:blockCarpentersHatch';
+  const res0 = { W, H, L, vox, met, microMaterials };
   for (const b of plan.blocks) {
     if (isDoor(b) || isGarage(b) || isHatch(b)) continue;   // placed via Carpenter tile helpers below
     const i = idx(b.x, b.y, b.z);
     vox[i] = slotOf.get(b.reg + '@' + b.meta); met[i] = 255; occupied.add(i);
+    if (b.pipe) {
+      // GT pipes share gt.blockmachines + a tier metadata; the tile entity carries
+      // the actual pipe id and mConnections (the pipe's whole facing).
+      const pd = T.gtPipeDef(b.pipe.id) || b.pipe;
+      if (!res0.tileEntities) res0.tileEntities = new Map();
+      if (!res0.blockOverrides) res0.blockOverrides = new Map();
+      res0.tileEntities.set(i, {
+        id: (sandbox.GTNH_PIPES && sandbox.GTNH_PIPES.teId) || 'GT_BaseMetaPipeEntity',
+        kind: 'gtpipe', block: b.reg, meta: b.meta & 15,
+        pipeId: pd.id, pipeKind: pd.kind, display: pd.display || pd.name,
+        connections: typeof b.pipe.connections === 'number' ? b.pipe.connections : null,
+        autoConnections: typeof b.pipe.connections !== 'number',
+        bomBlock: [[b.reg + '@' + pd.id, 1]],
+      });
+      res0.blockOverrides.set(i, { name: b.reg, meta: b.meta & 15 });
+    }
   }
   // Carpenter blocks: real TEBase tiles (material cover 6 + cbMetadata), via the tower exporter helpers.
-  const res0 = { W, H, L, vox, met, microMaterials };
   const dirName = f => !f ? 'north' : (f.dx > 0 ? 'east' : f.dx < 0 ? 'west' : f.dz > 0 ? 'south' : 'north');
   // Plan materials are {reg,meta}; tower microMaterialSpec accepts {name,meta} or {reg,meta} (merged helper).
   const doorCols = new Map();

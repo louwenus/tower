@@ -26,9 +26,11 @@ function info(reg,meta){const m=META[reg];if(!m)return{shape:'cube',color:'#ff00
 function iconUrl(reg,meta){const i=info(reg,meta);if(!i.icon)return null;const v=TEX[i.icon];
   return typeof v==='number'?(DATA[v]||null):(v||null);}
 const matCache=new Map(), texProm=[];
-function material(reg,meta,role){
-  const key=reg+'@'+meta+'|'+role; if(matCache.has(key))return matCache.get(key);
-  const i=info(reg,meta), url=iconUrl(reg,meta);
+function material(reg,meta,role,pipe){
+  const key=(pipe?'pipe:'+pipe.id:reg+'@'+meta+'|'+role); if(matCache.has(key))return matCache.get(key);
+  const i=info(reg,meta);
+  const pv=(pipe&&pipe.icon&&TEX[pipe.icon]!=null)?TEX[pipe.icon]:null;
+  const url=(typeof pv==='number')?(DATA[pv]||null):(pv||iconUrl(reg,meta));
   const glass=/glass|pane/.test(reg+' '+((META[reg]||{}).displays||[])[meta&15]||'');
   let m;
   if(url){ const img=new Image(); const tex=new THREE.Texture(img);
@@ -37,7 +39,7 @@ function material(reg,meta,role){
     texProm.push(new Promise(r=>{img.onload=()=>{tex.needsUpdate=true;r();}; img.onerror=()=>r();}));
     img.src=url;
     m=new THREE.MeshLambertMaterial({map:tex,transparent:glass,opacity:glass?0.55:1,depthWrite:!glass});
-  } else m=new THREE.MeshLambertMaterial({color:i.color||'#ff00ff'});
+  } else m=new THREE.MeshLambertMaterial({color:(pipe&&pipe.color)||i.color||'#ff00ff'});
   matCache.set(key,m); return m;
 }
 /* ring map for bark context shell (orbit view only) */
@@ -69,6 +71,7 @@ function shapeGeom(shape){
   if(shape==='pane')return new THREE.BoxGeometry(1,1,0.08);
   if(shape==='fence')return new THREE.BoxGeometry(1,1,0.3);
   if(shape==='small')return new THREE.BoxGeometry(0.55,0.55,0.55);
+  if(shape==='pipe')return new THREE.CylinderGeometry(0.32,0.32,1,12);
   return new THREE.BoxGeometry(1,1,1);
 }
 function yOff(shape){return (shape==='slab')?0.25:(shape==='slab_top')?0.75:(shape==='flat')?0.06:0.5;}
@@ -97,11 +100,11 @@ function buildScene(plan){
     }
   }
   const buckets=new Map();
-  const addInst=(reg,meta,shape,rot,item,matReg,matMeta)=>{
+  const addInst=(reg,meta,shape,rot,item,matReg,matMeta,pipe)=>{
     const upTag=(item&&item.part&&item.part.face&&(item.part.face.up||item.part.face.dy))?'|flat':'';
     const cornersTag=(item&&item.part&&item.part.type==='corners')?'|corners':'';
     const k=reg+'@'+meta+'|'+shape+'|'+rot+'|'+(matReg||'')+upTag+cornersTag;
-    let bk=buckets.get(k); if(!bk){bk={reg:matReg||reg,meta:matMeta!=null?matMeta:meta,shape,rot,arr:[]};buckets.set(k,bk);}
+    let bk=buckets.get(k); if(!bk){bk={reg:matReg||reg,meta:matMeta!=null?matMeta:meta,shape,rot,pipe,arr:[]};buckets.set(k,bk);}
     bk.arr.push(item);
   };
   for(const e of entries){
@@ -110,7 +113,7 @@ function buildScene(plan){
     let rot=0;
     if(e.facing) rot=Math.atan2(e.facing.dx,e.facing.dz);
     else if(e.shape==='pane'||e.shape==='thin') rot=0;
-    addInst(e.reg,e.meta,e.shape||'cube',rot,e,reg,meta);
+    addInst(e.reg,e.meta,e.shape||'cube',rot,e,reg,meta,e.pipe);
   }
   for(const mc of (plan.microblocks||[])){
     if(hideCeil&&mc.y>=6)continue;
@@ -127,7 +130,7 @@ function buildScene(plan){
     const isFlat = bk.arr[0] && bk.arr[0].part && bk.arr[0].part.face && (bk.arr[0].part.face.up||bk.arr[0].part.face.dy);
     const geom=bk.shape==='microCorner'?new THREE.BoxGeometry(0.5,0.5,0.5)
       :(bk.shape==='microCover'?(isFlat?new THREE.BoxGeometry(1,2/8,1):new THREE.BoxGeometry(1,1,2/8)):shapeGeom(bk.shape));
-    const mesh=new THREE.InstancedMesh(geom,material(bk.reg,bk.meta,''),bk.arr.length);
+    const mesh=new THREE.InstancedMesh(geom,material(bk.reg,bk.meta,'',bk.pipe),bk.arr.length);
     mesh.frustumCulled=false;
     bk.arr.forEach((e,i)=>{
       let px=e.x+0.5,py=e.y+yOff(bk.shape),pz=e.z+0.5;

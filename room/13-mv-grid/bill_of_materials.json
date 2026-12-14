@@ -1,0 +1,183 @@
+{
+ "room": "13-mv-grid",
+ "totalBlocks": 1793,
+ "microblockParts": 18,
+ "items": [
+  {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "material": null,
+   "display": "Greatwood Log",
+   "count": 822,
+   "stacks": 13
+  },
+  {
+   "reg": "Botania:stone",
+   "meta": 5,
+   "material": null,
+   "display": "Polished Basalt",
+   "count": 489,
+   "stacks": 8
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "material": null,
+   "display": "Solid Steel Machine Casing",
+   "count": 164,
+   "stacks": 3
+  },
+  {
+   "reg": "minecraft:quartz_block",
+   "meta": 1,
+   "material": null,
+   "display": "Chiseled Quartz Block",
+   "count": 106,
+   "stacks": 2
+  },
+  {
+   "reg": "chisel:laboratoryblock",
+   "meta": 11,
+   "material": null,
+   "display": "Laboratory Block",
+   "count": 65,
+   "stacks": 2
+  },
+  {
+   "reg": "gregtech:gt.blocktintedglass",
+   "meta": 1,
+   "material": null,
+   "display": "Tinted Industrial Glass (Light Gray)",
+   "count": 32,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "material": null,
+   "display": "Processor Machine Casing",
+   "count": 27,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 10,
+   "material": null,
+   "display": "Pump Machine Casing",
+   "count": 18,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "material": null,
+   "display": "tile.redstoneLight",
+   "count": 12,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "material": null,
+   "display": "Redstone Lamp",
+   "count": 12,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:etfuturum_smooth_quartz",
+   "meta": 0,
+   "material": "microblock cover x2/8 material etfuturum:smooth_quartz@0",
+   "display": "ForgeMicroblock:etfuturum_smooth_quartz",
+   "count": 12,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "material": null,
+   "display": "Block of Steel",
+   "count": 11,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "material": null,
+   "display": "MV Machine Casing",
+   "count": 10,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "material": null,
+   "display": "Steel Pipe Casing",
+   "count": 6,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "material": null,
+   "display": "Grate Machine Casing",
+   "count": 6,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:gregtech_gt.blockmetal6",
+   "meta": 13,
+   "material": "microblock cover x2/8 material gregtech:gt.blockmetal6@13",
+   "display": "ForgeMicroblock:gregtech_gt.blockmetal6",
+   "count": 6,
+   "stacks": 1
+  },
+  {
+   "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
+   "meta": 0,
+   "material": "cablePitDoor copies gregtech:gt.blockcasings2@0",
+   "display": "Carpenter's Garage Door",
+   "count": 4,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:leaves",
+   "meta": 0,
+   "material": null,
+   "display": "Oak Leaves",
+   "count": 4,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 11,
+   "material": null,
+   "display": "Motor Machine Casing",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "OpenBlocks:elevator",
+   "meta": 10,
+   "material": null,
+   "display": "Elevator",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "meta": 0,
+   "material": "underfloorTrapdoor copies gregtech:gt.blockcasings2@0",
+   "display": "Carpenter's Hatch",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "material": null,
+   "display": "Chandelier",
+   "count": 1,
+   "stacks": 1
+  }
+ ]
+}

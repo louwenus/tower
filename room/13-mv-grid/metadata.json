@@ -1,0 +1,407 @@
+{
+ "id": "13-mv-grid",
+ "name": "MV Grid Control",
+ "theme": "Tech control room: GT casings console arc, indicator bar-graph, conduits to cable pit",
+ "mood": "Cold, flat, precise machine hall; no warmth",
+ "balcony": {
+  "present": false
+ },
+ "windows": {
+  "count": 2,
+  "relAnglesDeg": [
+   0,
+   180
+  ],
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 2
+ },
+ "cablePit": {
+  "relAngleDeg": 90,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersGarageDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "underfloorTrapdoor": {
+  "relAngleDeg": 90,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "bark": {
+  "material": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "display": "Greatwood Log",
+   "shape": "cube",
+   "texture": "thaumcraft:greatwoodside"
+  },
+  "accent": "wallTrim",
+  "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
+ },
+ "tunnel": {
+  "angleDeg": 270,
+  "relAngleDeg": 0,
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
+  "stairWall": {
+   "reg": "Botania:stone",
+   "meta": 5,
+   "display": "Polished Basalt",
+   "shape": "cube",
+   "texture": "botania:stone5"
+  },
+  "patchEasiness": "medium: rotate room by delta to align; jambs/lining are parametric per angle"
+ },
+ "materials": {
+  "bark": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "display": "Greatwood Log",
+   "shape": "cube",
+   "texture": "thaumcraft:greatwoodside"
+  },
+  "wallTrim": {
+   "reg": "minecraft:quartz_block",
+   "meta": 1,
+   "display": "Chiseled Quartz Block",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_chiseled"
+  },
+  "pitDoorMaterial": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "display": "Solid Steel Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_SOLID_STEEL"
+  },
+  "trapdoorMaterial": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "display": "Solid Steel Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_SOLID_STEEL"
+  },
+  "windowGlass": {
+   "reg": "gregtech:gt.blocktintedglass",
+   "meta": 1,
+   "display": "Tinted Industrial Glass (Light Gray)",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/GLASS_TINTED_INDUSTRIAL_LIGHT_GRAY"
+  },
+  "stone_5": {
+   "reg": "Botania:stone",
+   "meta": 5,
+   "display": "Polished Basalt",
+   "shape": "cube",
+   "texture": "botania:stone5"
+  },
+  "laboratoryblock_11": {
+   "reg": "chisel:laboratoryblock",
+   "meta": 11,
+   "display": "Laboratory Block",
+   "shape": "cube",
+   "texture": "chisel:laboratory/largesteel-side"
+  },
+  "gt_blockmetal6_13": {
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "display": "Block of Steel",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/BLOCK_STEEL"
+  },
+  "gt_blockcasings2_10": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 10,
+   "display": "Pump Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_PUMP"
+  },
+  "gt_blockcasings2_6": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "display": "Processor Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_PROCESSOR"
+  },
+  "lit_redstone_lamp_0": {
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "display": "tile.redstoneLight",
+   "shape": "cube",
+   "texture": "minecraft:redstone_lamp_on"
+  },
+  "redstone_lamp_0": {
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "display": "Redstone Lamp",
+   "shape": "cube",
+   "texture": "minecraft:redstone_lamp_off"
+  },
+  "gt_blockcasings_2": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "display": "MV Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_MV_SIDE"
+  },
+  "gt_blockcasings2_13": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "display": "Steel Pipe Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_PIPE_STEEL"
+  },
+  "gt_blockcasings3_10": {
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "display": "Grate Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_GRATE"
+  },
+  "gt_blockcasings2_11": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 11,
+   "display": "Motor Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_MOTOR"
+  },
+  "stairWall": {
+   "reg": "Botania:stone",
+   "meta": 5,
+   "display": "Polished Basalt",
+   "shape": "cube",
+   "texture": "botania:stone5"
+  },
+  "windowFrame": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "display": "Solid Steel Machine Casing",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/MACHINE_CASING_SOLID_STEEL"
+  },
+  "etfuturum_smooth_quartz_0": {
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "display": "Smooth Quartz",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_bottom"
+  }
+ },
+ "lighting": [],
+ "patterns": {
+  "floor": {
+   "mode": "field",
+   "field": "stone_5"
+  },
+  "ceiling": {
+   "mode": "field",
+   "field": "stone_5"
+  },
+  "wall": {
+   "lower": "stone_5",
+   "lowerH": 1,
+   "upper": "laboratoryblock_11",
+   "trim": "wallTrim",
+   "trimRows": [
+    4
+   ],
+   "pilasterAnglesDeg": [],
+   "pilasterEveryDeg": 0
+  }
+ },
+ "noBuildSpokes": [
+  {
+   "type": "tunnel",
+   "relAngleDeg": 270,
+   "widthCells": 2
+  },
+  {
+   "type": "service",
+   "relAngleDeg": 90,
+   "widthCells": 2
+  }
+ ],
+ "centreKeepClear": {
+  "discRadius": 3,
+  "cells": 29,
+  "discMaterial": {
+   "reg": "Botania:stone",
+   "meta": 5,
+   "display": "Polished Basalt",
+   "shape": "cube",
+   "texture": "botania:stone5"
+  },
+  "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
+ },
+ "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
+ "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
+ "lightingAudit": {
+  "minLightAnyAir": 0,
+  "minLightSpawnable": 0,
+  "spawnableDarkCells": 180,
+  "darkSample": [
+   [
+    0,
+    1,
+    -8,
+    0
+   ],
+   [
+    -2,
+    1,
+    -7,
+    1
+   ],
+   [
+    -1,
+    1,
+    -7,
+    0
+   ],
+   [
+    0,
+    1,
+    -7,
+    0
+   ],
+   [
+    1,
+    1,
+    -7,
+    0
+   ],
+   [
+    2,
+    1,
+    -7,
+    1
+   ],
+   [
+    -4,
+    1,
+    -6,
+    4
+   ],
+   [
+    -3,
+    1,
+    -6,
+    3
+   ],
+   [
+    -2,
+    1,
+    -6,
+    2
+   ],
+   [
+    -1,
+    1,
+    -6,
+    1
+   ],
+   [
+    0,
+    1,
+    -6,
+    0
+   ],
+   [
+    1,
+    1,
+    -6,
+    1
+   ]
+  ],
+  "chandelier": {
+   "cell": [
+    0,
+    8,
+    0
+   ],
+   "cells": [
+    [
+     0,
+     8,
+     0
+    ]
+   ],
+   "block": "ExtraUtilities:chandelier",
+   "radius": 16,
+   "maxSpawnableDist": 14.46,
+   "uncoveredSpawnableCells": 0
+  },
+  "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
+ },
+ "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
+ "progression": {
+  "tier": "MV-era GT (casings/steel)",
+  "notes": "",
+  "pushes": []
+ },
+ "textureCheck": {
+  "ok": true,
+  "missing": [],
+  "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "angle crowding: tunnel@0 vs window@0 = 0deg (< 45)"
+  ]
+ },
+ "counts": {
+  "blocks": 1793,
+  "microblockParts": 18,
+  "gtPipes": 0,
+  "openings": [
+   {
+    "name": "stairTunnel",
+    "relAngleDeg": 270,
+    "angleDeg": 270,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "window0",
+    "relAngleDeg": 0,
+    "angleDeg": 0,
+    "widthCells": 3,
+    "yLo": 2,
+    "yHi": 3,
+    "cells": 11
+   },
+   {
+    "name": "window180",
+    "relAngleDeg": 180,
+    "angleDeg": 180,
+    "widthCells": 3,
+    "yLo": 2,
+    "yHi": 3,
+    "cells": 11
+   },
+   {
+    "name": "cablePit",
+    "relAngleDeg": 90,
+    "angleDeg": 90,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 6
+   }
+  ]
+ },
+ "integration": [
+  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
+  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.",
+  "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
+  "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
+ ],
+ "notes": "Redesign round new room (subagent proposal)."
+}

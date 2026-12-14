@@ -12,12 +12,12 @@ Total plan blocks: **1866** · microblock trim parts: **17**
 | `Botania:manaGlass@0` | Managlass | 167 | 3 |  |
 | `Botania:livingrock@1` | Livingrock Brick | 146 | 3 |  |
 | `Botania:quartzTypeMana@0` | Block of Mana Quartz | 24 | 1 |  |
-| `ForgeMicroblock:minecraft_quartz_block@0` | ForgeMicroblock:minecraft_quartz_block | 11 | 1 | microblock cover x2/8 material minecraft:quartz_block@0 |
+| `ForgeMicroblock:minecraft_quartz_block@0` | ForgeMicroblock:minecraft_quartz_block | 12 | 1 | microblock cover x2/8 material minecraft:quartz_block@0 |
 | `Botania:livingwood@5` | Glimmering Livingwood | 8 | 1 |  |
 | `Botania:petalBlock@13` | Green Petal Block | 7 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 5 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 4 | 1 | cablePitDoor copies Botania:livingwood@1 |
-| `ForgeMicroblock:Botania_storage@0` | ForgeMicroblock:Botania_storage | 4 | 1 | microblock cover x2/8 material Botania:storage@0 |
+| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 4 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
 | `Botania:shinyFlower@3` | Glimmering Light Blue Flower | 3 | 1 |  |
 | `Botania:shinyFlower@9` | Glimmering Cyan Flower | 3 | 1 |  |
 | `minecraft:glowstone@0` | Glowstone | 3 | 1 |  |
@@ -26,7 +26,7 @@ Total plan blocks: **1866** · microblock trim parts: **17**
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `Botania:blazeBlock@0` | Blaze Lamp | 1 | 1 |  |
 | `ForgeMicroblock:minecraft_lapis_block@0` | ForgeMicroblock:minecraft_lapis_block | 1 | 1 | microblock cover x2/8 material minecraft:lapis_block@0 |
-| `ForgeMicroblock:Botania_livingrock@1` | ForgeMicroblock:Botania_livingrock | 1 | 1 | microblock cover x2/8 material Botania:livingrock@1 |
 
 Carpenter's blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.
 Microblock covers: one Forge microblock item per part (Schematica-Plus printer supported, see ../MICROBLOCKS.md).
+GT pipes: one gt.blockmachines item per pipe cell, with item damage = the listed meta tile entity id. The placed block meta and the BaseMetaPipeEntity mConnections bitmask are written by the exporter; use the GT pipe Schematica patch (../Schematica-GTNH) so printed pipes connect in the saved directions.

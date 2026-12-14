@@ -12,8 +12,8 @@ Total plan blocks: **1861** · microblock trim parts: **169**
 | `Ztones:tile.bittBlock@9` | Bitt ⑨ | 93 | 2 |  |
 | `etfuturum:amethyst_block@0` | Amethyst Block | 74 | 2 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@6` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 59 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@6 |
-| `ForgeMicroblock:minecraft_quartz_block@0` | ForgeMicroblock:minecraft_quartz_block | 49 | 1 | microblock cover x2/8 material minecraft:quartz_block@0 |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 45 | 1 |  |
+| `ForgeMicroblock:minecraft_quartz_block@0` | ForgeMicroblock:minecraft_quartz_block | 40 | 1 | microblock cover x2/8 material minecraft:quartz_block@0 |
 | `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 32 | 1 |  |
 | `Ztones:tile.agonBlock@7` | Agon ⑦ | 28 | 1 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 27 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
@@ -22,6 +22,7 @@ Total plan blocks: **1861** · microblock trim parts: **169**
 | `minecraft:bookshelf@0` | Bookshelf | 15 | 1 |  |
 | `ForgeMicroblock:gregtech_gt.blockmetal1@15` | ForgeMicroblock:gregtech_gt.blockmetal1 | 15 | 1 | microblock cover x2/8 material gregtech:gt.blockmetal1@15 |
 | `ForgeMicroblock:etfuturum_amethyst_block@0` | ForgeMicroblock:etfuturum_amethyst_block | 13 | 1 | microblock cover x2/8 material etfuturum:amethyst_block@0 |
+| `ForgeMicroblock:etfuturum_smooth_quartz@0` | ForgeMicroblock:etfuturum_smooth_quartz | 9 | 1 | microblock cover x2/8 material etfuturum:smooth_quartz@0 |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 8 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 6 | 1 |  |
 | `ForgeMicroblock:Ztones_tile.crayBlock@10` | ForgeMicroblock:Ztones_tile.crayBlock | 4 | 1 | microblock cover x2/8 material Ztones:tile.crayBlock@10 |
@@ -38,3 +39,4 @@ Total plan blocks: **1861** · microblock trim parts: **169**
 
 Carpenter's blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.
 Microblock covers: one Forge microblock item per part (Schematica-Plus printer supported, see ../MICROBLOCKS.md).
+GT pipes: one gt.blockmachines item per pipe cell, with item damage = the listed meta tile entity id. The placed block meta and the BaseMetaPipeEntity mConnections bitmask are written by the exporter; use the GT pipe Schematica patch (../Schematica-GTNH) so printed pipes connect in the saved directions.

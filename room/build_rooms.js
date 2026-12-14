@@ -20,8 +20,64 @@ function loadWindow(file) {
 const BLOCKS = loadWindow('gtnh_blocks.js').GTNH_BLOCKS || [];
 const META = loadWindow('gtnh_meta.js').GTNH_META || {};
 const TEX = loadWindow('gtnh_textures.js').GTNH_TEXTURES || {};
+const PIPES = (fs.existsSync(path.join(ROOT, 'gtnh_pipes.js')) ? loadWindow('gtnh_pipes.js').GTNH_PIPES : null) || null;
 const blockSet = new Set(BLOCKS.map(b => b[0] + '|' + b[6]));
 const blockInfo = new Map(BLOCKS.map(b => [b[0] + '|' + b[6], b]));
+
+/* ---------- GregTech pipes (gtnh_pipes.js) ---------- */
+const PIPE_SIDES = (() => {
+  const bits = (PIPES && PIPES.connectionBits) || { DOWN: 1, UP: 2, NORTH: 4, SOUTH: 8, WEST: 16, EAST: 32 };
+  const offs = { DOWN: [0, -1, 0], UP: [0, 1, 0], NORTH: [0, 0, -1], SOUTH: [0, 0, 1], WEST: [-1, 0, 0], EAST: [1, 0, 0] };
+  return ((PIPES && PIPES.connectionOrder) || ['DOWN', 'UP', 'NORTH', 'SOUTH', 'WEST', 'EAST'])
+    .map(name => ({ name, bit: bits[name] | 0, off: offs[name] }));
+})();
+function pipeSideMask(sides) {
+  if (sides == null) return null;
+  if (typeof sides === 'number') return sides & 63;
+  let mask = 0;
+  for (const s of (Array.isArray(sides) ? sides : [sides])) {
+    const hit = PIPE_SIDES.find(x => x.name === String(s).toUpperCase());
+    if (hit) mask |= hit.bit;
+  }
+  return mask;
+}
+function resolvePipeSpec(spec) {
+  if (!PIPES || !PIPES.pipes) return null;
+  if (spec == null) return null;
+  if (typeof spec === 'number' || (typeof spec === 'string' && /^\d+$/.test(spec))) {
+    const idx = PIPES.byId[String(+spec)];
+    return idx == null ? null : PIPES.pipes[idx];
+  }
+  if (typeof spec === 'string') {
+    const q = spec.toLowerCase();
+    return PIPES.pipes.find(p => (p.name || '').toLowerCase() === q || (p.display || '').toLowerCase() === q)
+      || PIPES.pipes.find(p => (p.name || '').toLowerCase().includes(q) || (p.display || '').toLowerCase().includes(q))
+      || null;
+  }
+  if (typeof spec === 'object') {
+    if (spec.id != null) {
+      const idx = PIPES.byId[String(spec.id)];
+      if (idx != null) return PIPES.pipes[idx];
+    }
+    let list = PIPES.pipes;
+    if (spec.kind) list = list.filter(p => p.kind === spec.kind);
+    if (spec.material) list = list.filter(p => (p.material || '').toLowerCase() === String(spec.material).toLowerCase());
+    if (spec.size) list = list.filter(p => p.size === spec.size);
+    if (spec.name) {
+      const q = String(spec.name).toLowerCase();
+      list = list.filter(p => (p.name || '').toLowerCase().includes(q) || (p.display || '').toLowerCase().includes(q));
+    }
+    return list[0] || null;
+  }
+  return null;
+}
+function pipeEntry(pipe, explicit) {
+  return {
+    id: pipe.id, kind: pipe.kind, material: pipe.material, size: pipe.size,
+    name: pipe.name, display: pipe.display, block: pipe.block, blockMeta: pipe.blockMeta,
+    connections: explicit == null ? null : pipeSideMask(explicit),
+  };
+}
 
 function texCheck(reg, meta) {
   const key = reg + '|' + (meta & 15) === reg ? '' : '';
@@ -684,13 +740,44 @@ function buildRoom(spec, tower) {
      Applied last so they win over patterns/punches; translator is responsible for disc/spoke/opening hygiene. */
   for (const c of (spec.customCells || [])) {
     let e = null;
-    if (c.reg) e = { reg: c.reg, meta: c.meta | 0, role: c.role || 'custom', shape: shapeOf(c.reg, c.meta) };
+    if (c.pipe) {
+      const pipe = resolvePipeSpec(c.pipe);
+      if (!pipe) { errors.push('customCell unknown pipe at ' + JSON.stringify(c.pipe)); continue; }
+      e = { reg: pipe.block, meta: pipe.blockMeta & 15, role: c.role || 'gtPipe', shape: 'pipe',
+            pipe: pipeEntry(pipe, c.pipe && (c.pipe.connections != null ? c.pipe.connections
+              : c.pipe.sides != null ? c.pipe.sides : c.pipe.facing)) };
+    } else if (c.reg) e = { reg: c.reg, meta: c.meta | 0, role: c.role || 'custom', shape: shapeOf(c.reg, c.meta) };
     else if (c.mat) e = matEntry(c.mat, c.role || 'custom');
-    if (!e) { errors.push('customCell missing reg/mat at ' + JSON.stringify(c)); continue; }
+    if (!e) { errors.push('customCell missing reg/mat/pipe at ' + JSON.stringify(c)); continue; }
     if (c.material) { e.textureViaMaterial = true; e.material = { reg: c.material.reg, meta: c.material.meta | 0 }; }
     if (c.facing) e.facing = c.facing;
+    if (c.pipeConnect) e.pipeConnect = true;   // a non-pipe neighbour that a pipe may connect to
     set(c.x, c.y, c.z, e);
     for (let i = micro.length - 1; i >= 0; i--) if (micro[i].x === c.x && micro[i].y === c.y && micro[i].z === c.z) micro.splice(i, 1);
+  }
+
+  /* Pipe connections are the pipe's whole facing: a ForgeDirection bitmask.
+     Explicit per-cell connections win; otherwise connect to adjacent pipes of the
+     same kind and to adjacent GT machine blocks. */
+  for (const e of grid.values()) {
+    if (!e.pipe || e.pipe.connections != null) continue;
+    let mask = 0;
+    for (const s of PIPE_SIDES) {
+      const n = get(e.x + s.off[0], e.y + s.off[1], e.z + s.off[2]);
+      if (!n) continue;
+      if (n.pipe) {
+        if (n.pipe.kind !== e.pipe.kind) continue;
+        const opp = PIPE_SIDES.find(o => o.off[0] === -s.off[0] && o.off[1] === -s.off[1] && o.off[2] === -s.off[2]);
+        if (n.pipe.connections == null || (opp && (n.pipe.connections & opp.bit))) mask |= s.bit;
+      } else if (n.pipeConnect || n.reg === 'gregtech:gt.blockmachines') {
+        mask |= s.bit;
+      }
+    }
+    e.pipe.connections = mask;
+  }
+  for (const e of grid.values()) {
+    if (!e.pipe) continue;
+    e.pipe.sides = PIPE_SIDES.filter(s => e.pipe.connections & s.bit).map(s => s.name.toLowerCase());
   }
   for (const mc of (spec.customMicro || [])) {
     const m = mc.reg ? { reg: mc.reg, meta: mc.meta | 0 } : mats[mc.mat];
@@ -800,7 +887,12 @@ function buildRoom(spec, tower) {
   checkMat(tower.elevator.reg, tower.elevator.meta, 'tower.elevator');
   if (spec.chandelier !== false) checkMat('ExtraUtilities:chandelier', 0, 'plenum spawn chandelier');
   for (const e of grid.values()) {
-    if (e.textureViaMaterial) { if (e.material) checkMat(e.material.reg, e.material.meta, e.role + ' material'); }
+    if (e.pipe) {
+      if (!PIPES) errors.push('gtnh_pipes.js missing: cannot resolve GT pipe ' + e.pipe.display);
+      if (e.reg !== e.pipe.block || (e.meta & 15) !== (e.pipe.blockMeta & 15))
+        errors.push('pipe block/meta mismatch at ' + e.x + ',' + e.y + ',' + e.z + ' (expected ' + e.pipe.block + '@' + e.pipe.blockMeta + ')');
+      if ((e.pipe.connections & ~63) !== 0) errors.push('pipe connections out of range at ' + e.x + ',' + e.y + ',' + e.z);
+    } else if (e.textureViaMaterial) { if (e.material) checkMat(e.material.reg, e.material.meta, e.role + ' material'); }
     if (e.y >= 1 && e.y <= 5 && Math.hypot(e.x, e.z) <= 3 && !(e.role === 'chandelier' && e.x === 0 && e.z === 0 && e.y === 5)) errors.push('block in centre disc at ' + e.x + ',' + e.y + ',' + e.z);
     if (e.y >= 1 && e.y <= 5 && RG(e.x, e.z) >= 3 && inSpoke(e.x, e.z)) errors.push('block in no-build spoke at ' + e.x + ',' + e.y + ',' + e.z);
   }
@@ -827,19 +919,20 @@ function buildRoom(spec, tower) {
 /* ---------- BOM ---------- */
 function bom(room) {
   const agg = new Map();
-  const add = (reg, meta, extra) => {
+  const add = (reg, meta, extra, display) => {
     const k = reg + '@' + meta + (extra ? '|' + extra : '');
-    const e = agg.get(k) || { reg, meta, material: extra || null, count: 0 };
+    const e = agg.get(k) || { reg, meta, material: extra || null, display, count: 0 };
     e.count++; agg.set(k, e);
   };
   for (const b of room.blocks) {
-    if (b.textureViaMaterial) add(b.reg, b.meta, b.role + ' copies ' + (b.material ? b.material.reg + '@' + b.material.meta : '?'));
+    if (b.pipe) add(b.reg, b.pipe.id, 'GT ' + b.pipe.kind + ' pipe: ' + b.pipe.display + ' [' + b.pipe.size + ']', b.pipe.display);
+    else if (b.textureViaMaterial) add(b.reg, b.meta, b.role + ' copies ' + (b.material ? b.material.reg + '@' + b.material.meta : '?'));
     else add(b.reg, b.meta, null);
   }
   for (const m of room.micro) add('ForgeMicroblock:' + m.reg.replace(':', '_'), m.meta, 'microblock cover x' + (m.part.thicknessEighths || 2) + '/8 material ' + m.reg + '@' + m.meta);
   const rows = [...agg.values()].sort((a, b) => b.count - a.count)
     .map(e => Object.assign(e, { stacks: Math.ceil(e.count / 64),
-      display: (blockInfo.get(e.reg + '|' + e.meta) || [])[1] || e.reg }));
+      display: e.display || (blockInfo.get(e.reg + '|' + e.meta) || [])[1] || e.reg }));
   return rows;
 }
 
@@ -884,7 +977,8 @@ for (const spec of specFile.rooms) {
     '| block (registry@meta) | display | count | stacks (64) | note |', '|---|---|---:|---:|---|',
     ...rows.map(r => '| `' + r.reg + '@' + r.meta + '` | ' + r.display + ' | ' + r.count + ' | ' + r.stacks + ' | ' + (r.material || '') + ' |'),
     '', 'Carpenter\'s blocks copy the listed material in-game (tile-entity NBT); count them via the material row of their copying object.',
-    'Microblock covers: one Forge microblock item per part (Schematica-Plus printer supported, see ../MICROBLOCKS.md).', ''].join('\n');
+    'Microblock covers: one Forge microblock item per part (Schematica-Plus printer supported, see ../MICROBLOCKS.md).',
+    'GT pipes: one gt.blockmachines item per pipe cell, with item damage = the listed meta tile entity id. The placed block meta and the BaseMetaPipeEntity mConnections bitmask are written by the exporter; use the GT pipe Schematica patch (../Schematica-GTNH) so printed pipes connect in the saved directions.', ''].join('\n');
   fs.writeFileSync(path.join(dir, 'bill_of_materials.md'), md);
   const metaOut = {
     id: spec.id, name: spec.name, theme: spec.theme, mood: spec.mood || null,
@@ -907,7 +1001,7 @@ for (const spec of specFile.rooms) {
     textureCheck: { ok: !room.texMissing.length, missing: room.texMissing,
       note: 'CarpentersBlocks verify via copied material (placeholder icon in dump).' },
     validation: { ok: !room.errors.length, errors: room.errors, warnings: room.warnings },
-    counts: { blocks: room.blocks.length, microblockParts: room.micro.length, openings: room.openings },
+    counts: { blocks: room.blocks.length, microblockParts: room.micro.length, gtPipes: room.blocks.filter(b => b.pipe).length, openings: room.openings },
     integration: [
       'Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.',
       'Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.',

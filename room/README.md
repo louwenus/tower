@@ -60,6 +60,15 @@ ceiling/floorplan renders centred). `renders/` contains only the current in-game
 `game-*.png` set (55 shots); the three.js renderer remains in `tools/` for plan-checks
 but its PNGs are no longer kept.
 
+GT pipes: add cells as `customCells: [{x,y,z, pipe:{id|name|material,kind,size, connections|sides|facing}}]`.
+`build_rooms.js` resolves the pipe against `../gtnh_pipes.js`, sets block meta
+`getTileEntityBaseType()` (4..11), auto-computes the `mConnections` bitmask from adjacent
+same-kind pipes / `gt.blockmachines` machines (or uses the explicit mask) and records
+`pipe.sides`. A non-pipe cell can opt into auto-connection with `pipeConnect: true` (for
+tanks/endpoints that are not `gt.blockmachines`). `export_schematics.js` writes the `BaseMetaPipeEntity` tile NBT; use the
+`../Schematica-GTNH` printer patch so placed pipes are wrenched to that bitmask. A pipe's
+facing is `mConnections`; there is no separate `mFacing`.
+
 Texture rule: every reg:meta verified against `../gtnh_blocks.js` + `../gtnh_meta.js` icons +
 `../gtnh_textures.js`; Carpenters blocks verify via their copied material. Build: **11/11 OK,
 0 texture-missing, chandelier coverage complete in all rooms**.

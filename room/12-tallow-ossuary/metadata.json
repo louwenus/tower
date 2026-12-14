@@ -1,0 +1,408 @@
+{
+ "id": "12-tallow-ossuary",
+ "name": "Tallow Ossuary",
+ "theme": "Mortuary chapel: ancient stone, bone block, tallow, thaumium bells",
+ "mood": "Pale, quiet, funereal gloom; specimen shrines under hanging bells",
+ "balcony": {
+  "present": false
+ },
+ "windows": {
+  "count": 1,
+  "relAnglesDeg": [
+   90
+  ],
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 2
+ },
+ "cablePit": {
+  "relAngleDeg": 180,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "underfloorTrapdoor": {
+  "relAngleDeg": 180,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "bark": {
+  "material": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "display": "Greatwood Log",
+   "shape": "cube",
+   "texture": "thaumcraft:greatwoodside"
+  },
+  "accent": "wallTrim",
+  "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
+ },
+ "tunnel": {
+  "angleDeg": 0,
+  "relAngleDeg": 0,
+  "note": "FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.",
+  "stairWall": {
+   "reg": "chisel:boneBlock",
+   "meta": 0,
+   "display": "Bone Block",
+   "shape": "cube",
+   "texture": "chisel:bone/bone_block"
+  },
+  "patchEasiness": "medium: rotate room by delta to align; jambs/lining are parametric per angle"
+ },
+ "materials": {
+  "bark": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "display": "Greatwood Log",
+   "shape": "cube",
+   "texture": "thaumcraft:greatwoodside"
+  },
+  "wallTrim": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 5,
+   "display": "Tallow Block",
+   "shape": "cube",
+   "texture": "thaumcraft:tallowblock"
+  },
+  "pitDoorMaterial": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "trapdoorMaterial": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "display": "Ancient Stone",
+   "shape": "cube",
+   "texture": "thaumcraft:es_1"
+  },
+  "windowGlass": {
+   "reg": "Botania:manaGlass",
+   "meta": 0,
+   "display": "Managlass",
+   "shape": "cube",
+   "texture": "botania:manaGlass"
+  },
+  "boneBlock_1": {
+   "reg": "chisel:boneBlock",
+   "meta": 1,
+   "display": "Bone Block",
+   "shape": "cube",
+   "texture": "chisel:bone/bone_bricks"
+  },
+  "blockCosmeticSolid_12": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "display": "Ancient Rock",
+   "shape": "cube",
+   "texture": "thaumcraft:er_1"
+  },
+  "blockCosmeticSolid_7": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "display": "Arcane Stone Bricks",
+   "shape": "cube",
+   "texture": "thaumcraft:arcane_stone"
+  },
+  "blockCosmeticSolid_14": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 14,
+   "display": "Crusted Stone",
+   "shape": "cube",
+   "texture": "thaumcraft:crust"
+  },
+  "boneBlock_0": {
+   "reg": "chisel:boneBlock",
+   "meta": 0,
+   "display": "Bone Block",
+   "shape": "cube",
+   "texture": "chisel:bone/bone_block"
+  },
+  "boneBlock_3": {
+   "reg": "chisel:boneBlock",
+   "meta": 3,
+   "display": "Bone Block",
+   "shape": "cube",
+   "texture": "chisel:bone/skull-side"
+  },
+  "thaumium_1": {
+   "reg": "chisel:thaumium",
+   "meta": 1,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "chisel:thaumium/totem-r4"
+  },
+  "blockCosmeticSolid_15": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 15,
+   "display": "Ancient Stone Pedestal",
+   "shape": "cube",
+   "texture": "thaumcraft:es_p"
+  },
+  "blockMetalDevice_8": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "display": "Lamp of Growth",
+   "shape": "cube",
+   "texture": "thaumcraft:lamp_grow_side"
+  },
+  "blockMetalDevice_7": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "display": "Arcane Lamp",
+   "shape": "cube",
+   "texture": "thaumcraft:lamp_side"
+  },
+  "blockJar_0": {
+   "reg": "Thaumcraft:blockJar",
+   "meta": 0,
+   "display": "Warded Jar",
+   "shape": "cube",
+   "texture": "thaumcraft:jar_side"
+  },
+  "blockCandle_0": {
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "display": "White Tallow Candle",
+   "shape": "slab",
+   "texture": "thaumcraft:candle"
+  },
+  "iron_block_0": {
+   "reg": "minecraft:iron_block",
+   "meta": 0,
+   "display": "Block of Iron",
+   "shape": "cube",
+   "texture": "minecraft:iron_block"
+  },
+  "blockCosmeticSolid_6": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 6,
+   "display": "Arcane Stone Block",
+   "shape": "cube",
+   "texture": "thaumcraft:pedestal_top"
+  },
+  "stairWall": {
+   "reg": "chisel:boneBlock",
+   "meta": 0,
+   "display": "Bone Block",
+   "shape": "cube",
+   "texture": "chisel:bone/bone_block"
+  },
+  "windowFrame": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  }
+ },
+ "lighting": [],
+ "patterns": {
+  "floor": {
+   "mode": "field",
+   "field": "trapdoorMaterial"
+  },
+  "ceiling": {
+   "mode": "field",
+   "field": "trapdoorMaterial"
+  },
+  "wall": {
+   "lower": "wallTrim",
+   "lowerH": 1,
+   "upper": "blockCosmeticSolid_12",
+   "trim": "blockCosmeticSolid_7",
+   "trimRows": [
+    5
+   ],
+   "pilasterAnglesDeg": [],
+   "pilasterEveryDeg": 0
+  }
+ },
+ "noBuildSpokes": [
+  {
+   "type": "tunnel",
+   "relAngleDeg": 0,
+   "widthCells": 2
+  },
+  {
+   "type": "service",
+   "relAngleDeg": 180,
+   "widthCells": 2
+  }
+ ],
+ "centreKeepClear": {
+  "discRadius": 3,
+  "cells": 29,
+  "discMaterial": {
+   "reg": "chisel:boneBlock",
+   "meta": 1,
+   "display": "Bone Block",
+   "shape": "cube",
+   "texture": "chisel:bone/bone_bricks"
+  },
+  "note": "disc colour/material varies per room by design; only the elevator dye is tower-wide"
+ },
+ "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
+ "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
+ "lightingAudit": {
+  "minLightAnyAir": 3,
+  "minLightSpawnable": 3,
+  "spawnableDarkCells": 126,
+  "darkSample": [
+   [
+    -2,
+    1,
+    -6,
+    7
+   ],
+   [
+    2,
+    1,
+    -6,
+    7
+   ],
+   [
+    -3,
+    1,
+    -5,
+    7
+   ],
+   [
+    -2,
+    1,
+    -5,
+    6
+   ],
+   [
+    -1,
+    1,
+    -5,
+    7
+   ],
+   [
+    1,
+    1,
+    -5,
+    7
+   ],
+   [
+    2,
+    1,
+    -5,
+    6
+   ],
+   [
+    3,
+    1,
+    -5,
+    7
+   ],
+   [
+    -4,
+    1,
+    -4,
+    7
+   ],
+   [
+    -3,
+    1,
+    -4,
+    6
+   ],
+   [
+    -2,
+    1,
+    -4,
+    5
+   ],
+   [
+    -1,
+    1,
+    -4,
+    6
+   ]
+  ],
+  "chandelier": {
+   "cell": [
+    0,
+    8,
+    0
+   ],
+   "cells": [
+    [
+     0,
+     8,
+     0
+    ]
+   ],
+   "block": "ExtraUtilities:chandelier",
+   "radius": 16,
+   "maxSpawnableDist": 14.21,
+   "uncoveredSpawnableCells": 0
+  },
+  "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
+ },
+ "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
+ "progression": {
+  "tier": "mid Thaumcraft (cosmetic/jar tier) + Chisel bone",
+  "notes": "",
+  "pushes": []
+ },
+ "textureCheck": {
+  "ok": true,
+  "missing": [],
+  "note": "CarpentersBlocks verify via copied material (placeholder icon in dump)."
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "counts": {
+  "blocks": 1808,
+  "microblockParts": 115,
+  "openings": [
+   {
+    "name": "stairTunnel",
+    "relAngleDeg": 0,
+    "angleDeg": 0,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 7
+   },
+   {
+    "name": "window90",
+    "relAngleDeg": 90,
+    "angleDeg": 90,
+    "widthCells": 2,
+    "yLo": 3,
+    "yHi": 4,
+    "cells": 7
+   },
+   {
+    "name": "cablePit",
+    "relAngleDeg": 180,
+    "angleDeg": 180,
+    "widthCells": 2,
+    "yLo": 1,
+    "yHi": 2,
+    "cells": 6
+   }
+  ]
+ },
+ "integration": [
+  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
+  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
+  "Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.",
+  "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
+  "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
+ ],
+ "notes": "Redesign round new room (subagent proposal)."
+}

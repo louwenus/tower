@@ -258,6 +258,13 @@
    "display": "Lapis Lazuli Block",
    "shape": "cube",
    "texture": "minecraft:lapis_block"
+  },
+  "blockCosmeticSolid_4": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
   }
  },
  "lighting": [],
@@ -450,6 +457,7 @@
  "counts": {
   "blocks": 1866,
   "microblockParts": 17,
+  "gtPipes": 0,
   "openings": [
    {
     "name": "stairTunnel",

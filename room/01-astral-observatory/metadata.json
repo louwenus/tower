@@ -303,6 +303,13 @@
    "display": "Cray ⑩",
    "shape": "cube",
    "texture": "ztones:sets/cray/cray_ (10)"
+  },
+  "etfuturum_smooth_quartz_0": {
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "display": "Smooth Quartz",
+   "shape": "cube",
+   "texture": "minecraft:quartz_block_bottom"
   }
  },
  "lighting": [],
@@ -482,6 +489,7 @@
  "counts": {
   "blocks": 1861,
   "microblockParts": 169,
+  "gtPipes": 0,
   "openings": [
    {
     "name": "stairTunnel",
