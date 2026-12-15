@@ -263,6 +263,13 @@
    "display": "Iron Block",
    "shape": "cube",
    "texture": "chisel:iron/terrain-iron-rivets-side"
+  },
+  "wallLowerDark": {
+   "reg": "chisel:brickCustom",
+   "meta": 9,
+   "display": "Brick Block",
+   "shape": "cube",
+   "texture": "chisel:brickCustom/brown_bricks"
   }
  },
  "lighting": [
@@ -272,9 +279,9 @@
    "y": 3,
    "relAnglesDeg": [
     22,
+    67,
     112,
-    168,
-    235,
+    160,
     292,
     338
    ],
@@ -311,15 +318,16 @@
    "accent": "floorBronze",
    "accentRadii": [
     [
-     4.6,
-     5.4
+     5.6,
+     6.6
     ],
     [
      7.6,
      8.4
     ]
    ],
-   "segmented": true
+   "segmented": false,
+   "description": "R12: continuous rings under Loop-6 halo [5.6,6.6] and RG3 machine fronts [7.6,8.4]"
   },
   "ceiling": {
    "mode": "ringsWithStars",
@@ -329,6 +337,13 @@
     [
      5.5,
      6.5
+    ]
+   ],
+   "accent2": "ceilingSteel",
+   "accentRadii2": [
+    [
+     9.5,
+     10.5
     ]
    ],
    "rune": {
@@ -350,11 +365,12 @@
    },
    "starR": [
     6.5,
-    9.5
-   ]
+    11
+   ],
+   "description": "R12: steel accent ring [5.5,6.5] kept (hanger tops) + accent2 cornice ring [9.5,10.5]; stars widened"
   },
   "wall": {
-   "lower": "wallLowerBack",
+   "lower": "wallLowerDark",
    "lowerH": 1,
    "upper": "wallUpper",
    "trim": "wallTrim",
@@ -372,13 +388,7 @@
     338
    ],
    "pilaster": "pilaster",
-   "segmentedLower": {
-    "rows": [
-     2
-    ],
-    "mat": "wallPanel",
-    "backing": "wallLowerBack"
-   }
+   "description": "R12: lower band wallLowerDark brickCustom@9 (darker plinth), segmentedLower deleted, trimRows[4] + pilasters auto RG2"
   }
  },
  "noBuildSpokes": [
@@ -415,13 +425,37 @@
  "lightingAudit": {
   "minLightAnyAir": 3,
   "minLightSpawnable": 3,
-  "spawnableDarkCells": 68,
+  "spawnableDarkCells": 97,
   "darkSample": [
+   [
+    0,
+    1,
+    -9,
+    6
+   ],
+   [
+    -1,
+    1,
+    -8,
+    7
+   ],
    [
     0,
     1,
     -8,
     6
+   ],
+   [
+    1,
+    1,
+    -8,
+    5
+   ],
+   [
+    2,
+    1,
+    -8,
+    4
    ],
    [
     0,
@@ -442,51 +476,27 @@
     5
    ],
    [
-    1,
-    1,
-    -6,
-    7
-   ],
-   [
-    2,
-    1,
-    -6,
-    6
-   ],
-   [
     3,
     1,
+    -7,
+    6
+   ],
+   [
+    4,
+    1,
+    -7,
+    7
+   ],
+   [
+    1,
+    1,
     -6,
     7
    ],
    [
-    0,
-    1,
-    -5,
-    7
-   ],
-   [
-    1,
-    1,
-    -5,
-    6
-   ],
-   [
     2,
     1,
-    -5,
-    7
-   ],
-   [
-    -1,
-    1,
-    -4,
-    7
-   ],
-   [
-    0,
-    1,
-    -4,
+    -6,
     6
    ]
   ],
@@ -500,7 +510,7 @@
     [
      0,
      3,
-     13
+     14
     ],
     [
      0,
@@ -510,7 +520,7 @@
    ],
    "block": "ExtraUtilities:chandelier",
    "radius": 16,
-   "maxSpawnableDist": 13.96,
+   "maxSpawnableDist": 15.07,
    "uncoveredSpawnableCells": 0
   },
   "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
@@ -538,9 +548,9 @@
   ]
  },
  "counts": {
-  "blocks": 1910,
-  "microblockParts": 83,
-  "gtPipes": 104,
+  "blocks": 2170,
+  "microblockParts": 155,
+  "gtPipes": 96,
   "openings": [
    {
     "name": "stairTunnel",
@@ -614,5 +624,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Redesign round new room (subagent proposal, ID 14-boilerheart). Geometry: floor disc RG>=3 (centre dist<=3 y1-y5 empty - halo min radius 5.0, posts/feeds all dist>3); y1-y5 usable, y6 ceiling, hidden EU chandelier (0,8,0) builder default; windows punch RG0-2 with glass in RG1 (builder handles cavity isolation); no-build spokes at tunnel 270 / balcony 90 / pit 0 (2-wide, interior y1-y5) contain zero customCells/customMicro (generator-asserted). Wall-arc customs intentionally overwrite RG2 wall segments (firebox/gearbox/bench) - they are the wall there, backed by RG1 cavity/bark as usual."
+ "notes": "Redesign round new room (subagent proposal, ID 14-boilerheart). Geometry: floor disc RG>=3 (centre dist<=3 y1-y5 empty - halo min radius 5.0, posts/feeds all dist>3); y1-y5 usable, y6 ceiling, hidden EU chandelier (0,8,0) builder default; windows punch RG0-2 with glass in RG1 (builder handles cavity isolation); no-build spokes at tunnel 270 / balcony 90 / pit 0 (2-wide, interior y1-y5) contain zero customCells/customMicro (generator-asserted). Wall-arc customs intentionally overwrite RG2 wall segments (firebox/gearbox/bench) - they are the wall there, backed by RG1 cavity/bark as usual. R12 rework (apply.py per DESIGN.md): diameter 12, RG2 plain wall / RG3 machine rows (firebox NW 218-248, gearbox SW 104-122, bench NE 328-346, west niche alcove, SE niche 58-76) / RG4 FMB relief; Loop-6 halo kept absolute with steel junction caps, ~14 y5 hangers, 4 floor posts, risers/feeds rerouted (west feed +1 to (-8,2,0), firebox junction (-6,2,-5)); ceiling steel rings [5.5,6.5]+[9.5,10.5] with radial ribs; floor continuous rings; balcony customs z+1."
 }

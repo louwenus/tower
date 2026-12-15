@@ -244,11 +244,22 @@
    "accent": "light",
    "accentRadii": [
     [
-     5.51,
-     6.5
+     5.9,
+     6.4
     ]
    ],
-   "segmented": true
+   "segmented": true,
+   "accent2": "beam",
+   "accentRadii2": [
+    [
+     3.9,
+     4.15
+    ],
+    [
+     7.35,
+     7.6
+    ]
+   ]
   },
   "wall": {
    "lower": "wallLower",
@@ -288,8 +299,8 @@
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
   "minLightAnyAir": 5,
-  "minLightSpawnable": 6,
-  "spawnableDarkCells": 30,
+  "minLightSpawnable": 5,
+  "spawnableDarkCells": 22,
   "darkSample": [
    [
     0,
@@ -319,6 +330,18 @@
     -5,
     1,
     -5,
+    5
+   ],
+   [
+    -4,
+    1,
+    -5,
+    6
+   ],
+   [
+    -3,
+    1,
+    -5,
     7
    ],
    [
@@ -340,28 +363,16 @@
     7
    ],
    [
-    -2,
-    1,
-    -4,
-    7
-   ],
-   [
-    -1,
+    -5,
     1,
     -4,
     6
    ],
    [
-    0,
+    -4,
     1,
     -4,
-    7
-   ],
-   [
-    1,
-    1,
-    -4,
-    7
+    5
    ]
   ],
   "chandelier": {
@@ -406,8 +417,8 @@
   ]
  },
  "counts": {
-  "blocks": 1796,
-  "microblockParts": 82,
+  "blocks": 1812,
+  "microblockParts": 177,
   "gtPipes": 0,
   "openings": [
    {
@@ -473,5 +484,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, pit60 (exactly 60 from tunnel; no balcony), windows 120/180/240 (each >=60 from pit, >=120 from tunnel). Window120-pit60 separation is 60. NO balcony and NO balcony spoke. Glowing Amber icon in dump (thaumcraft:amberblock) verified present; its emissiveness is an Automagy in-game property - if the pack treats it as non-emissive, use the stated Arcane-Lamp fallback (both verified). R2: ceiling seal ring is now solid Glowing Amber (reads far better than alternating amber/glowing segments). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R7: amber rebalanced - regular Amber Block now forms the outer floor ring and the upper walls (Amber Bricks kept for the inner floor field only); GT bronze (poor striped texture) replaced everywhere by Chisel bolted-bronze (bronzeblock@5) trim/pilasters/frames/micro. R8: bands tri-mixed (glowing amber / amber bricks / regular amber woven per-cell in inner+outer floor bands and upper walls; ceiling glow ring dashed_segmented) to cut the uniform glow. Chisel amber checked: exists in dump but has no texture, not used. R9: mix selector changed from diagonal stripes to spiral arms (floor) / angular sectors with row shift (walls); BoP amber (dull, non-glowing) and GT amber block added to the mix - BoP carries ~1/4 of mixed cells. Bark: RG0 shell in plan (minecraft:log2@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 190deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
+ "notes": "Angular check: tunnel0, pit60 (exactly 60 from tunnel; no balcony), windows 120/180/240 (each >=60 from pit, >=120 from tunnel). Window120-pit60 separation is 60. NO balcony and NO balcony spoke. Glowing Amber icon in dump (thaumcraft:amberblock) verified present; its emissiveness is an Automagy in-game property - if the pack treats it as non-emissive, use the stated Arcane-Lamp fallback (both verified). R2: ceiling seal ring is now solid Glowing Amber (reads far better than alternating amber/glowing segments). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R7: amber rebalanced - regular Amber Block now forms the outer floor ring and the upper walls (Amber Bricks kept for the inner floor field only); GT bronze (poor striped texture) replaced everywhere by Chisel bolted-bronze (bronzeblock@5) trim/pilasters/frames/micro. R8: bands tri-mixed (glowing amber / amber bricks / regular amber woven per-cell in inner+outer floor bands and upper walls; ceiling glow ring dashed_segmented) to cut the uniform glow. Chisel amber checked: exists in dump but has no texture, not used. R9: mix selector changed from diagonal stripes to spiral arms (floor) / angular sectors with row shift (walls); BoP amber (dull, non-glowing) and GT amber block added to the mix - BoP carries ~1/4 of mixed cells. Bark: RG0 shell in plan (minecraft:log2@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 190deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. REWORK (eccentric, tree_rework/07): elevatorOffset (-3,-1) kept/authorised; builder discMat (floorAccent Smeltery@4) now centres on (-3,-1) disc r<=3, clear y1-5, on tunnel-190 axis. Old centre (0,0) re-cast as glowing casting-pool hero (y0 Automagy core) inside the KEPT 8-cell thin-carved seam ring (y0 micros unchanged; west half lies on new disc floor, same Smeltery@4 substrate). Freed EAST crescent furnished: seared smeltery chord at x=4 z=-3..2 (tank ends, drain bays (4,+/-1), controller (4,0) with bronze faceplate/amber dial micros, drain plates), micro faucets (3,+/-1) over micro-rimmed casting basins (2,+/-1), micro workbench (3,-3)/(3,2), hero casting table (1,0,1) + crucible prop (1,1,1); operator spot (3,0) kept empty. Amber wall climbs/tributaries/chunks: full blocks removed, recessed face<=2/8 TC-raw-amber vein micros on seared RG2 backing (Automagy/BoP never as micros). 1-block bronze pilasters slimmed to flush face2/8 panels y1-2 (y0 plinth/y4 lamp/y5 cap kept, y3 reverts to trim row). Ceiling: glow ring narrowed+segmented 5.9-6.4, bronze coffer rings r3.9-4.15/7.35-7.6, radial bronze ribs face-down2/8 at y6 on 8 rays from old centre, bracket lamps y4 (+y5 chain micros) over NE/SE/S pools and hero pool. Windows 310/10/70, pit250, tunnel190, niche130 unchanged."
 }

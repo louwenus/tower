@@ -2,9 +2,13 @@
  "room": "03-silverwood-conservatory",
  "name": "Silverwood Conservatory",
  "coordinateSystem": {
-  "origin": "elevator cell (0,0,0); y=0 floor surface block layer; y1..y5 room air; y6 ceiling; y-1..-2 plenum below",
+  "origin": "elevator cell (2,0,-2); y=0 floor surface block layer; y1..y5 room air; y6 ceiling; y-1..-2 plenum below",
   "angles": "relative to stair tunnel mouth (rel 0 deg = tunnel, generator-fixed); atan2(z,x): 0=+X, 90=+Z",
   "trunkRadius": 11,
+  "elevatorOffset": {
+   "dx": 2,
+   "dz": -2
+  },
   "floorToFloor": 9,
   "ringMap": "RG0 bark, RG1 cable cavity, RG2 inner wall, RG>=3 interior"
  },
@@ -495,9 +499,9 @@
    "x": 0,
    "y": 0,
    "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -612,9 +616,9 @@
    "x": -2,
    "y": 0,
    "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -632,25 +636,25 @@
    "z": -7,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -738,18 +742,18 @@
    "x": -4,
    "y": 0,
    "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": -6,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -758,7 +762,7 @@
    "z": -6,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -766,8 +770,8 @@
    "y": 0,
    "z": -6,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -783,9 +787,9 @@
    "x": 1,
    "y": 0,
    "z": -6,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -794,7 +798,7 @@
    "z": -6,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -803,16 +807,16 @@
    "z": -6,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -891,18 +895,18 @@
    "x": -4,
    "y": 0,
    "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -911,7 +915,7 @@
    "z": -5,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -920,7 +924,7 @@
    "z": -5,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -929,25 +933,25 @@
    "z": -5,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -956,16 +960,16 @@
    "z": -5,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": -5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1035,18 +1039,18 @@
    "x": -6,
    "y": 0,
    "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 0,
    "z": -4,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1054,8 +1058,8 @@
    "y": 0,
    "z": -4,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1064,7 +1068,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1073,7 +1077,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1082,16 +1086,16 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1100,7 +1104,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1109,7 +1113,7 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1118,16 +1122,16 @@
    "z": -4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1135,17 +1139,17 @@
    "y": 0,
    "z": -4,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 0,
    "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1206,18 +1210,18 @@
    "x": -6,
    "y": 0,
    "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 0,
    "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1226,7 +1230,7 @@
    "z": -3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1235,43 +1239,43 @@
    "z": -3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1280,7 +1284,7 @@
    "z": -3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1289,7 +1293,7 @@
    "z": -3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1298,7 +1302,7 @@
    "z": -3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1307,16 +1311,16 @@
    "z": -3,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 0,
    "z": -3,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1377,9 +1381,9 @@
    "x": -7,
    "y": 0,
    "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1388,7 +1392,7 @@
    "z": -2,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1397,7 +1401,7 @@
    "z": -2,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1406,16 +1410,16 @@
    "z": -2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": -2,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1423,17 +1427,17 @@
    "y": 0,
    "z": -2,
    "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "centre disc carving: glimmer diagonal tip (full block)",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1442,7 +1446,7 @@
    "z": -2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1451,25 +1455,26 @@
    "z": -2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "centre disc carving: glimmer diagonal tip (full block)",
-   "shape": "cube"
+   "reg": "OpenBlocks:elevator",
+   "meta": 10,
+   "role": "elevator",
+   "shape": "cube",
+   "dye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)"
   },
   {
    "x": 3,
    "y": 0,
    "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1478,7 +1483,7 @@
    "z": -2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1487,7 +1492,7 @@
    "z": -2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1496,16 +1501,16 @@
    "z": -2,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 0,
    "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1567,8 +1572,8 @@
    "y": 0,
    "z": -1,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1576,8 +1581,8 @@
    "y": 0,
    "z": -1,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1586,7 +1591,7 @@
    "z": -1,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1595,16 +1600,16 @@
    "z": -1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1613,7 +1618,7 @@
    "z": -1,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1622,7 +1627,7 @@
    "z": -1,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1631,7 +1636,7 @@
    "z": -1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1640,25 +1645,25 @@
    "z": -1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1667,16 +1672,16 @@
    "z": -1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": -1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1684,17 +1689,17 @@
    "y": 0,
    "z": -1,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 0,
    "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1746,9 +1751,9 @@
    "x": -8,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1757,7 +1762,7 @@
    "z": 0,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1775,7 +1780,7 @@
    "z": 0,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1784,7 +1789,7 @@
    "z": 0,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1793,44 +1798,43 @@
    "z": 0,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 0,
-   "reg": "OpenBlocks:elevator",
-   "meta": 10,
-   "role": "elevator",
-   "shape": "cube",
-   "dye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)"
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
+   "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1839,7 +1843,7 @@
    "z": 0,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1848,16 +1852,16 @@
    "z": 0,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
@@ -1866,7 +1870,7 @@
    "z": 0,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1882,18 +1886,18 @@
    "x": 7,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 8,
    "y": 0,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1945,27 +1949,36 @@
    "x": -7,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -6,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
    "meta": 0,
-   "role": "floorChecker",
-   "shape": "cube"
+   "role": "underfloorTrapdoor",
+   "shape": "flat",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Botania:livingwood",
+    "meta": 1
+   },
+   "facing": {
+    "dx": 1,
+    "dz": 0
+   }
   },
   {
    "x": -5,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -1974,7 +1987,7 @@
    "z": 1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -1983,25 +1996,25 @@
    "z": 1,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2010,7 +2023,7 @@
    "z": 1,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2019,7 +2032,7 @@
    "z": 1,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2028,16 +2041,16 @@
    "z": 1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "role": "centreDisc",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2046,7 +2059,7 @@
    "z": 1,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2055,16 +2068,16 @@
    "z": 1,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 0,
    "z": 1,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2072,8 +2085,8 @@
    "y": 0,
    "z": 1,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2125,9 +2138,9 @@
    "x": -7,
    "y": 0,
    "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2136,7 +2149,7 @@
    "z": 2,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2145,7 +2158,7 @@
    "z": 2,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2154,16 +2167,16 @@
    "z": 2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": 2,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2171,8 +2184,8 @@
    "y": 0,
    "z": 2,
    "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "centre disc carving: glimmer diagonal tip (full block)",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2181,25 +2194,25 @@
    "z": 2,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "centre disc carving: 2x2 checker module dark (continuity with outer checker)",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 2,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 2,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2207,8 +2220,8 @@
    "y": 0,
    "z": 2,
    "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "centre disc carving: glimmer diagonal tip (full block)",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2217,7 +2230,7 @@
    "z": 2,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2226,16 +2239,16 @@
    "z": 2,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": 2,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2244,16 +2257,16 @@
    "z": 2,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 0,
    "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2316,7 +2329,7 @@
    "z": 3,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2325,7 +2338,7 @@
    "z": 3,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2334,7 +2347,7 @@
    "z": 3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2343,7 +2356,7 @@
    "z": 3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2352,7 +2365,7 @@
    "z": 3,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2361,25 +2374,25 @@
    "z": 3,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 3,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "centre disc carving: 2x2 checker module pale",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 0,
    "z": 3,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2388,7 +2401,7 @@
    "z": 3,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2397,7 +2410,7 @@
    "z": 3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2406,16 +2419,16 @@
    "z": 3,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 0,
    "z": 3,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2424,7 +2437,7 @@
    "z": 3,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2485,18 +2498,18 @@
    "x": -6,
    "y": 0,
    "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -5,
    "y": 0,
    "z": 4,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2504,8 +2517,8 @@
    "y": 0,
    "z": 4,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2514,7 +2527,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2523,7 +2536,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2532,7 +2545,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2541,7 +2554,7 @@
    "z": 4,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2550,7 +2563,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2559,7 +2572,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2568,7 +2581,7 @@
    "z": 4,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2576,8 +2589,8 @@
    "y": 0,
    "z": 4,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2585,17 +2598,17 @@
    "y": 0,
    "z": 4,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 6,
    "y": 0,
    "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2674,9 +2687,9 @@
    "x": -4,
    "y": 0,
    "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "floorInsetLight",
    "shape": "cube"
   },
   {
@@ -2685,25 +2698,25 @@
    "z": 5,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -2,
    "y": 0,
    "z": 5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2712,7 +2725,7 @@
    "z": 5,
    "reg": "Botania:livingrock",
    "meta": 0,
-   "role": "floorChecker",
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2721,25 +2734,25 @@
    "z": 5,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 3,
    "y": 0,
    "z": 5,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2747,8 +2760,8 @@
    "y": 0,
    "z": 5,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2845,18 +2858,18 @@
    "x": -4,
    "y": 0,
    "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -3,
    "y": 0,
    "z": 6,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2865,7 +2878,7 @@
    "z": 6,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2873,8 +2886,8 @@
    "y": 0,
    "z": 6,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2890,9 +2903,9 @@
    "x": 1,
    "y": 0,
    "z": 6,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -2901,7 +2914,7 @@
    "z": 6,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -2910,16 +2923,16 @@
    "z": 6,
    "reg": "Botania:livingwood",
    "meta": 1,
-   "role": "floorChecker",
+   "role": "floor",
    "shape": "cube"
   },
   {
    "x": 4,
    "y": 0,
    "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -3043,27 +3056,27 @@
    "x": -2,
    "y": 0,
    "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": -1,
    "y": 0,
    "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 0,
    "y": 0,
    "z": 7,
-   "reg": "Botania:livingrock",
-   "meta": 0,
-   "role": "floorChecker",
+   "reg": "Botania:livingwood",
+   "meta": 1,
+   "role": "floor",
    "shape": "cube"
   },
   {
@@ -3071,17 +3084,17 @@
    "y": 0,
    "z": 7,
    "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "meta": 5,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 0,
    "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -3214,9 +3227,9 @@
    "x": 0,
    "y": 0,
    "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "floorChecker",
+   "reg": "Botania:livingrock",
+   "meta": 0,
+   "role": "floorAccent",
    "shape": "cube"
   },
   {
@@ -4129,6 +4142,33 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 1,
    "z": -4,
@@ -4180,6 +4220,42 @@
    "reg": "Botania:livingrock",
    "meta": 0,
    "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -3,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -3,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -3,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)",
    "shape": "cube"
   },
   {
@@ -4264,6 +4340,42 @@
    "shape": "cube"
   },
   {
+   "x": -5,
+   "y": 1,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -2,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -2,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -2,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 1,
    "z": -2,
@@ -4315,6 +4427,42 @@
    "reg": "Botania:livingrock",
    "meta": 0,
    "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)",
    "shape": "cube"
   },
   {
@@ -5785,6 +5933,24 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroBed03 underplanting shrub: greatwood leaves y2 on bed soil",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroBed03 underplanting shrub: greatwood leaves y2 on bed soil",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 2,
    "z": -3,
@@ -5857,6 +6023,24 @@
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroBed03 underplanting shrub: greatwood leaves y2 on bed soil",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "heroTree03 root buttress: greatwood log flare y2 on bed soil, west of trunk",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 2,
    "z": -2,
@@ -5899,6 +6083,24 @@
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallBrickY2",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "heroTree03 root buttress: greatwood log flare y2 on bed soil, west of trunk",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 trunk: silverwood sapling trunk y2-4 at (-2,-1), d=4.12 from elevator disc centre (+2,-2), clear of tunnel spoke",
    "shape": "cube"
   },
   {
@@ -7513,6 +7715,15 @@
    "shape": "cube"
   },
   {
+   "x": -2,
+   "y": 3,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 trunk: silverwood sapling trunk y2-4 at (-2,-1), d=4.12 from elevator disc centre (+2,-2), clear of tunnel spoke",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 3,
    "z": -1,
@@ -8917,6 +9128,33 @@
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 4,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C1 NWdiag: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroTree03 canopy underside: greatwood leaves y4 darker lobe/droop below y5 top",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroTree03 canopy underside: greatwood leaves y4 darker lobe/droop below y5 top",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 4,
    "z": -4,
@@ -8971,6 +9209,42 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C7 NE: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 4,
    "z": -3,
@@ -9025,6 +9299,42 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroTree03 canopy underside: greatwood leaves y4 darker lobe/droop below y5 top",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)",
+   "shape": "cube"
+  },
+  {
    "x": 8,
    "y": 4,
    "z": -2,
@@ -9067,6 +9377,51 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroTree03 canopy underside: greatwood leaves y4 darker lobe/droop below y5 top",
+   "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 trunk: silverwood sapling trunk y2-4 at (-2,-1), d=4.12 from elevator disc centre (+2,-2), clear of tunnel spoke",
    "shape": "cube"
   },
   {
@@ -9121,6 +9476,15 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "role": "wallUpper",
+   "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C6 E: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -9340,6 +9704,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 4,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C3 SWfar: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 4,
    "z": 4,
@@ -9412,6 +9785,15 @@
    "shape": "cube"
   },
   {
+   "x": 4,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C5 SE: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band",
+   "shape": "cube"
+  },
+  {
    "x": 6,
    "y": 4,
    "z": 5,
@@ -9481,6 +9863,24 @@
    "reg": "EnderIO:blockFusedQuartz",
    "meta": 1,
    "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C4 S: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band",
+   "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C4 S: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -10222,15 +10622,6 @@
    "shape": "cube"
   },
   {
-   "x": 0,
-   "y": 5,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 5,
    "z": -8,
@@ -10321,51 +10712,6 @@
    "shape": "cube"
   },
   {
-   "x": -2,
-   "y": 5,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
    "x": 3,
    "y": 5,
    "z": -7,
@@ -10447,78 +10793,6 @@
    "shape": "cube"
   },
   {
-   "x": -4,
-   "y": 5,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": -6,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
    "x": 5,
    "y": 5,
    "z": -6,
@@ -10587,7 +10861,7 @@
    "z": -5,
    "reg": "Botania:livingwood",
    "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
+   "role": "canopyCluster03 C1 NWdiag: clustered leaf lobe glimmer accent y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -10596,16 +10870,7 @@
    "z": -5,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
+   "role": "canopyCluster03 C1 NWdiag: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -10663,39 +10928,30 @@
    "shape": "cube"
   },
   {
-   "x": -6,
+   "x": -4,
    "y": 5,
    "z": -4,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "canopyCluster03 C1 NWdiag: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
-   "x": -5,
+   "x": -3,
    "y": 5,
    "z": -4,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
    "shape": "cube"
   },
   {
-   "x": 5,
+   "x": -2,
    "y": 5,
    "z": -4,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
    "shape": "cube"
   },
   {
@@ -10753,12 +11009,48 @@
    "shape": "cube"
   },
   {
-   "x": -6,
+   "x": -4,
    "y": 5,
    "z": -3,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
+   "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
+   "shape": "cube"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C7 NE: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -10767,7 +11059,7 @@
    "z": -3,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "canopyCluster03 C7 NE: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -10825,39 +11117,30 @@
    "shape": "cube"
   },
   {
-   "x": -7,
-   "y": 5,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 5,
    "z": -2,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
-   "x": 6,
+   "x": -4,
    "y": 5,
    "z": -2,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
    "shape": "cube"
   },
   {
-   "x": 7,
+   "x": -2,
    "y": 5,
    "z": -2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "heroTree03 canopy glimmer cluster: livingwood5 berry cell in crown lobe y5 (replaces leaf at (-2,-2)y5)",
    "shape": "cube"
   },
   {
@@ -10909,9 +11192,9 @@
    "x": -7,
    "y": 5,
    "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -10920,25 +11203,34 @@
    "z": -1,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
-   "x": 6,
+   "x": -4,
    "y": 5,
    "z": -1,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
    "shape": "cube"
   },
   {
-   "x": 7,
+   "x": -3,
    "y": 5,
    "z": -1,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
+   "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)",
    "shape": "cube"
   },
   {
@@ -10987,57 +11279,21 @@
    "shape": "cube"
   },
   {
-   "x": -8,
-   "y": 5,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
-   "shape": "cube"
-  },
-  {
    "x": 6,
    "y": 5,
    "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C6 E: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
    "x": 7,
    "y": 5,
    "z": 0,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "canopyCluster03 C6 E: clustered leaf lobe glimmer accent y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -11095,24 +11351,6 @@
    "shape": "cube"
   },
   {
-   "x": 6,
-   "y": 5,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
-   "shape": "cube"
-  },
-  {
    "x": 8,
    "y": 5,
    "z": 1,
@@ -11167,24 +11405,6 @@
    "shape": "cube"
   },
   {
-   "x": 6,
-   "y": 5,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
    "x": 8,
    "y": 5,
    "z": 2,
@@ -11244,16 +11464,7 @@
    "z": 3,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
+   "role": "canopyCluster03 C3 SWfar: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -11316,16 +11527,7 @@
    "z": 4,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
+   "role": "canopyCluster03 C3 SWfar: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -11383,39 +11585,21 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
    "x": 4,
    "y": 5,
    "z": 5,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "canopyCluster03 C5 SE: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
    "x": 5,
    "y": 5,
    "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C5 SE: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -11482,84 +11666,21 @@
    "shape": "cube"
   },
   {
-   "x": -4,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 5,
    "z": 6,
    "reg": "Thaumcraft:blockMagicalLeaves",
    "meta": 1,
-   "role": "hangingRing",
+   "role": "canopyCluster03 C4 S: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
    "x": 2,
    "y": 5,
    "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "canopyCluster03 C4 S: clustered leaf lobe glimmer accent y5 replacing solid hangingRing fringe band",
    "shape": "cube"
   },
   {
@@ -11641,51 +11762,6 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 5,
-   "role": "y5 leaves-fringe star (full block, current hangingRingStar footprint retained)",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
    "shape": "cube"
   },
   {
@@ -11794,15 +11870,6 @@
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "role": "hangingRing",
    "shape": "cube"
   },
   {
@@ -17205,166 +17272,6 @@
    }
   },
   {
-   "x": 2,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "centre floor inlay: raised silverwood-log tile on cardinal r2 cell (top face, 2/8 proud)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "centre floor inlay: raised silverwood-log tile on cardinal r2 cell (top face, 2/8 proud)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "centre floor inlay: raised silverwood-log tile on cardinal r2 cell (top face, 2/8 proud)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 7,
-   "role": "centre floor inlay: raised silverwood-log tile on cardinal r2 cell (top face, 2/8 proud)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "centre floor inlay: thaumium diamond point on inner diagonal (top face, 1/8 proud)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "centre floor inlay: thaumium diamond point on inner diagonal (top face, 1/8 proud)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "centre floor inlay: thaumium diamond point on inner diagonal (top face, 1/8 proud)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -1,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "role": "centre floor inlay: thaumium diamond point on inner diagonal (top face, 1/8 proud)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 1,
-      "reg": "Thaumcraft:blockCosmeticSolid",
-      "meta": 4
-     }
-    ]
-   }
-  },
-  {
    "x": 8,
    "y": 2,
    "z": -1,
@@ -18752,54 +18659,6 @@
   {
    "x": -3,
    "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "floor branch vein carved (case D, layered carving: silverwood slab+fills, greatwood seam)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 0,
    "z": 2,
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
@@ -18841,54 +18700,6 @@
       "idx": 1,
       "reg": "Thaumcraft:blockWoodenDevice",
       "meta": 7
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "floor branch vein carved (case D, layered carving: silverwood slab+fills, greatwood seam)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
      }
     ]
    }
@@ -19232,54 +19043,6 @@
   {
    "x": 1,
    "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "floor branch vein carved (case D, layered carving: silverwood slab+fills, greatwood seam)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 0,
    "z": 4,
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
@@ -19362,102 +19125,6 @@
       "idx": 3,
       "reg": "Thaumcraft:blockWoodenDevice",
       "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
      },
      {
       "kind": "corner",
@@ -19655,54 +19322,6 @@
    }
   },
   {
-   "x": 3,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     }
-    ]
-   }
-  },
-  {
    "x": 4,
    "y": 0,
    "z": -6,
@@ -19732,54 +19351,6 @@
       "idx": 5,
       "reg": "Thaumcraft:blockWoodenDevice",
       "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
      },
      {
       "kind": "corner",
@@ -19842,54 +19413,6 @@
       "idx": 1,
       "reg": "Thaumcraft:blockWoodenDevice",
       "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 7,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 5,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 3,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
      }
     ]
    }
@@ -21145,54 +20668,6 @@
   {
    "x": 1,
    "y": 6,
-   "z": -3,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 6,
    "z": 4,
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 6,
@@ -21275,102 +20750,6 @@
       "idx": 2,
       "reg": "Thaumcraft:blockWoodenDevice",
       "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -4,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
      },
      {
       "kind": "corner",
@@ -21575,54 +20954,6 @@
    }
   },
   {
-   "x": 3,
-   "y": 6,
-   "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     }
-    ]
-   }
-  },
-  {
    "x": 4,
    "y": 6,
    "z": -6,
@@ -21652,54 +20983,6 @@
       "idx": 4,
       "reg": "Thaumcraft:blockWoodenDevice",
       "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 6,
-   "z": 0,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
      },
      {
       "kind": "corner",
@@ -21762,54 +21045,6 @@
       "idx": 0,
       "reg": "Thaumcraft:blockWoodenDevice",
       "meta": 6
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": -2,
-   "reg": "Thaumcraft:blockWoodenDevice",
-   "meta": 6,
-   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 6,
-      "idx": 1,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 6,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 4,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 2,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 6
-     },
-     {
-      "kind": "corner",
-      "size": 4,
-      "idx": 0,
-      "reg": "Thaumcraft:blockWoodenDevice",
-      "meta": 7
      }
     ]
    }
@@ -22050,6 +21285,497 @@
       "idx": 0,
       "reg": "Thaumcraft:blockWoodenDevice",
       "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "heroTree03 root flare relief: greatwood corner knobs (mask51 bottom corners) on soil at trunk base",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Thaumcraft:blockMagicalLog",
+      "meta": 0
+     },
+     {
+      "reg": "Thaumcraft:blockMagicalLog",
+      "meta": 0
+     },
+     null,
+     null,
+     {
+      "reg": "Thaumcraft:blockMagicalLog",
+      "meta": 0
+     },
+     {
+      "reg": "Thaumcraft:blockMagicalLog",
+      "meta": 0
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "heroTree03 root flare relief: greatwood corner knobs (mask51 bottom corners) on soil at trunk base",
+   "part": {
+    "type": "corners",
+    "corners": [
+     {
+      "reg": "Thaumcraft:blockMagicalLog",
+      "meta": 0
+     },
+     {
+      "reg": "Thaumcraft:blockMagicalLog",
+      "meta": 0
+     },
+     null,
+     null,
+     {
+      "reg": "Thaumcraft:blockMagicalLog",
+      "meta": 0
+     },
+     {
+      "reg": "Thaumcraft:blockMagicalLog",
+      "meta": 0
+     },
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "heroBed03 glimmer petal: livingwood5 face0 size1-of-8 plate on bed soil",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 0,
+      "reg": "Botania:livingwood",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "heroBed03 glimmer petal: livingwood5 face0 size1-of-8 plate on bed soil",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 0,
+      "reg": "Botania:livingwood",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -1,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "heroTree03 hanging lantern: bronze vertical edge cage (size3) + bottom lamp face (LampOfGrowth size2) + top bronze cap, hung under branch tip y4",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 2,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockMetalDevice",
+      "meta": 8
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -3,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "heroTree03 hanging lantern: bronze vertical edge cage (size3) + bottom lamp face (LampOfGrowth size2) + top bronze cap, hung under branch tip y4",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 2,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockMetalDevice",
+      "meta": 8
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -2,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "heroTree03 hanging lantern: bronze vertical edge cage (size3) + bottom lamp face (LampOfGrowth size2) + top bronze cap, hung under branch tip y4",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 2,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockMetalDevice",
+      "meta": 8
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -5,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 5,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 4,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -3,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
      }
     ]
    }

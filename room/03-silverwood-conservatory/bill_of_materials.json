@@ -1,14 +1,14 @@
 {
  "room": "03-silverwood-conservatory",
- "totalBlocks": 1888,
- "microblockParts": 124,
+ "totalBlocks": 1894,
+ "microblockParts": 120,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
    "display": "Greatwood Log",
-   "count": 787,
+   "count": 789,
    "stacks": 13
   },
   {
@@ -24,7 +24,7 @@
    "meta": 0,
    "material": null,
    "display": "Livingrock",
-   "count": 167,
+   "count": 164,
    "stacks": 3
   },
   {
@@ -44,19 +44,19 @@
    "stacks": 2
   },
   {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "material": null,
+   "display": "Silverwood Log",
+   "count": 81,
+   "stacks": 2
+  },
+  {
    "reg": "Botania:livingwood",
    "meta": 1,
    "material": null,
    "display": "Livingwood Planks",
-   "count": 87,
-   "stacks": 2
-  },
-  {
-   "reg": "ForgeMicroblock:Thaumcraft_blockWoodenDevice",
-   "meta": 6,
-   "material": "microblock cover x2/8 material Thaumcraft:blockWoodenDevice@6",
-   "display": "ForgeMicroblock:Thaumcraft_blockWoodenDevice",
-   "count": 83,
+   "count": 72,
    "stacks": 2
   },
   {
@@ -68,20 +68,12 @@
    "stacks": 2
   },
   {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "material": null,
-   "display": "Silverwood Log",
-   "count": 71,
+   "reg": "ForgeMicroblock:Thaumcraft_blockWoodenDevice",
+   "meta": 6,
+   "material": "microblock cover x2/8 material Thaumcraft:blockWoodenDevice@6",
+   "display": "ForgeMicroblock:Thaumcraft_blockWoodenDevice",
+   "count": 69,
    "stacks": 2
-  },
-  {
-   "reg": "Thaumcraft:blockMagicalLeaves",
-   "meta": 1,
-   "material": null,
-   "display": "Silverwood Leaves",
-   "count": 59,
-   "stacks": 1
   },
   {
    "reg": "Botania:livingwood",
@@ -104,7 +96,7 @@
    "meta": 7,
    "material": "microblock cover x2/8 material Thaumcraft:blockWoodenDevice@7",
    "display": "ForgeMicroblock:Thaumcraft_blockWoodenDevice",
-   "count": 31,
+   "count": 33,
    "stacks": 1
   },
   {
@@ -112,7 +104,15 @@
    "meta": 5,
    "material": null,
    "display": "Glimmering Livingwood",
-   "count": 21,
+   "count": 31,
+   "stacks": 1
+  },
+  {
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "material": null,
+   "display": "Silverwood Leaves",
+   "count": 28,
    "stacks": 1
   },
   {
@@ -120,7 +120,23 @@
    "meta": 2,
    "material": null,
    "display": "Mossy Livingrock Brick",
-   "count": 11,
+   "count": 17,
+   "stacks": 1
+  },
+  {
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "material": null,
+   "display": "Greatwood Leaves",
+   "count": 17,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "material": null,
+   "display": "Dirt",
+   "count": 14,
    "stacks": 1
   },
   {
@@ -132,11 +148,19 @@
    "stacks": 1
   },
   {
+   "reg": "ForgeMicroblock:Forestry_resourceStorage",
+   "meta": 3,
+   "material": "microblock cover x2/8 material Forestry:resourceStorage@3",
+   "display": "ForgeMicroblock:Forestry_resourceStorage",
+   "count": 8,
+   "stacks": 1
+  },
+  {
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 8,
    "material": null,
    "display": "Lamp of Growth",
-   "count": 6,
+   "count": 7,
    "stacks": 1
   },
   {
@@ -148,27 +172,11 @@
    "stacks": 1
   },
   {
-   "reg": "minecraft:dirt",
-   "meta": 0,
-   "material": null,
-   "display": "Dirt",
-   "count": 5,
-   "stacks": 1
-  },
-  {
    "reg": "chisel:silverwood_planks",
    "meta": 5,
    "material": null,
    "display": "Silverwood Wood Planks",
    "count": 5,
-   "stacks": 1
-  },
-  {
-   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "meta": 4,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4",
-   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "count": 4,
    "stacks": 1
   },
   {
@@ -204,6 +212,22 @@
    "stacks": 1
   },
   {
+   "reg": "ForgeMicroblock:Thaumcraft_blockMagicalLog",
+   "meta": 0,
+   "material": "microblock cover x2/8 material Thaumcraft:blockMagicalLog@0",
+   "display": "ForgeMicroblock:Thaumcraft_blockMagicalLog",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:Botania_livingwood",
+   "meta": 5,
+   "material": "microblock cover x2/8 material Botania:livingwood@5",
+   "display": "ForgeMicroblock:Botania_livingwood",
+   "count": 2,
+   "stacks": 1
+  },
+  {
    "reg": "OpenBlocks:elevator",
    "meta": 10,
    "material": null,
@@ -212,10 +236,10 @@
    "stacks": 1
   },
   {
-   "reg": "Thaumcraft:blockMagicalLeaves",
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
    "meta": 0,
-   "material": null,
-   "display": "Greatwood Leaves",
+   "material": "underfloorTrapdoor copies Botania:livingwood@1",
+   "display": "Carpenter's Hatch",
    "count": 1,
    "stacks": 1
   }

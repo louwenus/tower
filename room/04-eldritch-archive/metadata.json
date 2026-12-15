@@ -214,9 +214,105 @@
    "display": "Arcane Lamp",
    "shape": "cube",
    "texture": "thaumcraft:lamp_side"
+  },
+  "arcaneLamp": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "display": "Arcane Lamp",
+   "shape": "cube",
+   "texture": "thaumcraft:lamp_side"
+  },
+  "greatwoodPlanks": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "display": "Greatwood Planks",
+   "shape": "cube",
+   "texture": "thaumcraft:planks_greatwood"
+  },
+  "candle": {
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "display": "White Tallow Candle",
+   "shape": "slab",
+   "texture": "thaumcraft:candle"
+  },
+  "voidMetal": {
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "display": "Void Metal Block",
+   "shape": "cube",
+   "texture": "thaumicbases:voidblock"
+  },
+  "thaumium": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "display": "Thaumium Block",
+   "shape": "cube",
+   "texture": "thaumcraft:thaumiumblock"
+  },
+  "spineDark1": {
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "display": "Black Terracotta",
+   "shape": "cube",
+   "texture": "chisel:hardenedclay/black/cracked"
+  },
+  "spineDark2": {
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "display": "Obsidian",
+   "shape": "cube",
+   "texture": "chisel:obsidian/growth"
+  },
+  "spineDark3": {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "display": "Black Granite Cobblestone",
+   "shape": "cube",
+   "texture": "gregtech:iconsets/GRANITE_BLACK_COBBLE"
+  },
+  "spineDark4": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "display": "Ancient Rock",
+   "shape": "cube",
+   "texture": "thaumcraft:er_1"
   }
  },
- "lighting": [],
+ "lighting": [
+  {
+   "type": "sconce",
+   "mat": "arcaneLamp",
+   "y": 3,
+   "relAnglesDeg": [
+    122,
+    158,
+    320
+   ],
+   "description": "Arcane-lamp sconces replacing RG2 wall cells at y3: 122/158 flank the tunnel140 mouth (fixes lampless tunnel quadrant), 320 crowns the focal wall opposite the tunnel (pit door is at 340, 20deg clear). Builder skips claimed/opening cells."
+  },
+  {
+   "type": "sconce",
+   "mat": "arcaneLamp",
+   "y": 4,
+   "relAnglesDeg": [
+    232,
+    42
+   ],
+   "description": "Cornice-row arcane lamps over the NW ensorcelled centrepiece (232deg) and SE bay (42deg), reinforcing the existing hidden y4 MetalDevice lamps behind the cornice; cells at y4 are cornice/cheek cells, shelves are y1-3 so no book cell is replaced."
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "lightAccent",
+   "radius": 5,
+   "relAnglesDeg": [
+    140,
+    225,
+    320
+   ],
+   "description": "Water-crystal ceiling insets (lum8) at r5: over tunnel threshold (140), over the reading alcove on the 225 diagonal, and over the 320 focal wall. Ambient/accent layer against the dark ceiling; y6 so disc y1-5 unaffected."
+  }
+ ],
  "patterns": {
   "floor": {
    "mode": "field",
@@ -290,7 +386,7 @@
  "lightingAudit": {
   "minLightAnyAir": 0,
   "minLightSpawnable": 0,
-  "spawnableDarkCells": 179,
+  "spawnableDarkCells": 170,
   "darkSample": [
    [
     -2,
@@ -323,22 +419,16 @@
     5
    ],
    [
-    -4,
-    1,
-    -6,
-    2
-   ],
-   [
     -3,
     1,
     -6,
-    3
+    7
    ],
    [
     -2,
     1,
     -6,
-    4
+    6
    ],
    [
     -1,
@@ -363,6 +453,12 @@
     1,
     -6,
     4
+   ],
+   [
+    3,
+    1,
+    -6,
+    3
    ]
   ],
   "chandelier": {
@@ -406,8 +502,8 @@
   ]
  },
  "counts": {
-  "blocks": 1780,
-  "microblockParts": 22,
+  "blocks": 1788,
+  "microblockParts": 53,
   "gtPipes": 0,
   "openings": [
    {

@@ -1,7 +1,7 @@
 {
  "room": "13-mv-grid",
- "totalBlocks": 1836,
- "microblockParts": 30,
+ "totalBlocks": 1819,
+ "microblockParts": 68,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
@@ -16,7 +16,7 @@
    "meta": 5,
    "material": null,
    "display": "Polished Basalt",
-   "count": 419,
+   "count": 413,
    "stacks": 7
   },
   {
@@ -24,7 +24,7 @@
    "meta": 0,
    "material": null,
    "display": "Solid Steel Machine Casing",
-   "count": 234,
+   "count": 214,
    "stacks": 4
   },
   {
@@ -40,8 +40,8 @@
    "meta": 1,
    "material": null,
    "display": "Chiseled Quartz Block",
-   "count": 65,
-   "stacks": 2
+   "count": 61,
+   "stacks": 1
   },
   {
    "reg": "gregtech:gt.blockmetal6",
@@ -76,6 +76,14 @@
    "stacks": 1
   },
   {
+   "reg": "ForgeMicroblock:gregtech_gt.blockmetal6",
+   "meta": 13,
+   "material": "microblock cover x2/8 material gregtech:gt.blockmetal6@13",
+   "display": "ForgeMicroblock:gregtech_gt.blockmetal6",
+   "count": 24,
+   "stacks": 1
+  },
+  {
    "reg": "gregtech:gt.blockcasings2",
    "meta": 3,
    "material": null,
@@ -92,10 +100,10 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:gregtech_gt.blockmetal6",
-   "meta": 13,
-   "material": "microblock cover x2/8 material gregtech:gt.blockmetal6@13",
-   "display": "ForgeMicroblock:gregtech_gt.blockmetal6",
+   "reg": "ForgeMicroblock:gregtech_gt.blockcasings2",
+   "meta": 0,
+   "material": "microblock cover x2/8 material gregtech:gt.blockcasings2@0",
+   "display": "ForgeMicroblock:gregtech_gt.blockcasings2",
    "count": 18,
    "stacks": 1
   },
@@ -104,7 +112,15 @@
    "meta": 3,
    "material": null,
    "display": "HV Machine Casing",
-   "count": 16,
+   "count": 14,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:gregtech_gt.blockcasings2",
+   "meta": 6,
+   "material": "microblock cover x2/8 material gregtech:gt.blockcasings2@6",
+   "display": "ForgeMicroblock:gregtech_gt.blockcasings2",
+   "count": 14,
    "stacks": 1
   },
   {
@@ -137,6 +153,22 @@
    "material": "microblock cover x2/8 material etfuturum:smooth_quartz@0",
    "display": "ForgeMicroblock:etfuturum_smooth_quartz",
    "count": 12,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "material": null,
+   "display": "Glowstone",
+   "count": 9,
+   "stacks": 1
+  },
+  {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "material": null,
+   "display": "Arcane Lamp",
+   "count": 6,
    "stacks": 1
   },
   {

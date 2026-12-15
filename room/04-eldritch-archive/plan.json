@@ -5,6 +5,10 @@
   "origin": "elevator cell (0,0,0); y=0 floor surface block layer; y1..y5 room air; y6 ceiling; y-1..-2 plenum below",
   "angles": "relative to stair tunnel mouth (rel 0 deg = tunnel, generator-fixed); atan2(z,x): 0=+X, 90=+Z",
   "trunkRadius": 11,
+  "elevatorOffset": {
+   "dx": 0,
+   "dz": 0
+  },
   "floorToFloor": 9,
   "ringMap": "RG0 bark, RG1 cable cavity, RG2 inner wall, RG>=3 interior"
  },
@@ -1336,10 +1340,19 @@
    "x": 6,
    "y": 0,
    "z": -2,
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 11,
-   "role": "floorOuterRing",
-   "shape": "cube"
+   "reg": "CarpentersBlocks:blockCarpentersHatch",
+   "meta": 0,
+   "role": "underfloorTrapdoor",
+   "shape": "flat",
+   "textureViaMaterial": true,
+   "material": {
+    "reg": "Thaumcraft:blockCosmeticSolid",
+    "meta": 11
+   },
+   "facing": {
+    "dx": -1,
+    "dz": 0
+   }
   },
   {
    "x": 7,
@@ -3863,6 +3876,15 @@
    "shape": "cube"
   },
   {
+   "x": -5,
+   "y": 1,
+   "z": -4,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "crystal uplight beside catalogue table (accent pool on alcove diagonal)",
+   "shape": "cube"
+  },
+  {
    "x": 7,
    "y": 1,
    "z": -4,
@@ -3914,6 +3936,15 @@
    "reg": "Natura:Natura.bookshelf",
    "meta": 11,
    "role": "bookshelfBay",
+   "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "focal lectern plinth (225 diagonal alcove, r4.2 outside disc)",
    "shape": "cube"
   },
   {
@@ -5357,6 +5388,15 @@
    "shape": "cube"
   },
   {
+   "x": -4,
+   "y": 2,
+   "z": -5,
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "role": "candle cluster on catalogue table (task light, lum10)",
+   "shape": "slab"
+  },
+  {
    "x": 6,
    "y": 2,
    "z": -5,
@@ -5409,6 +5449,15 @@
    "meta": 11,
    "role": "bookshelfBay",
    "shape": "cube"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "role": "candle cluster on catalogue table (task light, lum10)",
+   "shape": "slab"
   },
   {
    "x": 7,
@@ -7772,18 +7821,18 @@
    "x": 0,
    "y": 3,
    "z": 9,
-   "reg": "chisel:obsidian",
-   "meta": 7,
-   "role": "sealedBacking: full opaque block behind shutter at RG2 outer (0,9) y3 - blocks daylight shaft (precedence over window punch)",
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG2 layer (opaque backing removed) - daylight leak",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 3,
    "z": 9,
-   "reg": "chisel:hardened_clay_black",
+   "reg": "minecraft:stained_glass",
    "meta": 10,
-   "role": "sealedBacking: full opaque block at (1,9) y3 (83deg radial) - blocks daylight shaft",
+   "role": "windowGlass unsealed slit RG2 layer (opaque backing removed) - daylight leak",
    "shape": "cube"
   },
   {
@@ -7847,6 +7896,24 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG1 cavity layer - daylight leak",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG1 cavity layer - daylight leak",
    "shape": "cube"
   },
   {
@@ -9311,18 +9378,18 @@
    "x": 0,
    "y": 4,
    "z": 9,
-   "reg": "chisel:hempcrete",
+   "reg": "minecraft:stained_glass",
    "meta": 10,
-   "role": "sealedBacking + cornice: full block at (0,9) y4 behind shutter, DO NOT punch for window",
+   "role": "windowGlass unsealed slit RG2 layer (opaque backing removed) - daylight leak",
    "shape": "cube"
   },
   {
    "x": 1,
    "y": 4,
    "z": 9,
-   "reg": "chisel:hempcrete",
+   "reg": "minecraft:stained_glass",
    "meta": 10,
-   "role": "sealedBacking + cornice: full block at (1,9) y4 (83deg radial), DO NOT punch for window",
+   "role": "windowGlass unsealed slit RG2 layer (opaque backing removed) - daylight leak",
    "shape": "cube"
   },
   {
@@ -9386,6 +9453,24 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG1 cavity layer - daylight leak",
+   "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG1 cavity layer - daylight leak",
    "shape": "cube"
   },
   {
@@ -11831,9 +11916,9 @@
    "x": -4,
    "y": 6,
    "z": -4,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -12083,9 +12168,9 @@
    "x": 4,
    "y": 6,
    "z": -3,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -13145,9 +13230,9 @@
    "x": -4,
    "y": 6,
    "z": 3,
-   "reg": "minecraft:obsidian",
-   "meta": 0,
-   "role": "ceiling",
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "light",
    "shape": "cube"
   },
   {
@@ -16156,46 +16241,6 @@
    }
   },
   {
-   "x": -7,
-   "y": 1,
-   "z": -2,
-   "reg": "chisel:hardened_clay_black",
-   "meta": 10,
-   "role": "pilaster base cover at interior cell of pilaster (-8,-2) y1 - cracked black terracotta ties pilaster to y3 relief band",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "chisel:hardened_clay_black",
-      "meta": 10
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -5,
-   "reg": "chisel:hardened_clay_black",
-   "meta": 10,
-   "role": "pilaster base cover at interior cell of pilaster (-6,-5) y1 - cracked black terracotta ties pilaster to y3 relief band",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "chisel:hardened_clay_black",
-      "meta": 10
-     }
-    ]
-   }
-  },
-  {
    "x": -3,
    "y": 1,
    "z": -6,
@@ -16216,146 +16261,6 @@
    }
   },
   {
-   "x": 2,
-   "y": 1,
-   "z": -7,
-   "reg": "chisel:hardened_clay_black",
-   "meta": 10,
-   "role": "pilaster base cover at interior cell of pilaster (2,-8) y1 - cracked black terracotta ties pilaster to y3 relief band",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "chisel:hardened_clay_black",
-      "meta": 10
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 3,
-   "reg": "chisel:obsidian",
-   "meta": 3,
-   "role": "pilaster capital cover at interior cell of pilaster (7,3) y3 - replaces TC@1 capital micro, chisel micro verified",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "chisel:obsidian",
-      "meta": 3
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 3,
-   "reg": "chisel:hardened_clay_black",
-   "meta": 10,
-   "role": "pilaster base cover at interior cell of pilaster (7,3) y1 - cracked black terracotta ties pilaster to y3 relief band",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 4,
-      "reg": "chisel:hardened_clay_black",
-      "meta": 10
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": 6,
-   "reg": "chisel:obsidian",
-   "meta": 3,
-   "role": "pilaster capital cover at interior cell of pilaster (4,7) y3 - replaces TC@1 capital micro, chisel micro verified",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 2,
-      "reg": "chisel:obsidian",
-      "meta": 3
-     }
-    ]
-   }
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 6,
-   "reg": "chisel:hardened_clay_black",
-   "meta": 10,
-   "role": "pilaster base cover at interior cell of pilaster (4,7) y1 - cracked black terracotta ties pilaster to y3 relief band",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 2,
-      "reg": "chisel:hardened_clay_black",
-      "meta": 10
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": -4,
-   "reg": "chisel:obsidian",
-   "meta": 12,
-   "role": "shelf shadow-line cover above NW Panel A: flat black line under cornice where niche light grazes",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 4,
-      "reg": "chisel:obsidian",
-      "meta": 12
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": -6,
-   "reg": "chisel:obsidian",
-   "meta": 12,
-   "role": "shelf shadow-line cover above NW Panel B ensorcelled: flat black line under cornice where niche light grazes",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 4,
-      "reg": "chisel:obsidian",
-      "meta": 12
-     }
-    ]
-   }
-  },
-  {
    "x": -1,
    "y": 3,
    "z": -7,
@@ -16369,26 +16274,6 @@
       "kind": "face",
       "size": 1,
       "idx": 2,
-      "reg": "chisel:obsidian",
-      "meta": 12
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": 5,
-   "reg": "chisel:obsidian",
-   "meta": 12,
-   "role": "shelf shadow-line cover above SE purpleheart bay: flat black line under cornice where niche light grazes",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "face",
-      "size": 1,
-      "idx": 5,
       "reg": "chisel:obsidian",
       "meta": 12
      }
@@ -16539,21 +16424,1106 @@
    }
   },
   {
-   "x": 0,
-   "y": 3,
-   "z": 8,
-   "reg": "chisel:hardened_clay_black",
-   "meta": 10,
-   "role": "SLIT SHUTTER panel just inside glass: 7/8-thick FMP face plate (max legal face size) on room-facing (north) face of RG2 inner cell (0,8) y3 - bookshelf-toned dark shutter, blocks exterior view; non-emissive, light-blocking delegated to backing block at (0,9)",
+   "x": -7,
+   "y": 1,
+   "z": -2,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
    "part": {
     "type": "parts",
     "parts": [
      {
       "kind": "face",
-      "size": 7,
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -2,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -2,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -4,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 12
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -4,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -3,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -4,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -3,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -3,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "floor tome stack (lower slab); floor tome stack (upper tome)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
       "idx": 2,
       "reg": "chisel:hardened_clay_black",
       "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "catalogue table leg; catalogue table top (1-block-high, human scale)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "catalogue table leg; catalogue table top (1-block-high, human scale)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -6,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -5,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "catalogue book stack on table (lower tome); catalogue book stack on table (upper tome corner); scroll tube rod on catalogue table",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 1,
+      "idx": 8,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 10,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floor tome stack (lower slab); floor tome stack (upper tome)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 12
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "reading stool leg; reading stool top",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "lectern open tome spread +x/+z corner; lectern open tome spread +x/-z corner; lectern top plate",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:hempcrete",
+      "meta": 10
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:hempcrete",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 12
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -7,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -7,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 10,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 12
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 12
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -8,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 10,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "slit window louver upright (replaces sealed shutter plate) - glass centre stays open",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
      }
     ]
    }
@@ -16562,58 +17532,493 @@
    "x": 0,
    "y": 4,
    "z": 8,
-   "reg": "chisel:hardened_clay_black",
-   "meta": 10,
-   "role": "SLIT SHUTTER panel (0,8) y4 - upper half of sealed slit, same construction",
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "slit window louver upright (replaces sealed shutter plate) - glass centre stays open",
    "part": {
     "type": "parts",
     "parts": [
      {
-      "kind": "face",
-      "size": 7,
+      "kind": "edge",
+      "size": 2,
       "idx": 2,
-      "reg": "chisel:hardened_clay_black",
-      "meta": 10
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
      }
     ]
    }
   },
   {
-   "x": 1,
+   "x": 2,
+   "y": 1,
+   "z": -7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
    "y": 3,
-   "z": 8,
-   "reg": "chisel:hardened_clay_black",
-   "meta": 10,
-   "role": "SLIT SHUTTER panel (1,8) y3 - 83deg radial companion cell, full-face north plate (idx2 = -z face, confirmed against existing sill micro (1,3,7) idx2)",
+   "z": -7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
    "part": {
     "type": "parts",
     "parts": [
      {
       "kind": "face",
-      "size": 7,
+      "size": 3,
       "idx": 2,
-      "reg": "chisel:hardened_clay_black",
-      "meta": 10
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
      }
     ]
    }
   },
   {
-   "x": 1,
-   "y": 4,
-   "z": 8,
-   "reg": "chisel:hardened_clay_black",
-   "meta": 10,
-   "role": "SLIT SHUTTER panel (1,8) y4 - upper half, same construction",
+   "x": 4,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
    "part": {
     "type": "parts",
     "parts": [
      {
       "kind": "face",
-      "size": 7,
-      "idx": 2,
+      "size": 2,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 12
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 6,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
       "reg": "chisel:hardened_clay_black",
       "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 12
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 5,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 12
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 4,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      }
     ]
    }

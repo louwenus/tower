@@ -212,7 +212,7 @@
     ]
    },
    {
-    "x": 9,
+    "x": 10,
     "y": 1,
     "z": -1,
     "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
@@ -227,13 +227,13 @@
      "dz": 0
     },
     "planCell": [
-     27,
+     28,
      2,
      17
     ]
    },
    {
-    "x": 9,
+    "x": 10,
     "y": 1,
     "z": 0,
     "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
@@ -248,13 +248,13 @@
      "dz": 0
     },
     "planCell": [
-     27,
+     28,
      2,
      18
     ]
    },
    {
-    "x": 9,
+    "x": 10,
     "y": 2,
     "z": -1,
     "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
@@ -269,13 +269,13 @@
      "dz": 0
     },
     "planCell": [
-     27,
+     28,
      3,
      17
     ]
    },
    {
-    "x": 9,
+    "x": 10,
     "y": 2,
     "z": 0,
     "reg": "CarpentersBlocks:blockCarpentersGarageDoor",
@@ -290,19 +290,19 @@
      "dz": 0
     },
     "planCell": [
-     27,
+     28,
      3,
      18
     ]
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 13,
+  "floorSkinCount": 8,
   "floorSkinSample": [
    {
     "x": -2,
     "y": 4,
-    "z": -7,
+    "z": -8,
     "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
@@ -314,14 +314,14 @@
      "against": [
       -3,
       4,
-      -7
+      -8
      ]
     }
    },
    {
     "x": 2,
     "y": 4,
-    "z": -7,
+    "z": -8,
     "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
@@ -333,14 +333,14 @@
      "against": [
       3,
       4,
-      -7
+      -8
      ]
     }
    },
    {
     "x": -4,
     "y": 4,
-    "z": -6,
+    "z": -7,
     "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
@@ -352,14 +352,14 @@
      "against": [
       -5,
       4,
-      -6
+      -7
      ]
     }
    },
    {
     "x": 4,
     "y": 4,
-    "z": -6,
+    "z": -7,
     "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
@@ -371,14 +371,14 @@
      "against": [
       5,
       4,
-      -6
+      -7
      ]
     }
    },
    {
     "x": -4,
     "y": 4,
-    "z": 6,
+    "z": 7,
     "material": "chisel:bronzeblock@5",
     "part": {
      "type": "cover",
@@ -390,13 +390,13 @@
      "against": [
       -4,
       4,
-      7
+      8
      ]
     }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 70,
+  "microExportedAsCorners": 147,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

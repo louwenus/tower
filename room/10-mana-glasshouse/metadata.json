@@ -35,7 +35,7 @@
  },
  "underfloorTrapdoor": {
   "relAngleDeg": 320,
-  "radius": 6,
+  "radius": 5,
   "material": "trapdoorMaterial"
  },
  "bark": {
@@ -267,22 +267,25 @@
    "texture": "thaumcraft:thaumiumblock"
   }
  },
- "lighting": [],
+ "lighting": [
+  {
+   "type": "sconce",
+   "mat": "lightAccent",
+   "relAnglesDeg": [
+    72,
+    110
+   ],
+   "y": 3
+  }
+ ],
  "patterns": {
   "floor": {
    "mode": "field",
    "field": "floor"
   },
   "ceiling": {
-   "mode": "ringsWithStars",
-   "field": "ceiling",
-   "accent": "ceilingAccent",
-   "accentRadii": [
-    [
-     5.51,
-     6.5
-    ]
-   ]
+   "mode": "field",
+   "field": "ceiling"
   },
   "wall": {
    "lower": "floorAccent",
@@ -290,11 +293,16 @@
    "upper": "floor",
    "trim": "ceilingAccent",
    "trimRows": [
-    2,
     5
    ],
    "pilasterAnglesDeg": [
-    72
+    20,
+    72,
+    110,
+    140,
+    170,
+    205,
+    342
    ],
    "pilaster": "beam"
   }
@@ -333,79 +341,79 @@
  "lightingAudit": {
   "minLightAnyAir": 0,
   "minLightSpawnable": 0,
-  "spawnableDarkCells": 151,
+  "spawnableDarkCells": 243,
   "darkSample": [
-   [
-    0,
-    1,
-    -8,
-    7
-   ],
-   [
-    -2,
-    1,
-    -7,
-    6
-   ],
-   [
-    -1,
-    1,
-    -7,
-    7
-   ],
-   [
-    2,
-    1,
-    -7,
-    6
-   ],
-   [
-    -4,
-    1,
-    -6,
-    5
-   ],
    [
     -3,
     1,
-    -6,
-    6
+    -9,
+    3
    ],
    [
     -2,
     1,
-    -6,
-    7
+    -9,
+    2
+   ],
+   [
+    0,
+    1,
+    -9,
+    0
    ],
    [
     2,
     1,
-    -6,
-    7
+    -9,
+    2
    ],
    [
     3,
     1,
-    -6,
-    6
-   ],
-   [
-    4,
-    1,
-    -6,
-    5
-   ],
-   [
-    -5,
-    1,
-    -5,
+    -9,
     3
    ],
    [
     -4,
     1,
-    -5,
+    -8,
+    5
+   ],
+   [
+    -3,
+    1,
+    -8,
     4
+   ],
+   [
+    -2,
+    1,
+    -8,
+    3
+   ],
+   [
+    3,
+    1,
+    -8,
+    4
+   ],
+   [
+    4,
+    1,
+    -8,
+    5
+   ],
+   [
+    -6,
+    1,
+    -7,
+    4
+   ],
+   [
+    -5,
+    1,
+    -7,
+    5
    ]
   ],
   "chandelier": {
@@ -418,7 +426,7 @@
     [
      10,
      3,
-     11
+     13
     ],
     [
      0,
@@ -428,10 +436,10 @@
    ],
    "block": "ExtraUtilities:chandelier",
    "radius": 16,
-   "maxSpawnableDist": 14.21,
-   "uncoveredSpawnableCells": 0
+   "maxSpawnableDist": 16.03,
+   "uncoveredSpawnableCells": 1
   },
-  "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
+  "verdict": "CHECK: spawnable cells outside chandelier radius (or no chandelier) - see uncovered count"
  },
  "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
  "progression": {
@@ -450,13 +458,14 @@
   "ok": true,
   "errors": [],
   "warnings": [
+   "mob-spawn: 1 spawnable cells outside chandelier radius",
    "angle crowding: tunnel@0 vs window@5 = 5deg (< 45)",
    "angle crowding: tunnel@0 vs cablePit@320 = 40deg (< 45)"
   ]
  },
  "counts": {
-  "blocks": 1855,
-  "microblockParts": 64,
+  "blocks": 2388,
+  "microblockParts": 191,
   "gtPipes": 0,
   "openings": [
    {
@@ -511,7 +520,7 @@
     "widthCells": 3,
     "yLo": 1,
     "yHi": 4,
-    "cells": 10
+    "cells": 12
    },
    {
     "name": "window185",
@@ -539,15 +548,6 @@
     "yLo": 1,
     "yHi": 2,
     "cells": 4
-   },
-   {
-    "name": "niche",
-    "relAngleDeg": 5,
-    "angleDeg": 5,
-    "widthCells": 2,
-    "yLo": 2,
-    "yHi": 4,
-    "cells": 9
    }
   ]
  },
@@ -558,5 +558,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 225 (45 from balcony), 270 (90 from all), 315 (45 from tunnel). Tunnel lining = Livingrock jambs at rel0. GLOWFLOWER VERDICT: Botania:specialFlower@0 exists in dump with verified icon (botania:flower16) but that is the generic/species-NBT block - no Daybloom/glowflower species is selectable by reg:meta in gtnh_blocks.js/meta dump, so glowflowers are NOT specified (unverifiable species = would violate the verify-everything rule); sea lamps carry the light instead. Commons: Blaze Lamp (lightAccent) is the same beyond-extremely-early Botania tier as sea lamp - keep only 2 sconces; drop to null if Botania is capped strictly at livingrock/livingwood. R2: sea-lantern insets replaced by glowstone (no prismarine). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Chisel copper (livingwood not FMP-registered; copper renders, greenhouse-frame read). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 230deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec."
+ "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 225 (45 from balcony), 270 (90 from all), 315 (45 from tunnel). Tunnel lining = Livingrock jambs at rel0. GLOWFLOWER VERDICT: Botania:specialFlower@0 exists in dump with verified icon (botania:flower16) but that is the generic/species-NBT block - no Daybloom/glowflower species is selectable by reg:meta in gtnh_blocks.js/meta dump, so glowflowers are NOT specified (unverifiable species = would violate the verify-everything rule); sea lamps carry the light instead. Commons: Blaze Lamp (lightAccent) is the same beyond-extremely-early Botania tier as sea lamp - keep only 2 sconces; drop to null if Botania is capped strictly at livingrock/livingwood. R2: sea-lantern insets replaced by glowstone (no prismarine). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Chisel copper (livingwood not FMP-registered; copper renders, greenhouse-frame read). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 230deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. R13 rework (apply.py, DESIGN.md): pilasters [20,72,110,140,170,205,342], trimRows [5], annular beds+specimen trees+pool, ceiling ribs/coffers, balcony continuous iron-rail, threads regenerated r4/5/7/8/9, niche deleted, trapdoor r5 cell (4,-3), lanternCell [10,13]."
 }

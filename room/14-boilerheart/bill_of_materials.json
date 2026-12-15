@@ -1,30 +1,30 @@
 {
  "room": "14-boilerheart",
- "totalBlocks": 1910,
- "microblockParts": 83,
+ "totalBlocks": 2170,
+ "microblockParts": 155,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
    "display": "Greatwood Log",
-   "count": 685,
-   "stacks": 11
+   "count": 755,
+   "stacks": 12
   },
   {
    "reg": "chisel:iron_block",
    "meta": 5,
    "material": null,
    "display": "Iron Block",
-   "count": 334,
+   "count": 371,
    "stacks": 6
   },
   {
    "reg": "chisel:brickCustom",
-   "meta": 13,
+   "meta": 5,
    "material": null,
    "display": "Brick Block",
-   "count": 142,
+   "count": 130,
    "stacks": 3
   },
   {
@@ -32,31 +32,31 @@
    "meta": 1,
    "material": null,
    "display": "LV Machine Casing",
-   "count": 107,
-   "stacks": 2
-  },
-  {
-   "reg": "gregtech:gt.blocktintedglass",
-   "meta": 4,
-   "material": null,
-   "display": "Tinted Industrial Glass (Brown)",
-   "count": 74,
+   "count": 123,
    "stacks": 2
   },
   {
    "reg": "chisel:brickCustom",
-   "meta": 5,
+   "meta": 13,
    "material": null,
    "display": "Brick Block",
-   "count": 73,
+   "count": 116,
    "stacks": 2
   },
   {
-   "reg": "minecraft:brick_block",
-   "meta": 0,
+   "reg": "chisel:brickCustom",
+   "meta": 9,
    "material": null,
-   "display": "Bricks",
-   "count": 67,
+   "display": "Brick Block",
+   "count": 114,
+   "stacks": 2
+  },
+  {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "material": null,
+   "display": "Bronze Plated Bricks",
+   "count": 110,
    "stacks": 2
   },
   {
@@ -64,31 +64,31 @@
    "meta": 5,
    "material": "microblock cover x2/8 material chisel:bronzeblock@5",
    "display": "ForgeMicroblock:chisel_bronzeblock",
-   "count": 57,
-   "stacks": 1
+   "count": 79,
+   "stacks": 2
   },
   {
-   "reg": "gregtech:gt.blockcasings",
-   "meta": 10,
+   "reg": "gregtech:gt.blocktintedglass",
+   "meta": 4,
    "material": null,
-   "display": "Bronze Plated Bricks",
-   "count": 52,
-   "stacks": 1
+   "display": "Tinted Industrial Glass (Brown)",
+   "count": 72,
+   "stacks": 2
   },
   {
    "reg": "gregtech:gt.blockcasings2",
    "meta": 0,
    "material": null,
    "display": "Solid Steel Machine Casing",
-   "count": 51,
-   "stacks": 1
+   "count": 69,
+   "stacks": 2
   },
   {
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 5122,
-   "material": "GT fluid pipe: Bronze Fluid Pipe [medium]",
-   "display": "Bronze Fluid Pipe",
-   "count": 51,
+   "reg": "Railcraft:cube",
+   "meta": 8,
+   "material": null,
+   "display": "Creosote Wood Block",
+   "count": 50,
    "stacks": 1
   },
   {
@@ -96,23 +96,7 @@
    "meta": 5602,
    "material": "GT item pipe: Brass Item Pipe [medium]",
    "display": "Brass Item Pipe",
-   "count": 49,
-   "stacks": 1
-  },
-  {
-   "reg": "Railcraft:cube",
-   "meta": 8,
-   "material": null,
-   "display": "Creosote Wood Block",
-   "count": 47,
-   "stacks": 1
-  },
-  {
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "material": null,
-   "display": "Block of Bronze",
-   "count": 26,
+   "count": 48,
    "stacks": 1
   },
   {
@@ -120,15 +104,31 @@
    "meta": 6,
    "material": "microblock cover x2/8 material chisel:iron_block@6",
    "display": "ForgeMicroblock:chisel_iron_block",
-   "count": 26,
+   "count": 48,
    "stacks": 1
   },
   {
-   "reg": "gregtech:gt.blockcasings2",
-   "meta": 2,
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5122,
+   "material": "GT fluid pipe: Bronze Fluid Pipe [medium]",
+   "display": "Bronze Fluid Pipe",
+   "count": 45,
+   "stacks": 1
+  },
+  {
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
    "material": null,
-   "display": "Bronze Gear Box Casing",
-   "count": 22,
+   "display": "Block of Bronze",
+   "count": 38,
+   "stacks": 1
+  },
+  {
+   "reg": "ForgeMicroblock:gregtech_gt.blockcasings2",
+   "meta": 0,
+   "material": "microblock cover x2/8 material gregtech:gt.blockcasings2@0",
+   "display": "ForgeMicroblock:gregtech_gt.blockcasings2",
+   "count": 28,
    "stacks": 1
   },
   {
@@ -148,11 +148,19 @@
    "stacks": 1
   },
   {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "material": null,
+   "display": "Bronze Gear Box Casing",
+   "count": 12,
+   "stacks": 1
+  },
+  {
    "reg": "gregtech:gt.blockcasings3",
    "meta": 13,
    "material": null,
    "display": "Bronze Firebox Casing",
-   "count": 15,
+   "count": 9,
    "stacks": 1
   },
   {
@@ -160,7 +168,7 @@
    "meta": 15,
    "material": null,
    "display": "Firebricks",
-   "count": 11,
+   "count": 8,
    "stacks": 1
   },
   {
@@ -188,11 +196,11 @@
    "stacks": 1
   },
   {
-   "reg": "gregtech:gt.blockcasings3",
-   "meta": 10,
+   "reg": "Railcraft:lantern.metal",
+   "meta": 5,
    "material": null,
-   "display": "Grate Machine Casing",
-   "count": 5,
+   "display": "Steel Lantern",
+   "count": 6,
    "stacks": 1
   },
   {
@@ -212,18 +220,10 @@
    "stacks": 1
   },
   {
-   "reg": "Railcraft:lantern.metal",
-   "meta": 5,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
    "material": null,
-   "display": "Steel Lantern",
-   "count": 4,
-   "stacks": 1
-  },
-  {
-   "reg": "chisel:brickCustom",
-   "meta": 9,
-   "material": null,
-   "display": "Brick Block",
+   "display": "Grate Machine Casing",
    "count": 4,
    "stacks": 1
   },
@@ -233,14 +233,6 @@
    "material": null,
    "display": "Copper Lantern",
    "count": 4,
-   "stacks": 1
-  },
-  {
-   "reg": "gregtech:gt.blockmachines",
-   "meta": 5261,
-   "material": "GT fluid pipe: Small Cast Iron Fluid Pipe [small]",
-   "display": "Small Cast Iron Fluid Pipe",
-   "count": 3,
    "stacks": 1
   },
   {
@@ -256,6 +248,14 @@
    "meta": 2,
    "material": null,
    "display": "Furnace",
+   "count": 2,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockmachines",
+   "meta": 5261,
+   "material": "GT fluid pipe: Small Cast Iron Fluid Pipe [small]",
+   "display": "Small Cast Iron Fluid Pipe",
    "count": 2,
    "stacks": 1
   },

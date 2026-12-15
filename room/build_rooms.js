@@ -226,6 +226,7 @@ function patternMat(pat, mats, x, z, kind) {
 function buildRoom(spec, tower) {
   const Rr = spec.radius || R; RG = RGfor(Rr);
   const EO = spec.elevatorOffset || { dx: 0, dz: 0 };   // eccentric elevator/disc centre (default room centre)
+  const Lb = Math.min(Rr + 6, LIM);   // loop bound covering bark/exterior features for this radius
   const discD = (x, z) => Math.hypot(x - EO.dx, z - EO.dz);
   const errors = [], warnings = [];
   const mats = spec.materials;
@@ -310,10 +311,10 @@ function buildRoom(spec, tower) {
   if (spec.bark && spec.bark.mat) {
     const barkAccentCells = new Set();
     for (const a of pilasterAngles) {
-      const c = nearestCellAt(a, R, 0); if (c) barkAccentCells.add(c[0] + ',' + c[1]);
+      const c = nearestCellAt(a, Rr, 0); if (c) barkAccentCells.add(c[0] + ',' + c[1]);
     }
     const accentKey = spec.bark.accent || wp.pilaster || 'wallTrim';
-    for (let y = 0; y <= 8; y++) for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+    for (let y = 0; y <= 8; y++) for (let z = -Lb; z <= Lb; z++) for (let x = -Lb; x <= Lb; x++) {
       if (RG(x, z) !== 0) continue;
       const useAccent = spec.bark.accentEveryDeg !== 0 && barkAccentCells.has(x + ',' + z) && y >= 1 && y <= 5;
       const e = matEntry(useAccent ? accentKey : spec.bark.mat, useAccent ? 'barkAccent' : 'bark');
@@ -327,7 +328,7 @@ function buildRoom(spec, tower) {
     // width2 -> tangential cell-centres pt in [-1.5,0.5]; width1 -> [-1,0]; width3 -> [-1.5,1.5]
     const inWin = pt => pt >= (width === 1 ? -1 : -1.5) && pt <= (width === 1 ? 0 : 0.5) + (width - 2);
     const cells = [];
-    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+    for (let z = -Lb; z <= Lb; z++) for (let x = -Lb; x <= Lb; x++) {
       const rg = RG(x, z); if (rg < 0 || rg > 2) continue;
       const { pr, pt } = ptPr(x, z, aDeg);
       if (pr <= 0 || !inWin(pt)) continue;
@@ -341,7 +342,7 @@ function buildRoom(spec, tower) {
       else del(x, y, z);
     }
     // jambs + lintel + sill (RG2 inner wall AND RG0 bark depth, just outside the interval / rows above+below)
-    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+    for (let z = -Lb; z <= Lb; z++) for (let x = -Lb; x <= Lb; x++) {
       const rgCell = RG(x, z);
       if (rgCell !== 2 && rgCell !== 0) continue;
       const { pr, pt } = ptPr(x, z, aDeg); if (pr <= 0) continue;
@@ -449,7 +450,7 @@ function buildRoom(spec, tower) {
     if (!isoMat) { errors.push('cable isolation material missing (' + isoKey + ')'); return; }
     const lo = width === 1 ? -1 : -1.5, hi = (width === 1 ? 0 : 0.5) + (width - 2);
     const a = aDeg * D2R, perpx = -Math.sin(a), perpz = Math.cos(a);
-    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+    for (let z = -Lb; z <= Lb; z++) for (let x = -Lb; x <= Lb; x++) {
       if (RG(x, z) !== 1) continue;
       const { pr, pt } = ptPr(x, z, aDeg);
       if (pr <= 0) continue;
@@ -490,7 +491,7 @@ function buildRoom(spec, tower) {
     // (smallest |pt|, then largest pr): at cardinal angles the raw span catches
     // an L-tromino of RG2 cells, which produced 3 door columns for a 2-wide pit.
     const pitCands = [];
-    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+    for (let z = -Lb; z <= Lb; z++) for (let x = -Lb; x <= Lb; x++) {
       if (RG(x, z) !== 2) continue;
       const { pr, pt } = ptPr(x, z, p.relAngleDeg);
       const inSpan = pt >= (w === 1 ? -1 : -1.5) && pt <= (w === 1 ? 0 : 0.5 + (w - 2));
@@ -542,7 +543,7 @@ function buildRoom(spec, tower) {
     const nch = spec.niche, w = nch.widthCells || 2, yLo = nch.sillY || 2, yHi = yLo + (nch.heightCells || 3) - 1;
     const lo = w === 1 ? -1 : -1.5, hi = (w === 1 ? 0 : 0.5) + (w - 2);
     let nCells = 0;
-    for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+    for (let z = -Lb; z <= Lb; z++) for (let x = -Lb; x <= Lb; x++) {
       const rg = RG(x, z), { pr, pt } = ptPr(x, z, nch.angleDeg);
       if (pr <= 0) continue;
       const inSpan = pt >= lo && pt <= hi;
@@ -553,7 +554,7 @@ function buildRoom(spec, tower) {
         if (yLo - 1 >= 1) { const e = matEntry(nch.frame, 'nicheSill'); if (e) set(x, yLo - 1, z, e); }
       }
     }
-    if (nch.frame) for (let z = -12; z <= 12; z++) for (let x = -12; x <= 12; x++) {
+    if (nch.frame) for (let z = -Lb; z <= Lb; z++) for (let x = -Lb; x <= Lb; x++) {
       if (RG(x, z) !== 2) continue;
       const { pr, pt } = ptPr(x, z, nch.angleDeg);
       if (pr <= 0) continue;

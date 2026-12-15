@@ -340,12 +340,21 @@
    "lower": "blockCosmeticSolid_6",
    "lowerH": 1,
    "upper": "floor",
-   "trim": "floorAccent",
+   "trim": "beam",
    "trimRows": [
     2
    ],
-   "pilasterAnglesDeg": [],
-   "pilasterEveryDeg": 0
+   "pilaster": "beam",
+   "pilasterAnglesDeg": [
+    22,
+    45,
+    90,
+    115,
+    225,
+    270,
+    292,
+    337
+   ]
   }
  },
  "noBuildSpokes": [
@@ -380,81 +389,81 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 3,
-  "minLightSpawnable": 3,
-  "spawnableDarkCells": 84,
+  "minLightAnyAir": 0,
+  "minLightSpawnable": 0,
+  "spawnableDarkCells": 167,
   "darkSample": [
+   [
+    0,
+    1,
+    -8,
+    0
+   ],
+   [
+    -2,
+    1,
+    -7,
+    0
+   ],
+   [
+    -1,
+    1,
+    -7,
+    0
+   ],
+   [
+    0,
+    1,
+    -7,
+    0
+   ],
+   [
+    1,
+    1,
+    -7,
+    0
+   ],
    [
     -4,
     1,
     -6,
-    6
+    0
    ],
    [
     -3,
     1,
     -6,
-    7
+    0
+   ],
+   [
+    -2,
+    1,
+    -6,
+    0
+   ],
+   [
+    -1,
+    1,
+    -6,
+    0
+   ],
+   [
+    1,
+    1,
+    -6,
+    0
+   ],
+   [
+    2,
+    1,
+    -6,
+    0
    ],
    [
     3,
     1,
     -6,
-    7
-   ],
-   [
-    4,
-    1,
-    -6,
-    6
-   ],
-   [
-    -5,
-    1,
-    -5,
-    7
-   ],
-   [
-    -4,
-    1,
-    -5,
-    6
-   ],
-   [
-    -3,
-    1,
-    -5,
-    6
-   ],
-   [
-    -2,
-    1,
-    -5,
-    7
-   ],
-   [
-    2,
-    1,
-    -5,
-    7
-   ],
-   [
-    4,
-    1,
-    -5,
-    6
-   ],
-   [
-    5,
-    1,
-    -5,
-    7
-   ],
-   [
-    -4,
-    1,
-    -4,
-    7
+    0
    ]
   ],
   "chandelier": {
@@ -501,8 +510,8 @@
   "warnings": []
  },
  "counts": {
-  "blocks": 1590,
-  "microblockParts": 519,
+  "blocks": 1564,
+  "microblockParts": 556,
   "gtPipes": 0,
   "openings": [
    {

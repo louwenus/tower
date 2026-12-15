@@ -1,30 +1,30 @@
 # Bill of material — 09-nether-relay-antechamber (Nether Relay Antechamber)
 
-Total plan blocks: **1716** · microblock trim parts: **177**
+Total plan blocks: **1949** · microblock trim parts: **174**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 820 | 13 |  |
-| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 238 | 4 |  |
-| `minecraft:nether_brick@0` | Nether Bricks | 190 | 3 |  |
-| `chisel:netherrack@2` | Netherrack | 123 | 2 |  |
-| `etfuturum:red_netherbrick@2` | Chiseled Nether Bricks | 112 | 2 |  |
-| `etfuturum:red_netherbrick@0` | Red Nether Bricks | 110 | 2 |  |
+| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 845 | 14 |  |
+| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 300 | 5 |  |
+| `minecraft:nether_brick@0` | Nether Bricks | 247 | 4 |  |
+| `etfuturum:red_netherbrick@0` | Red Nether Bricks | 180 | 3 |  |
+| `chisel:netherrack@2` | Netherrack | 131 | 3 |  |
+| `etfuturum:red_netherbrick@2` | Chiseled Nether Bricks | 93 | 2 |  |
 | `chisel:nether_brick@9` | Nether Brick | 61 | 1 |  |
-| `ForgeMicroblock:chisel_nether_brick@4` | ForgeMicroblock:chisel_nether_brick | 58 | 1 | microblock cover x2/8 material chisel:nether_brick@4 |
 | `ForgeMicroblock:etfuturum_smooth_quartz@0` | ForgeMicroblock:etfuturum_smooth_quartz | 50 | 1 | microblock cover x2/8 material etfuturum:smooth_quartz@0 |
-| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 32 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
-| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 28 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
+| `ForgeMicroblock:chisel_nether_brick@4` | ForgeMicroblock:chisel_nether_brick | 47 | 1 | microblock cover x2/8 material chisel:nether_brick@4 |
+| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 38 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
+| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 30 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
+| `Ztones:tile.glaxx@8` | Tinted Glass ⑧ | 20 | 1 |  |
+| `etfuturum:chain@0` | Chain | 20 | 1 |  |
 | `chisel:nether_brick@4` | Nether Brick | 10 | 1 |  |
 | `etfuturum:red_netherbrick@1` | Cracked Nether Bricks | 10 | 1 |  |
 | `ForgeMicroblock:minecraft_obsidian@0` | ForgeMicroblock:minecraft_obsidian | 8 | 1 | microblock cover x2/8 material minecraft:obsidian@0 |
-| `etfuturum:magma@0` | Magma Block | 6 | 1 |  |
-| `Ztones:tile.glaxx@8` | Tinted Glass ⑧ | 5 | 1 |  |
+| `etfuturum:magma@0` | Magma Block | 7 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 5 | 1 |  |
-| `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 4 | 1 | cablePitDoor copies etfuturum:red_netherbrick@0 |
 | `minecraft:glowstone@0` | Glowstone | 4 | 1 |  |
 | `chisel:netherrack@9` | Netherrack | 4 | 1 |  |
-| `etfuturum:chain@0` | Chain | 4 | 1 |  |
+| `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 2 | 1 | cablePitDoor copies etfuturum:red_netherbrick@0 |
 | `Thaumcraft:blockCosmeticSolid@15` | Ancient Stone Pedestal | 2 | 1 |  |
 | `Thaumcraft:blockCandle@14` | Red Tallow Candle | 2 | 1 |  |
 | `chisel:netherrack@1` | Netherrack | 2 | 1 |  |

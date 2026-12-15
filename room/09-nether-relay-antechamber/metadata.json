@@ -264,8 +264,8 @@
    "accent": "ceilingAccent",
    "accentRadii": [
     [
-     5.51,
-     6.5
+     6.51,
+     7.5
     ]
    ]
   },
@@ -277,8 +277,16 @@
    "trimRows": [
     3
    ],
-   "pilasterAnglesDeg": [],
-   "pilasterEveryDeg": 0
+   "pilasterAnglesDeg": [
+    0,
+    59,
+    121,
+    180,
+    239,
+    301
+   ],
+   "pilasterEveryDeg": 0,
+   "pilaster": "wallTrim"
   }
  },
  "noBuildSpokes": [
@@ -308,80 +316,80 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 0,
-  "minLightSpawnable": 0,
-  "spawnableDarkCells": 99,
+  "minLightAnyAir": 1,
+  "minLightSpawnable": 1,
+  "spawnableDarkCells": 104,
   "darkSample": [
    [
     0,
+    1,
+    -9,
+    7
+   ],
+   [
+    -1,
     1,
     -8,
     7
    ],
    [
-    -1,
-    1,
-    -7,
-    7
-   ],
-   [
     0,
     1,
-    -7,
+    -8,
     6
    ],
    [
     1,
     1,
-    -7,
+    -8,
     7
    ],
    [
     2,
     1,
-    -7,
+    -8,
     6
    ],
    [
     0,
     1,
-    -6,
+    -7,
     7
    ],
    [
     1,
     1,
-    -6,
+    -7,
     6
    ],
    [
     2,
     1,
-    -6,
+    -7,
     5
    ],
    [
     3,
     1,
-    -6,
+    -7,
     6
    ],
    [
     4,
     1,
-    -6,
+    -7,
     7
    ],
    [
     -1,
     1,
-    -5,
+    -6,
     7
    ],
    [
     0,
     1,
-    -5,
+    -6,
     6
    ]
   ],
@@ -400,7 +408,7 @@
    ],
    "block": "ExtraUtilities:chandelier",
    "radius": 16,
-   "maxSpawnableDist": 14.21,
+   "maxSpawnableDist": 15.13,
    "uncoveredSpawnableCells": 0
   },
   "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
@@ -428,8 +436,8 @@
   ]
  },
  "counts": {
-  "blocks": 1716,
-  "microblockParts": 177,
+  "blocks": 1949,
+  "microblockParts": 174,
   "gtPipes": 0,
   "openings": [
    {
@@ -445,10 +453,10 @@
     "name": "window200",
     "relAngleDeg": 200,
     "angleDeg": 200,
-    "widthCells": 1,
+    "widthCells": 2,
     "yLo": 2,
     "yHi": 4,
-    "cells": 0
+    "cells": 8
    },
    {
     "name": "window20",
@@ -486,5 +494,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, pit180 (opposite tunnel, 180 separation), windows 90/270 (90 from both tunnel and pit). NO balcony/spoke. EXCLUDED candidate (documented, not used): ExtraUtilities:color_lightgem@10 Purple - gtnh_meta icon is null, absent from GTNH_TEXTURES; fallback is the purple stained glass + obsidian tile already specified (both verified). Tunnel lining = Nether Bricks at rel0. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (minecraft:log2@1), openings framed through bark depth. R10 fixed-position rework: tunnel at 110deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. Glass updated to non-vanilla clear/tinted variant (see materials.windowGlass)."
+ "notes": "Angular check: tunnel0, pit180 (opposite tunnel, 180 separation), windows 90/270 (90 from both tunnel and pit). NO balcony/spoke. EXCLUDED candidate (documented, not used): ExtraUtilities:color_lightgem@10 Purple - gtnh_meta icon is null, absent from GTNH_TEXTURES; fallback is the purple stained glass + obsidian tile already specified (both verified). Tunnel lining = Nether Bricks at rel0. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. Bark: RG0 shell in plan (minecraft:log2@1), openings framed through bark depth. R10 fixed-position rework: tunnel at 110deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. Glass updated to non-vanilla clear/tinted variant (see materials.windowGlass). R12 rework: radius 12, elevator centred (0,0,0); hexagram floor kept at tips r6 (+-6,0),(+-3,+-5) - the only star in the room, no pentagram; extra ring spent on perimeter processional band (new RG3 floor ring), recessed framed altar panel (5 cols x y3-5 at 290deg, quartz eye + magma pupil over pit GARAGE door), window200 widened 1->2 wide so punch() hits raster cells and sealed with plan glass at RG1+RG2 (window20 likewise reinforced), ritual ring rebuilt slim at r~6 y5 with chain spokes to the y5 frieze at the 6 hex-tip angles, pilasters at hex-tip angles. Wall-anchored customs projected RG11-2 -> RG12-2; floor-anchored customs keep xz."
 }

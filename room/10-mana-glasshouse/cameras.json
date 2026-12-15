@@ -191,9 +191,30 @@
  "overrides": {
   "carpenterCells": [
    {
-    "x": 6,
+    "x": 4,
+    "y": 0,
+    "z": -3,
+    "reg": "CarpentersBlocks:blockCarpentersHatch",
+    "meta": 0,
+    "role": "underfloorTrapdoor",
+    "material": {
+     "reg": "Botania:livingrock",
+     "meta": 1
+    },
+    "facing": {
+     "dx": -1,
+     "dz": 0
+    },
+    "planCell": [
+     22,
+     1,
+     15
+    ]
+   },
+   {
+    "x": 7,
     "y": 1,
-    "z": -6,
+    "z": -7,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -206,15 +227,15 @@
      "dz": 0
     },
     "planCell": [
-     24,
+     25,
      2,
-     12
+     11
     ]
    },
    {
-    "x": 6,
+    "x": 8,
     "y": 1,
-    "z": -5,
+    "z": -7,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -227,15 +248,15 @@
      "dz": 0
     },
     "planCell": [
-     24,
+     26,
      2,
-     13
+     11
     ]
    },
    {
-    "x": 6,
+    "x": 7,
     "y": 2,
-    "z": -6,
+    "z": -7,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -248,15 +269,15 @@
      "dz": 0
     },
     "planCell": [
-     24,
+     25,
      3,
-     12
+     11
     ]
    },
    {
-    "x": 6,
+    "x": 8,
     "y": 2,
-    "z": -5,
+    "z": -7,
     "reg": "CarpentersBlocks:blockCarpentersDoor",
     "meta": 0,
     "role": "cablePitDoor",
@@ -269,19 +290,44 @@
      "dz": 0
     },
     "planCell": [
-     24,
+     26,
      3,
-     13
+     11
     ]
    }
   ],
   "carpenterNote": "Schematic contains the base Carpenter block (meta 0). Apply material+facing in-game (or via TE NBT once the exact method is refined): material is copied texture/block, facing is the inward normal.",
-  "floorSkinCount": 31,
+  "floorSkinCount": 48,
   "floorSkinSample": [
    {
-    "x": 10,
+    "x": 5,
     "y": 1,
-    "z": 5,
+    "z": 13,
+    "material": "Botania:livingwood@0",
+    "part": {
+     "type": "parts",
+     "parts": [
+      {
+       "kind": "edge",
+       "size": 2,
+       "idx": 11,
+       "reg": "Botania:livingwood",
+       "meta": 0
+      },
+      {
+       "kind": "edge",
+       "size": 2,
+       "idx": 9,
+       "reg": "Botania:livingwood",
+       "meta": 0
+      }
+     ]
+    }
+   },
+   {
+    "x": 11,
+    "y": 1,
+    "z": 7,
     "material": "minecraft:quartz_block@0",
     "part": {
      "type": "parts",
@@ -311,9 +357,9 @@
     }
    },
    {
-    "x": 4,
+    "x": 5,
     "y": 1,
-    "z": 10,
+    "z": 12,
     "material": "minecraft:quartz_block@0",
     "part": {
      "type": "parts",
@@ -343,7 +389,7 @@
     }
    },
    {
-    "x": 8,
+    "x": 10,
     "y": 2,
     "z": -1,
     "material": "etfuturum:smooth_quartz@0",
@@ -368,7 +414,7 @@
     }
    },
    {
-    "x": 8,
+    "x": 10,
     "y": 4,
     "z": -1,
     "material": "etfuturum:smooth_quartz@0",
@@ -398,35 +444,10 @@
       }
      ]
     }
-   },
-   {
-    "x": 8,
-    "y": 2,
-    "z": 3,
-    "material": "etfuturum:smooth_quartz@0",
-    "part": {
-     "type": "parts",
-     "parts": [
-      {
-       "kind": "face",
-       "size": 2,
-       "idx": 4,
-       "reg": "etfuturum:smooth_quartz",
-       "meta": 0
-      },
-      {
-       "kind": "corner",
-       "size": 3,
-       "idx": 3,
-       "reg": "minecraft:quartz_block",
-       "meta": 0
-      }
-     ]
-    }
    }
   ],
   "floorSkinNote": "Microblock cover skins share the cell with a full block, so they cannot both be in the schematic vox. They are listed here for the in-game pass; the schematic floor cell is the plain field block.",
-  "microExportedAsCorners": 33,
+  "microExportedAsCorners": 143,
   "microNote": "Wall-rail/sill covers on air cells are exported as FMP mcr_cnr corner parts (4 corners on the panel face, half-cell deep) via the tower microblock path - chunkier than the planned 2/8 cover panel; refine in-game if a true cover part is wanted."
  },
  "boundsPlanCoords": {

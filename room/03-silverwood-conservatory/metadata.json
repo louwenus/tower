@@ -273,7 +273,7 @@
  ],
  "patterns": {
   "floor": {
-   "mode": "rings",
+   "mode": "ringsWithStars",
    "field": "floor",
    "accent": "floorAccent",
    "accentRadii": [
@@ -285,6 +285,27 @@
      7.01,
      99
     ]
+   ],
+   "rune": {
+    "mat": "lightAccent",
+    "radii": [
+     [
+      5.01,
+      6.99
+     ]
+    ],
+    "spokes": 8,
+    "tickDeg": 10
+   },
+   "starMat": "lightAccent",
+   "starMod": {
+    "a": 1,
+    "b": -1,
+    "m": 6
+   },
+   "starR": [
+    6,
+    7.5
    ]
   },
   "ceiling": {
@@ -335,9 +356,9 @@
  "elevatorDye": "purple (meta 10 = #7b2fbe; elevator colour is encoded in block meta, so schematics carry the dye directly - no in-game dyeing needed)",
  "elevatorNote": "OpenBlocks elevator blocks are dyeable in-game: dye EVERY elevator in the tower this colour. This is the one-colour-for-the-whole-build requirement.",
  "lightingAudit": {
-  "minLightAnyAir": 4,
+  "minLightAnyAir": 0,
   "minLightSpawnable": 4,
-  "spawnableDarkCells": 106,
+  "spawnableDarkCells": 97,
   "darkSample": [
    [
     4,
@@ -458,8 +479,8 @@
   ]
  },
  "counts": {
-  "blocks": 1888,
-  "microblockParts": 124,
+  "blocks": 1894,
+  "microblockParts": 120,
   "gtPipes": 0,
   "openings": [
    {
@@ -525,5 +546,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Forestry bronze (livingwood is not FMP-registered in this client; bronze renders). Thaumium-family micro keys fixed in tower exporter (tile.*). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 310deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. Glass updated to non-vanilla clear/tinted variant (see materials.windowGlass). R11: silverwood leaves (noisy blue texture, reads buggy) -> greatwood leaves fringe; ceiling inlay glimmering-dark -> silverwood log medallion. R12: reverted — the blue speckle was a stale-build artefact in the render world (previous room not fully cleaned), not the silverwood leaves; ceiling fringe back to silverwood leaves meta1. Ceiling inlay stays silverwood log."
+ "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Forestry bronze (livingwood is not FMP-registered in this client; bronze renders). Thaumium-family micro keys fixed in tower exporter (tile.*). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 310deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. Glass updated to non-vanilla clear/tinted variant (see materials.windowGlass). R11: silverwood leaves (noisy blue texture, reads buggy) -> greatwood leaves fringe; ceiling inlay glimmering-dark -> silverwood log medallion. R12: reverted — the blue speckle was a stale-build artefact in the render world (previous room not fully cleaned), not the silverwood leaves; ceiling fringe back to silverwood leaves meta1. Ceiling inlay stays silverwood log. R-REWORK (eccentric hero bed): elevatorOffset (+2,-2) kept (az315, tunnel310 corridor); hero planting bed + silverwood sapling at old centre, trunk (-2,-1) (d=4.12 from new disc; (-1,-1) rejected: tunnel-spoke pt=-1.41). Raised soil/ring bed y1 NW of disc, canopy lobes y4-5 below y6 medallion, 3 bronze-cage hanging lanterns. Solid y5 hangingRing fringe replaced by 7 leaf clusters (gaps over windows130/265 + all spokes); checker floor customs replaced by concentric livingrock rings + glimmer rune ticks + retained branch-vein micros emanating from bed. Balcony custom deck untouched."
 }
