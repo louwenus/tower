@@ -375,3 +375,12 @@ Micro test cells validated against parsed output tiles (V9): TG ribbon cell (8,1
   193 Botania:livingwood0Slab@8
   194 Botania:blazeBlock@0
   195 minecraft:lapis_block@0
+
+## Post-build fix: transfer elevators (2026-12-16)
+User verified in-game: OpenBlocks elevators link STRICTLY same-column (through ≤4
+solid blocks). Eccentric jogs 03→09, 09→07, 07→04 therefore need aligned transfers
+in the lower floor at the destination column (bridgeTransferElevator in
+tools/build_tree.js): (0,19,0) in 03 replacing centreDisc, (-3,28,-1) in 09
+replacing one hexagram carving micro, (0,37,0) in 07 replacing the casting-pool
+core block. Neck→03 pair (0,10,0)/(-2,10,2) already aligned. All other hops are
+column (0,0) with ≤2 solids between (ceiling+floor).

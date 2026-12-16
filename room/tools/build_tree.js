@@ -735,6 +735,20 @@ for (const finAz of [32, 148, 205, 252, 302, 348]) {
 // 6d elevator swaps, chandelier relocation, carpet, neck chandelier audit fallback
 cells.set(key3(0, 10, 0), blockB(SPEC.elevator10, 'bridgeElevator')); bumpBridge('bridgeElevator');
 cells.set(key3(-2, 10, 2), blockB(SPEC.elevator10, 'bridgeElevator')); bumpBridge('bridgeElevator');
+// Transfer elevators for eccentric jogs: OpenBlocks elevators link STRICTLY same-column
+// (verified by user in-game; <=4 solid blocks vertical penetration). Each destination
+// room's column needs an aligned elevator in the floor BELOW: 03->09 (0,0), 09->07 (-3,-1),
+// 07->04 (0,0). Floor cells replaced: 03 centreDisc, 09 hexagram carving micro, 07 pool core.
+for (const [tx, ty, tz, label] of [[0, 19, 0, '03>09'], [-3, 28, -1, '09>07'], [0, 37, 0, '07>04']]) {
+  const prev = getCell(tx, ty, tz);
+  cells.set(key3(tx, ty, tz), blockB(SPEC.elevator10, 'bridgeTransferElevator'));
+  bumpBridge('bridgeTransferElevator');
+  console.log(`transfer elevator ${label} at ${tx},${ty},${tz} replaces ${prev ? (prev.reg || prev.kind) : 'air'}`);
+  for (const ry of [ty + 1, ty + 2]) {
+    const above = getCell(tx, ry, tz);
+    if (above && !(above.kind || '').startsWith('car')) { cells.delete(key3(tx, ry, tz)); console.log(`  cleared above transfer ${label}: ${tx},${ry},${tz} ${above.reg || above.kind}`); }
+  }
+}
 cells.set(key3(0, 9, 0), blockB(SPEC.chandelier0, 'bridgeChandelierRelocated')); bumpBridge('bridgeChandelierRelocated');
 {
   const doorBase = [footU[0] * 12, footU[1] * 12];
