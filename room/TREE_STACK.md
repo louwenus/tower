@@ -35,6 +35,18 @@ consistent with BUILD_PRACTICES' leaning/twisted trunk. Disc airspace
 (dist≤3 around the offset centre, y1–5) stays clear in those rooms; the old
 centre becomes ordinary floor (hero bed in 03, casting hero in 07).
 
+## As built (2026-12-16)
+
+Merged schematic `tree/tree.schematic` (54×109×54, world X[−27..26] Y[−1..107]
+Z[−27..26], install offset −(−27,−1,−27)) via `tools/build_tree.js` + forked
+TowerGen (`tools/tree_fork/`, stepped-band RG, tangential doorSquares). Regenerated
+doors (seed 2929, foot 42.1°): k1 03:85.8° → rotate **+180°** (tunnel 130°, residual
++44.2°, connector); k2 09:132.4° rot 0; k3 07:177.1° rot 0; k4 04:222.0° rot **+90°**;
+k5 13:267.9° rot 0; k6 14:313.0° rot **0°** (flipped from predicted +90 — balcony stays
+90°, windows 45/135/200/315, pit 0°); k7 01:356.5° rot 0; k8 10:41.8° rot **+180°**.
+Full details + carved-cell counts: `tree/README.md`. Elevator ride behaviour
+(jogs/range through solid ceilings) still unverified in-game — helix is primary.
+
 Rejected options (per-room eval scores): 01 diameter 4/eccentric 3 (97.8%
 open air — extension buys emptiness); 04 diameter 3 (shelves wall-bound);
 09 eccentric 1 (centred hexagram + tunnel↔altar axis is the composition);
