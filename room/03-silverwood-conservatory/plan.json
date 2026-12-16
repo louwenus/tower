@@ -17976,8 +17976,8 @@
    "x": 5,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "role": "ceiling lamp FMP inset panel: top slab face1 size6 silverwood@7 + bottom lamp panel face0 size2 LampOfGrowth@8 (flush underside, non-full-block)",
    "part": {
     "type": "parts",
@@ -17993,8 +17993,8 @@
       "kind": "face",
       "size": 2,
       "idx": 0,
-      "reg": "Thaumcraft:blockMetalDevice",
-      "meta": 8
+      "reg": "minecraft:glowstone",
+      "meta": 0
      }
     ]
    }
@@ -18003,8 +18003,8 @@
    "x": -5,
    "y": 6,
    "z": 0,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "role": "ceiling lamp FMP inset panel: top slab face1 size6 silverwood@7 + bottom lamp panel face0 size2 LampOfGrowth@8 (flush underside, non-full-block)",
    "part": {
     "type": "parts",
@@ -18020,8 +18020,8 @@
       "kind": "face",
       "size": 2,
       "idx": 0,
-      "reg": "Thaumcraft:blockMetalDevice",
-      "meta": 8
+      "reg": "minecraft:glowstone",
+      "meta": 0
      }
     ]
    }
@@ -18030,8 +18030,8 @@
    "x": 0,
    "y": 6,
    "z": 5,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "role": "ceiling lamp FMP inset panel: top slab face1 size6 silverwood@7 + bottom lamp panel face0 size2 LampOfGrowth@8 (flush underside, non-full-block)",
    "part": {
     "type": "parts",
@@ -18047,8 +18047,8 @@
       "kind": "face",
       "size": 2,
       "idx": 0,
-      "reg": "Thaumcraft:blockMetalDevice",
-      "meta": 8
+      "reg": "minecraft:glowstone",
+      "meta": 0
      }
     ]
    }
@@ -18057,8 +18057,8 @@
    "x": 0,
    "y": 6,
    "z": -5,
-   "reg": "Thaumcraft:blockMetalDevice",
-   "meta": 8,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
    "role": "ceiling lamp FMP inset panel: top slab face1 size6 silverwood@7 + bottom lamp panel face0 size2 LampOfGrowth@8 (flush underside, non-full-block)",
    "part": {
     "type": "parts",
@@ -18074,8 +18074,8 @@
       "kind": "face",
       "size": 2,
       "idx": 0,
-      "reg": "Thaumcraft:blockMetalDevice",
-      "meta": 8
+      "reg": "minecraft:glowstone",
+      "meta": 0
      }
     ]
    }
@@ -21413,29 +21413,29 @@
    "x": -2,
    "y": 2,
    "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
    "role": "heroTree03 root flare relief: greatwood corner knobs (mask51 bottom corners) on soil at trunk base",
    "part": {
     "type": "corners",
     "corners": [
      {
-      "reg": "Thaumcraft:blockMagicalLog",
-      "meta": 0
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      },
      {
-      "reg": "Thaumcraft:blockMagicalLog",
-      "meta": 0
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      },
      null,
      null,
      {
-      "reg": "Thaumcraft:blockMagicalLog",
-      "meta": 0
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      },
      {
-      "reg": "Thaumcraft:blockMagicalLog",
-      "meta": 0
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      },
      null,
      null
@@ -21446,29 +21446,29 @@
    "x": -3,
    "y": 2,
    "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
    "role": "heroTree03 root flare relief: greatwood corner knobs (mask51 bottom corners) on soil at trunk base",
    "part": {
     "type": "corners",
     "corners": [
      {
-      "reg": "Thaumcraft:blockMagicalLog",
-      "meta": 0
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      },
      {
-      "reg": "Thaumcraft:blockMagicalLog",
-      "meta": 0
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      },
      null,
      null,
      {
-      "reg": "Thaumcraft:blockMagicalLog",
-      "meta": 0
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      },
      {
-      "reg": "Thaumcraft:blockMagicalLog",
-      "meta": 0
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      },
      null,
      null
@@ -21479,8 +21479,8 @@
    "x": -4,
    "y": 2,
    "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
    "role": "heroBed03 glimmer petal: livingwood5 face0 size1-of-8 plate on bed soil",
    "part": {
     "type": "parts",
@@ -21489,8 +21489,8 @@
       "kind": "face",
       "size": 1,
       "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 5
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      }
     ]
    }
@@ -21499,8 +21499,8 @@
    "x": -1,
    "y": 2,
    "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
    "role": "heroBed03 glimmer petal: livingwood5 face0 size1-of-8 plate on bed soil",
    "part": {
     "type": "parts",
@@ -21509,8 +21509,8 @@
       "kind": "face",
       "size": 1,
       "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 5
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
      }
     ]
    }
@@ -21557,8 +21557,8 @@
       "kind": "face",
       "size": 2,
       "idx": 0,
-      "reg": "Thaumcraft:blockMetalDevice",
-      "meta": 8
+      "reg": "minecraft:glowstone",
+      "meta": 0
      },
      {
       "kind": "face",
@@ -21612,8 +21612,8 @@
       "kind": "face",
       "size": 2,
       "idx": 0,
-      "reg": "Thaumcraft:blockMetalDevice",
-      "meta": 8
+      "reg": "minecraft:glowstone",
+      "meta": 0
      },
      {
       "kind": "face",
@@ -21667,8 +21667,8 @@
       "kind": "face",
       "size": 2,
       "idx": 0,
-      "reg": "Thaumcraft:blockMetalDevice",
-      "meta": 8
+      "reg": "minecraft:glowstone",
+      "meta": 0
      },
      {
       "kind": "face",

@@ -341,7 +341,7 @@
  "lightingAudit": {
   "minLightAnyAir": 0,
   "minLightSpawnable": 0,
-  "spawnableDarkCells": 243,
+  "spawnableDarkCells": 247,
   "darkSample": [
    [
     -3,
@@ -351,18 +351,6 @@
    ],
    [
     -2,
-    1,
-    -9,
-    2
-   ],
-   [
-    0,
-    1,
-    -9,
-    0
-   ],
-   [
-    2,
     1,
     -9,
     2
@@ -411,6 +399,18 @@
    ],
    [
     -5,
+    1,
+    -7,
+    5
+   ],
+   [
+    -4,
+    1,
+    -7,
+    6
+   ],
+   [
+    -3,
     1,
     -7,
     5
@@ -464,8 +464,8 @@
   ]
  },
  "counts": {
-  "blocks": 2388,
-  "microblockParts": 191,
+  "blocks": 2504,
+  "microblockParts": 85,
   "gtPipes": 0,
   "openings": [
    {
@@ -558,5 +558,5 @@
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],
- "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 225 (45 from balcony), 270 (90 from all), 315 (45 from tunnel). Tunnel lining = Livingrock jambs at rel0. GLOWFLOWER VERDICT: Botania:specialFlower@0 exists in dump with verified icon (botania:flower16) but that is the generic/species-NBT block - no Daybloom/glowflower species is selectable by reg:meta in gtnh_blocks.js/meta dump, so glowflowers are NOT specified (unverifiable species = would violate the verify-everything rule); sea lamps carry the light instead. Commons: Blaze Lamp (lightAccent) is the same beyond-extremely-early Botania tier as sea lamp - keep only 2 sconces; drop to null if Botania is capped strictly at livingrock/livingwood. R2: sea-lantern insets replaced by glowstone (no prismarine). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Chisel copper (livingwood not FMP-registered; copper renders, greenhouse-frame read). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 230deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. R13 rework (apply.py, DESIGN.md): pilasters [20,72,110,140,170,205,342], trimRows [5], annular beds+specimen trees+pool, ceiling ribs/coffers, balcony continuous iron-rail, threads regenerated r4/5/7/8/9, niche deleted, trapdoor r5 cell (4,-3), lanternCell [10,13]."
+ "notes": "Angular check: tunnel0, balcony180, pit90 (90 from tunnel+balcony), windows 225 (45 from balcony), 270 (90 from all), 315 (45 from tunnel). Tunnel lining = Livingrock jambs at rel0. GLOWFLOWER VERDICT: Botania:specialFlower@0 exists in dump with verified icon (botania:flower16) but that is the generic/species-NBT block - no Daybloom/glowflower species is selectable by reg:meta in gtnh_blocks.js/meta dump, so glowflowers are NOT specified (unverifiable species = would violate the verify-everything rule); sea lamps carry the light instead. Commons: Blaze Lamp (lightAccent) is the same beyond-extremely-early Botania tier as sea lamp - keep only 2 sconces; drop to null if Botania is capped strictly at livingrock/livingwood. R2: sea-lantern insets replaced by glowstone (no prismarine). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Chisel copper (livingwood not FMP-registered; copper renders, greenhouse-frame read). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 230deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. R13 rework (apply.py, DESIGN.md): pilasters [20,72,110,140,170,205,342], trimRows [5], annular beds+specimen trees+pool, ceiling ribs/coffers, balcony continuous iron-rail, threads regenerated r4/5/7/8/9, niche deleted, trapdoor r5 cell (4,-3), lanternCell [10,13]. R13rev: Botania livingwood FMP micros (unregistered -> checkerboard) converted to full livingwood blocks / livingwood slabs (Botania:livingwood0Slab id1575, livingwood1Slab id1577; meta0 slab, meta8 slab_top, verified in gtnh_blocks/meta); balcony front = iron_bars full blocks y1 + livingwood slab rails y2; quartz/lapis micros kept."
 }

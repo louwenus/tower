@@ -165,10 +165,10 @@
   },
   {
    "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "meta": 12,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@12",
+   "meta": 1,
+   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1",
    "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "count": 7,
+   "count": 8,
    "stacks": 1
   },
   {
@@ -272,14 +272,6 @@
    "meta": 0,
    "material": "microblock cover x2/8 material minecraft:obsidian@0",
    "display": "ForgeMicroblock:minecraft_obsidian",
-   "count": 1,
-   "stacks": 1
-  },
-  {
-   "reg": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
-   "meta": 1,
-   "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1",
-   "display": "ForgeMicroblock:Thaumcraft_blockCosmeticSolid",
    "count": 1,
    "stacks": 1
   },

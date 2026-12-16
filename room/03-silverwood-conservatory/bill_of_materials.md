@@ -10,9 +10,9 @@ Total plan blocks: **1894** · microblock trim parts: **120**
 | `Botania:livingrock@1` | Livingrock Brick | 122 | 2 |  |
 | `Botania:livingwood@3` | Framed Livingwood | 97 | 2 |  |
 | `Thaumcraft:blockMagicalLog@1` | Silverwood Log | 81 | 2 |  |
+| `ForgeMicroblock:Thaumcraft_blockWoodenDevice@6` | ForgeMicroblock:Thaumcraft_blockWoodenDevice | 73 | 2 | microblock cover x2/8 material Thaumcraft:blockWoodenDevice@6 |
 | `Botania:livingwood@1` | Livingwood Planks | 72 | 2 |  |
 | `Thaumcraft:blockWoodenDevice@6` | Greatwood Planks | 71 | 2 |  |
-| `ForgeMicroblock:Thaumcraft_blockWoodenDevice@6` | ForgeMicroblock:Thaumcraft_blockWoodenDevice | 69 | 2 | microblock cover x2/8 material Thaumcraft:blockWoodenDevice@6 |
 | `Botania:livingwood@0` | Livingwood | 50 | 1 |  |
 | `EnderIO:blockFusedQuartz@1` | Quite Clear Glass | 44 | 1 |  |
 | `ForgeMicroblock:Thaumcraft_blockWoodenDevice@7` | ForgeMicroblock:Thaumcraft_blockWoodenDevice | 33 | 1 | microblock cover x2/8 material Thaumcraft:blockWoodenDevice@7 |
@@ -26,12 +26,10 @@ Total plan blocks: **1894** · microblock trim parts: **120**
 | `Thaumcraft:blockMetalDevice@8` | Lamp of Growth | 7 | 1 |  |
 | `minecraft:bookshelf@0` | Bookshelf | 6 | 1 |  |
 | `chisel:silverwood_planks@5` | Silverwood Wood Planks | 5 | 1 |  |
-| `ForgeMicroblock:Thaumcraft_blockMetalDevice@8` | ForgeMicroblock:Thaumcraft_blockMetalDevice | 4 | 1 | microblock cover x2/8 material Thaumcraft:blockMetalDevice@8 |
+| `ForgeMicroblock:minecraft_glowstone@0` | ForgeMicroblock:minecraft_glowstone | 4 | 1 | microblock cover x2/8 material minecraft:glowstone@0 |
 | `ExtraUtilities:chandelier@0` | Chandelier | 2 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 2 | 1 | cablePitDoor copies Botania:livingwood@1 |
 | `ForgeMicroblock:etfuturum_smooth_quartz@0` | ForgeMicroblock:etfuturum_smooth_quartz | 2 | 1 | microblock cover x2/8 material etfuturum:smooth_quartz@0 |
-| `ForgeMicroblock:Thaumcraft_blockMagicalLog@0` | ForgeMicroblock:Thaumcraft_blockMagicalLog | 2 | 1 | microblock cover x2/8 material Thaumcraft:blockMagicalLog@0 |
-| `ForgeMicroblock:Botania_livingwood@5` | ForgeMicroblock:Botania_livingwood | 2 | 1 | microblock cover x2/8 material Botania:livingwood@5 |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies Botania:livingwood@1 |
 

@@ -355,7 +355,7 @@
     "x": 5,
     "y": 6,
     "z": 0,
-    "material": "Thaumcraft:blockMetalDevice@8",
+    "material": "minecraft:glowstone@0",
     "part": {
      "type": "parts",
      "parts": [
@@ -370,8 +370,8 @@
        "kind": "face",
        "size": 2,
        "idx": 0,
-       "reg": "Thaumcraft:blockMetalDevice",
-       "meta": 8
+       "reg": "minecraft:glowstone",
+       "meta": 0
       }
      ]
     }

@@ -1,25 +1,28 @@
 # Bill of material — 10-mana-glasshouse (Mana Glasshouse)
 
-Total plan blocks: **2388** · microblock trim parts: **191**
+Total plan blocks: **2504** · microblock trim parts: **85**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 766 | 12 |  |
+| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 764 | 12 |  |
 | `Botania:livingrock@0` | Livingrock | 397 | 7 |  |
 | `minecraft:quartz_block@0` | Block of Quartz | 297 | 5 |  |
-| `Botania:livingwood@0` | Livingwood | 267 | 5 |  |
+| `Botania:livingwood@0` | Livingwood | 295 | 5 |  |
 | `Botania:manaGlass@0` | Managlass | 192 | 3 |  |
 | `Botania:livingrock@1` | Livingrock Brick | 179 | 3 |  |
-| `Botania:livingwood@1` | Livingwood Planks | 172 | 3 |  |
-| `ForgeMicroblock:Botania_livingwood@1` | ForgeMicroblock:Botania_livingwood | 57 | 1 | microblock cover x2/8 material Botania:livingwood@1 |
+| `Botania:livingwood@1` | Livingwood Planks | 171 | 3 |  |
 | `ForgeMicroblock:etfuturum_smooth_quartz@0` | ForgeMicroblock:etfuturum_smooth_quartz | 50 | 1 | microblock cover x2/8 material etfuturum:smooth_quartz@0 |
-| `ForgeMicroblock:Botania_livingwood@0` | ForgeMicroblock:Botania_livingwood | 49 | 1 | microblock cover x2/8 material Botania:livingwood@0 |
+| `Botania:livingwood1Slab@8` | Livingwood Plank Slab | 40 | 1 |  |
 | `Botania:petalBlock@13` | Green Petal Block | 31 | 1 |  |
 | `ForgeMicroblock:minecraft_lapis_block@0` | ForgeMicroblock:minecraft_lapis_block | 31 | 1 | microblock cover x2/8 material minecraft:lapis_block@0 |
 | `Botania:quartzTypeMana@0` | Block of Mana Quartz | 17 | 1 |  |
+| `Botania:livingwood1Slab@0` | Livingwood Plank Slab | 17 | 1 |  |
 | `Botania:shinyFlower@9` | Glimmering Cyan Flower | 17 | 1 |  |
+| `Botania:livingwood0Slab@0` | Livingwood Slab | 15 | 1 |  |
+| `Botania:livingwood0Slab@8` | Livingwood Slab | 12 | 1 |  |
 | `minecraft:leaves@0` | Oak Leaves | 9 | 1 |  |
 | `Botania:livingwood@5` | Glimmering Livingwood | 8 | 1 |  |
+| `minecraft:iron_bars@0` | Iron Bars | 7 | 1 |  |
 | `minecraft:flower_pot@0` | tile.flowerPot | 6 | 1 |  |
 | `Botania:livingrock@2` | Mossy Livingrock Brick | 6 | 1 |  |
 | `CarpentersBlocks:blockCarpentersDoor@0` | Carpenter's Door | 4 | 1 | cablePitDoor copies Botania:livingwood@1 |

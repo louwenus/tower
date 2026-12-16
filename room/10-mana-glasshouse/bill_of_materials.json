@@ -1,14 +1,14 @@
 {
  "room": "10-mana-glasshouse",
- "totalBlocks": 2388,
- "microblockParts": 191,
+ "totalBlocks": 2504,
+ "microblockParts": 85,
  "items": [
   {
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
    "display": "Greatwood Log",
-   "count": 766,
+   "count": 764,
    "stacks": 12
   },
   {
@@ -32,7 +32,7 @@
    "meta": 0,
    "material": null,
    "display": "Livingwood",
-   "count": 267,
+   "count": 295,
    "stacks": 5
   },
   {
@@ -56,16 +56,8 @@
    "meta": 1,
    "material": null,
    "display": "Livingwood Planks",
-   "count": 172,
+   "count": 171,
    "stacks": 3
-  },
-  {
-   "reg": "ForgeMicroblock:Botania_livingwood",
-   "meta": 1,
-   "material": "microblock cover x2/8 material Botania:livingwood@1",
-   "display": "ForgeMicroblock:Botania_livingwood",
-   "count": 57,
-   "stacks": 1
   },
   {
    "reg": "ForgeMicroblock:etfuturum_smooth_quartz",
@@ -76,11 +68,11 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:Botania_livingwood",
-   "meta": 0,
-   "material": "microblock cover x2/8 material Botania:livingwood@0",
-   "display": "ForgeMicroblock:Botania_livingwood",
-   "count": 49,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "material": null,
+   "display": "Livingwood Plank Slab",
+   "count": 40,
    "stacks": 1
   },
   {
@@ -108,11 +100,35 @@
    "stacks": 1
   },
   {
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "material": null,
+   "display": "Livingwood Plank Slab",
+   "count": 17,
+   "stacks": 1
+  },
+  {
    "reg": "Botania:shinyFlower",
    "meta": 9,
    "material": null,
    "display": "Glimmering Cyan Flower",
    "count": 17,
+   "stacks": 1
+  },
+  {
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "material": null,
+   "display": "Livingwood Slab",
+   "count": 15,
+   "stacks": 1
+  },
+  {
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "material": null,
+   "display": "Livingwood Slab",
+   "count": 12,
    "stacks": 1
   },
   {
@@ -129,6 +145,14 @@
    "material": null,
    "display": "Glimmering Livingwood",
    "count": 8,
+   "stacks": 1
+  },
+  {
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "material": null,
+   "display": "Iron Bars",
+   "count": 7,
    "stacks": 1
   },
   {

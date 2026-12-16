@@ -24,7 +24,7 @@ Total plan blocks: **1788** · microblock trim parts: **53**
 | `Thaumcraft:blockCrystal@5` | Entropy Crystal Cluster | 12 | 1 |  |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 12 | 1 |  |
 | `ForgeMicroblock:chisel_hardened_clay_black@10` | ForgeMicroblock:chisel_hardened_clay_black | 10 | 1 | microblock cover x2/8 material chisel:hardened_clay_black@10 |
-| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@12` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 7 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@12 |
+| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 8 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
 | `ForgeMicroblock:gregtech_gt.blockgranites@1` | ForgeMicroblock:gregtech_gt.blockgranites | 6 | 1 | microblock cover x2/8 material gregtech:gt.blockgranites@1 |
 | `ForgeMicroblock:chisel_obsidian@7` | ForgeMicroblock:chisel_obsidian | 5 | 1 | microblock cover x2/8 material chisel:obsidian@7 |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 4 | 1 |  |
@@ -38,7 +38,6 @@ Total plan blocks: **1788** · microblock trim parts: **53**
 | `Thaumcraft:blockWoodenDevice@6` | Greatwood Planks | 1 | 1 |  |
 | `ExtraUtilities:chandelier@0` | Chandelier | 1 | 1 |  |
 | `ForgeMicroblock:minecraft_obsidian@0` | ForgeMicroblock:minecraft_obsidian | 1 | 1 | microblock cover x2/8 material minecraft:obsidian@0 |
-| `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@1` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 1 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@1 |
 | `ForgeMicroblock:chisel_obsidian@12` | ForgeMicroblock:chisel_obsidian | 1 | 1 | microblock cover x2/8 material chisel:obsidian@12 |
 | `ForgeMicroblock:chisel_hempcrete@10` | ForgeMicroblock:chisel_hempcrete | 1 | 1 | microblock cover x2/8 material chisel:hempcrete@10 |
 

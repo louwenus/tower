@@ -64,7 +64,7 @@
    "meta": 0,
    "material": "microblock cover x2/8 material Thaumcraft:blockCosmeticOpaque@0",
    "display": "ForgeMicroblock:Thaumcraft_blockCosmeticOpaque",
-   "count": 49,
+   "count": 56,
    "stacks": 1
   },
   {
@@ -124,14 +124,6 @@
    "stacks": 1
   },
   {
-   "reg": "ForgeMicroblock:TConstruct_Smeltery",
-   "meta": 6,
-   "material": "microblock cover x2/8 material TConstruct:Smeltery@6",
-   "display": "ForgeMicroblock:TConstruct_Smeltery",
-   "count": 5,
-   "stacks": 1
-  },
-  {
    "reg": "ForgeMicroblock:gregtech_gt.blockgem1",
    "meta": 1,
    "material": "microblock cover x2/8 material gregtech:gt.blockgem1@1",
@@ -184,14 +176,6 @@
    "meta": 0,
    "material": null,
    "display": "Crucible",
-   "count": 2,
-   "stacks": 1
-  },
-  {
-   "reg": "ForgeMicroblock:TConstruct_Smeltery",
-   "meta": 7,
-   "material": "microblock cover x2/8 material TConstruct:Smeltery@7",
-   "display": "ForgeMicroblock:TConstruct_Smeltery",
    "count": 2,
    "stacks": 1
   },

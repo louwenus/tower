@@ -5087,6 +5087,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 1,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": 1,
    "y": 1,
    "z": -9,
@@ -5094,6 +5103,15 @@
    "meta": 1,
    "role": "sill planter box under 275deg window",
    "shape": "cube"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -9,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev sill nosing: livingwood1 slab_top ledge (was top-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 4,
@@ -5265,6 +5283,33 @@
    "meta": 0,
    "role": "jamb",
    "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -7,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -7,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -7,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
   },
   {
    "x": 7,
@@ -5582,6 +5627,15 @@
    "shape": "cube"
   },
   {
+   "x": -7,
+   "y": 1,
+   "z": -2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
    "x": 10,
    "y": 1,
    "z": -2,
@@ -5643,6 +5697,15 @@
    "meta": 0,
    "role": "pass3 SUPPORT: flower pot directly beneath floating shinyFlower@9 at (-6,2,-1) - sits on floor/deck y0, flower now potted/placeable",
    "shape": "small"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
   },
   {
    "x": 8,
@@ -5708,6 +5771,24 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 1,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 0,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev sill nosing: livingwood1 slab_top ledge (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
    "x": -8,
    "y": 1,
    "z": 0,
@@ -5717,12 +5798,48 @@
    "shape": "cube"
   },
   {
+   "x": -7,
+   "y": 1,
+   "z": 0,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 0,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
    "x": 8,
    "y": 1,
    "z": 0,
    "reg": "Botania:livingwood",
    "meta": 1,
    "role": "R13 bed front planter box (livingwood1, annulus r8-10)",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 0,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev sill nosing: livingwood1 slab_top ledge (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
    "shape": "cube"
   },
   {
@@ -5787,6 +5904,15 @@
    "meta": 1,
    "role": "R13 bed front planter box (livingwood1, annulus r8-10)",
    "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 1,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
   },
   {
    "x": 8,
@@ -5868,6 +5994,24 @@
    "meta": 1,
    "role": "R13 bed front planter box (livingwood1, annulus r8-10)",
    "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
   },
   {
    "x": 8,
@@ -5978,6 +6122,15 @@
    "shape": "cube"
   },
   {
+   "x": -7,
+   "y": 1,
+   "z": 3,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
    "x": 10,
    "y": 1,
    "z": 3,
@@ -6032,6 +6185,15 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 1,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 1,
    "z": 4,
@@ -6039,6 +6201,15 @@
    "meta": 1,
    "role": "R13 sill planter box under 155deg window (new; inward of mullion column (-8,4))",
    "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 4,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev sill nosing: livingwood1 slab_top ledge (was top-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 9,
@@ -6104,6 +6275,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 1,
+   "z": 5,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev mana pool rim: livingwood1 bottom slab on pool block (was bottom-edge micro)",
+   "shape": "slab"
+  },
+  {
    "x": 8,
    "y": 1,
    "z": 5,
@@ -6165,6 +6345,24 @@
    "meta": 0,
    "role": "R13 specimen tree 140deg hero trunk",
    "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 6,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev sill nosing: livingwood1 slab_top ledge (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 6,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
   },
   {
    "x": 8,
@@ -6230,6 +6428,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 1,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 1,
    "z": 7,
@@ -6246,6 +6453,33 @@
    "meta": 1,
    "role": "R13 bed front planter box (livingwood1, annulus r8-10)",
    "shape": "cube"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 7,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 7,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 7,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
   },
   {
    "x": 8,
@@ -6329,6 +6563,15 @@
    "shape": "cube"
   },
   {
+   "x": -3,
+   "y": 1,
+   "z": 8,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 0,
+   "role": "R13rev bed front edging: livingwood1 bottom slab plank on path (was cover micro)",
+   "shape": "slab"
+  },
+  {
    "x": -2,
    "y": 1,
    "z": 8,
@@ -6336,6 +6579,15 @@
    "meta": 1,
    "role": "R13 bed front planter box (livingwood1, annulus r8-10)",
    "shape": "cube"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 8,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev sill nosing: livingwood1 slab_top ledge (was top-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 0,
@@ -6389,6 +6641,24 @@
    "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "role": "bark",
+   "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev balcony return: full livingwood0 block (was livingwood edge micro pair)",
+   "shape": "cube"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 8,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev balcony return: full livingwood0 block (was livingwood edge micro pair)",
    "shape": "cube"
   },
   {
@@ -6599,6 +6869,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 1,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": 1,
    "y": 1,
    "z": 10,
@@ -6653,6 +6932,15 @@
    "shape": "cube"
   },
   {
+   "x": 13,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "R13rev balcony front barrier infill: full iron_bars block (was livingwood edge + iron face micro)",
+   "shape": "pane"
+  },
+  {
    "x": -2,
    "y": 1,
    "z": 11,
@@ -6705,6 +6993,15 @@
    "meta": 0,
    "role": "bark",
    "shape": "cube"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 11,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "R13rev balcony front barrier infill: full iron_bars block (was livingwood edge + iron face micro)",
+   "shape": "pane"
   },
   {
    "x": -6,
@@ -6806,6 +7103,24 @@
    "shape": "cube"
   },
   {
+   "x": 10,
+   "y": 1,
+   "z": 12,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "R13rev balcony front barrier infill: full iron_bars block (was livingwood edge + iron face micro)",
+   "shape": "pane"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 12,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "R13rev balcony front barrier infill: full iron_bars block (was livingwood edge + iron face micro)",
+   "shape": "pane"
+  },
+  {
    "x": -3,
    "y": 1,
    "z": 13,
@@ -6847,8 +7162,26 @@
    "z": 13,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "barkBump",
+   "role": "R13rev balcony return: full livingwood0 block (was livingwood edge micro pair)",
    "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 13,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev balcony return: full livingwood0 block (was livingwood edge micro pair)",
+   "shape": "cube"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 13,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "R13rev balcony front barrier infill: full iron_bars block (was livingwood edge + iron face micro)",
+   "shape": "pane"
   },
   {
    "x": 7,
@@ -6858,6 +7191,24 @@
    "meta": 1,
    "role": "planter box inside SW corner rail",
    "shape": "cube"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 14,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "R13rev balcony front barrier infill: full iron_bars block (was livingwood edge + iron face micro)",
+   "shape": "pane"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 15,
+   "reg": "minecraft:iron_bars",
+   "meta": 0,
+   "role": "R13rev balcony front barrier infill: full iron_bars block (was livingwood edge + iron face micro)",
+   "shape": "pane"
   },
   {
    "x": 8,
@@ -7253,6 +7604,15 @@
    "reg": "Botania:livingrock",
    "meta": 1,
    "role": "wallLower",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
    "shape": "cube"
   },
   {
@@ -7859,6 +8219,15 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 2,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": -8,
    "y": 2,
    "z": 0,
@@ -7874,6 +8243,15 @@
    "reg": "Botania:petalBlock",
    "meta": 13,
    "role": "R13 bed front foliage petalBlock13",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
    "shape": "cube"
   },
   {
@@ -8147,6 +8525,15 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 2,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": -7,
    "y": 2,
    "z": 4,
@@ -8345,6 +8732,15 @@
    "shape": "cube"
   },
   {
+   "x": -6,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": -5,
    "y": 2,
    "z": 7,
@@ -8384,10 +8780,10 @@
    "x": 11,
    "y": 2,
    "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
+   "reg": "Botania:livingwood0Slab",
    "meta": 0,
-   "role": "bark",
-   "shape": "cube"
+   "role": "R13rev balcony post cap: livingwood0 bottom slab at rail height over kept quartz micro post",
+   "shape": "slab"
   },
   {
    "x": -11,
@@ -8514,6 +8910,24 @@
    "meta": 0,
    "role": "bark",
    "shape": "cube"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony return top rail: livingwood0 bottom slab",
+   "shape": "slab"
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony return top rail: livingwood0 bottom slab",
+   "shape": "slab"
   },
   {
    "x": -10,
@@ -8651,6 +9065,15 @@
    "shape": "small"
   },
   {
+   "x": 13,
+   "y": 2,
+   "z": 9,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony post cap: livingwood0 bottom slab at rail height over kept quartz micro post",
+   "shape": "slab"
+  },
+  {
    "x": -9,
    "y": 2,
    "z": 10,
@@ -8714,6 +9137,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": 1,
    "y": 2,
    "z": 10,
@@ -8757,6 +9189,15 @@
    "meta": 1,
    "role": "jamb",
    "shape": "cube"
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "z": 10,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony front top rail: livingwood0 bottom slab (was livingwood top-edge micro)",
+   "shape": "slab"
   },
   {
    "x": -2,
@@ -8811,6 +9252,15 @@
    "meta": 0,
    "role": "bark",
    "shape": "cube"
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "z": 11,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony front top rail: livingwood0 bottom slab (was livingwood top-edge micro)",
+   "shape": "slab"
   },
   {
    "x": -6,
@@ -8897,10 +9347,10 @@
    "x": 5,
    "y": 2,
    "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
+   "reg": "Botania:livingwood0Slab",
    "meta": 0,
-   "role": "bark",
-   "shape": "cube"
+   "role": "R13rev balcony post cap: livingwood0 bottom slab at rail height over kept quartz micro post",
+   "shape": "slab"
   },
   {
    "x": 6,
@@ -8910,6 +9360,24 @@
    "meta": 0,
    "role": "bark",
    "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 12,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony front top rail: livingwood0 bottom slab (was livingwood top-edge micro)",
+   "shape": "slab"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 12,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony front top rail: livingwood0 bottom slab (was livingwood top-edge micro)",
+   "shape": "slab"
   },
   {
    "x": -5,
@@ -8957,6 +9425,33 @@
    "shape": "cube"
   },
   {
+   "x": 5,
+   "y": 2,
+   "z": 13,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony return top rail: livingwood0 bottom slab",
+   "shape": "slab"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 13,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony return top rail: livingwood0 bottom slab",
+   "shape": "slab"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 13,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony front top rail: livingwood0 bottom slab (was livingwood top-edge micro)",
+   "shape": "slab"
+  },
+  {
    "x": 2,
    "y": 2,
    "z": 14,
@@ -8964,6 +9459,33 @@
    "meta": 0,
    "role": "barkBump",
    "shape": "cube"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 14,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony post cap: livingwood0 bottom slab at rail height over kept quartz micro post",
+   "shape": "slab"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 14,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony front top rail: livingwood0 bottom slab (was livingwood top-edge micro)",
+   "shape": "slab"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 15,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 0,
+   "role": "R13rev balcony front top rail: livingwood0 bottom slab (was livingwood top-edge micro)",
+   "shape": "slab"
   },
   {
    "x": 8,
@@ -9299,6 +9821,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 3,
+   "z": -10,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
    "x": 1,
    "y": 3,
    "z": -10,
@@ -9416,6 +9947,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 3,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": 4,
    "y": 3,
    "z": -9,
@@ -9504,6 +10044,15 @@
    "meta": 0,
    "role": "wallUpper",
    "shape": "cube"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -8,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 5,
@@ -9929,6 +10478,15 @@
    "shape": "cube"
   },
   {
+   "x": -9,
+   "y": 3,
+   "z": -1,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
    "x": 10,
    "y": 3,
    "z": -1,
@@ -9971,6 +10529,42 @@
    "reg": "Botania:manaGlass",
    "meta": 0,
    "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 0,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 0,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
    "shape": "cube"
   },
   {
@@ -10026,6 +10620,15 @@
    "meta": 9,
    "role": "R13 specimen tree shinyFlower9 glimmer on canopy edge cardinal of (-9, 2) y3",
    "shape": "small"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 1,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 10,
@@ -10163,6 +10766,15 @@
    "shape": "cube"
   },
   {
+   "x": -9,
+   "y": 3,
+   "z": 3,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
    "x": 10,
    "y": 3,
    "z": 3,
@@ -10215,6 +10827,24 @@
    "meta": 0,
    "role": "windowGlass",
    "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 4,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 9,
@@ -10343,6 +10973,15 @@
    "shape": "cube"
   },
   {
+   "x": -5,
+   "y": 3,
+   "z": 6,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
    "x": 8,
    "y": 3,
    "z": 6,
@@ -10404,6 +11043,24 @@
    "meta": 0,
    "role": "jamb",
    "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 7,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 7,
@@ -10609,7 +11266,7 @@
    "z": 9,
    "reg": "Botania:livingwood",
    "meta": 0,
-   "role": "jamb",
+   "role": "R13rev sconce bracket: full livingwood0 block (was vertical edge micro)",
    "shape": "cube"
   },
   {
@@ -10629,6 +11286,33 @@
    "meta": 9,
    "role": "R13 specimen tree shinyFlower9 glimmer on canopy edge cardinal of (-3, 9) y3",
    "shape": "small"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood0Slab",
+   "meta": 8,
+   "role": "R13rev window transom: livingwood0 slab_top (was top-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev sconce bracket: full livingwood0 block (was vertical edge micro)",
+   "shape": "cube"
   },
   {
    "x": 4,
@@ -10745,6 +11429,15 @@
    "reg": "Botania:manaGlass",
    "meta": 0,
    "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
    "shape": "cube"
   },
   {
@@ -11405,6 +12098,15 @@
    "shape": "cube"
   },
   {
+   "x": 0,
+   "y": 4,
+   "z": -9,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": 4,
    "y": 4,
    "z": -9,
@@ -11927,6 +12629,24 @@
    "shape": "cube"
   },
   {
+   "x": -10,
+   "y": 4,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": 11,
    "y": 4,
    "z": 0,
@@ -12143,6 +12863,15 @@
    "shape": "cube"
   },
   {
+   "x": -8,
+   "y": 4,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
+   "shape": "cube"
+  },
+  {
    "x": 9,
    "y": 4,
    "z": 4,
@@ -12347,6 +13076,15 @@
    "reg": "Botania:livingwood",
    "meta": 0,
    "role": "jamb",
+   "shape": "cube"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 7,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
    "shape": "cube"
   },
   {
@@ -12644,6 +13382,15 @@
    "reg": "Botania:manaGlass",
    "meta": 0,
    "role": "windowGlass",
+   "shape": "cube"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 10,
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "role": "R13rev window mullion: full livingwood0 post block (was vertical edge-pair micro)",
    "shape": "cube"
   },
   {
@@ -13649,10 +14396,19 @@
    "x": -9,
    "y": 5,
    "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "wallTrim",
-   "shape": "cube"
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -4,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 9,
@@ -13707,6 +14463,42 @@
    "meta": 1,
    "role": "wallTrim",
    "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -3,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -3,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -3,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": -3,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 10,
@@ -13781,6 +14573,42 @@
    "shape": "cube"
   },
   {
+   "x": -5,
+   "y": 5,
+   "z": -2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
    "x": 10,
    "y": 5,
    "z": -2,
@@ -13941,6 +14769,42 @@
    "meta": 1,
    "role": "wallTrim",
    "shape": "cube"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 1,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 1,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 1,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 1,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 10,
@@ -13997,6 +14861,33 @@
    "shape": "cube"
   },
   {
+   "x": -9,
+   "y": 5,
+   "z": 2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 2,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
    "x": 10,
    "y": 5,
    "z": 2,
@@ -14058,6 +14949,33 @@
    "meta": 1,
    "role": "wallTrim",
    "shape": "cube"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 3,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 3,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 3,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 10,
@@ -14121,6 +15039,24 @@
    "meta": 0,
    "role": "lintel",
    "shape": "cube"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 4,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 4,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 9,
@@ -14193,6 +15129,42 @@
    "meta": 0,
    "role": "lintel",
    "shape": "cube"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 5,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 5,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 5,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 5,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 8,
@@ -14267,6 +15239,24 @@
    "shape": "cube"
   },
   {
+   "x": -2,
+   "y": 5,
+   "z": 6,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 6,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
    "x": 8,
    "y": 5,
    "z": 6,
@@ -14328,6 +15318,24 @@
    "meta": 1,
    "role": "wallTrim",
    "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 7,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 7,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 7,
@@ -14400,6 +15408,24 @@
    "meta": 0,
    "role": "lintel",
    "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 8,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 8,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 5,
@@ -14499,6 +15525,24 @@
    "meta": 1,
    "role": "wallTrim",
    "shape": "cube"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 9,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 9,
+   "reg": "Botania:livingwood1Slab",
+   "meta": 8,
+   "role": "R13rev ceiling rib: livingwood1 slab_top hugging ceiling (was bottom-edge micro)",
+   "shape": "slab_top"
   },
   {
    "x": 4,
@@ -21669,318 +22713,6 @@
   {
    "x": 13,
    "y": 1,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony front barrier R13 continuous rail: livingwood0 top+mid edge rails + iron_bars infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "minecraft:iron_bars",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 12,
-   "y": 1,
-   "z": 11,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony front barrier R13 continuous rail: livingwood0 top+mid edge rails + iron_bars infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 5,
-      "reg": "minecraft:iron_bars",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 12,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony front barrier R13 continuous rail: livingwood0 top+mid edge rails + iron_bars infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "minecraft:iron_bars",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 12,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony front barrier R13 continuous rail: livingwood0 top+mid edge rails + iron_bars infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "minecraft:iron_bars",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 14,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony front barrier R13 continuous rail: livingwood0 top+mid edge rails + iron_bars infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "minecraft:iron_bars",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 15,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony front barrier R13 continuous rail: livingwood0 top+mid edge rails + iron_bars infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "minecraft:iron_bars",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony side-return barrier R13 continuous rail: livingwood0 top+mid edge rails, no infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 12,
-   "y": 1,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony side-return barrier R13 continuous rail: livingwood0 top+mid edge rails, no infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 13,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony side-return barrier R13 continuous rail: livingwood0 top+mid edge rails, no infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 13,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony side-return barrier R13 continuous rail: livingwood0 top+mid edge rails, no infill (pr+2)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 13,
-   "y": 1,
    "z": 9,
    "reg": "minecraft:quartz_block",
    "meta": 0,
@@ -23075,40 +23807,6 @@
     "face": {
      "up": true
     }
-   }
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 13,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "balcony front barrier R13 continuous rail: livingwood0 top+mid edge rails + iron_bars infill (gap-fill front cell (9,13))",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "face",
-      "size": 2,
-      "idx": 3,
-      "reg": "minecraft:iron_bars",
-      "meta": 0
-     }
-    ]
    }
   },
   {
@@ -24464,894 +25162,6 @@
    }
   },
   {
-   "x": 10,
-   "y": 1,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 5deg vertical livingwood0 edge pair y1 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 1,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 5deg vertical livingwood0 edge pair y2 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 1,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 5deg vertical livingwood0 edge pair y3 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 1,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 5deg vertical livingwood0 edge pair y4 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 1,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 5deg livingwood0 top edge y3 on flanking RG>=3 cell (9, 1) (pt~+1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 5deg livingwood0 top edge y3 on flanking RG>=3 cell (9, 0) (pt~-1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 7,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 95deg vertical livingwood0 edge pair y1 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 95deg vertical livingwood0 edge pair y2 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 95deg vertical livingwood0 edge pair y3 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": 10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 95deg vertical livingwood0 edge pair y4 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 95deg livingwood0 top edge y3 on flanking RG>=3 cell (-1, 9) (pt~+1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 95deg livingwood0 top edge y3 on flanking RG>=3 cell (0, 9) (pt~-1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 125deg vertical livingwood0 edge pair y1 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 125deg vertical livingwood0 edge pair y2 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 125deg vertical livingwood0 edge pair y3 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 125deg vertical livingwood0 edge pair y4 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 3,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 125deg livingwood0 top edge y3 on flanking RG>=3 cell (-5, 6) (pt~+1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 125deg livingwood0 top edge y3 on flanking RG>=3 cell (-5, 7) (pt~-1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 155deg vertical livingwood0 edge pair y1 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 155deg vertical livingwood0 edge pair y2 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 155deg vertical livingwood0 edge pair y3 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 155deg vertical livingwood0 edge pair y4 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 155deg livingwood0 top edge y3 on flanking RG>=3 cell (-9, 3) (pt~+1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 6,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 155deg livingwood0 top edge y3 on flanking RG>=3 cell (-7, 4) (pt~-1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 6,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 185deg vertical livingwood0 edge pair y1 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 185deg vertical livingwood0 edge pair y2 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 185deg vertical livingwood0 edge pair y3 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 185deg vertical livingwood0 edge pair y4 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 185deg livingwood0 top edge y3 on flanking RG>=3 cell (-9, -1) (pt~+1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 6,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 185deg livingwood0 top edge y3 on flanking RG>=3 cell (-9, 0) (pt~-1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 6,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 275deg vertical livingwood0 edge pair y1 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 1,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 275deg vertical livingwood0 edge pair y2 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 1,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 275deg vertical livingwood0 edge pair y3 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 1,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window mullion 275deg vertical livingwood0 edge pair y4 (inside glass, RG>=3 cell)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 0,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     },
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 1,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": -8,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 275deg livingwood0 top edge y3 on flanking RG>=3 cell (1, -8) (pt~+1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 10,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": -10,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 window transom 275deg livingwood0 top edge y3 on flanking RG>=3 cell (0, -10) (pt~-1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 10,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
    "x": 9,
    "y": 1,
    "z": 4,
@@ -25725,1122 +25535,6 @@
       "idx": 1,
       "reg": "minecraft:quartz_block",
       "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 sconce bracket 72deg livingwood0 edge in neighbour (3, 9) of blaze sconce pilaster (3, 10) y3",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "role": "R13 sconce bracket 110deg livingwood0 edge in neighbour (-4, 9) of blaze sconce pilaster (-4, 10) y3",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 0
-     }
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 sill nosing 5deg livingwood1 top edge y1 on path-side neighbour (9, 0) of sill planter (9, 1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 3,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 sill nosing 95deg livingwood1 top edge y1 on path-side neighbour (-1, 8) of sill planter (-1, 9)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 3,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 sill nosing 125deg livingwood1 top edge y1 on path-side neighbour (-5, 6) of sill planter (-5, 7)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 3,
-      "idx": 11,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 sill nosing 155deg livingwood1 top edge y1 on path-side neighbour (-6, 4) of sill planter (-7, 4)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 3,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 sill nosing 185deg livingwood1 top edge y1 on path-side neighbour (-9, 0) of sill planter (-9, -1)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 3,
-      "idx": 10,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": -9,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 sill nosing 275deg livingwood1 top edge y1 on path-side neighbour (2, -9) of sill planter (1, -9)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 3,
-      "idx": 2,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 mana pool rim: livingwood1 edge size2 along centre-facing (+x) edge of (-6,5) at y1",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 5,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (8, 0))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (8, 2))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (1, 8))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (0, 8))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (-2, 8))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (-4, 8))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (-4, 7))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": 1
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (-8, 3))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (-8, 2))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (-8, 1))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 0,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (-8, 0))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (-8, -2))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": -1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (-1, -8))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (0, -8))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": -7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (2, -8))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 0,
-     "dz": -1
-    }
-   }
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 bed front edging cover (livingwood1 cover facing bed (8, -1))",
-   "part": {
-    "type": "cover",
-    "thicknessEighths": 2,
-    "face": {
-     "dx": 1,
-     "dz": 0
-    }
-   }
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 20deg r5.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 20deg r6.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 20deg r7.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 20deg r8.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": 3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 20deg r9.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 72deg r5.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 5,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 72deg r6.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 5,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 72deg r7.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 5,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 72deg r8.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 5,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 72deg r9.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 5,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 110deg r5.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 4,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": 6,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 110deg r6.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 4,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 7,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 110deg r7.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 4,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 8,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 110deg r8.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 4,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 9,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 110deg r9.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 4,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -4,
-   "y": 5,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 140deg r5.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": 4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 140deg r6.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 140deg r7.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 5,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 140deg r8.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 170deg r5.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 170deg r6.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 170deg r7.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 1,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 170deg r8.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 170deg r9.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 9,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 205deg r5.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 205deg r6.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 205deg r7.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 205deg r8.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": -4,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 205deg r9.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 342deg r5.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 342deg r6.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": -2,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 342deg r7.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 342deg r8.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
-     }
-    ]
-   }
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": -3,
-   "reg": "Botania:livingwood",
-   "meta": 1,
-   "role": "R13 ceiling rib 342deg r9.5 livingwood1 edge size2 at y5 (aligns with pilaster below)",
-   "part": {
-    "type": "parts",
-    "parts": [
-     {
-      "kind": "edge",
-      "size": 2,
-      "idx": 8,
-      "reg": "Botania:livingwood",
-      "meta": 1
      }
     ]
    }

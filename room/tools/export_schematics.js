@@ -104,7 +104,12 @@ for (const roomId of fs.readdirSync(ROOMDIR).filter(d => /^\d\d-/.test(d)).sort(
   for (const b of plan.blocks) {
     const sx = b.x - X0, sy = b.y - Y0, sz = b.z - Z0;
     if (isHatch(b)) {
-      T.setCarpenterHatch(res0, sx, sy, sz, { material: b.material, type: 'panel', facing: dirName(b.facing), high: true });
+      // Hatch material lookup keys on cbUniqueId in FMP-key form (name_meta when
+      // meta>0); the suffixless registry name renders checker for meta>0 (07 bronze hatch).
+      const hm = b.material && b.material.meta > 0
+        ? Object.assign({}, b.material, { unique: (b.material.reg || b.material.name) + '_' + b.material.meta })
+        : b.material;
+      T.setCarpenterHatch(res0, sx, sy, sz, { material: hm, type: 'panel', facing: dirName(b.facing), high: true });
       occupied.add(idx(b.x, b.y, b.z));
     } else if (isDoor(b)) {
       const k = b.x + ',' + b.z;

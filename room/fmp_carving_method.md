@@ -317,3 +317,91 @@ only, unchanged as blocks):
   Roles now read `… (layered carving v4, case X: base slab + exact top-layer tiling)`.
 - `node room/build_rooms.js` — 9/9 rooms OK. `export_schematics.js` for
   07 and 09 — OK; `plan.json`/schematics regenerated for those two rooms.
+
+## 7. Ceiling star / protruding FMP corner method (planner: `room/tools/star_fmb.py`)
+
+This is the companion to the floor-carving rules above for a different case: a
+small star/corner accent that hangs from a ceiling. Use the planner before
+hand-writing parts:
+
+```sh
+python3 room/tools/star_fmb.py --star-size <1..7> --star-block reg@meta \
+  --star-corner <0..7> --ceiling-block reg@meta --ceiling-height <T 1..7> \
+  --star-height <P eighths> --json
+```
+
+FMP facts (same coordinate system as §1; see also `MICROBLOCKS.md` §6.2 and
+`room/tools/check_fmp.py`): `shape=(size<<4)|idx`; size 1..7 only (size 8
+crashes client). Corner idx bits: bit0=`+y`, bit1=`+z`, bit2=`+x`. Top corners
+`1` NW(-x,+y,-z), `3` SW(-x,+y,+z), `5` NE(+x,+y,-z), `7` SE(+x,+y,+z); bottom
+counterparts clear bit0 (`1->0, 3->2, 5->4, 7->6`). A top corner of size `S`
+occupies `y=[8-S,8]`; a bottom corner of size `S` occupies `y=[0,S]`. A top-face
+slab (slot 1) of thickness `T` occupies `y=[8-T,8]`.
+
+### Option B — separate block below ceiling (no mixed texture; not flush for recessed slabs)
+
+Place a **TOP** corner in the block directly below the ceiling (`Yc-1`), size
+`S=P`. It occupies `y=[8-S,8]` of block `Yc-1`, so it touches the block boundary
+`y=8` of that block / `y=0` of the ceiling block and protrudes `S/8` below the
+ceiling plane.
+
+**Important geometric distinction:** if the ceiling is a recessed top-face slab
+of thickness `T<8`, ceiling material starts at `y=8-T` in the ceiling block, so
+this top-corner placement leaves a `T/8` air gap to the slab underside. It is
+visually clean (0 coplanar different-material warnings), but it is **not flush**
+for recessed slabs; only visually acceptable if a floating star / lower-rim
+alignment is intended. It remains the safe choice for different materials.
+
+Non-flush separate-block example (`P=S=2`, `T=5`, leaves `3/8` gap under the
+recessed slab):
+
+```sh
+python3 room/tools/star_fmb.py --star-size 2 --star-block minecraft:quartz_block@0 \
+  --star-corner 7 --ceiling-block Ztones:tile.bittBlock@9 --ceiling-height 5 \
+  --star-height 2 --json
+```
+
+### Option A / flush — bottom corner in the SAME ceiling block (flush to recessed slab)
+
+For a top-face slab ceiling of thickness `T`, place a **BOTTOM** corner in the
+**same** ceiling block with size `S = 8-T` and `idx = desired_top_idx & ~1`
+(`7->6, 5->4, 3->2, 1->0`). Its bounds `y=[0,S]` touch the slab underside
+exactly at `y=S=8-T`; occlusion OK and 0 different-material coplanar warnings.
+This creates a flush star that protrudes `S/8` below the block bottom.
+
+Height constraint: the clean flush combination is `P=S` (`=8-T`). If `P < S`
+there is an `(S-P)/8` gap below the star if one insists on `P`-sized geometry,
+and if `P > S` overlap/gap makes the clean flush layout impossible. Ask the
+script for the legal combination.
+
+Flush example (`T=5 => S=3`, bottom `idx6`, protrudes `3/8` below block bottom):
+
+```sh
+python3 room/tools/star_fmb.py --star-size 3 --star-block minecraft:quartz_block@0 \
+  --star-corner 7 --ceiling-block Ztones:tile.bittBlock@9 --ceiling-height 5 \
+  --star-height 3 --json
+```
+
+### What is NOT clean (do not use as a "no mixed texture" solution)
+
+- **Same-block top-corner face+corner embedding** (`size T+P` top corner in the
+  same block as a top-face slab): can be occlusion-legal for many `P`, but
+  creates different-material coplanar outer-face warnings / z-fighting; in-game
+  render of the current dome quadrant layout showed severe horizontal-stripe
+  z-fighting.
+- **Dome/quadrant same-block layout** (four top corners plus one
+  different-material replacement): can have `occlusion_errors=0` but still
+  produce different-material coplanar warnings (script found 22 for requested
+  size 2 / `T=5`), and in-game render showed severe horizontal-stripe z-fighting
+  in all 9 recessed pockets.
+
+### Verification evidence
+
+- Numeric: `python3 room/tools/check_fmp.py` (`Part` / `occlusion_test` /
+  `coplanar_overlap_warnings`) and `room/tools/star_fmb.py --json`.
+- In-game ScreenshotJob renders (corrected cameras): good separate-block case
+  `/tmp/star_fmb_render3/screenshotjob_3953d85dfa08_0_good_below2.png` and
+  `_1_good_side2.png` (crisp quartz star, zero visible mixed texture, but `3/8`
+  gap under `T=5` recessed slab). Bad same-block render `_2_bad_below2.png` and
+  `_3_bad_top2.png` (chunky / coplanar warnings). Dome bad
+  `_4_dome_below2.png` (stripe z-fighting).

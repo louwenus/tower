@@ -17390,8 +17390,8 @@
    "x": 5,
    "y": 2,
    "z": 6,
-   "reg": "TConstruct:Smeltery",
-   "meta": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
    "role": "PASS2 wall relief panel y2 west flank of SE pilaster/climb: paver cover proud of fancy-brick field",
    "part": {
     "type": "parts",
@@ -17400,8 +17400,8 @@
       "kind": "face",
       "size": 2,
       "idx": 2,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -17410,8 +17410,8 @@
    "x": -5,
    "y": 2,
    "z": 7,
-   "reg": "TConstruct:Smeltery",
-   "meta": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
    "role": "PASS2 wall relief panel y2 east flank of S climb: paver cover proud of field",
    "part": {
     "type": "parts",
@@ -17420,8 +17420,8 @@
       "kind": "face",
       "size": 2,
       "idx": 2,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -17430,8 +17430,8 @@
    "x": 8,
    "y": 2,
    "z": 1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
    "role": "PASS2 shadow-gap strip y2 just below bronze trim y3, east wall segment (dark cracked cover)",
    "part": {
     "type": "parts",
@@ -17440,8 +17440,8 @@
       "kind": "face",
       "size": 1,
       "idx": 4,
-      "reg": "TConstruct:Smeltery",
-      "meta": 7
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -17450,8 +17450,8 @@
    "x": -3,
    "y": 2,
    "z": 8,
-   "reg": "TConstruct:Smeltery",
-   "meta": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
    "role": "PASS2 shadow-gap strip y2 below trim, south wall segment west of window70",
    "part": {
     "type": "parts",
@@ -17460,8 +17460,8 @@
       "kind": "face",
       "size": 1,
       "idx": 2,
-      "reg": "TConstruct:Smeltery",
-      "meta": 7
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -17640,8 +17640,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -17668,8 +17668,8 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -17688,8 +17688,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -17716,8 +17716,8 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -17736,15 +17736,15 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 7,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -17784,8 +17784,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -17832,8 +17832,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "edge",
@@ -17853,8 +17853,8 @@
       "kind": "corner",
       "size": 6,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -17873,8 +17873,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -17921,8 +17921,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -17969,8 +17969,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -17983,8 +17983,8 @@
       "kind": "corner",
       "size": 4,
       "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18017,8 +18017,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18038,8 +18038,8 @@
       "kind": "corner",
       "size": 4,
       "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18065,8 +18065,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18113,8 +18113,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18161,22 +18161,22 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 7,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18209,8 +18209,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18237,8 +18237,8 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -18257,8 +18257,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18305,8 +18305,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18353,8 +18353,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18401,8 +18401,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18449,8 +18449,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18463,8 +18463,8 @@
       "kind": "corner",
       "size": 4,
       "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18497,8 +18497,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18545,8 +18545,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "edge",
@@ -18566,8 +18566,8 @@
       "kind": "corner",
       "size": 6,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -18586,15 +18586,15 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 7,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18607,15 +18607,15 @@
       "kind": "corner",
       "size": 4,
       "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -18634,8 +18634,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "edge",
@@ -18648,15 +18648,15 @@
       "kind": "corner",
       "size": 6,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 6,
       "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -18675,8 +18675,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18723,8 +18723,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18751,8 +18751,8 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      }
     ]
    }
@@ -18771,8 +18771,8 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -18819,15 +18819,15 @@
       "kind": "face",
       "size": 6,
       "idx": 0,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 7,
-      "reg": "TConstruct:Smeltery",
-      "meta": 4
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -19749,8 +19749,8 @@
    "x": 3,
    "y": 1,
    "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
    "role": "REWORK north workbench micro table: bronze legs corner2/8 x4 + paver top corner4/8 quadrants, NE quadrant is bronze hammer-head",
    "part": {
     "type": "parts",
@@ -19787,22 +19787,22 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 7,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -19818,8 +19818,8 @@
    "x": 3,
    "y": 1,
    "z": 2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
    "role": "REWORK south tool bench micro table: bronze legs corner2/8 x4 + paver top corner4/8 quadrants, SE quadrant is raw-amber chunk",
    "part": {
     "type": "parts",
@@ -19856,22 +19856,22 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
@@ -19887,8 +19887,8 @@
    "x": 1,
    "y": 1,
    "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
    "role": "REWORK hero casting table micro beside pool: bronze legs corner2/8 x4 + paver top corner4/8 quadrants, SE quadrant is molten GT-amber ingot",
    "part": {
     "type": "parts",
@@ -19925,22 +19925,22 @@
       "kind": "corner",
       "size": 4,
       "idx": 1,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 3,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
       "size": 4,
       "idx": 5,
-      "reg": "TConstruct:Smeltery",
-      "meta": 6
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
      },
      {
       "kind": "corner",
