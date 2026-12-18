@@ -1,0 +1,14 @@
+{
+  "_comment": "Tree exterior bark shell (owned by build_tree.js, independent of per-room files). Smooth ring around the stack schedule (room radii + eccentric-elevator sway); overrides any room bark. Edit material/accent/bump settings here and rebuild.",
+  "material": { "reg": "Thaumcraft:blockMagicalLog", "meta": 0 },
+  "accentMaterial": { "reg": "Thaumcraft:blockMagicalLog", "meta": 1 },
+  "accentMaterialBelowY": 19,
+  "accentAmount": 0.12,
+  "overrideRoomBark": true,
+  "bumps": {
+    "enabled": true,
+    "tier1Chance": 0.08,
+    "tier2Chance": 0.015,
+    "keepRibbonClearance": true
+  }
+}

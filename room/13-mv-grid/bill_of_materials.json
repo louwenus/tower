@@ -1,22 +1,14 @@
 {
  "room": "13-mv-grid",
- "totalBlocks": 1819,
+ "totalBlocks": 933,
  "microblockParts": 68,
  "items": [
-  {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "material": null,
-   "display": "Greatwood Log",
-   "count": 822,
-   "stacks": 13
-  },
   {
    "reg": "Botania:stone",
    "meta": 5,
    "material": null,
    "display": "Polished Basalt",
-   "count": 413,
+   "count": 395,
    "stacks": 7
   },
   {
@@ -24,7 +16,7 @@
    "meta": 0,
    "material": null,
    "display": "Solid Steel Machine Casing",
-   "count": 214,
+   "count": 194,
    "stacks": 4
   },
   {
@@ -40,7 +32,7 @@
    "meta": 1,
    "material": null,
    "display": "Chiseled Quartz Block",
-   "count": 61,
+   "count": 39,
    "stacks": 1
   },
   {
@@ -192,14 +184,6 @@
    "meta": 7,
    "material": null,
    "display": "Data Drive Machine Casing",
-   "count": 4,
-   "stacks": 1
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "display": "Oak Leaves",
    "count": 4,
    "stacks": 1
   },

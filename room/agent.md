@@ -2,6 +2,8 @@
 
 Source: user request, 2026-12-12. This file is the durable brief for all work under
 `room/`. If a later request conflicts with this file, ask before deviating.
+Build craft guidance (FMB-first sculpting & smooth curves, human-scale functional detail,
+creative-cost palette freedom): see [`../BUILD_PRACTICES.md`](../BUILD_PRACTICES.md).
 
 ## Project context
 
@@ -139,6 +141,19 @@ magic+steampunk, shell for a Thaumcraft essentia setup).
 - Keep the main tower generator (`generate_v2.js` / `stair_generator.js`) untouched
   by room work; rooms are templates to be integrated later (rotation = generator
   door angle per floor; generator slots remapped per floor from the room spec).
+
+## Tree integration / exterior ownership (2026-12-16)
+
+Rooms are authored as separate `room/<id>/spec.json` + generated `plan.json` files.
+Per-room exterior non-balcony features (bark shell, bark bumps/leaf patches, branch
+stubs, stair portal, bark-depth opening frames) are removed from room plans; only
+interior + balcony cells stay. The unified tree exterior bark shell (smoothing,
+material/accent, override of room bark) lives in `room/tools/exterior_shell.json`
+and is applied by `room/tools/build_tree.js`. The stair helix/tunnels are built
+first by `room/tools/build_stairs.js` (`room/tree/stairs.json`) from the stack
+order in `room/tools/stack.json`. Eccentric-elevator rooms are shifted as whole
+rooms so every elevator sits on the single world column (0,0); this sway is
+intended. Full tree rebuild: `node room/build_rooms.js build && node room/tools/build_stairs.js && node room/tools/build_tree.js`.
 
 ## Geometry reference (derived from the produced tower, R=11, S=9, plenum 2)
 

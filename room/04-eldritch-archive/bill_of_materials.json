@@ -1,22 +1,14 @@
 {
  "room": "04-eldritch-archive",
- "totalBlocks": 1788,
+ "totalBlocks": 884,
  "microblockParts": 53,
  "items": [
-  {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "material": null,
-   "display": "Greatwood Log",
-   "count": 850,
-   "stacks": 14
-  },
   {
    "reg": "minecraft:obsidian",
    "meta": 0,
    "material": null,
    "display": "Obsidian",
-   "count": 220,
+   "count": 214,
    "stacks": 4
   },
   {
@@ -24,8 +16,8 @@
    "meta": 6,
    "material": null,
    "display": "Obsidian",
-   "count": 214,
-   "stacks": 4
+   "count": 191,
+   "stacks": 3
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -65,14 +57,6 @@
    "material": null,
    "display": "Bookshelf",
    "count": 28,
-   "stacks": 1
-  },
-  {
-   "reg": "gregtech:gt.blockgranites",
-   "meta": 0,
-   "material": null,
-   "display": "Black Granite",
-   "count": 22,
    "stacks": 1
   },
   {
@@ -196,14 +180,6 @@
    "stacks": 1
   },
   {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "display": "Oak Leaves",
-   "count": 4,
-   "stacks": 1
-  },
-  {
    "reg": "ForgeMicroblock:chisel_obsidian",
    "meta": 6,
    "material": "microblock cover x2/8 material chisel:obsidian@6",
@@ -256,6 +232,14 @@
    "meta": 6,
    "material": null,
    "display": "Greatwood Planks",
+   "count": 1,
+   "stacks": 1
+  },
+  {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 0,
+   "material": null,
+   "display": "Black Granite",
    "count": 1,
    "stacks": 1
   },

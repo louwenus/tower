@@ -1,14 +1,13 @@
 # Bill of material — 13-mv-grid (MV Grid Control)
 
-Total plan blocks: **1819** · microblock trim parts: **68**
+Total plan blocks: **933** · microblock trim parts: **68**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 822 | 13 |  |
-| `Botania:stone@5` | Polished Basalt | 413 | 7 |  |
-| `gregtech:gt.blockcasings2@0` | Solid Steel Machine Casing | 214 | 4 |  |
+| `Botania:stone@5` | Polished Basalt | 395 | 7 |  |
+| `gregtech:gt.blockcasings2@0` | Solid Steel Machine Casing | 194 | 4 |  |
 | `gregtech:gt.blockcasings2@13` | Steel Pipe Casing | 69 | 2 |  |
-| `minecraft:quartz_block@1` | Chiseled Quartz Block | 61 | 1 |  |
+| `minecraft:quartz_block@1` | Chiseled Quartz Block | 39 | 1 |  |
 | `gregtech:gt.blockmetal6@13` | Block of Steel | 33 | 1 |  |
 | `gregtech:gt.blockcasings2@6` | Processor Machine Casing | 27 | 1 |  |
 | `gregtech:gt.blockcasings@2` | MV Machine Casing | 26 | 1 |  |
@@ -28,7 +27,6 @@ Total plan blocks: **1819** · microblock trim parts: **68**
 | `gregtech:gt.blockcasings3@10` | Grate Machine Casing | 6 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 4 | 1 | cablePitDoor copies gregtech:gt.blockcasings2@0 |
 | `gregtech:gt.blockcasings2@7` | Data Drive Machine Casing | 4 | 1 |  |
-| `minecraft:leaves@0` | Oak Leaves | 4 | 1 |  |
 | `gregtech:gt.blockcasings2@11` | Motor Machine Casing | 2 | 1 |  |
 | `OpenBlocks:elevator@10` | Elevator | 1 | 1 |  |
 | `CarpentersBlocks:blockCarpentersHatch@0` | Carpenter's Hatch | 1 | 1 | underfloorTrapdoor copies gregtech:gt.blockcasings2@0 |

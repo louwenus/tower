@@ -108,8 +108,8 @@ json.dump(p, open("room/entrance-B/proposal.json", "w"))
 print("B micro total", len(p["micro"]))
 
 # --- room 01 in rooms.json ---
-data = json.load(open("room/rooms.json"))
-room = [r for r in data["rooms"] if r["id"].startswith("01")][0]
+data = json.load(open("room/01-astral-observatory/spec.json"))
+room = data
 room["customMicro"] = dome_transform(room["customMicro"], "01")
-json.dump(data, open("room/rooms.json", "w"), indent=1, ensure_ascii=False)
+json.dump(data, open("room/01-astral-observatory/spec.json", "w"), indent=1, ensure_ascii=False)
 print("01 customMicro total", len(room["customMicro"]))

@@ -61,10 +61,20 @@ class Part:
         self.low = self.shape & 0xF
         if cls == CORNER:
             self.slot = self.low + 7
+            self.max_low = 7
         elif cls == EDGE:
             self.slot = self.low + 15
+            self.max_low = 11
         else:
             self.slot = self.low
+            self.max_low = 5
+
+    def valid(self):
+        if not (1 <= self.size <= 7):
+            return False, "size %d outside 1..7" % self.size
+        if self.low > self.max_low:
+            return False, "slot index %d outside 0..%d for %s" % (self.low, self.max_low, self.cls)
+        return True, "ok"
 
     @property
     def name(self):
@@ -109,6 +119,10 @@ def occlusion_test(a, b):
 
 def legal_set(parts):
     ok = True
+    for a in parts:
+        valid, reason = a.valid()
+        print(("  OK   " if valid else "  FAIL ") + a.name + " : " + reason)
+        ok = ok and valid
     for i, a in enumerate(parts):
         for b in parts[i + 1:]:
             allowed, reason = occlusion_test(a, b)
@@ -135,6 +149,9 @@ def main():
     print("parts:")
     for p in parts:
         print("  " + p.name + " material=" + p.material)
+    print("individual validation:")
+    for p in parts:
+        print("  " + p.name + ": " + p.valid()[1])
     print("pair checks:")
     ok = legal_set(parts)
     print("RESULT:", "legal" if ok else "has forbidden pair(s)")

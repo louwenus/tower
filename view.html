@@ -293,19 +293,37 @@ const SLOTS = [
  {key:'carpenterHatch', label:"Carpenter's hatch (export helper)", group:'Carpenters', kind:'carpenter',
   v:['CarpentersBlocks:blockCarpentersHatch',0,'#8a6a3a','',"Carpenter's Hatch"]},
  {key:'carpenterDoor', label:"Carpenter's door (export helper)", group:'Carpenters', kind:'carpenter',
-  v:['CarpentersBlocks:blockCarpentersDoor',0,'#6f4f2a','',"Carpenter's Door"]}
+  v:['CarpentersBlocks:blockCarpentersDoor',0,'#6f4f2a','',"Carpenter's Door"]},
+
+ /* GregTech MetaPipeEntity export helper. The real block meta depends on the pipe
+    material tier (HarvestTool base type 4..11), so the helper writes a per-cell
+    block override + BaseMetaPipeEntity tile NBT instead of relying on this slot's
+    meta. See setGtPipe()/gtnh_pipes.js. */
+ {key:'gtPipe', label:'GT pipe (export helper)', group:'Steampunk', kind:'block',
+  v:['gregtech:gt.blockmachines',4,'#9a9a9a','',"GregTech MetaPipeEntity: use setGtPipe() or room pipe cells"]}
 ];
 const SLOT_INDEX = {}; SLOTS.forEach((s, i) => SLOT_INDEX[s.key] = i + 1);
  
 function presetPalette(which) {
   const metaData = G.GTNH_META || {};
+  const pipes = G.GTNH_PIPES || null;
   return SLOTS.map(s => {
     const src = (which === 'themed' && s.t) ? s.t : s.v;
     const m = metaData[src[0]];
-    return { key: s.key, name: src[0], meta: src[1], color: src[2], tex: src[3] || '', note: src[4] || '',
+    const out = { key: s.key, name: src[0], meta: src[1], color: src[2], tex: src[3] || '', note: src[4] || '',
              kind: s.kind, trans: !!s.trans,
              icons: m ? m.icons : null, colors: m ? m.colors : null,
              shape: m ? m.shape : null, id: m ? m.id : null };
+    if (s.key === 'gtPipe' && pipes && pipes.pipes.length) {
+      // Show a representative pipe texture on the helper slot; setGtPipe() still
+      // supplies the per-cell block meta and tile entity.
+      const p = pipes.pipes.find(x => x.kind === 'fluid' && x.material === 'Copper' && x.size === 'small')
+             || pipes.pipes.find(x => x.kind === 'fluid') || pipes.pipes[0];
+      out.name = p.block; out.meta = p.blockMeta; out.color = p.color || out.color;
+      out.tex = p.icon || ''; out.icons = null; out.colors = null; out.shape = 'pipe';
+      out.note = 'GT ' + (p.kind || 'pipe') + ' helper: setGtPipe() / room customCells pipe';
+    }
+    return out;
   });
 }
  
@@ -379,6 +397,7 @@ function nbtWriter() {
     string(name, v) { this.tag(8, name); str(v); },
     bytes(name, arr) { this.tag(7, name); i32(arr.length); grow(arr.length); buf.set(arr, n); n += arr.length; },
     byte(name, v) { this.tag(1, name); u8(v); },
+    boolean(name, v) { this.tag(1, name); u8(v ? 1 : 0); },
     beginCompound(name) { this.tag(10, name); },
     beginList(name, type, count) { this.tag(9, name); u8(type); i32(count); },
     beginListElement() {},
@@ -388,6 +407,133 @@ function nbtWriter() {
   };
 }
  
+/* ---------- GregTech MetaPipeEntity export ----------
+   GT pipes are not ordinary blocks: the world block is always
+   gregtech:gt.blockmachines, its metadata is HarvestTool.toTileEntityBaseType()
+   (4..11 for wrenched pipes), the item damage is the meta tile entity id, and the
+   tile entity is GT_BaseMetaPipeEntity. Its mConnections byte is the whole
+   geometry/facing: a ForgeDirection.flag bitmask of connected sides. gtnh_pipes.js
+   carries the live registry data extracted by gtnh_dumper. */
+function gtPipeData() { return G.GTNH_PIPES || null; }
+function gtPipeSides() {
+  const p = gtPipeData() || {};
+  const bits = p.connectionBits || { DOWN: 1, UP: 2, NORTH: 4, SOUTH: 8, WEST: 16, EAST: 32 };
+  const offs = { DOWN: [0, -1, 0], UP: [0, 1, 0], NORTH: [0, 0, -1], SOUTH: [0, 0, 1], WEST: [-1, 0, 0], EAST: [1, 0, 0] };
+  const order = p.connectionOrder || ['DOWN', 'UP', 'NORTH', 'SOUTH', 'WEST', 'EAST'];
+  return order.map(name => ({ name, bit: bits[name] | 0, off: offs[name] }));
+}
+function gtPipeSideMask(sides) {
+  if (sides == null) return 0;
+  if (typeof sides === 'number') return sides & 63;
+  let mask = 0;
+  for (const s of (Array.isArray(sides) ? sides : [sides])) {
+    if (typeof s === 'string') {
+      const hit = gtPipeSides().find(x => x.name === s.toUpperCase());
+      if (hit) mask |= hit.bit;
+    }
+  }
+  return mask;
+}
+function gtPipeDef(spec) {
+  const p = gtPipeData();
+  if (!p || !p.pipes) return null;
+  if (spec == null) return null;
+  if (typeof spec === 'object' && spec.blockMeta != null && spec.id != null) return spec;
+  const byId = id => {
+    if (id == null) return null;
+    if (typeof id === 'string' && /^\d+$/.test(id)) id = +id;
+    return typeof id === 'number' ? (p.pipes[p.byId[String(id)]] || null) : null;
+  };
+  if (typeof spec === 'number' || (typeof spec === 'string' && /^\d+$/.test(spec))) return byId(spec);
+  if (typeof spec === 'string') {
+    const q = spec.toLowerCase();
+    return p.pipes.find(x => (x.name || '').toLowerCase() === q || (x.display || '').toLowerCase() === q)
+        || p.pipes.find(x => (x.name || '').toLowerCase().includes(q) || (x.display || '').toLowerCase().includes(q))
+        || null;
+  }
+  if (typeof spec === 'object') {
+    if (spec.id != null) return byId(spec.id);
+    let list = p.pipes;
+    if (spec.kind) list = list.filter(x => x.kind === spec.kind);
+    if (spec.material) list = list.filter(x => (x.material || '').toLowerCase() === String(spec.material).toLowerCase());
+    if (spec.size) list = list.filter(x => x.size === spec.size);
+    if (spec.name) {
+      const q = String(spec.name).toLowerCase();
+      list = list.filter(x => (x.name || '').toLowerCase().includes(q) || (x.display || '').toLowerCase().includes(q));
+    }
+    return list[0] || null;
+  }
+  return null;
+}
+/* Auto connection: connect pipe-to-pipe of the same kind, plus any adjacent
+   gt.blockmachines machine tile. Explicit connections always win. */
+function gtPipeConnections(res, i, tile, pal) {
+  if (tile.connections != null) return tile.connections & 63;
+  const sides = gtPipeSides();
+  const x = i % res.W, z = Math.floor(i / res.W) % res.L, y = Math.floor(i / (res.W * res.L));
+  let mask = 0;
+  for (const s of sides) {
+    const nx = x + s.off[0], ny = y + s.off[1], nz = z + s.off[2];
+    if (nx < 0 || ny < 0 || nz < 0 || nx >= res.W || ny >= res.H || nz >= res.L) continue;
+    const j = (ny * res.L + nz) * res.W + nx;
+    const nt = res.tileEntities && res.tileEntities.get(j);
+    if (nt && nt.kind === 'gtpipe') {
+      if (nt.pipeKind !== tile.pipeKind) continue;
+      const opp = sides.find(o => o.off[0] === -s.off[0] && o.off[1] === -s.off[1] && o.off[2] === -s.off[2]);
+      if (nt.connections == null || (opp && (nt.connections & opp.bit))) mask |= s.bit;
+      continue;
+    }
+    if (nt && (nt.pipeConnect || nt.kind === 'gtmachine')) { mask |= s.bit; continue; }
+    const ov = res.blockOverrides && res.blockOverrides.get(j);
+    let name = ov ? ov.name : null;
+    if (!name) { const r = resolve(res.vox[j], res.met[j], pal); name = r ? r[0] : null; }
+    if (name && name.indexOf('gregtech:gt.blockmachines') === 0) mask |= s.bit;
+  }
+  return mask;
+}
+function setGtPipe(res, x, y, z, spec, opts) {
+  if (!microInBounds(res, x, y, z)) throw new Error('setGtPipe: voxel index out of range (use 0-based res.vox indices)');
+  const pipe = gtPipeDef(spec);
+  if (!pipe) throw new Error('setGtPipe: unknown GT pipe ' + JSON.stringify(spec));
+  opts = opts || {};
+  const i = microCellIndex(res, x, y, z);
+  const slot = SLOT_INDEX.gtPipe;
+  if (!slot) throw new Error('setGtPipe: gtPipe palette slot is missing');
+  res.vox[i] = slot;
+  res.met[i] = pipe.blockMeta & 15;
+  if (!res.blockOverrides) res.blockOverrides = new Map();
+  res.blockOverrides.set(i, { name: pipe.block, meta: pipe.blockMeta & 15 });
+  if (!res.tileEntities) res.tileEntities = new Map();
+  let conn = null;
+  if (opts.connections != null) conn = gtPipeSideMask(opts.connections);
+  else if (opts.sides != null) conn = gtPipeSideMask(opts.sides);
+  else if (opts.facing != null) conn = gtPipeSideMask(opts.facing);
+  const tile = {
+    id: pipe.teId || (gtPipeData() && gtPipeData().teId) || 'GT_BaseMetaPipeEntity',
+    kind: 'gtpipe', block: pipe.block, meta: pipe.blockMeta & 15,
+    pipeId: pipe.id, pipeKind: pipe.kind, display: pipe.display || pipe.name,
+    connections: conn, autoConnections: opts.autoConnections !== false,
+    bomBlock: [[pipe.block + '@' + pipe.id, 1]],
+  };
+  res.tileEntities.set(i, tile);
+  return tile;
+}
+function writeGtPipeTile(w, t, x, y, z) {
+  w.string('id', t.id || 'GT_BaseMetaPipeEntity');
+  w.int('x', x); w.int('y', y); w.int('z', z);
+  w.int('mID', t.pipeId | 0);
+  w.byte('mConnections', (t.connections | 0) & 63);
+  w.boolean('mWorks', false);                       // BaseMetaPipeEntity stores !working
+  w.byte('mColor', (t.color | 0) & 255);
+  if (t.pipeKind === 'fluid') {
+    w.byte('mLastReceivedFrom', (t.lastReceivedFrom | 0) & 255);
+    w.byte('mDisableInput', (t.disableInput | 0) & 255);
+  } else if (t.pipeKind === 'item') {
+    w.byte('mLastReceivedFrom', (t.lastReceivedFrom | 0) & 255);
+  }
+  w.end();
+}
+
 /* ---------- Forge Multipart microblock export ----------
    The stair generator's micro cells are 0.5^3 corner cubes (one bit per corner of the block).
    FMP's corner microblock with size 4 is exactly that 0.5^3 cube, so each set bit becomes one
@@ -673,6 +819,35 @@ function buildSchematic(res, pal) {
   for (let i = 0; i < total; i++) {
     if (!vox[i]) continue;
     if (microSlot && vox[i] === microSlot) {
+      // Generic part-list bypass (room exporter): explicit face/edge/corner parts
+      // with variable sizes, bypassing the size-4 corner-mask encoding.
+      // res.microPartLists: Map<cellIndex, [{cls:'mcr_face'|'mcr_edge'|'mcr_cnr', shape, material}]>
+      const pl = res.microPartLists && res.microPartLists.get(i);
+      if (pl && pl.length) {
+        const x = i % W, z = Math.floor(i / W) % L, y = Math.floor(i / (W * L));
+        const id = idOf('ForgeMultipart:block');
+        blocks[i] = id & 255; data[i] = 0;
+        const hi = (id >> 8) & 15; if (hi) { hasAdd = true; add[i >> 1] |= (i & 1) ? hi : (hi << 4); }
+        const parts = [];
+        const CLS_DMG = { mcr_face: 0, mcr_cnr: 2, mcr_edge: 3 };
+        for (const p of pl) {
+          const matKey = microMaterialKeyOf(p.material, pal);
+          const cls = p.cls || 'mcr_cnr';
+          const shape = p.shape & 255;
+          const size = (shape >> 4) & 15, idx = shape & 15;
+          const maxIdx = cls === 'mcr_face' ? 5 : cls === 'mcr_edge' ? 11 : 7;
+          if (size < 1 || size > 7 || idx > maxIdx) {
+            throw new Error('buildSchematic: invalid FMP part ' + cls + ' shape=' + p.shape
+              + ' (size ' + size + ', idx ' + idx + ') at cell ' + x + ',' + y + ',' + z
+              + '; FMP face/edge/corner sizes are 1..7 (size 8 is not a microblock and crashes the client packet handler)');
+          }
+          parts.push({ cls, shape, mat: matKey });
+          const key = 'ForgeMicroblock:microblock@' + (((CLS_DMG[cls] != null ? CLS_DMG[cls] : 2) << 8) | size) + '#' + matKey;
+          bom[key] = (bom[key] || 0) + 1;
+        }
+        microTiles.push({ x, y, z, parts });
+        continue;
+      }
       const mask = met[i] & 255;
       if (!mask) continue; // no corner bits: leave the cell empty
       const x = i % W, z = Math.floor(i / W) % L, y = Math.floor(i / (W * L));
@@ -715,11 +890,15 @@ function buildSchematic(res, pal) {
     let tile = res.tileEntities && res.tileEntities.get(i);
     if (!tile && r[0] === CARPENTER_HATCH) tile = carpenterHatchSpec({ facing: r[1] & 3, high: !!(r[1] & 8) });
     if (tile) {
+      if (tile.kind === 'gtpipe' && tile.autoConnections !== false && tile.connections == null)
+        tile.connections = gtPipeConnections(res, i, tile, pal);
       extraTiles.push({ x, y, z, tile });
       if (tile.bomBlock) for (const [k, n] of tile.bomBlock) bom[k] = (bom[k] || 0) + n;
       else { const k = r[0] + '@' + r[1]; bom[k] = (bom[k] || 0) + 1; }
-      const ex = carpenterExpand(tile, pal);
-      for (const k in ex.bom) bom[k] = (bom[k] || 0) + ex.bom[k];
+      if (tile.kind !== 'gtpipe') {
+        const ex = carpenterExpand(tile, pal);
+        for (const k in ex.bom) bom[k] = (bom[k] || 0) + ex.bom[k];
+      }
     } else {
       const k = r[0] + '@' + r[1]; bom[k] = (bom[k] || 0) + 1;
     }
@@ -737,14 +916,17 @@ function buildSchematic(res, pal) {
     w.beginList('parts', 10, t.parts.length);
     for (const p of t.parts) {
       w.beginListElement();
-      w.string('id', 'mcr_cnr');
+      w.string('id', p.cls || 'mcr_cnr');
       w.byte('shape', p.shape);
       w.string('material', p.mat);
       w.end();
     }
     w.end();
   }
-  for (const t of extraTiles) writeCarpenterTile(w, t.tile, t.x, t.y, t.z, pal);
+  for (const t of extraTiles) {
+    if (t.tile.kind === 'gtpipe') writeGtPipeTile(w, t.tile, t.x, t.y, t.z);
+    else writeCarpenterTile(w, t.tile, t.x, t.y, t.z, pal);
+  }
   w.beginCompound('SchematicaMapping'); for (const k in ids) w.short(k, ids[k]); w.end();
   w.end();
   return { nbt: w.result(), bom, ids };
@@ -809,7 +991,8 @@ G.TowerGen = { SLOTS, SLOT_INDEX, DEFAULT_PARAMS, PARAM_SPEC, presetPalette, res
   setMicroMaterial, setMicroMaterials,
   CARPENTER_HATCH, CARPENTER_DOOR, CARPENTER_DOOR_ITEM, CARPENTER_TILE,
   carpenterHatchSpec, carpenterDoorSpecs, carpenterMaterial, carpenterExpand,
-  setCarpenterHatch, setCarpenterDoor, clearCarpenter };
+  setCarpenterHatch, setCarpenterDoor, clearCarpenter,
+  gtPipeDef, gtPipeSides, gtPipeSideMask, gtPipeConnections, setGtPipe };
 })(typeof window !== 'undefined' ? window : globalThis);
  
 </script>
@@ -825,6 +1008,8 @@ G.TowerGen = { SLOTS, SLOT_INDEX, DEFAULT_PARAMS, PARAM_SPEC, presetPalette, res
 <script src="gtnh_palette.js"></script>
 <!-- searchable block library built from the GTNH registry dump -->
 <script src="gtnh_blocks.js"></script>
+<!-- GregTech MetaPipeEntity definitions + mConnections mechanics from the live client -->
+<script src="gtnh_pipes.js"></script>
 <!-- real runtime numeric ids for Schematica export -->
 <script src="gtnh_ids.js"></script>
 <!-- per-meta icons, tints and shapes from the live GTNH client -->
@@ -1212,7 +1397,7 @@ const SHAPES = {
   thin: [0.25, 1, 0.25, 0], flat: [1, 0.2, 1, 0.4], vine: [0.9, 1, 0.9, 0],
   pane: [0.12, 1, 1, 0], fence: [0.18, 1, 1, 0], fence_gate: [0.18, 1, 1, 0],
   ladder: [0.08, 1, 1, 0], door: [0.08, 1, 1, 0], trapdoor: [1, 0.16, 1, 0.92], micro: [1, 1, 1, 0],
-  small: [0.5, 0.5, 0.5, -0.25], stairs: [1, 1, 1, 0], stairs_flip: [1, 1, 1, 0]
+  small: [0.5, 0.5, 0.5, -0.25], pipe: [0.5, 0.5, 0.5, -0.25], stairs: [1, 1, 1, 0], stairs_flip: [1, 1, 1, 0]
 };
 function mergeGeos(geos) {
   const pos = [], norm = [], uv = [], idx = []; let off = 0;

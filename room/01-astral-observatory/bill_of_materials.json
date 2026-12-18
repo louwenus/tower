@@ -1,16 +1,8 @@
 {
  "room": "01-astral-observatory",
- "totalBlocks": 1564,
+ "totalBlocks": 692,
  "microblockParts": 556,
  "items": [
-  {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "material": null,
-   "display": "Greatwood Log",
-   "count": 755,
-   "stacks": 12
-  },
   {
    "reg": "ForgeMicroblock:gregtech_gt.blockgranites",
    "meta": 0,
@@ -18,14 +10,6 @@
    "display": "ForgeMicroblock:gregtech_gt.blockgranites",
    "count": 317,
    "stacks": 5
-  },
-  {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 4,
-   "material": null,
-   "display": "Thaumium Block",
-   "count": 207,
-   "stacks": 4
   },
   {
    "reg": "minecraft:quartz_block",
@@ -40,8 +24,16 @@
    "meta": 9,
    "material": null,
    "display": "Cray ⑨",
-   "count": 153,
+   "count": 145,
    "stacks": 3
+  },
+  {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4,
+   "material": null,
+   "display": "Thaumium Block",
+   "count": 122,
+   "stacks": 2
   },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
@@ -84,14 +76,6 @@
    "stacks": 1
   },
   {
-   "reg": "Thaumcraft:blockCosmeticSolid",
-   "meta": 7,
-   "material": null,
-   "display": "Arcane Stone Bricks",
-   "count": 32,
-   "stacks": 1
-  },
-  {
    "reg": "ForgeMicroblock:Ztones_tile.crayBlock",
    "meta": 9,
    "material": "microblock cover x2/8 material Ztones:tile.crayBlock@9",
@@ -113,6 +97,14 @@
    "material": "microblock cover x2/8 material Ztones:tile.bittBlock@9",
    "display": "ForgeMicroblock:Ztones_tile.bittBlock",
    "count": 19,
+   "stacks": 1
+  },
+  {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 7,
+   "material": null,
+   "display": "Arcane Stone Bricks",
+   "count": 14,
    "stacks": 1
   },
   {
@@ -145,14 +137,6 @@
    "material": "microblock cover x2/8 material minecraft:glowstone@0",
    "display": "ForgeMicroblock:minecraft_glowstone",
    "count": 7,
-   "stacks": 1
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "display": "Oak Leaves",
-   "count": 6,
    "stacks": 1
   },
   {

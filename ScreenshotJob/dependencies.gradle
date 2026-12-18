@@ -1,0 +1,17 @@
+// Screenshot Job: client-side schematic build + camera screenshot service.
+// ForgeMultipart/CodeChickenCore are present in GTNH; compileOnly so the mod
+// still starts if they are absent (microblock tiles are then skipped).
+dependencies {
+    compileOnly('com.github.GTNewHorizons:ForgeMultipart:1.7.18:dev') { transitive = false }
+    compileOnly('com.github.GTNewHorizons:CodeChickenCore:1.4.22:dev') { transitive = false }
+    testImplementation('junit:junit:4.13.2')
+}
+
+// Forge's legacy Scala module coordinates predate their Maven Central group.
+configurations.configureEach {
+    resolutionStrategy.dependencySubstitution {
+        substitute module('org.scala-lang:scala-parser-combinators_2.11:1.0.1') using module('org.scala-lang.modules:scala-parser-combinators_2.11:1.0.1')
+        substitute module('org.scala-lang:scala-swing_2.11:1.0.1') using module('org.scala-lang.modules:scala-swing_2.11:1.0.1')
+        substitute module('org.scala-lang:scala-xml_2.11:1.0.2') using module('org.scala-lang.modules:scala-xml_2.11:1.0.2')
+    }
+}

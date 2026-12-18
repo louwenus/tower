@@ -1,19 +1,23 @@
 #!/usr/bin/env node
-/* Tree-stack merge builder: entrance-B + 8 rotated rooms + forked TowerGen helix.
-   Forked generator copies live in ./fork/ next to this script; loading follows
-   STAIR_PROBE.md SS1 / room/tools/export_schematics.js exactly, but from the fork.
-   Runnable from repo root:  node /tmp/opencode/tree_build/build_tree.js
-   Outputs tree.schematic (+ tree-cut / tree-plan) next to this script.
-   Merge order and hand bridges follow DESIGN.md SS7/SS2.3/SS4/SS5. */
+/* STEP 2 — tree combiner. Reads:
+     - room/tree/stairs.json   (built first by build_stairs.js from the forked stairs generator)
+     - room/<id>/plan.json     (one separate file per room, independently editable)
+     - room/tools/exterior_shell.json  (independent exterior bark shell config)
+   Writes room/tree/tree.schematic (+ tree-cut / tree-plan), validates.
+   The two builders are independent: edit a room -> run build_rooms.js <id> then build_tree.js;
+   edit the exterior shell -> edit exterior_shell.json then build_tree.js;
+   edit stairs/order -> edit stack.json then build_stairs.js then build_tree.js.
+   Rebuild from repo root:
+     node room/tools/build_stairs.js && node room/tools/build_tree.js */
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm'), zlib = require('zlib');
-const ROOT = '/home/mwa/code/tower';
+const STACK = require('./tree_stack');
+const { ROOT } = STACK;
 const BUILD = __dirname;
-const FORK = path.join(BUILD, 'tree_fork');
 const OUT = path.join(BUILD, '..', 'tree');
 fs.mkdirSync(OUT, { recursive: true });
 
-/* ---------- sandbox loader (probe SS1 pattern, forked copies) ---------- */
+/* ---------- sandbox loader (view.html inline core + GTNH static maps only) ---------- */
 const html = fs.readFileSync(path.join(ROOT, 'view.html'), 'utf8');
 const scripts = [...html.matchAll(/<script(?:[^>]*)>([\s\S]*?)<\/script>/g)].map(m => m[1]);
 const core = scripts.find(s => s.length > 1000 && /TowerGen/.test(s));
@@ -26,24 +30,20 @@ vm.runInContext(fs.readFileSync(path.join(ROOT, 'gtnh_meta.js'), 'utf8'), sandbo
 vm.runInContext(fs.readFileSync(path.join(ROOT, 'gtnh_textures.js'), 'utf8'), sandbox, { filename: 'gtnh_textures.js' });
 if (fs.existsSync(path.join(ROOT, 'gtnh_pipes.js')))
   vm.runInContext(fs.readFileSync(path.join(ROOT, 'gtnh_pipes.js'), 'utf8'), sandbox, { filename: 'gtnh_pipes.js' });
-vm.runInContext(fs.readFileSync(path.join(FORK, 'stair_generator.js'), 'utf8'), sandbox, { filename: 'fork/stair_generator.js' });
-vm.runInContext(fs.readFileSync(path.join(FORK, 'generate_v2.js'), 'utf8'), sandbox, { filename: 'fork/generate_v2.js' });
 const T = sandbox.TowerGen;
 if (!T || typeof T.buildSchematic !== 'function') { console.error('TowerGen.buildSchematic missing'); process.exit(2); }
-const MICRO_SLOT = T.SLOT_INDEX.micro;
+const MICRO_SLOT = 36; // base view slots 1..32 + v2 slots 33..47; ForgeMultipart micro pinned at slot 36 (view.html exporter convention)
+T.SLOT_INDEX.micro = MICRO_SLOT; // core buildSchematic reads SLOT_INDEX.micro for savedMultipart tiles
 const SI = T.SLOT_INDEX;
-const SLOT_BY_IDX = {};
-(T.SLOTS || []).forEach((s, i) => { SLOT_BY_IDX[i + 1] = s.key; });
 
 /* ---------- helpers ---------- */
 const D2R = Math.PI / 180, R2D = 180 / Math.PI;
-const rad2deg = r => ((r * R2D) % 360 + 360) % 360;
-const wrap180 = d => ((d + 180) % 360 + 360) % 360 - 180;
+const rad2deg = STACK.rad2deg, wrap180 = STACK.wrap180;
 const key3 = (x, y, z) => x + ',' + y + ',' + z;
 const parseKey = k => k.split(',').map(Number);
 function hash3(x, y, z, s) { let h = (x * 374761393 + y * 668265263 + z * 2147483647 + s * 1274126177) | 0;
   h = Math.imul(h ^ (h >>> 13), 1274126177); h ^= h >>> 16; return (h >>> 0) / 4294967296; }
-function rotXZ(x, z, q) { q = ((q % 4) + 4) % 4; for (let i = 0; i < q; i++) { const nx = -z, nz = x; x = nx; z = nz; } return [x, z]; }
+const rotXZ = STACK.rotXZ;
 function rotVec(dx, dz, q) { return rotXZ(dx || 0, dz || 0, q); }
 // FMP parts rotation (one +90deg step, applied q times). Corner idx bits: y=bit0,z=bit1,x=bit2 (+side).
 // Face idx: 0 down,1 up,2 north(-z),3 south(+z),4 west(-x),5 east(+x).
@@ -57,10 +57,8 @@ function rot90EdgeIdx(e) { const g = e >> 2, b = e & 3;
 function rotPartIdx(kind, idx, q) { q = ((q % 4) + 4) % 4; let v = idx;
   for (let i = 0; i < q; i++) v = kind === 'corner' ? rot90CornerIdx(v) : kind === 'face' ? rot90FaceIdx(v) : rot90EdgeIdx(v);
   return v; }
-// mask-array corner bits: bit0=x+,bit1=y+,bit2=z+ ; +90: x'=1-z, z'=x, y'=y
 function rot90MaskBit(b) { const x = b & 1, y = (b >> 1) & 1, z = (b >> 2) & 1; return (1 - z) | (y << 1) | (x << 2); }
 function rotMaskBit(b, q) { q = ((q % 4) + 4) % 4; let v = b; for (let i = 0; i < q; i++) v = rot90MaskBit(v); return v; }
-// GT pipe connection mask bits DOWN1 UP2 NORTH4 SOUTH8 WEST16 EAST32; +90: N->W,S->E,W->N,E->S
 function rotPipeConns(mask, q) { if (mask == null) return null; q = ((q % 4) + 4) % 4; let m = mask & 63;
   for (let i = 0; i < q; i++) { let n = m & 3; if (m & 4) n |= 16; if (m & 8) n |= 32; if (m & 16) n |= 4; if (m & 32) n |= 8; m = n; } return m; }
 const faceMaskOf = f => {
@@ -76,32 +74,54 @@ function rotCoverFace(f, q) {
   if (f.dx != null || f.dz != null) { const [dx, dz] = rotVec(f.dx || 0, f.dz || 0, q); out.dx = dx; out.dz = dz; }
   return out;
 }
-// Ring RG for a disc radius R on a 61x61 centred grid (same BFS as generator).
-const ringCache = {};
-function ringRG(R) {
-  if (ringCache[R]) return ringCache[R];
-  const S = 61, Hf = 30, ring = new Int16Array(S * S), inside = new Uint8Array(S * S), dist = new Int16Array(S * S);
-  const r2 = (R + 0.5) * (R + 0.5);
-  for (let z = -Hf; z <= Hf; z++) for (let x = -Hf; x <= Hf; x++) if (x * x + z * z <= r2) inside[(z + Hf) * S + x + Hf] = 1;
-  function bfs(srcInside) { dist.fill(-1); let q = [];
-    for (let i = 0; i < S * S; i++) if (inside[i] === (srcInside ? 1 : 0)) { dist[i] = 0; q.push(i); }
-    while (q.length) { const nq = []; for (const i of q) { const x = i % S, z = (i / S) | 0;
-      for (let dz = -1; dz <= 1; dz++) for (let dx = -1; dx <= 1; dx++) { const nx = x + dx, nz = z + dz;
-        if (nx < 0 || nz < 0 || nx >= S || nz >= S) continue; const j = nz * S + nx;
-        if (dist[j] < 0) { dist[j] = dist[i] + 1; nq.push(j); } } } q = nq; }
-    return dist.slice(); }
-  const dOut = bfs(false), dIn = bfs(true);
-  for (let i = 0; i < S * S; i++) ring[i] = inside[i] ? dOut[i] - 1 : -dIn[i];
-  ringCache[R] = ring; return ring;
-}
-function RGof(R, x, z) { if (x < -30 || x > 30 || z < -30 || z > 30) return -999; return ringRG(R)[(z + 30) * 61 + x + 30]; }
-// TG band schedule in WORLD y (rel = worldY-10), mirroring fork bandRforY.
-function bandRWorld(wy) { const rel = wy - 10;
-  if (rel < 2) return 12; if (rel <= 17) return 11; if (rel <= 26) return 12;
-  if (rel <= 53) return 11; if (rel <= 62) return 12; if (rel <= 71) return 11;
-  if (rel === 72) return 12; return 13; }
 const polarCell = (azDeg, r) => [Math.round(r * Math.cos(azDeg * D2R)), Math.round(r * Math.sin(azDeg * D2R))];
 const azOf = (x, z) => rad2deg(Math.atan2(z, x));
+
+/* ---------- stack + stairs plan + separate room files ---------- */
+const stairs = JSON.parse(fs.readFileSync(path.join(OUT, 'stairs.json'), 'utf8'));
+const stack = STACK.loadStack();
+if (stairs.stack.floors.length !== stack.floors.length) { console.error('FAIL stairs/stack floor count'); process.exit(1); }
+for (const f of stack.floors) {
+  const L = stairs.stack.floors.find(x => x.k === f.k);
+  if (!L || L.id !== f.id) { console.error('FAIL stairs layout mismatch k' + f.k + ' (run build_stairs.js again after editing stack.json)'); process.exit(1); }
+  Object.assign(f, {
+    R: L.R, q: L.q, rotDeg: L.rotDeg, rot: L.rotDeg, cx: L.cx, cz: L.cz,
+    tunnelPlan: L.tunnelPlan, tunnelRot: L.tunnelRot, residual: L.residual,
+    doorDeg: L.doorDeg, angleFromCenter: L.angleFromCenter, door: L.door,
+    rTerm: L.rTerm, squares: L.squares,
+    footprint: new Map(L.footprint.map(r => [r.x + ',' + r.z, { rgRoom: r.rgRoom, radial: r.radial, corridor: r.corridor }])),
+  });
+}
+const sch = STACK.makeSchedule(stack);
+const ROOMS = stack.floors;
+const ROOMR = ROOMS.map(r => r.R);
+const TUNNEL_PLAN = ROOMS.map(r => r.tunnelPlan);
+for (const r of ROOMS) {
+  const sw = r.meta.tunnel.stairWall;
+  r.stairWall = { name: sw.reg, meta: sw.meta | 0 };
+  // Bore-mouth arch FMP micros need a REGISTERED micro material; several stairWall regs
+  // (Botania livingrock/stone, Smeltery, chisel obsidian, GT casings@10) checkerboard.
+  const ARCH_MAT = {
+    '03-silverwood-conservatory': { name: 'minecraft:quartz_block', meta: 0 },
+    '07-amber-foundry-hall': { name: 'chisel:bronzeblock', meta: 5 },
+    '04-eldritch-archive': { name: 'minecraft:obsidian', meta: 0 },
+    '13-mv-grid': { name: 'gregtech:gt.blockcasings2', meta: 0 },
+    '14-boilerheart': { name: 'chisel:bronzeblock', meta: 5 },
+    '10-mana-glasshouse': { name: 'minecraft:quartz_block', meta: 0 },
+  };
+  r.archMat = ARCH_MAT[r.id] || r.stairWall;
+  const mats = r.meta.materials || {};
+  const field = r.meta.patterns && r.meta.patterns.floor && r.meta.patterns.floor.field;
+  const fm = (field && mats[field]) || mats.floor || mats.floorBrick || mats.floorAccent;
+  r.floorMat = fm ? { name: fm.reg, meta: fm.meta | 0 } : r.floorMat;
+  if (!r.floorMat) { console.error('no floorMat for', r.id); process.exit(1); }
+  r.elevatorPlan = r.plan.blocks.find(b => b.role === 'elevator') || null;
+}
+const pathTG = stairs.tg.path || [];
+const footAzDeg = stairs.tg.footAzDeg;
+function scheduleAt(wy) { return sch.atY(wy); }
+function roomRGlocal(r, x, z) { return sch.RGroom(r, x, z); }
+const layoutById = Object.fromEntries(ROOMS.map(r => [r.id, r]));
 
 /* ---------- specs ---------- */
 const SPEC = {
@@ -122,79 +142,16 @@ const SPEC = {
   carpet10: { name: 'minecraft:carpet', meta: 10 },
 };
 
-/* ---------- TG extraction run (frozen params, dressing off) ---------- */
-const TG_PARAMS = Object.assign({}, T.DEFAULT_PARAMS, {
-  seed: 2929, stairStartDeg: 60, floorSpacing: 9, towerHeight: 72, plenumHeight: 2,
-  stairWidth: 2, stairGap: 0, balconyEvery: 0, grandBalconyFloor: 0,
-  wallNoise: 1, accentAmount: 0.1, rootCount: 7, rootLength: 11, entranceDeg: 20,
-  stairSupport: 1, stairEnvelope: 8, stairSync: 1.5, stairFloatThick: 1.5,
-  stairClearance: 0, stairBarkCut: 0, stairRisePerCell: 1, doorLead: 0.25, microblocks: 1,
-  mesaHeight: 18, towerRadius: 13,
-  windowsPerFloor: 0, accessPanels: 0, riserCount: 0, floorBelts: 0, cableTunnel: 0,
-  maintenanceShaft: 0, elevatorSupport: 0, desertElevator: 0, branchCount: 0,
-  stairBranches: 0, canopyRadius: 19, vineDensity: 0, glowAmount: 0,
-});
-const tg = T.generate(TG_PARAMS);
-const TG_Y0 = tg.info.y0; // 18; world = TG - 8
-if (tg.info.floors !== 8) { console.error('FAIL N!=8', tg.info.floors); process.exit(1); }
-if (tg.info.stairStepCheck.violations !== 0) { console.error('FAIL stairStepCheck', tg.info.stairStepCheck); process.exit(1); }
-const api = tg.stairAPI;
-const doorsTG = tg.info.debug.doors.slice().sort((a, b) => a.k - b.k);
-const pathTG = tg.info.debug.path || [];
-const tgIdx = (x, yTG, z) => (yTG * tg.L + (z + tg.half)) * tg.W + (x + tg.half);
-const tgSlotAt = (x, wy, z) => { const yTG = wy + 8; return (x >= -tg.half && x <= tg.half && z >= -tg.half && z <= tg.half && yTG >= 0 && yTG < tg.H) ? tg.vox[tgIdx(x, yTG, z)] : 0; };
-const tgMetAt = (x, wy, z) => { const yTG = wy + 8; return tg.met[tgIdx(x, yTG, z)]; };
-const TUNNEL_PLAN = [310, 110, 190, 140, 270, 270, 0, 230];
-const ROOMR = [11, 12, 11, 11, 11, 12, 11, 13];
-const ROOMS = [
-  { k: 1, id: '03-silverwood-conservatory', floorY: 19 },
-  { k: 2, id: '09-nether-relay-antechamber', floorY: 28 },
-  { k: 3, id: '07-amber-foundry-hall', floorY: 37 },
-  { k: 4, id: '04-eldritch-archive', floorY: 46 },
-  { k: 5, id: '13-mv-grid', floorY: 55 },
-  { k: 6, id: '14-boilerheart', floorY: 64 },
-  { k: 7, id: '01-astral-observatory', floorY: 73 },
-  { k: 8, id: '10-mana-glasshouse', floorY: 82 },
-];
-for (const r of ROOMS) {
-  r.R = ROOMR[r.k - 1]; r.tunnelPlan = TUNNEL_PLAN[r.k - 1];
-  r.plan = JSON.parse(fs.readFileSync(path.join(ROOT, 'room', r.id, 'plan.json'), 'utf8'));
-  r.meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'room', r.id, 'metadata.json'), 'utf8'));
-  const sw = r.meta.tunnel.stairWall;
-  r.stairWall = { name: sw.reg, meta: sw.meta | 0 };
-  // Bore-mouth arch FMP micros need a REGISTERED micro material; several stairWall regs
-  // (Botania livingrock/stone, Smeltery, chisel obsidian, GT casings@10) checkerboard.
-  const ARCH_MAT = {
-    '03-silverwood-conservatory': { name: 'minecraft:quartz_block', meta: 0 },
-    '07-amber-foundry-hall': { name: 'chisel:bronzeblock', meta: 5 },
-    '04-eldritch-archive': { name: 'minecraft:obsidian', meta: 0 },
-    '13-mv-grid': { name: 'gregtech:gt.blockcasings2', meta: 0 },
-    '14-boilerheart': { name: 'chisel:bronzeblock', meta: 5 },
-    '10-mana-glasshouse': { name: 'minecraft:quartz_block', meta: 0 },
-  };
-  r.archMat = ARCH_MAT[r.id] || r.stairWall;
-  const mats = r.meta.materials || {};
-  const field = r.meta.patterns && r.meta.patterns.floor && r.meta.patterns.floor.field;
-  const fm = (field && mats[field]) || mats.floor || mats.floorBrick || mats.floorAccent;
-  r.floorMat = fm ? { name: fm.reg, meta: fm.meta | 0 } : null;
-  if (!r.floorMat) { console.error('no floorMat for', r.id); process.exit(1); }
-  r.elevatorPlan = r.plan.blocks.find(b => b.role === 'elevator') || null;
-}
-// rotations per DESIGN SS3.3 rule from regenerated doors
-const doorInfo = [];
-for (const d of doorsTG) {
-  const k = d.k, doorDeg = rad2deg(d.angle);
-  let bestM = 0, bestRes = 1e9;
-  for (let m = 0; m < 4; m++) { const res = wrap180(TUNNEL_PLAN[k - 1] + m * 90 - doorDeg); if (Math.abs(res) < Math.abs(bestRes)) { bestRes = res; bestM = m; } }
-  const room = ROOMS[k - 1];
-  room.rot = bestM * 90; room.q = bestM; room.residual = bestRes;
-  room.tunnelRot = (TUNNEL_PLAN[k - 1] + bestM * 90) % 360;
-  room.rTerm = ROOMR[k - 1] - 3;
-  room.door = d; room.doorDeg = doorDeg;
-  doorInfo.push(room);
-}
-console.log('TG N=8 stairStepCheck violations=0 footAz=' + rad2deg(Math.atan2(pathTG[0].z, pathTG[0].x)).toFixed(1));
-for (const r of doorInfo) console.log(`door k${r.k} ${r.id} door=${r.doorDeg.toFixed(1)} rot=${r.rot} tunnelRot=${r.tunnelRot.toFixed(1)} residual=${r.residual.toFixed(1)} rTerm=${r.rTerm} floorMat=${r.floorMat.name}@${r.floorMat.meta} stairWall=${r.stairWall.name}@${r.stairWall.meta}`);
+/* ---------- TG extraction sets (from stairs.json; shell is built below) ---------- */
+const tgNeck = stairs.tgNeck || [];
+const tgRibbon = stairs.tgRibbon || [];
+const tgTunnelFloors = stairs.tgTunnelFloors || [];
+const tgGlow = stairs.tgGlow || [];
+const tgBacking = stairs.tgBacking || [];
+const ribbonSet = new Set(tgRibbon.map(c => key3(c.x, c.y, c.z)));
+const shellCfg = JSON.parse(fs.readFileSync(path.join(BUILD, 'exterior_shell.json'), 'utf8'));
+console.log(`loaded stairs.json: neck=${tgNeck.length} ribbon=${tgRibbon.length} tunnelFloors=${tgTunnelFloors.length} glow=${tgGlow.length} backingCand=${tgBacking.length}`);
+for (const r of ROOMS) console.log(`door k${r.k} ${r.id} R${r.R} q=${r.q} centre=(${r.cx},${r.cz}) door=${r.doorDeg.toFixed(1)} tunnelRot=${r.tunnelRot.toFixed(1)} residual=${r.residual.toFixed(1)} rTerm=${r.rTerm} floorMat=${r.floorMat.name}@${r.floorMat.meta}`);
 
 /* ---------- merged cell store ---------- */
 const cells = new Map();
@@ -208,95 +165,6 @@ function getCell(x, y, z) { return cells.get(key3(x, y, z)); }
 function isGlassEntry(e) { return e && e.kind === 'block' && (/glass/i.test(e.reg || '') || /window/i.test(e.role || '')); }
 function blockEntry(spec, role, source, extra) { return Object.assign({ kind: 'block', reg: spec.name, meta: spec.meta | 0, role, source }, extra || {}); }
 function specOfEntry(e) { return e && e.reg ? { name: e.reg, meta: e.meta | 0 } : null; }
-
-// footprint per door from fork doorSquares (exact TG squares, world coords)
-for (const r of doorInfo) {
-  const sqs = api.doorSquares(r.door);
-  r.squares = sqs;
-  r.footprint = new Map(); // "x,z" -> {rgRoom, radial, corridor}
-  for (const sq of sqs) for (const [x, z] of sq) {
-    const rg = RGof(r.R, x, z);
-    if (rg > 3) continue;
-    const kk = x + ',' + z;
-    const prev = r.footprint.get(kk);
-    const rec = { rgRoom: rg, radial: rg < 3, corridor: rg === 3 };
-    if (!prev) r.footprint.set(kk, rec);
-    else { prev.radial = prev.radial || rec.radial; prev.corridor = prev.corridor || rec.corridor; }
-  }
-}
-
-/* ---------- TG extraction sets ---------- */
-// A) shell bark/bump (world 10..82, meta 0 bark slots, band RG<=0)
-const tgShell = [];
-for (let wy = 10; wy <= 82; wy++) for (let z = -20; z <= 20; z++) for (let x = -20; x <= 20; x++) {
-  const slot = tgSlotAt(x, wy, z); if (!slot) continue;
-  const sk = SLOT_BY_IDX[slot];
-  if (sk !== 'bark' && sk !== 'barkAccent') continue;
-  if (tgMetAt(x, wy, z) !== 0) continue;
-  if (RGof(bandRWorld(wy), x, z) > 0) continue;
-  const spec = sk === 'barkAccent' && wy <= 18 ? SPEC.silverwoodLog : SPEC.greatwoodLog;
-  tgShell.push({ x, y: wy, z, entry: blockEntry(spec, sk === 'barkAccent' ? 'tgShellAccent' : 'tgShellBark', 'tgShell') });
-}
-// B) neck discs/walls (world 10..18)
-const tgNeck = [];
-for (let wy = 10; wy <= 18; wy++) for (let z = -16; z <= 16; z++) for (let x = -16; x <= 16; x++) {
-  const sk = SLOT_BY_IDX[tgSlotAt(x, wy, z)]; if (!sk) continue;
-  let spec = null, role = null;
-  if (wy === 10 && sk === 'floor') { spec = SPEC.arcane6; role = 'tgNeckFloor'; }
-  else if (wy === 10 && sk === 'innerWall') { spec = SPEC.livingrock0; role = 'tgNeckFloorRing'; }
-  else if (wy >= 11 && wy <= 15 && sk === 'innerWall') { spec = SPEC.livingrock0; role = 'tgNeckWall'; }
-  else if (wy === 16 && sk === 'ceiling') { spec = SPEC.arcane11; role = 'tgNeckCeiling'; }
-  if (spec) tgNeck.push({ x, y: wy, z, entry: blockEntry(spec, role, 'tgNeck') });
-}
-// C) ribbon micros (all TG micro cells world 10..82)
-function tgMicroMats(x, wy, z) {
-  const i = tgIdx(x, wy + 8, z);
-  const arr = tg.microMaterials ? tg.microMaterials.get(i) : null;
-  const nearestRoom = ROOMS.find(r => wy >= r.floorY - 1 && wy <= r.floorY + 5);
-  const mats = new Array(8).fill(null);
-  for (let b = 0; b < 8; b++) {
-    let spec = SPEC.greatwoodPlanks;
-    if (arr && arr[b] != null) {
-      const sk = SLOT_BY_IDX[arr[b]];
-      if (sk === 'bark' || sk === 'barkAccent' || sk === 'magicRoot') spec = SPEC.greatwoodLog;
-      else if (sk === 'stairFull') spec = SPEC.greatwoodPlanks;
-      else if (sk === 'floor') spec = nearestRoom ? nearestRoom.floorMat : SPEC.greatwoodPlanks;
-      else if (sk) spec = SPEC.greatwoodPlanks;
-    }
-    mats[b] = spec;
-  }
-  return mats;
-}
-const tgRibbon = [];
-for (let wy = 10; wy <= 82; wy++) for (let z = -22; z <= 22; z++) for (let x = -22; x <= 22; x++) {
-  if (tgSlotAt(x, wy, z) !== SI.micro) continue;
-  tgRibbon.push({ x, y: wy, z, entry: { kind: 'microMask', mask: tgMetAt(x, wy, z) & 255, mats: tgMicroMats(x, wy, z), role: 'tgRibbon', source: 'tgStair' } });
-}
-const ribbonSet = new Set(tgRibbon.map(c => key3(c.x, c.y, c.z)));
-// D) tunnel floors from TG vox within footprints; E) glow cells
-const tgTunnelFloors = [], tgGlow = [], tunnelFloorKeys = new Set();
-for (const r of doorInfo) {
-  const wy = r.floorY;
-  for (const [kk, rec] of r.footprint) {
-    const [x, z] = kk.split(',').map(Number);
-    const sk = SLOT_BY_IDX[tgSlotAt(x, wy, z)];
-    if (sk === 'stairFull') { tgTunnelFloors.push({ x, y: wy, z, entry: blockEntry(SPEC.greatwoodPlanks, 'tgTunnelFloorFull', 'tgStair'), seg: rec.corridor && !rec.radial ? 'corridor' : 'radial', k: r.k }); tunnelFloorKeys.add(key3(x, wy, z)); }
-    else if (sk === 'floor') { tgTunnelFloors.push({ x, y: wy, z, entry: blockEntry(r.floorMat, 'tgTunnelFloorRoom', 'tgStair'), seg: rec.corridor && !rec.radial ? 'corridor' : 'radial', k: r.k }); tunnelFloorKeys.add(key3(x, wy, z)); }
-    if (rec.rgRoom < 3 && SLOT_BY_IDX[tgSlotAt(x, wy + 3, z)] === 'glow')
-      tgGlow.push({ x, y: wy + 3, z, entry: blockEntry(SPEC.glowstone, 'tgGlow', 'tgStair'), k: r.k });
-  }
-}
-// F) backing / cavity panels candidates
-const tgBacking = [];
-for (let wy = 10; wy <= 82; wy++) for (let z = -20; z <= 20; z++) for (let x = -20; x <= 20; x++) {
-  const slot = tgSlotAt(x, wy, z); if (!slot) continue;
-  const sk = SLOT_BY_IDX[slot], rgB = RGof(bandRWorld(wy), x, z);
-  if (((sk === 'bark' || sk === 'barkAccent') && tgMetAt(x, wy, z) === 0 && rgB >= 1 && rgB <= 2))
-    tgBacking.push({ x, y: wy, z, type: 'barkBack' });
-  else if (sk === 'innerWall' && rgB === 1)
-    tgBacking.push({ x, y: wy, z, type: 'panel' });
-}
-console.log(`TG extraction: shell=${tgShell.length} neck=${tgNeck.length} ribbon=${tgRibbon.length} tunnelFloors=${tgTunnelFloors.length} glow=${tgGlow.length} backingCand=${tgBacking.length}`);
 
 /* ---------- micro transform (room/entrance plans) ---------- */
 const CLSMAP = { face: 'mcr_face', edge: 'mcr_edge', corner: 'mcr_cnr' };
@@ -361,8 +229,7 @@ let droppedChandelier = 0, entranceFloorSkin = 0;
 }
 console.log(`step1 entrance: droppedChandelier=${droppedChandelier} floorSkinMicro=${entranceFloorSkin}`);
 
-/* ---------- Step 2: TG shell/neck ---------- */
-for (const c of tgShell) setCell(c.x, c.y, c.z, c.entry);
+/* ---------- Step 2: stairs neck ---------- */
 for (const c of tgNeck) setCell(c.x, c.y, c.z, c.entry);
 
 /* ---------- Step 3: TG stair (ribbon + tunnel floors; glow/backing re-applied step5) ---------- */
@@ -385,7 +252,8 @@ for (const r of ROOMS) {
     return res;
   };
   for (const b of r.plan.blocks) {
-    const [wx, wz] = rotXZ(b.x, b.z, q);
+    const [rx, rz] = rotXZ(b.x, b.z, q);
+    const wx = rx + r.cx, wz = rz + r.cz;
     const wy = b.y + r.floorY;
     const facing = b.facing ? (() => { const [dx, dz] = rotVec(b.facing.dx || 0, b.facing.dz || 0, q); return { dx, dz }; })() : null;
     if (isHatchReg(b.reg)) {
@@ -410,7 +278,8 @@ for (const r of ROOMS) {
   }
   let floorSkin = 0, microPlaced = 0;
   for (const mc of (r.plan.microblocks || [])) {
-    const [wx, wz] = rotXZ(mc.x, mc.z, q);
+    const [rmx, rmz] = rotXZ(mc.x, mc.z, q);
+    const wx = rmx + r.cx, wz = rmz + r.cz;
     const wy = mc.y + r.floorY;
     const kk = key3(wx, wy, wz);
     if (planOcc.has(kk)) { floorSkin++; continue; } // exporter precedent: micro on own block cell = floor skin
@@ -422,6 +291,82 @@ for (const r of ROOMS) {
   }
   r._floorSkin = floorSkin; r._microPlaced = microPlaced;
   console.log(`step4 room k${r.k} ${r.id} rot=${r.rot} blocks+carp=${planOcc.size} microPlaced=${microPlaced} floorSkin=${floorSkin}`);
+}
+
+
+/* ---------- Step 4b: exterior bark shell (owned here; smoothing + override room bark) ---------- */
+{
+  const cfg = shellCfg;
+  const barkSpec = { name: cfg.material.reg, meta: cfg.material.meta | 0 };
+  const accentCfg = cfg.accentMaterial || cfg.material;
+  const accentSpec = { name: accentCfg.reg, meta: accentCfg.meta | 0 };
+  const yMin = 10;
+  const yMax = ROOMS[ROOMS.length - 1].floorY + 8;
+  const bumpChance = cfg.bumps && cfg.bumps.enabled ? (cfg.bumps.tier1Chance || 0) : 0;
+  const ribbonClear = new Set();
+  if (cfg.bumps && cfg.bumps.enabled && cfg.bumps.keepRibbonClearance !== false) {
+    for (const c of tgRibbon) for (let dx = -2; dx <= 2; dx++) for (let dy = -1; dy <= 1; dy++) for (let dz = -2; dz <= 2; dz++)
+      ribbonClear.add(key3(c.x + dx, c.y + dy, c.z + dz));
+  }
+  function inRoomOpening(r, wx, wy, wz) {
+    const relY = wy - r.floorY;
+    if (relY < 0 || relY > 8) return false;
+    const [lx, lz] = STACK.rotInv(wx - r.cx, wz - r.cz, r.q);
+    for (const op of (r.plan.openings || [])) {
+      const name = op.name || '';
+      if (!(name === 'stairTunnel' || name === 'balcony' || name.startsWith('window'))) continue;
+      if (relY < op.yLo || relY > op.yHi) continue;
+      const aDeg = op.angleDeg != null ? op.angleDeg : op.relAngleDeg;
+      const a = aDeg * D2R, ca = Math.cos(a), sa = Math.sin(a);
+      const pr = lx * ca + lz * sa, pt = -lx * sa + lz * ca;
+      const w = op.widthCells || 2;
+      const lo = (w === 1 ? -1 : -1.5), hi = (w === 1 ? 0 : 0.5) + (w - 2);
+      if (pr > 0 && pt >= lo && pt <= hi) return true;
+    }
+    return false;
+  }
+  const roomAtY = wy => ROOMS.find(r => wy >= r.floorY && wy <= r.floorY + 8) || null;
+  let shellRing = 0, shellOverride = 0, openingSkipped = 0, bumpCount = 0;
+  for (let wy = yMin; wy <= yMax; wy++) {
+    const room = roomAtY(wy);
+    for (let z = -26; z <= 26; z++) for (let x = -26; x <= 26; x++) {
+      if (sch.RGy(x, z, wy) !== 0) continue;
+      if (room && inRoomOpening(room, x, wy, z)) { openingSkipped++; continue; }
+      const kk = key3(x, wy, z);
+      if (ribbonSet.has(kk)) continue;
+      const cur = getCell(x, wy, z);
+      if (cur && cur.kind !== 'air') {
+        const isRoomBark = /bark/i.test(cur.role || '') && cur.kind === 'block';
+        if (!(cfg.overrideRoomBark && isRoomBark)) continue;
+        shellOverride++;
+      }
+      const a = azOf(x, z) * D2R;
+      const accent = wy <= (cfg.accentMaterialBelowY != null ? cfg.accentMaterialBelowY : -1e9)
+        && Math.sin(3 * a + wy * 0.13) * Math.sin(7 * a - wy * 0.06) > 1 - 2.2 * (cfg.accentAmount || 0);
+      cells.set(kk, blockEntry(accent ? accentSpec : barkSpec, 'shellBark', 'shell'));
+      shellRing++;
+    }
+  }
+  if (bumpChance > 0) {
+    for (let wy = yMin; wy <= yMax; wy++) {
+      const room = roomAtY(wy);
+      for (let z = -26; z <= 26; z++) for (let x = -26; x <= 26; x++) {
+        if (sch.RGy(x, z, wy) !== -1) continue;
+        let adj = false;
+        for (const [dx, dz] of [[1,0],[-1,0],[0,1],[0,-1]]) if (sch.RGy(x + dx, z + dz, wy) === 0) { adj = true; break; }
+        if (!adj) continue;
+        const kk = key3(x, wy, z);
+        if (ribbonClear.has(kk)) continue;
+        if (room && inRoomOpening(room, x, wy, z)) continue;
+        const cur = getCell(x, wy, z);
+        if (cur && cur.kind !== 'air') continue;
+        if (hash3(x, wy, z, 991) >= bumpChance) continue;
+        cells.set(kk, blockEntry(barkSpec, 'shellBarkBump', 'shell'));
+        bumpCount++;
+      }
+    }
+  }
+  console.log(`step4b exterior shell: ring=${shellRing} overrideRoomBark=${shellOverride} openingSkipped=${openingSkipped} bumps=${bumpCount} y=${yMin}..${yMax}`);
 }
 
 /* ---------- Step 5: TG priority re-apply ---------- */
@@ -437,6 +382,7 @@ function roomOfWorldY(wy) { return ROOMS.find(r => wy >= r.floorY && wy <= r.flo
 const footprintAirKeys = new Set(); // world keys carved as bore/corridor air (step5b)
 const headroomClearedKeys = new Set();
 let synthesizedFloors = 0;
+const tunnelFloorKeys = new Set(tgTunnelFloors.map(c => key3(c.x, c.y, c.z)));
 // 5a bore/corridor floors from TG vox
 for (const c of tgTunnelFloors) {
   const kk = key3(c.x, c.y, c.z);
@@ -447,14 +393,12 @@ for (const c of tgTunnelFloors) {
   if (planPrev) noteCarve(c.k, c.seg === 'corridor' ? 'corridorFloor' : 'boreFloor', kk, planPrev);
 }
 // 5c synthesized floors where TG vox is air but footprint requires solid (RGroom>=0 only)
-for (const r of doorInfo) {
+for (const r of ROOMS) {
   for (const [kk2, rec] of r.footprint) {
     const [x, z] = kk2.split(',').map(Number);
     const wy = r.floorY, kk = key3(x, wy, z);
     if (tunnelFloorKeys.has(kk)) continue;
     if (ribbonSet.has(kk)) continue;
-    if (tgSlotAt(x, wy, z) !== 0) continue;
-    if (rec.rgRoom < 0) continue;
     const cur = getCell(x, wy, z);
     if (isCarpEntry(cur)) { carpenterCollisions.push(`synthFloor k${r.k} ${kk}`); continue; }
     const spec = rec.rgRoom < 2 ? SPEC.greatwoodPlanks : r.floorMat;
@@ -466,14 +410,14 @@ for (const r of doorInfo) {
 }
 // 5b bore/corridor air rel1-2
 let microPreservedMerge = 0;
-for (const r of doorInfo) {
+for (const r of ROOMS) {
   for (const [kk2, rec] of r.footprint) {
     const [x, z] = kk2.split(',').map(Number);
     for (const rel of [1, 2]) {
       const wy = r.floorY + rel, kk = key3(x, wy, z);
       const cur = getCell(x, wy, z);
       if (isCarpEntry(cur)) { carpenterCollisions.push(`air k${r.k} ${kk}`); continue; }
-      if (tgSlotAt(x, wy, z) === SI.micro) { microPreservedMerge++; continue; }
+      if (ribbonSet.has(kk)) { microPreservedMerge++; continue; }
       const planPrev = roomPlanOccupied.get(r.k).get(kk);
       cells.set(kk, { kind: 'air', role: 'boreAir', source: 'tgStair' });
       footprintAirKeys.add(kk);
@@ -496,10 +440,10 @@ for (const c of tgRibbon) {
   for (let dy = 1; dy <= 3; dy++) {
     const wy = c.y + dy, kk = key3(c.x, wy, c.z);
     if (ribbonSet.has(kk)) continue;
-    if (tgSlotAt(c.x, wy, c.z) !== 0) continue;
-    if (RGof(bandRWorld(wy), c.x, c.z) > 0) continue;
+    if (sch.RGy(c.x, c.z, wy) > 0) continue;
     const cur = getCell(c.x, wy, c.z);
     if (!cur || cur.kind === 'air') continue;
+    if (cur.source !== 'shell') continue;
     if (isCarpEntry(cur)) { carpenterCollisions.push(`headroom ${kk}`); continue; }
     const room = roomOfWorldY(c.y);
     const planPrev = room && roomPlanOccupied.get(room.k).get(kk);
@@ -521,6 +465,7 @@ const backingApplied = { borePanel: 0, treadBark: 0, skipped: 0 };
 for (const cand of tgBacking) {
   const { x, y: wy, z } = cand;
   const kk = key3(x, wy, z);
+  if (footprintAirKeys.has(kk) || headroomClearedKeys.has(kk)) { backingApplied.skipped++; continue; }
   const cur = getCell(x, wy, z);
   if (isCarpEntry(cur) || isGlassEntry(cur)) { backingApplied.skipped++; continue; }
   let boreAdj = false, treadAdj = false;
@@ -564,36 +509,15 @@ function putBridge(x, y, z, e, opts = {}) {
 }
 const blockB = (spec, role) => blockEntry(spec, role, 'bridge');
 
-// 6a sealed tunnel fills
-for (const r of doorInfo) {
-  const tRad = r.tunnelPlan * D2R, ca = Math.cos(tRad), sa = Math.sin(tRad);
-  const planBlockSet = new Set(r.plan.blocks.map(b => b.x + ',' + b.y + ',' + b.z));
-  const footprintPlan = new Set();
-  for (const kk of r.footprint.keys()) footprintPlan.add(kk);
-  for (let x = -r.R - 3; x <= r.R + 3; x++) for (let z = -r.R - 3; z <= r.R + 3; z++) {
-    const rg = RGof(r.R, x, z);
-    if (rg !== 0 && rg !== 2) continue;
-    const proj = x * ca + z * sa, perp = -x * sa + z * ca;
-    if (Math.abs(perp) > 1.1 || proj < r.rTerm - 0.5 || proj > r.R + 1.5) continue;
-    if (planBlockSet.has(x + ',1,' + z) || planBlockSet.has(x + ',2,' + z)) continue; // opening cells are plan-air
-    const [wx, wz] = rotXZ(x, z, r.q);
-    if (footprintPlan.has(wx + ',' + wz)) continue; // bore uses this spoke segment
-    const spec = rg === 0 ? SPEC.greatwoodLog : r.stairWall;
-    for (const rel of [1, 2]) {
-      const wy = r.floorY + rel;
-      if (ribbonSet.has(key3(wx, wy, wz))) continue;
-      putBridge(wx, wy, wz, blockB(spec, 'bridgeSealedTunnel'));
-    }
-  }
-}
 // 6b bore-mouth jambs / arch / studs / lamps
 function maskForOutward(u) {
   if (Math.abs(u[0]) >= Math.abs(u[1])) return u[0] > 0 ? 0xAA : 0x55;
   return u[1] > 0 ? 0xF0 : 0x0F;
 }
-for (const r of doorInfo) {
-  const d = r.door, u = [-d.nx, -d.nz], t = [-u[1], u[0]];
-  const F = [u[0] * (r.R - 1), u[1] * (r.R - 1)];
+for (const r of ROOMS) {
+  const tA = r.tunnelRot * D2R;
+  const u = [Math.cos(tA), Math.sin(tA)], t = [-u[1], u[0]];
+  const F = [r.cx + u[0] * (r.R - 1), r.cz + u[1] * (r.R - 1)];
   const jambCells = [];
   for (const side of [-1, 1]) {
     for (const off of [1.5, 2.0, 2.5, 3.0]) {
@@ -615,6 +539,7 @@ for (const r of doorInfo) {
   for (const side of [-1, 1]) {
     for (const off of [0.75, 1.25, 1.75]) {
       const cx = Math.round(F[0] + t[0] * side * off), cz = Math.round(F[1] + t[1] * side * off);
+      if (r.footprint.has(cx + ',' + cz)) continue;
       const kk = key3(cx, r.floorY + 3, cz);
       if (lintelKeys.has(kk)) continue;
       const cur = getCell(cx, r.floorY + 3, cz);
@@ -637,11 +562,13 @@ for (const r of doorInfo) {
   for (const side of [-1, 1]) {
     let lampPlacedHere = false;
     for (const off of [2.5, 3.0, 3.5, 2.0]) {
-      const cx = Math.round(u[0] * (r.R + 0.5) + t[0] * side * off), cz = Math.round(u[1] * (r.R + 0.5) + t[1] * side * off);
+      const cx = Math.round(r.cx + u[0] * (r.R + 0.5) + t[0] * side * off), cz = Math.round(r.cz + u[1] * (r.R + 0.5) + t[1] * side * off);
+      if (r.footprint.has(cx + ',' + cz)) continue;
       const cur = getCell(cx, r.floorY + 2, cz);
       const okCur = !cur || cur.kind === 'air' || (cur.kind === 'block' && cur.reg === SPEC.greatwoodLog.name && cur.meta === 0);
       if (!okCur || isCarpEntry(cur) || ribbonSet.has(key3(cx, r.floorY + 2, cz))) continue;
       const bx2 = cx - stepIn[0], bz2 = cz - stepIn[1];
+      if (r.footprint.has(bx2 + ',' + bz2)) continue;
       const bcur = getCell(bx2, r.floorY + 2, bz2);
       if (!bcur || bcur.kind === 'air' || (bcur.kind === 'block' && bcur.reg === SPEC.greatwoodLog.name)) {
         if (!isCarpEntry(bcur)) putBridge(bx2, r.floorY + 2, bz2, blockB(SPEC.greatwoodLog, 'bridgeBoreMouthBracket'), { force: true });
@@ -652,17 +579,16 @@ for (const r of doorInfo) {
     if (!lampPlacedHere) console.log(`bore-mouth lamp not placed k${r.k} side=${side} (all offsets blocked)`);
   }
 }
-// 6c neck door + foot platform + teeth + collar moss caps
-const footAzDeg = rad2deg(Math.atan2(pathTG[0].z, pathTG[0].x));
+// 6c neck door + foot platform + teeth
 const footU = [Math.cos(footAzDeg * D2R), Math.sin(footAzDeg * D2R)], footT = [-footU[1], footU[0]];
+const neckBaseR = stack.neckRadius;
 for (const wy of [11, 12]) {
-  const Rb = bandRWorld(wy);
+  const Rb = scheduleAt(wy).R;
   for (let x = -Rb - 4; x <= Rb + 4; x++) for (let z = -Rb - 4; z <= Rb + 4; z++) {
-    const rg = RGof(Rb, x, z);
+    const rg = STACK.ringAt(Rb, 0, 0, x, z);
     const proj = x * footU[0] + z * footU[1], perp = -x * footU[1] + z * footU[0];
     if (Math.abs(perp) > 1.1 || proj < Rb - 2.5 || proj > Rb + 1.5) continue;
-    const tgBark = SLOT_BY_IDX[tgSlotAt(x, wy, z)];
-    const carve = (rg === 0 || rg === 2) || (rg < 0 && (tgBark === 'bark' || tgBark === 'barkAccent'));
+    const carve = rg <= 2 && rg >= -2;
     if (!carve) continue;
     const kk = key3(x, wy, z);
     if (ribbonSet.has(kk)) continue;
@@ -687,7 +613,7 @@ for (const wy of [11, 12]) {
 }
 for (let x = -17; x <= 17; x++) for (let z = -17; z <= 17; z++) {
   const proj = x * footU[0] + z * footU[1], perp = -x * footU[1] + z * footU[0];
-  if (Math.abs(perp) > 1.1 || proj < 10.5 || proj > 13.0) continue;
+  if (Math.abs(perp) > 1.1 || proj < neckBaseR - 1.5 || proj > neckBaseR + 1.0) continue;
   if (ribbonSet.has(key3(x, 10, z))) continue;
   putBridge(x, 10, z, blockB(SPEC.greatwoodPlanks, 'bridgeNeckDoorThreshold'), { force: true });
 }
@@ -695,16 +621,16 @@ for (let x = -17; x <= 17; x++) for (let z = -17; z <= 17; z++) {
   const platformCells = new Map();
   for (let x = -17; x <= 17; x++) for (let z = -17; z <= 17; z++) {
     const rr = Math.hypot(x, z), az = azOf(x, z);
-    if (rr < 12.5 || rr > 15.5 || Math.abs(wrap180(az - footAzDeg)) > 14) continue;
-    platformCells.set(key3(x, 10, z), { x, z, outer: rr > 15.0 });
+    if (rr < neckBaseR + 0.5 || rr > neckBaseR + 3.5 || Math.abs(wrap180(az - footAzDeg)) > 14) continue;
+    platformCells.set(key3(x, 10, z), { x, z, outer: rr > neckBaseR + 3.0 });
   }
   for (const st of pathTG.slice(0, 6)) {
     const cx = Math.round(st.x), cz = Math.round(st.z);
     for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1; dz++) {
       const x = cx + dx, z = cz + dz, rr = Math.hypot(x, z);
-      if (rr < 12.0 || rr > 16.0 || Math.abs(wrap180(azOf(x, z) - footAzDeg)) > 20) continue;
+      if (rr < neckBaseR || rr > neckBaseR + 4.0 || Math.abs(wrap180(azOf(x, z) - footAzDeg)) > 20) continue;
       const kk = key3(x, 10, z);
-      if (!platformCells.has(kk)) platformCells.set(kk, { x, z, outer: rr > 15.0 });
+      if (!platformCells.has(kk)) platformCells.set(kk, { x, z, outer: rr > neckBaseR + 3.0 });
     }
   }
   for (const c of platformCells.values()) {
@@ -717,7 +643,7 @@ for (let x = -17; x <= 17; x++) for (let z = -17; z <= 17; z++) {
     } else putBridge(c.x, 10, c.z, blockB(SPEC.greatwoodPlanks, 'bridgeFootPlatform'), { force: true });
   }
   for (let a = footAzDeg - 12; a <= footAzDeg + 12; a += 4) {
-    const [cx, cz] = polarCell(a, 14.2);
+    const [cx, cz] = polarCell(a, neckBaseR + 2.2);
     const below = getCell(cx, 8, cz);
     if (!below || below.kind === 'air') continue;
     const cur = getCell(cx, 9, cz);
@@ -726,40 +652,26 @@ for (let x = -17; x <= 17; x++) for (let z = -17; z <= 17; z++) {
 }
 for (const finAz of [32, 148, 205, 252, 302, 348]) {
   if (Math.abs(wrap180(finAz - footAzDeg)) <= 14) continue;
-  const [cx, cz] = polarCell(finAz, 15.5);
+  const [cx, cz] = polarCell(finAz, neckBaseR + 3.5);
   const below = getCell(cx, 9, cz);
   if (!below || below.kind === 'air') continue;
   const cur = getCell(cx, 10, cz);
   if (!cur || cur.kind === 'air') putBridge(cx, 10, cz, blockB(SPEC.mossyCobble, 'bridgeCollarMossCap'), { force: true });
 }
-// 6d elevator swaps, chandelier relocation, carpet, neck chandelier audit fallback
+// 6d single-column elevator (all rooms placed with their elevator at world 0,0), chandelier relocation, carpet
+// Neck elevator at (0,10,0) only: rooms keep their own purple elevator block at (0, floorY, 0).
 cells.set(key3(0, 10, 0), blockB(SPEC.elevator10, 'bridgeElevator')); bumpBridge('bridgeElevator');
-cells.set(key3(-2, 10, 2), blockB(SPEC.elevator10, 'bridgeElevator')); bumpBridge('bridgeElevator');
-// Transfer elevators for eccentric jogs: OpenBlocks elevators link STRICTLY same-column
-// (verified by user in-game; <=4 solid blocks vertical penetration). Each destination
-// room's column needs an aligned elevator in the floor BELOW: 03->09 (0,0), 09->07 (-3,-1),
-// 07->04 (0,0). Floor cells replaced: 03 centreDisc, 09 hexagram carving micro, 07 pool core.
-for (const [tx, ty, tz, label] of [[0, 19, 0, '03>09'], [-3, 28, -1, '09>07'], [0, 37, 0, '07>04']]) {
-  const prev = getCell(tx, ty, tz);
-  cells.set(key3(tx, ty, tz), blockB(SPEC.elevator10, 'bridgeTransferElevator'));
-  bumpBridge('bridgeTransferElevator');
-  console.log(`transfer elevator ${label} at ${tx},${ty},${tz} replaces ${prev ? (prev.reg || prev.kind) : 'air'}`);
-  for (const ry of [ty + 1, ty + 2]) {
-    const above = getCell(tx, ry, tz);
-    if (above && !(above.kind || '').startsWith('car')) { cells.delete(key3(tx, ry, tz)); console.log(`  cleared above transfer ${label}: ${tx},${ry},${tz} ${above.reg || above.kind}`); }
-  }
-}
 cells.set(key3(0, 9, 0), blockB(SPEC.chandelier0, 'bridgeChandelierRelocated')); bumpBridge('bridgeChandelierRelocated');
 {
   const doorBase = [footU[0] * 12, footU[1] * 12];
   const segLen2 = doorBase[0] * doorBase[0] + doorBase[1] * doorBase[1];
   let carpetN = 0;
   for (let x = -13; x <= 13; x++) for (let z = -13; z <= 13; z++) {
-    if ((x === 0 && z === 0) || (x === -2 && z === 2)) continue;
+    if (x === 0 && z === 0) continue;
     const tt = Math.max(0, Math.min(1, (x * doorBase[0] + z * doorBase[1]) / segLen2));
     const dx = x - tt * doorBase[0], dz = z - tt * doorBase[1];
     if (Math.hypot(dx, dz) > 1.5) continue;
-    if (Math.hypot(x, z) <= 3.5 || Math.hypot(x + 2, z - 2) <= 3.5) continue; // keep elevator discs clear
+    if (Math.hypot(x, z) <= 3.5) continue; // keep the single elevator column clear
     const cur = getCell(x, 10, z);
     if (!cur || cur.kind !== 'block') continue;
     if (getCell(x, 11, z)) continue; // carpet lies ON the floor disc (world 11), not in it
@@ -787,112 +699,21 @@ let chandelierAudit = {};
   } else chandelierAudit.fallbackAdded = 'none';
   console.log('chandelier audit', JSON.stringify(chandelierAudit));
 }
-// 6e collar shelves / ledges / hanging lamps
-function roomFinalOpeningAz(room, prefix) {
-  const op = (room.plan.openings || []).find(o => o.name === prefix || o.name.startsWith(prefix));
-  if (!op) return null;
-  const base = op.angleDeg != null ? op.angleDeg : op.relAngleDeg;
-  return (base + room.rot) % 360;
-}
-function collarExclusions(room) {
-  return [{ az: room.doorDeg, half: 18 }, ...(roomFinalOpeningAz(room, 'balcony') != null ? [{ az: roomFinalOpeningAz(room, 'balcony'), half: 20 }] : [])];
-}
-function azExcluded(az, excl) { return excl.some(e => Math.abs(wrap180(az - e.az)) < e.half); }
-function ringCellsSorted(rMin, rMax, y) {
-  const out = [];
-  for (let x = -20; x <= 20; x++) for (let z = -20; z <= 20; z++) {
-    const rr = Math.hypot(x, z);
-    if (rr < rMin || rr > rMax) continue;
-    out.push({ x, z, az: azOf(x, z), rr });
-  }
-  out.sort((a, b) => a.az - b.az);
-  return out;
-}
-function stationAzsNearY(wy, span) {
-  return pathTG.filter(p => Math.abs(p.Y - 8 - wy) <= span).map(p => rad2deg(Math.atan2(p.z, p.x)));
-}
-for (const step of [
-  { y: 28, Rupper: 12, type: 'up', roomK: 2 },
-  { y: 64, Rupper: 12, type: 'up', roomK: 6 },
-  { y: 82, Rupper: 13, type: 'top', roomK: 8 },
-]) {
-  const room = ROOMS[step.roomK - 1];
-  const excl = collarExclusions(room);
-  if (step.type === 'top') excl.forEach(e => { if (Math.abs(e.half - 20) < 0.01) e.half = 18; });
-  const rMin = step.type === 'top' ? 13.8 : step.Rupper + 0.5, rMax = step.type === 'top' ? 14.8 : step.Rupper + 1.5;
-  const ledge = ringCellsSorted(rMin, rMax, step.y);
-  ledge.forEach((c, i) => {
-    if (azExcluded(c.az, excl)) return;
-    const kk = key3(c.x, step.y, c.z);
-    if (ribbonSet.has(kk)) return;
-    const cur = getCell(c.x, step.y, c.z);
-    if (isCarpEntry(cur) || isGlassEntry(cur) || (cur && cur.pipe)) return;
-    if (cur && cur.kind === 'block' && cur.reg !== SPEC.greatwoodLog.name && !/Leaves/.test(cur.reg)) return;
-    if (cur && (cur.kind === 'microMask' || cur.kind === 'microParts')) return;
-    const spec = (i % 5 === 0) ? SPEC.mossyCobble : SPEC.greatwoodLog;
-    putBridge(c.x, step.y, c.z, blockB(spec, 'bridgeCollarShelf'));
-  });
-  const toothStep = step.type === 'top' ? 12 : 15, toothR = step.type === 'top' ? 13.0 : step.Rupper + 0.75;
-  for (let az = toothStep / 2; az < 360; az += toothStep) {
-    if (azExcluded(az, excl)) continue;
-    const [cx, cz] = polarCell(az, toothR);
-    const cur = getCell(cx, step.y - 1, cz);
-    if (!cur || cur.kind === 'air') {
-      let hasNb = false;
-      for (let dx = -1; dx <= 1 && !hasNb; dx++) for (let dy = -1; dy <= 1 && !hasNb; dy++) for (let dz = -1; dz <= 1 && !hasNb; dz++) {
-        if (!dx && !dy && !dz) continue;
-        const n = getCell(cx + dx, step.y - 1 + dy, cz + dz);
-        if (n && n.kind !== 'air') hasNb = true;
-      }
-      if (hasNb) putBridge(cx, step.y - 1, cz, blockB(SPEC.greatwoodLog, 'bridgeCollarTooth'));
-    }
-  }
-}
-for (const step of [{ y: 37, roomK: 3 }, { y: 73, roomK: 7 }]) {
-  const room = ROOMS[step.roomK - 1];
-  const excl = collarExclusions(room);
-  const caps = ringCellsSorted(12.9, 13.4, step.y);
-  caps.forEach((c, i) => {
-    if (i % 3 !== 0) return;
-    if (azExcluded(c.az, excl)) return;
-    const kk = key3(c.x, step.y, c.z);
-    if (ribbonSet.has(kk)) return;
-    const cur = getCell(c.x, step.y, c.z);
-    if (cur && cur.kind !== 'air') return;
-    const below = getCell(c.x, step.y - 1, c.z);
-    if (!below || below.kind === 'air') return;
-    putBridge(c.x, step.y, c.z, blockB(SPEC.mossyCobble, 'bridgeCollarLedgeMoss'));
-  });
-  const ribAzs = stationAzsNearY(step.y - 1, 2);
-  const balAz = roomFinalOpeningAz(room, 'balcony');
-  let placed = 0;
-  for (let az = 0; az < 360 && placed < 3; az += 30) {
-    if (azExcluded(az, [{ az: room.doorDeg, half: 25 }])) continue;
-    if (balAz != null && Math.abs(wrap180(az - balAz)) < 20) continue;
-    if (ribAzs.some(a => Math.abs(wrap180(az - a)) < 25)) continue;
-    const [cx, cz] = polarCell(az, 13.8);
-    const cur = getCell(cx, step.y - 1, cz);
-    if (cur && cur.kind !== 'air') continue;
-    const [ix, iz] = polarCell(az, 12.8);
-    const inward = getCell(ix, step.y - 1, iz);
-    if (!inward || inward.kind === 'air') continue;
-    if (putBridge(cx, step.y - 1, cz, blockB(SPEC.arcaneLamp, 'bridgeCollarLamp'))) placed++;
-  }
-}
 // 6f between-floor boughs
 {
   const stationsWorld = pathTG.map(p => ({ x: p.x, z: p.z, wy: p.Y - 8 }));
   for (const [wy0, az0] of [[19, 180], [28, 270], [37, 110], [46, 320], [55, 90], [64, 150], [73, 200], [82, 255]]) {
-    const Rb = bandRWorld(wy0), face = Rb + 0.5;
+    const band0 = scheduleAt(wy0);
+    const Rb = band0.R, face = Rb + 0.5, bcx = band0.cx, bcz = band0.cz;
     let chosen = null;
     for (const shift of [0, -10, 10, -20, 20, -30, 30]) {
       const az = az0 + shift, ca = Math.cos(az * D2R), sa = Math.sin(az * D2R);
       const stemPts = [];
       for (const t of [0, 0.25, 0.5, 0.75, 1]) {
         const rr = (face - 1.5) + t * 4.0, yy = wy0 + t * 2;
-        stemPts.push([Math.round(rr * ca), Math.round(yy), Math.round(rr * sa)]);
+        stemPts.push([Math.round(bcx + rr * ca), Math.round(yy), Math.round(bcz + rr * sa)]);
       }
-      const tip = [Math.round((face + 3.5) * ca), wy0 + 3, Math.round((face + 3.5) * sa)];
+      const tip = [Math.round(bcx + (face + 3.5) * ca), wy0 + 3, Math.round(bcz + (face + 3.5) * sa)];
       const blob = [tip, [tip[0] + 1, tip[1], tip[2]], [tip[0] - 1, tip[1], tip[2]], [tip[0], tip[1], tip[2] + 1], [tip[0], tip[1], tip[2] - 1], [tip[0], tip[1] + 1, tip[2]], [tip[0], tip[1] - 1, tip[2]]];
       const testCells = [...stemPts.slice(1), ...blob];
       const nearSt = stationsWorld.some(s => Math.abs(s.wy - wy0) <= 2 &&
@@ -978,9 +799,11 @@ for (const step of [{ y: 37, roomK: 3 }, { y: 73, roomK: 7 }]) {
       }
     }
   }
+  const topBand = scheduleAt(89);
+  const topRootR = topBand.R - 0.5;
   for (const L of LOBES.slice(0, 4)) {
     const ca = Math.cos(L.az * D2R), sa = Math.sin(L.az * D2R);
-    const root = [12.5 * ca, 89.5, 12.5 * sa];
+    const root = [topBand.cx + topRootR * ca, 89.5, topBand.cz + topRootR * sa];
     const tip = [L.cx, L.y, L.cz];
     brushSegment(root, tip, t => 1.5 * (1 - t) + 0.3, 'bridgeCanopyBough');
     const at = t => [root[0] + (tip[0] - root[0]) * t, root[1] + (tip[1] - root[1]) * t, root[2] + (tip[2] - root[2]) * t];
@@ -1087,38 +910,6 @@ for (const step of [{ y: 37, roomK: 3 }, { y: 73, roomK: 7 }]) {
   }
   console.log('canopy isolated pruned', pruned);
 }
-// 6h silverwood veins on 03 + 10 RG0 flats
-for (const k of [1, 8]) {
-  const r = ROOMS[k - 1];
-  const opposite = (r.doorDeg + 180) % 360;
-  const cands = [];
-  for (const [kk, e] of cells) {
-    if (e.source !== 'room:' + r.id || e.kind !== 'block') continue;
-    if (!(e.reg === SPEC.greatwoodLog.name && e.meta === 0)) continue;
-    const [x, wy, z] = parseKey(kk);
-    const rel = wy - r.floorY;
-    if (rel < 0 || rel > 8 || rel % 3 !== 0) continue;
-    if (RGof(r.R, x, z) !== 0) continue;
-    if (Math.abs(wrap180(azOf(x, z) - opposite)) > 45) continue;
-    const dx = Math.abs(x) >= Math.abs(z) ? Math.sign(x) : 0, dz = dx === 0 ? Math.sign(z) : 0;
-    const out = getCell(x + dx, wy, z + dz);
-    if (out && out.kind === 'block' && out.reg === SPEC.greatwoodLog.name && out.meta === 0) continue; // bump tooth, not flat
-    cands.push({ kk, az: azOf(x, z), x, wy, z });
-  }
-  cands.sort((a, b) => a.az - b.az);
-  let chosen = cands;
-  if (cands.length > 20) {
-    chosen = [];
-    const step = cands.length / 20;
-    for (let i = 0; i < 20; i++) chosen.push(cands[Math.floor(i * step)]);
-  }
-  for (const c of chosen) {
-    const e = cells.get(c.kk);
-    e.reg = SPEC.silverwoodLog.name; e.meta = SPEC.silverwoodLog.meta; e.role = 'bridgeVein'; e.source = 'bridge';
-    bumpBridge('bridgeVein');
-  }
-  console.log(`bridgeVein k${k}: candidates=${cands.length} placed=${chosen.length}`);
-}
 console.log('bridge counts', JSON.stringify(bridgeCounts));
 
 /* ---------- carved-cell report ---------- */
@@ -1129,26 +920,6 @@ for (const r of ROOMS) {
   for (const d of carvedDetail[r.k]) console.log('  functional-casualty-candidate:', d);
 }
 console.log('carpenter collisions (must be none):', carpenterCollisions.length, carpenterCollisions.slice(0, 20));
-// firebox sparing check for 14: RG>=4 plan cells in corridor sector rel1-2 surviving
-{
-  const r = ROOMS[5];
-  let total4 = 0, survived = 0, carvedByStep5 = 0;
-  const doorDeg = r.doorDeg, tunDeg = r.tunnelRot;
-  for (const [kk, prev] of roomPlanOccupied.get(r.k)) {
-    const [x, wy, z] = parseKey(kk);
-    const rel = wy - r.floorY;
-    if (rel < 1 || rel > 2) continue;
-    if (RGof(r.R, x, z) < 4) continue;
-    const az = azOf(x, z);
-    const inSector = Math.abs(wrap180(az - doorDeg)) <= Math.abs(r.residual) + 6 && Math.abs(wrap180(az - tunDeg)) <= Math.abs(r.residual) + 6;
-    if (!inSector) continue;
-    total4++;
-    const cur = getCell(x, wy, z);
-    if (cur && cur.kind !== 'air' && cur.reg === prev.reg && (cur.meta | 0) === (prev.meta | 0)) survived++;
-    else { carvedByStep5++; console.log(` 14 RG>=4 sector changed cell ${kk} was ${prev.reg}@${prev.meta} role=${prev.role} now ${cur ? cur.kind + '/' + (cur.reg || '') : 'absent'}`); }
-  }
-  console.log(`14 firebox/RG>=4 corridor-sector rel1-2 cells: total=${total4} survivedSame=${survived} changed=${carvedByStep5}`);
-}
 // corridor RG3-sector carved counts (DESIGN SS3.3 comparison basis): room plan cells rel1-2, RGroom==3,
 // azimuth in short arc door<->tunnel (+-6deg), removed by step5 (final air) vs survived same vs micro tread.
 for (const r of ROOMS) {
@@ -1158,8 +929,8 @@ for (const r of ROOMS) {
     const [x, wy, z] = parseKey(kk);
     const rel = wy - r.floorY;
     if (rel < 1 || rel > 2) continue;
-    { const rr = Math.hypot(x, z); if (rr < r.rTerm - 1.5 || rr > r.rTerm + 1.5) continue; }
-    const az = azOf(x, z);
+    { const lx = x - r.cx, lz = z - r.cz, rr = Math.hypot(lx, lz); if (rr < r.rTerm - 1.5 || rr > r.rTerm + 1.5) continue; }
+    const az = azOf(x - r.cx, z - r.cz);
     const inSector = Math.abs(wrap180(az - r.doorDeg)) <= Math.abs(r.residual) + 6 && Math.abs(wrap180(az - r.tunnelRot)) <= Math.abs(r.residual) + 6;
     if (!inSector) continue;
     tot++;
@@ -1307,7 +1078,7 @@ sliceExport((x, y, z) => {
 let hardFail = 0;
 const fail = msg => { hardFail++; console.log('VALIDATION FAIL:', msg); };
 // V2 bore contract on merged cells
-for (const r of doorInfo) {
+for (const r of ROOMS) {
   let radFail = 0, tanFail = 0, nRad = 0, nTan = 0;
   for (const [kk2, rec] of r.footprint) {
     const [x, z] = kk2.split(',').map(Number);
@@ -1317,7 +1088,7 @@ for (const r of doorInfo) {
     const microOk = e => e && (e.kind === 'microMask' || e.kind === 'microParts') && e.source === 'tgStair';
     const floorOk = f && f.kind !== 'air';
     const airOk = e => !e || e.kind === 'air' || microOk(e);
-    if (!floorOk || !airOk(a1) || !airOk(a2)) { isTan ? tanFail++ : radFail++; if (radFail + tanFail <= 3) console.log(`  bore k${r.k} ${kk2} tan=${isTan} floor=${f && f.kind} a1=${a1 && a1.kind} a2=${a2 && a2.kind}`); }
+    if (!floorOk || !airOk(a1) || !airOk(a2)) { isTan ? tanFail++ : radFail++; if (radFail + tanFail <= 3) console.log(`  bore k${r.k} ${kk2} tan=${isTan} floor=${f && f.kind} a1=${a1 && a1.kind} a2=${a2 && a2.kind} a2d=${a2 ? (a2.source + '/' + a2.role + '/' + a2.reg) : '-'}`); }
   }
   // connector meets spoke: cell inward along tunnel ray at rTerm-1 rel1-2 should be air
   const [sx2, sz2] = polarCell(r.tunnelRot, Math.max(2, r.rTerm - 1));
@@ -1340,17 +1111,17 @@ function discCheck(cx, cz, y0, label, relLo = 1, relHi = 5) {
 }
 for (const r of ROOMS) {
   if (!r.elevatorPlan) { fail(`no elevator in plan ${r.id}`); continue; }
-  const [ex, ez] = rotXZ(r.elevatorPlan.x, r.elevatorPlan.z, r.q);
-  const el = getCell(ex, r.floorY, ez);
-  if (!el || el.reg !== 'OpenBlocks:elevator') fail(`elevator cell k${r.k} at ${ex},${r.floorY},${ez}: ${el && el.reg}`);
-  discCheck(ex, ez, r.floorY, `room k${r.k} ${r.id} elev(${ex},${ez})`);
-  const ch = getCell(0, r.floorY + 8, 0);
-  if (!ch || ch.reg !== 'ExtraUtilities:chandelier') fail(`chandelier k${r.k}`);
+  // All room elevator cells are placed on the single world column (0,0) by the
+  // room-centre offset (eccentric-elevator rooms shift the room, not the lift).
+  const el = getCell(0, r.floorY, 0);
+  if (!el || el.reg !== 'OpenBlocks:elevator') fail(`elevator cell k${r.k} at 0,${r.floorY},0: ${el && el.reg}`);
+  discCheck(0, 0, r.floorY, `room k${r.k} ${r.id} elev(0,0)`);
+  const ch = getCell(r.cx, r.floorY + 8, r.cz);
+  if (!ch || ch.reg !== 'ExtraUtilities:chandelier') fail(`chandelier k${r.k} at ${r.cx},${r.floorY + 8},${r.cz}`);
   else console.log(`V4 chandelier k${r.k} OK`);
 }
 discCheck(0, 0, 0, 'entrance elev(0,0)', 1, 7);
 discCheck(0, 0, 10, 'neck elev(0,10,0)', 1, 5);
-discCheck(-2, 2, 10, 'neck paired elev(-2,10,2)', 1, 5);
 {
   const ech = getCell(0, 9, 0);
   if (!ech || ech.reg !== 'ExtraUtilities:chandelier') fail('entrance relocated chandelier');
@@ -1457,12 +1228,9 @@ discCheck(-2, 2, 10, 'neck paired elev(-2,10,2)', 1, 5);
   const tilesByPos = new Map();
   for (const t of (root.TileEntities || [])) tilesByPos.set(t.x + ',' + t.y + ',' + t.z, t);
   function tileAtWorld(x, y, z) { return tilesByPos.get((x - X0) + ',' + (y - Y0) + ',' + (z - Z0)); }
-  // TG ribbon test cell: first ribbon cell with a bark corner (find in tg.microMaterials)
+  // TG ribbon test cell: first ribbon cell with a bark corner
   let ribbonTest = null;
-  for (const c of tgRibbon) {
-    const arr = tg.microMaterials.get(tgIdx(c.x, c.y + 8, c.z));
-    if (arr && arr.some(v => v != null)) { ribbonTest = c; break; }
-  }
+  for (const c of tgRibbon) if (c.entry && c.entry.mats && c.entry.mats.some(v => v != null)) { ribbonTest = c; break; }
   if (ribbonTest) {
     const t = tileAtWorld(ribbonTest.x, ribbonTest.y, ribbonTest.z);
     const e = getCell(ribbonTest.x, ribbonTest.y, ribbonTest.z);

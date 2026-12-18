@@ -56,33 +56,17 @@ function create(ctx) {
   const headroom = new Set();
 
   // --- 1. Smooth bark radius profile rIn(theta, by) ------------------------
-  // FORK (tree-stack): per-band smoothed rings. Rings are precomputed for each
-  // band radius R=11,12,13 from that band's disc (via a representative TG y in
-  // the band) and selected by bandR(by) in smoothBarkR/smoothBarkRwide, so the
-  // face-following ribbon tracks the R11<->R12<->R13 steps at floor lines.
+  // FORK (tree-stack, 2026-12-16): per-layer smoothed rings. Each layer's band
+  // (radius + centre) comes from ctx.stackBandAt(by), so the ribbon follows the
+  // stepped room radii AND the eccentric-elevator sway. Rings are cached per
+  // (R,cx,cz) combination.
   const A_N = 512;
   const bandRofY = (by) => {
     if (ctx.bandRforY) return ctx.bandRforY(by);
     const rel = by - y0;
-    if (rel < 2) return 12; if (rel <= 17) return 11; if (rel <= 26) return 12;
-    if (rel <= 53) return 11; if (rel <= 62) return 12; if (rel <= 71) return 11;
-    if (rel === 72) return 12; return 13;
+    if (rel < 9) return 12; if (rel <= 17) return 13; if (rel <= 26) return 12;
+    if (rel <= 35) return 12; if (rel <= 71) return 11; return 11;
   };
-  const BAND_REP_Y = { 11: y0 + 9, 12: y0, 13: y0 + 73 };
-  function makeBaseRing(Rb) {
-    const base = new Float64Array(A_N);
-    for (let i = 0; i < A_N; i++) {
-      const a = i / A_N * TAU;
-      const ca = Math.cos(a), sa = Math.sin(a);
-      let rEdge = Rb;
-      for (let r = 0.5; r <= Rb + 6; r += 0.125) {
-        const bx = Math.round(r * ca), bz = Math.round(r * sa);
-        if (RG(bx, bz, BAND_REP_Y[Rb]) >= 0) rEdge = r;
-      }
-      base[i] = rEdge + 0.5; // outer face of RG=0 block
-    }
-    return base;
-  }
   function makeSmoothRing(base, WIN) {
     const sm = new Float64Array(A_N);
     for (let i = 0; i < A_N; i++) {
@@ -104,9 +88,25 @@ function create(ctx) {
   // instead of cutting the corner / stepping with the voxel face.
   const WINW = Math.round(A_N / 24);
   const bandRings = {};
-  for (const Rb of [11, 12, 13]) {
-    const base = makeBaseRing(Rb);
-    bandRings[Rb] = { base, smooth: makeSmoothRing(base, WIN), wide: makeSmoothRing(base, WINW) };
+  function ringDataFor(by) {
+    const b = ctx.stackBandAt ? ctx.stackBandAt(by) : { R: bandRofY(by), cx: 0, cz: 0 };
+    const key = b.R + ',' + b.cx + ',' + b.cz;
+    if (bandRings[key]) return bandRings[key];
+    const base = new Float64Array(A_N);
+    const rMax = b.R + Math.ceil(Math.hypot(b.cx || 0, b.cz || 1)) + 8;
+    for (let i = 0; i < A_N; i++) {
+      const a = i / A_N * TAU;
+      const ca = Math.cos(a), sa = Math.sin(a);
+      let rEdge = b.R;
+      for (let r = 0.5; r <= rMax; r += 0.125) {
+        const bx = Math.round(r * ca), bz = Math.round(r * sa);
+        if (RG(bx, bz, by) >= 0) rEdge = r;
+      }
+      base[i] = rEdge + 0.5; // outer face of RG=0 block
+    }
+    const data = { base, smooth: makeSmoothRing(base, WIN), wide: makeSmoothRing(base, WINW) };
+    bandRings[key] = data;
+    return data;
   }
   function interpRing(arr, a) {
     const normA = ((a % TAU) + TAU) % TAU;
@@ -115,13 +115,13 @@ function create(ctx) {
     return arr[i0] * (1 - f) + arr[i1] * f;
   }
   function smoothBarkR(a, by) {
-    const ring = bandRings[bandRofY(by)] || bandRings[12];
+    const ring = ringDataFor(by);
     const r0 = interpRing(ring.smooth, a);
     const b = 0.25 * bumpF(a - 0.05, by) + 0.5 * bumpF(a, by) + 0.25 * bumpF(a + 0.05, by);
     return r0 + b;
   }
   function smoothBarkRwide(a, by) {
-    const ring = bandRings[bandRofY(by)] || bandRings[12];
+    const ring = ringDataFor(by);
     const r0 = interpRing(ring.wide, a);
     const b = 0.25 * bumpF(a - 0.05, by) + 0.5 * bumpF(a, by) + 0.25 * bumpF(a + 0.05, by);
     return r0 + b;
@@ -143,7 +143,7 @@ function create(ctx) {
   function faceOuterAt(a, by) {
     let best = 0;
     const ca = Math.cos(a), sa = Math.sin(a);
-    for (let r = 0.5; r <= R + 8; r += 0.125) {
+    for (let r = 0.5; r <= R + 12; r += 0.125) {
       const bx = Math.round(r * ca), bz = Math.round(r * sa);
       const rg = RG(bx, bz, by);
       if (rg === 0 || (rg < 0 && -rg <= bumpR(ang(bx, bz), by))) best = r;
@@ -1777,56 +1777,46 @@ function create(ctx) {
     const isGrand = alignK > 0 && dr.k === alignK;
     const rStart = Math.hypot(dr.cx, dr.cz) - BW_BLOCKS * (isGrand ? 0.35 : 0.6);
     const sx = -dr.nx * rStart, sz = -dr.nz * rStart;
-    const sqAt = (px, pz) => { const x0 = Math.round(px - 0.5), z0 = Math.round(pz - 0.5);
-      return [[x0, z0], [x0 + 1, z0], [x0, z0 + 1], [x0 + 1, z0 + 1]]; };
     const ys = dr.ys != null ? dr.ys : y0 + dr.k * S;
     const Rroom = (ctx.roomR && ctx.roomR[dr.k - 1]) || bandRofY(ys);
-    const rTerm = Rroom - 3;
-    let residualDeg = 0, haveTunnel = false;
+    const C = (ctx.roomCenters && ctx.roomCenters[dr.k - 1]) || { cx: 0, cz: 0 };
+    const cx0 = C.cx || 0, cz0 = C.cz || 0;
+    const qRot = (ctx.roomRot && ctx.roomRot[dr.k - 1] != null) ? ctx.roomRot[dr.k - 1] : 0;
+    const doorDeg = ang(dr.cx, dr.cz) * 180 / Math.PI;
+    let tunnelDeg = doorDeg;
     if (ctx.roomTunnelDeg && ctx.roomTunnelDeg[dr.k - 1] != null) {
-      haveTunnel = true;
-      const doorDeg = ang(dr.cx, dr.cz) * 180 / Math.PI;
-      let bestRes = 1e9;
-      for (let m = 0; m < 4; m++) {
-        const res = ((ctx.roomTunnelDeg[dr.k - 1] + m * 90 - doorDeg + 180) % 360 + 360) % 360 - 180;
-        if (Math.abs(res) < Math.abs(bestRes)) bestRes = res;
-      }
-      residualDeg = bestRes;
+      tunnelDeg = ctx.roomTunnelDeg[dr.k - 1] + qRot * 90;
+      if (!Number.isFinite(tunnelDeg)) tunnelDeg = doorDeg;
     }
-    if (!haveTunnel || Math.abs(residualDeg) <= 10) {
-      for (let q = 0; q <= 20; q += 0.5) {
-        const px = sx + dr.nx * q, pz = sz + dr.nz * q;
-        const sq = sqAt(px, pz);
-        out.push(sq);
-        if (sq.every(([x, z]) => rgForDoor(dr, x, z) >= 3)) break;
-      }
-      return out;
-    }
-    // Radial leg: march inward until the square centre radius <= rTerm+1.5.
-    let lastPx = sx, lastPz = sz;
-    for (let q = 0; q <= 20; q += 0.5) {
-      const px = sx + dr.nx * q, pz = sz + dr.nz * q;
-      out.push(sqAt(px, pz));
-      lastPx = px; lastPz = pz;
-      if (Math.hypot(px, pz) <= rTerm + 1.5) break;
-    }
-    // Tangential leg along the rTerm circle from door azimuth to tunnel azimuth.
-    const doorAz = Math.atan2(dr.cz, dr.cx);
-    const targetAz = doorAz + residualDeg * Math.PI / 180;
-    const stepAz = Math.sign(residualDeg) * 0.5 / Math.max(4, rTerm);
-    let az = doorAz;
-    for (let guard = 0; guard < 200; guard++) {
-      az += stepAz;
-      const done = Math.sign(residualDeg) > 0 ? az >= targetAz : az <= targetAz;
-      const aUse = done ? targetAz : az;
-      out.push(sqAt(rTerm * Math.cos(aUse), rTerm * Math.sin(aUse)));
-      if (done) break;
-    }
-    // Radial-inward leg along the (rotated) tunnel azimuth to RG_room>=3.
-    const ca = Math.cos(targetAz), sa = Math.sin(targetAz);
-    for (let r = rTerm - 0.5; r >= 2; r -= 0.5) {
-      const sq = sqAt(r * ca, r * sa);
+    const aT = tunnelDeg * Math.PI / 180;
+    const dirx = Math.cos(aT), dirz = Math.sin(aT);
+    // 2026-12-16: route a 2x2 tunnel from the stair door mouth to the rotated room's
+    // own tunnel mouth (room centre + radius), then radially inward along the room
+    // tunnel spoke until the 2x2 square is inside room RG>=3. Works for centred rooms,
+    // eccentric/elevator-shifted rooms (tree sway) and non-cardinal rotation residuals.
+    const sqAt = (px, pz) => { const x0 = Math.round(px - 0.5), z0 = Math.round(pz - 0.5);
+      return [[x0, z0], [x0 + 1, z0], [x0, z0 + 1], [x0 + 1, z0 + 1]]; };
+    const seen = new Set();
+    const pushSq = sq => {
+      const key = sq[0][0] + ',' + sq[0][1];
+      if (seen.has(key)) return;
+      seen.add(key);
       out.push(sq);
+    };
+    // Room tunnel mouth on the exterior face of the room shell.
+    const Mx = cx0 + dirx * (Rroom + 0.5), Mz = cz0 + dirz * (Rroom + 0.5);
+    // Straight connector from stair mouth start to room tunnel mouth.
+    const dLen = Math.hypot(Mx - sx, Mz - sz);
+    const nStep = Math.max(1, Math.ceil(dLen / 0.5));
+    for (let i = 0; i <= nStep; i++) {
+      const t = i / nStep;
+      pushSq(sqAt(sx + (Mx - sx) * t, sz + (Mz - sz) * t));
+    }
+    // Radial-inward leg through the room's tunnel spoke to room interior.
+    for (let rOff = 0; rOff <= Rroom + 16; rOff += 0.5) {
+      const px = Mx - dirx * rOff, pz = Mz - dirz * rOff;
+      const sq = sqAt(px, pz);
+      pushSq(sq);
       if (sq.every(([x, z]) => rgForDoor(dr, x, z) >= 3)) break;
     }
     return out;

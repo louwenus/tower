@@ -1,16 +1,8 @@
 {
  "room": "03-silverwood-conservatory",
- "totalBlocks": 1894,
+ "totalBlocks": 1039,
  "microblockParts": 120,
  "items": [
-  {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "material": null,
-   "display": "Greatwood Log",
-   "count": 789,
-   "stacks": 13
-  },
   {
    "reg": "Thaumcraft:blockWoodenDevice",
    "meta": 7,
@@ -24,7 +16,7 @@
    "meta": 0,
    "material": null,
    "display": "Livingrock",
-   "count": 164,
+   "count": 139,
    "stacks": 3
   },
   {
@@ -40,15 +32,7 @@
    "meta": 3,
    "material": null,
    "display": "Framed Livingwood",
-   "count": 97,
-   "stacks": 2
-  },
-  {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 1,
-   "material": null,
-   "display": "Silverwood Log",
-   "count": 81,
+   "count": 90,
    "stacks": 2
   },
   {
@@ -76,12 +60,12 @@
    "stacks": 2
   },
   {
-   "reg": "Botania:livingwood",
-   "meta": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
    "material": null,
-   "display": "Livingwood",
-   "count": 50,
-   "stacks": 1
+   "display": "Silverwood Log",
+   "count": 70,
+   "stacks": 2
   },
   {
    "reg": "EnderIO:blockFusedQuartz",
@@ -116,6 +100,14 @@
    "stacks": 1
   },
   {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "material": null,
+   "display": "Livingwood",
+   "count": 25,
+   "stacks": 1
+  },
+  {
    "reg": "Botania:livingrock",
    "meta": 2,
    "material": null,
@@ -140,11 +132,11 @@
    "stacks": 1
   },
   {
-   "reg": "minecraft:leaves",
+   "reg": "Thaumcraft:blockMagicalLog",
    "meta": 0,
    "material": null,
-   "display": "Oak Leaves",
-   "count": 10,
+   "display": "Greatwood Log",
+   "count": 12,
    "stacks": 1
   },
   {

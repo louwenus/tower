@@ -34,16 +34,9 @@
   "radius": 6,
   "material": "trapdoorMaterial"
  },
- "bark": {
-  "material": {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "display": "Greatwood Log",
-   "shape": "cube",
-   "texture": "thaumcraft:greatwoodside"
-  },
-  "accent": "beam",
-  "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
+ "exterior": {
+  "note": "All exterior non-balcony per-room features were removed (no bark shell/bumps/branches/stair portal in plan.json). Unified exterior bark shell is owned by room/tools/exterior_shell.json and applied by room/tools/build_tree.js.",
+  "shellConfig": "room/tools/exterior_shell.json"
  },
  "tunnel": {
   "angleDeg": 310,
@@ -453,7 +446,7 @@
    ],
    "block": "ExtraUtilities:chandelier",
    "radius": 16,
-   "maxSpawnableDist": 14.04,
+   "maxSpawnableDist": 12.21,
    "uncoveredSpawnableCells": 0
   },
   "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
@@ -479,7 +472,7 @@
   ]
  },
  "counts": {
-  "blocks": 1894,
+  "blocks": 1039,
   "microblockParts": 120,
   "gtPipes": 0,
   "openings": [
@@ -540,9 +533,9 @@
   ]
  },
  "integration": [
-  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
-  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
-  "Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.",
+  "Tree stack: edit room/tools/stack.json order/floors; build_stairs.js routes each room tunnel from the generator helix (room rotated by a 90-degree multiple and shifted so its elevator sits on the single world column x=0,z=0).",
+  "Room plan = interior + balcony only. Exterior bark shell, smoothing, tunnel connectors and neck/canopy are owned by room/tools/build_tree.js + exterior_shell.json; per-room bark/bumps/branches/portal are stripped.",
+  "build_tree.js reads room/<id>/plan.json directly (separate per-room file); rebuild one room with node room/build_rooms.js build <id> then node room/tools/build_tree.js.",
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],

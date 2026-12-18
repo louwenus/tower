@@ -1,0 +1,5709 @@
+{
+ "id": "13-mv-grid",
+ "name": "MV Grid Control",
+ "theme": "Tech control room: GT casings console arc, indicator bar-graph, conduits to cable pit",
+ "mood": "Cold, flat, precise machine hall; no warmth",
+ "progression": {
+  "tier": "MV-era GT (casings/steel)",
+  "notes": "",
+  "pushes": []
+ },
+ "materials": {
+  "bark": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0
+  },
+  "wallTrim": {
+   "reg": "minecraft:quartz_block",
+   "meta": 1
+  },
+  "pitDoorMaterial": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0
+  },
+  "trapdoorMaterial": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0
+  },
+  "windowGlass": {
+   "reg": "gregtech:gt.blocktintedglass",
+   "meta": 1
+  },
+  "stone_5": {
+   "reg": "Botania:stone",
+   "meta": 5
+  },
+  "laboratoryblock_11": {
+   "reg": "chisel:laboratoryblock",
+   "meta": 11
+  },
+  "gt_blockmetal6_13": {
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13
+  },
+  "gt_blockcasings2_10": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 10
+  },
+  "gt_blockcasings2_6": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6
+  },
+  "lit_redstone_lamp_0": {
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0
+  },
+  "redstone_lamp_0": {
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0
+  },
+  "gt_blockcasings_2": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2
+  },
+  "gt_blockcasings2_13": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13
+  },
+  "gt_blockcasings3_10": {
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10
+  },
+  "gt_blockcasings2_11": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 11
+  },
+  "stairWall": {
+   "reg": "Botania:stone",
+   "meta": 5
+  },
+  "windowFrame": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0
+  },
+  "etfuturum_smooth_quartz_0": {
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0
+  },
+  "IC2:blockElectric@4_MVTransformer": {
+   "reg": "IC2:blockElectric",
+   "meta": 4
+  },
+  "IC2:blockElectric@7_CESU": {
+   "reg": "IC2:blockElectric",
+   "meta": 7
+  },
+  "IC2:blockGenerator@3_Solar": {
+   "reg": "IC2:blockGenerator",
+   "meta": 3
+  },
+  "minecraft:unlit_redstone_torch@3": {
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 3
+  },
+  "minecraft:unlit_redstone_torch@5": {
+   "reg": "minecraft:unlit_redstone_torch",
+   "meta": 5
+  },
+  "redstoneBlock": {
+   "reg": "minecraft:redstone_block",
+   "meta": 0
+  },
+  "light": {
+   "reg": "minecraft:glowstone",
+   "meta": 0
+  },
+  "lightAccent": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7
+  }
+ },
+ "floorPattern": {
+  "mode": "field",
+  "field": "stone_5"
+ },
+ "ceilingPattern": {
+  "mode": "field",
+  "field": "stone_5"
+ },
+ "wallPattern": {
+  "lower": "stone_5",
+  "lowerH": 1,
+  "upper": "laboratoryblock_11",
+  "trim": "wallTrim",
+  "trimRows": [
+   4
+  ],
+  "pilasterAnglesDeg": [],
+  "pilasterEveryDeg": 0
+ },
+ "windows": {
+  "relAnglesDeg": [
+   0,
+   180
+  ],
+  "sizes": [
+   {
+    "widthCells": 3,
+    "heightCells": 2,
+    "sillY": 2
+   },
+   {
+    "widthCells": 3,
+    "heightCells": 2,
+    "sillY": 2
+   }
+  ],
+  "glass": "windowGlass"
+ },
+ "balcony": {
+  "present": false
+ },
+ "cablePit": {
+  "relAngleDeg": 90,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersGarageDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "trapdoor": {
+  "relAngleDeg": 90,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "lighting": [
+  {
+   "type": "sconce",
+   "mat": "lightAccent",
+   "y": 3,
+   "relAnglesDeg": [
+    40,
+    140,
+    225,
+    315
+   ],
+   "description": "Arcane lamps in casing pilasters at the console arc ends (40/140deg -> casing-tile cells (7,3,5)/(-7,3,5)) and machine piers NE/NW (315/225deg). South-arc sconce angles deliberately avoided: 45-135deg all land on processor screens/bar-graph lamps (builder-verified)."
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "radius": 5,
+   "relAnglesDeg": [
+    90
+   ],
+   "description": "Glowstone hero downlight at (0,6,5) on the tunnel->pit-door axis, washing the service bay."
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "radius": 6,
+   "relAnglesDeg": [
+    55,
+    125
+   ],
+   "description": "Glowstone ceiling pair at (3,6,5)/(-3,6,5) over the console wings (avoids r5 conduit cores and the (0,6,6) pit grate)."
+  },
+  {
+   "type": "floorInset",
+   "mat": "light",
+   "radius": 4,
+   "relAnglesDeg": [
+    68,
+    104
+   ],
+   "description": "Glowstone floor guide pair at (1,0,4)/(-1,0,4), symmetric about x=0 on the spoke approach."
+  },
+  {
+   "type": "floorInset",
+   "mat": "light",
+   "radius": 6,
+   "relAnglesDeg": [
+    76,
+    97
+   ],
+   "description": "Glowstone floor guide pair at (1,0,6)/(-1,0,6) flanking the underfloor trapdoor (0,0,6). Angle 90 avoided (trapdoor)."
+  }
+ ],
+ "microTrim": null,
+ "notes": "Redesign round new room (subagent proposal).",
+ "proposalTextureCheck": {
+  "allVerified": true,
+  "missing": []
+ },
+ "discMat": "stone_5",
+ "tunnelAngleDeg": 270,
+ "customCells": [
+  {
+   "x": -2,
+   "y": 0,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 5,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "west floor conduit inlay"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "floorSteelRing"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 5,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "east floor conduit inlay"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "east floor conduit inlay, start of run toward pit"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "east floor conduit inlay"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "east conduit turn cell (FMP corner in microblocks turns it toward junction)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "west floor conduit inlay, start of run toward pit"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "west floor conduit inlay"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "west conduit turn cell (FMP corner in microblocks)"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pit junction widening (floor-level only; interior spoke airspace above stays empty)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pit junction, feeds the hatch at the pit spoke"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pit junction, feeds the hatch at the pit spoke"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, west wing outer"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, west wing outer"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, east wing outer"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, east wing outer"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, west wing"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, west wing"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, west wing inner"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, west wing inner"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, east wing inner (flanks bar-graph)"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, east wing inner"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, east wing"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "processor screen, east wing"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 8,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column D (west outer) lit cell, height 1"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column D unlit cell"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 8,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column C (west inner) lit cell, height 2"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column C lit cell"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 8,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column B (east inner) lit cell, height 2"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 8,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column A (east outer) lit cell, height 1"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column A unlit cell"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "consoleScreens"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -9,
+   "y": 5,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "MV arc-end pillar west, capital below ceiling band"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "MV arc-end pillar east, capital below ceiling band"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column D unlit cell"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column C unlit cell"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column B unlit cell"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column A unlit cell"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 9,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph header unlit cap over door"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 9,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph header unlit cap over door"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "wallTopSteel"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar, east terminator of console arc [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar east [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar east [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar east [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar, west terminator of console arc [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar west [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar west [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "MV arc-end pillar west [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column A unlit cell"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column B unlit cell"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column C unlit cell"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 8,
+   "reg": "minecraft:redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph column D unlit cell"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph header peak over pit door, lit (door cells y1-3 below stay carpenter door)"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "bar-graph header peak over pit door, lit"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "west ceiling conduit core (Steel Pipe Casing)"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "ceilingSteelRing"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "east ceiling conduit core (Steel Pipe Casing)"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "east ceiling conduit core"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "east ceiling conduit core, terminates over pit side"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "west ceiling conduit core"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "west ceiling conduit core, terminates over pit side"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "ceiling grate vent panel over pit junction"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "ceiling grate vent panel"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "ceiling grate vent panel"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "ceiling grate vent panel"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "ceiling grate vent panel"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "ceiling grate vent panel"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 4,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 4,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -4,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -4,
+   "reg": "minecraft:lit_redstone_lamp",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "consolePumpRow -> MV casing (pump casing HV circuits too costly) [pass3: MV casing too costly -> Solid Steel casing]"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 11,
+   "role": "Motor-casing equipment cabinet against the SE wall"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 11,
+   "role": "Motor-casing equipment cabinet, SW wall apron, ang"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 9,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": -4,
+   "y": 7,
+   "z": -4,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": 4,
+   "y": 7,
+   "z": -4,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": -4,
+   "y": 7,
+   "z": 4,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": 4,
+   "y": 7,
+   "z": 4,
+   "reg": "minecraft:redstone_block",
+   "meta": 0,
+   "role": "redstone block feed (hidden, powers adjacent lit lamp)"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 6,
+   "reg": "IC2:blockElectric",
+   "meta": 4,
+   "role": "MV-Transformer (LV->MV) in functional corner"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 6,
+   "reg": "IC2:blockElectric",
+   "meta": 7,
+   "role": "CESU battery (MV storage); bar-graph header = level/consumption indicator"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 1,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 1,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -1,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -2,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -1,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "centre-disc floor ring inlay around elevator (y0 carving only)"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "conduit connector floor inlay linking centre ring to south conduit run (y0)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "conduit connector floor inlay linking centre ring to south conduit run (y0)"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "machine pier accent (HV casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 3,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 2,
+   "role": "casing-tile wall y3 (aligned tile column)"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y1 solid steel kick band"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "casing-tile wall y2"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "overhead steel pipe ring y4 (pipe casing deco)"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm east y4 (GT pipe deco, crosses nothing at y1-3)"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm west y4"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -4,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm north y4 (over tunnel spoke, allowed y4+)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 4,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm south y4 (over pit spoke, allowed y4+)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -5,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm north y4 (over tunnel spoke, allowed y4+)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 5,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm south y4 (over pit spoke, allowed y4+)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm north y4 (over tunnel spoke, allowed y4+)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 6,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm south y4 (over pit spoke, allowed y4+)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -7,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm north y4 (over tunnel spoke, allowed y4+)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 7,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm south y4 (over pit spoke, allowed y4+)"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -8,
+   "reg": "gregtech:gt.block.longdistancepipe",
+   "meta": 1,
+   "role": "overhead radial pipe arm north y4, reaches tunnel pipe-ring cell"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "deco machine-row silhouette base (HV casing, no machine function)"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 7,
+   "role": "deco machine-row silhouette head unit (Data Drive casing)"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "deco machine-row silhouette base (HV casing, no machine function)"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 7,
+   "role": "deco machine-row silhouette head unit (Data Drive casing)"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "deco machine-row silhouette base (HV casing, no machine function)"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 7,
+   "role": "deco machine-row silhouette head unit (Data Drive casing)"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 3,
+   "role": "deco machine-row silhouette base (HV casing, no machine function)"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 7,
+   "role": "deco machine-row silhouette head unit (Data Drive casing)"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core north y6 (mirrors south cores)"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core east y6"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core west y6"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core east y6"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core west y6"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core east y6"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 13,
+   "role": "ceiling pipe core west y6"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "floor conduit spur east disc-ring to r5 ring (y0)"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "floor conduit spur west disc-ring to r5 ring (y0)"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "floor conduit spur east disc-ring to r5 ring (y0)"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "floor conduit spur west disc-ring to r5 ring (y0)"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "service-bay east jamb block (mirrors west jamb desk at (-1,1,9)); pit garage door x0-1 sits between jambs at x-1 and x2"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 7,
+   "mat": "lightAccent",
+   "role": "pilaster task lamp (arcane) over inner east screens, replaces quartz wallTrim"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 7,
+   "mat": "lightAccent",
+   "role": "pilaster task lamp (arcane) over inner west screens, replaces quartz wallTrim"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 8,
+   "mat": "light",
+   "role": "hero-bay glowstone wash lamp flanking bar-graph header, replaces quartz wallTrim"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 8,
+   "mat": "light",
+   "role": "hero-bay glowstone wash lamp flanking bar-graph header, replaces quartz wallTrim"
+  }
+ ],
+ "customMicro": [
+  {
+   "x": 2,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "raised conduit lid strip on east floor conduit inlay",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "conduit lid strip, east floor run",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "conduit lid strip, east floor run",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "raised conduit lid strip on west floor conduit inlay",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "conduit lid strip, west floor run",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "conduit lid strip, west floor run",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "quartz skirting smoothing at RG3/RG2 step, SE approach",
+   "part": {
+    "type": "corners",
+    "mask": 64
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "quartz skirting smoothing, SE approach",
+   "part": {
+    "type": "corners",
+    "mask": 64
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 5,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "quartz skirting smoothing, SW approach",
+   "part": {
+    "type": "corners",
+    "mask": 64
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 4,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "quartz skirting smoothing, SW approach",
+   "part": {
+    "type": "corners",
+    "mask": 64
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "east window reveal smoothing, south jamb",
+   "part": {
+    "type": "corners",
+    "mask": 8
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "east window reveal smoothing, north jamb",
+   "part": {
+    "type": "corners",
+    "mask": 8
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "west window reveal smoothing, south jamb",
+   "part": {
+    "type": "corners",
+    "mask": 4
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -2,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "west window reveal smoothing, north jamb",
+   "part": {
+    "type": "corners",
+    "mask": 4
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "ceiling cove corner, wall band y5 to ceiling ring transition",
+   "part": {
+    "type": "corners",
+    "mask": 8
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "ceiling cove corner (west)",
+   "part": {
+    "type": "corners",
+    "mask": 4
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "ceiling cove corner (NE)",
+   "part": {
+    "type": "corners",
+    "mask": 8
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -3,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "ceiling cove corner (NW)",
+   "part": {
+    "type": "corners",
+    "mask": 4
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "raised conduit lid on centre-disc connector inlay (matches existing lids at z4-6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "raised conduit lid on centre-disc connector inlay (matches existing lids at z4-6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe stub nub on deco machine head (Data Drive top)",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe stub nub on deco machine head (Data Drive top)",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe stub nub on deco machine head (Data Drive top)",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 4,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe stub nub on deco machine head (Data Drive top)",
+   "part": {
+    "type": "cover",
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe-ring joint collar corner at bay junction (y4 pipe ring)",
+   "part": {
+    "type": "corners",
+    "mask": 64
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -6,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe-ring joint collar corner at bay junction (y4 pipe ring)",
+   "part": {
+    "type": "corners",
+    "mask": 64
+   }
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe-ring joint collar corner at bay junction (y4 pipe ring)",
+   "part": {
+    "type": "corners",
+    "mask": 64
+   }
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 3,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "pipe-ring joint collar corner at bay junction (y4 pipe ring)",
+   "part": {
+    "type": "corners",
+    "mask": 64
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-6,1,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-5,1,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-5,1,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-4,1,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-3,1,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-3,1,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-3,1,8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-2,1,8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-1,1,8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 9,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (-1,1,9)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (2,1,8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (3,1,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (3,1,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (3,1,8)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (4,1,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (5,1,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (5,1,7)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "sloped desk (FMB stepped worktop): 5/8 body slab + back riser + keypad pad (lab block) + cheeks; replaces solid casing cube at (6,1,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 5,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 11,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:laboratoryblock",
+      "meta": 11
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   },
+   "removeBlock": true
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size2 (+Z) in operator-side air cell against backing screen at (3,2,7); lower panel 2/8",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size3 (+Z) in operator-side air cell against backing screen at (3,3,7); upper panel 3/8 stepped 1/8 toward operator (raked bank)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size2 (+Z) in operator-side air cell against backing screen at (-3,2,7); lower panel 2/8",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size3 (+Z) in operator-side air cell against backing screen at (-3,3,7); upper panel 3/8 stepped 1/8 toward operator (raked bank)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size2 (+Z) in operator-side air cell against backing screen at (4,2,7); lower panel 2/8",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size3 (+Z) in operator-side air cell against backing screen at (4,3,7); upper panel 3/8 stepped 1/8 toward operator (raked bank)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size2 (+Z) in operator-side air cell against backing screen at (-4,2,7); lower panel 2/8",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size3 (+Z) in operator-side air cell against backing screen at (-4,3,7); upper panel 3/8 stepped 1/8 toward operator (raked bank)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size2 (+Z) in operator-side air cell against backing screen at (5,2,6); lower panel 2/8",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size3 (+Z) in operator-side air cell against backing screen at (5,3,6); upper panel 3/8 stepped 1/8 toward operator (raked bank)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size2 (+Z) in operator-side air cell against backing screen at (-5,2,6); lower panel 2/8",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size3 (+Z) in operator-side air cell against backing screen at (-5,3,6); upper panel 3/8 stepped 1/8 toward operator (raked bank)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size2 (+Z) in operator-side air cell against backing screen at (-1,2,8); lower panel 2/8",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 6,
+   "role": "tilted screen panel: processor face slab size3 (+Z) in operator-side air cell against backing screen at (-1,3,8); upper panel 3/8 stepped 1/8 toward operator (raked bank)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "bar-graph steel bezel frame (4 edges size2) in air cell north of lit lamp column (2,2,8); lamp+feed untouched",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 9,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "bar-graph steel bezel frame (4 edges size2) in air cell north of lit lamp column (2,3,8); lamp+feed untouched",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 9,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "bar-graph steel bezel frame (4 edges size2) in air cell north of lit lamp column (-2,2,8); lamp+feed untouched",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 9,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "bar-graph steel bezel frame (4 edges size2) in air cell north of lit lamp column (-2,3,8); lamp+feed untouched",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 9,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "operator chair hint facing south desk: steel seat slab + north backrest corners at (3,1,5)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 4,
+      "idx": 0,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "operator chair hint facing south desk: steel seat slab + north backrest corners at (-3,1,5)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 4,
+      "idx": 0,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "operator ledge: low steel maintenance step plate in front of MV-Transformer at (4,1,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockmetal6",
+   "meta": 13,
+   "role": "operator ledge: low steel maintenance step plate in front of CESU at (-4,1,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "gregtech:gt.blockmetal6",
+      "meta": 13
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,28 +1,26 @@
 # Bill of material — 01-astral-observatory (Astral Observatory)
 
-Total plan blocks: **1564** · microblock trim parts: **556**
+Total plan blocks: **692** · microblock trim parts: **556**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 755 | 12 |  |
 | `ForgeMicroblock:gregtech_gt.blockgranites@0` | ForgeMicroblock:gregtech_gt.blockgranites | 317 | 5 | microblock cover x2/8 material gregtech:gt.blockgranites@0 |
-| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 207 | 4 |  |
 | `minecraft:quartz_block@0` | Block of Quartz | 202 | 4 |  |
-| `Ztones:tile.crayBlock@9` | Cray ⑨ | 153 | 3 |  |
+| `Ztones:tile.crayBlock@9` | Cray ⑨ | 145 | 3 |  |
+| `Thaumcraft:blockCosmeticSolid@4` | Thaumium Block | 122 | 2 |  |
 | `Thaumcraft:blockCosmeticSolid@6` | Arcane Stone Block | 97 | 2 |  |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@4` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 73 | 2 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@4 |
 | `ForgeMicroblock:Thaumcraft_blockCosmeticSolid@6` | ForgeMicroblock:Thaumcraft_blockCosmeticSolid | 47 | 1 | microblock cover x2/8 material Thaumcraft:blockCosmeticSolid@6 |
 | `minecraft:stained_glass@10` | Purple Stained Glass | 45 | 1 |  |
 | `ForgeMicroblock:minecraft_quartz_block@0` | ForgeMicroblock:minecraft_quartz_block | 42 | 1 | microblock cover x2/8 material minecraft:quartz_block@0 |
-| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 32 | 1 |  |
 | `ForgeMicroblock:Ztones_tile.crayBlock@9` | ForgeMicroblock:Ztones_tile.crayBlock | 31 | 1 | microblock cover x2/8 material Ztones:tile.crayBlock@9 |
 | `etfuturum:amethyst_block@0` | Amethyst Block | 20 | 1 |  |
 | `ForgeMicroblock:Ztones_tile.bittBlock@9` | ForgeMicroblock:Ztones_tile.bittBlock | 19 | 1 | microblock cover x2/8 material Ztones:tile.bittBlock@9 |
+| `Thaumcraft:blockCosmeticSolid@7` | Arcane Stone Bricks | 14 | 1 |  |
 | `etfuturum:smooth_quartz@0` | Smooth Quartz | 12 | 1 |  |
 | `Ztones:tile.agonBlock@7` | Agon ⑦ | 12 | 1 |  |
 | `gregtech:gt.blockgranites@0` | Black Granite | 12 | 1 |  |
 | `ForgeMicroblock:minecraft_glowstone@0` | ForgeMicroblock:minecraft_glowstone | 7 | 1 | microblock cover x2/8 material minecraft:glowstone@0 |
-| `minecraft:leaves@0` | Oak Leaves | 6 | 1 |  |
 | `ForgeMicroblock:gregtech_gt.blockmetal1@15` | ForgeMicroblock:gregtech_gt.blockmetal1 | 5 | 1 | microblock cover x2/8 material gregtech:gt.blockmetal1@15 |
 | `ForgeMicroblock:Ztones_tile.crayBlock@10` | ForgeMicroblock:Ztones_tile.crayBlock | 5 | 1 | microblock cover x2/8 material Ztones:tile.crayBlock@10 |
 | `ForgeMicroblock:etfuturum_amethyst_block@0` | ForgeMicroblock:etfuturum_amethyst_block | 4 | 1 | microblock cover x2/8 material etfuturum:amethyst_block@0 |

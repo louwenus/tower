@@ -32,7 +32,7 @@ size-4 seam quadrant overlaps the slab in `y 4..6/8` — **provided the pair
 passes `occlusion_test`** (§4). Only the visible top footprint must be
 unambiguous.
 
-### Coordinates and part indices (as stored in `rooms.json` / exporter)
+### Coordinates and part indices (as stored in per-room `spec.json` / exporter)
 
 Parts are stored as `{kind, size, idx, reg, meta}` and exported with
 `shape = (size << 4) | idx` (class `face→mcr_face`, `edge→mcr_edge`,
@@ -338,6 +338,15 @@ counterparts clear bit0 (`1->0, 3->2, 5->4, 7->6`). A top corner of size `S`
 occupies `y=[8-S,8]`; a bottom corner of size `S` occupies `y=[0,S]`. A top-face
 slab (slot 1) of thickness `T` occupies `y=[8-T,8]`.
 
+Material encoding matters: room `spec.json` plan parts use `{kind,size,idx,reg,meta}`;
+`room/tools/export_schematics.js` converts each to
+`{cls,shape,material:{name:reg,meta}}` before `buildSchematic`. Direct
+`res.microPartLists` callers must likewise pass a `{name,meta}` spec (or a real
+palette slot), **not** a pre-mangled `name_meta` string: a string is treated as a
+block name with meta 0 and renders as FMP's magenta/black missing-material
+checker. `TowerGen.fmpMaterialKey` turns Ztones `Ztones:tile.bittBlock@9` into
+`tile.bittBlock_9`; vanilla `minecraft:quartz_block@0` stays `minecraft:quartz_block`.
+
 ### Option B — separate block below ceiling (no mixed texture; not flush for recessed slabs)
 
 Place a **TOP** corner in the block directly below the ceiling (`Yc-1`), size
@@ -347,7 +356,7 @@ ceiling plane.
 
 **Important geometric distinction:** if the ceiling is a recessed top-face slab
 of thickness `T<8`, ceiling material starts at `y=8-T` in the ceiling block, so
-this top-corner placement leaves a `T/8` air gap to the slab underside. It is
+this top-corner placement leaves an `(8-T)/8` air gap to the slab underside. It is
 visually clean (0 coplanar different-material warnings), but it is **not flush**
 for recessed slabs; only visually acceptable if a floating star / lower-rim
 alignment is intended. It remains the safe choice for different materials.
@@ -361,7 +370,7 @@ python3 room/tools/star_fmb.py --star-size 2 --star-block minecraft:quartz_block
   --star-height 2 --json
 ```
 
-### Option A / flush — bottom corner in the SAME ceiling block (flush to recessed slab)
+### Option C / flush — bottom corner in the SAME ceiling block (flush to recessed slab)
 
 For a top-face slab ceiling of thickness `T`, place a **BOTTOM** corner in the
 **same** ceiling block with size `S = 8-T` and `idx = desired_top_idx & ~1`
@@ -370,7 +379,8 @@ exactly at `y=S=8-T`; occlusion OK and 0 different-material coplanar warnings.
 This creates a flush star that protrudes `S/8` below the block bottom.
 
 Height constraint: the clean flush combination is `P=S` (`=8-T`). If `P < S`
-there is an `(S-P)/8` gap below the star if one insists on `P`-sized geometry,
+there is an `(S-P)/8` air gap between the star top and the slab underside if
+one insists on `P`-sized geometry,
 and if `P > S` overlap/gap makes the clean flush layout impossible. Ask the
 script for the legal combination.
 
@@ -399,9 +409,22 @@ python3 room/tools/star_fmb.py --star-size 3 --star-block minecraft:quartz_block
 
 - Numeric: `python3 room/tools/check_fmp.py` (`Part` / `occlusion_test` /
   `coplanar_overlap_warnings`) and `room/tools/star_fmb.py --json`.
+- Numeric flush check:
+  `python3 room/tools/check_fmp.py --parts '[{"class":"mcr_face","shape":81,"material":"Ztones_tile.bittBlock_9"},{"class":"mcr_cnr","shape":54,"material":"minecraft_quartz_block_0"}]'`
+  -> legal, 0 warnings; slab bounds `y=[3,8]`, bottom corner bounds `y=[0,3]`,
+  exact contact at `y=3/8` with no overlap. The separate-block star alone
+  (`shape 39`) is also legal but is a different cell.
 - In-game ScreenshotJob renders (corrected cameras): good separate-block case
   `/tmp/star_fmb_render3/screenshotjob_3953d85dfa08_0_good_below2.png` and
   `_1_good_side2.png` (crisp quartz star, zero visible mixed texture, but `3/8`
   gap under `T=5` recessed slab). Bad same-block render `_2_bad_below2.png` and
   `_3_bad_top2.png` (chunky / coplanar warnings). Dome bad
   `_4_dome_below2.png` (stripe z-fighting).
+- Accepted real-texture flush proof:
+  `/tmp/star_fmb_flush_real_render/screenshotjob_39bda48b8874_0_flush_below.png`
+  and `_1_flush_side.png` show the same-block `size3 idx6` quartz bottom corner
+  meeting the recessed Ztones slab dead flush with zero gap, seam, z-fighting or
+  mixed texture; `_2_gap_below.png` shows the separate-block top corner floating
+  by `3/8`. An earlier render with pre-mangled material strings showed FMP's
+  missing-material checker and was rejected as a material-key fixture bug, not
+  a geometry result.

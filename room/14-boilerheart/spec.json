@@ -1,0 +1,5462 @@
+{
+ "id": "14-boilerheart",
+ "name": "The Boilerheart",
+ "theme": "Steampunk engine room wrapped around the elevator: riveted bronze-and-brass machine architecture - a bronze firebox casing wall arc (NW) with lit furnace mouths and flue chimneys, a bronze gearbox casing wall arc (SW), bolted-copper engine niches (west clockwork engine + single framed-clock pressure gauge with copper capillary, SE bronze engine), a double pipe halo (bronze fluid ring y3 + brass item ring y4, octagonal radius ~5-5.8) broken at every no-build spoke, cast-iron/bronze feeds and two ceiling risers, grated vent fronts throughout; creosote wood, sooty brick and iron plate shell; exterior tangential gantry balcony (south) with hand-crafted FMP microblock barrier. Rigid bolted geometry throughout - deliberately unlike the amber foundry's organic veins.",
+ "mood": "Warm, dense, mechanical: amber factory glass, lantern sconces, dark sooty brick and bronze casing panels, twin pipe rings circling the purple elevator. Architecture, not clutter - every machine block is part of a wall arc, niche, bench or pipe run.",
+ "progression": {
+  "tier": "MV-era GT casings (LV/MV machine casings, solid-steel casing sparingly) + Forestry engines/clock basics + Railcraft basics (creosote wood, steel/copper lanterns, steel anvil) + BiblioCraft framed clock + Chisel variants + vanilla iron/brick/glowstone. Bronze and brass rationed (arcs, niches, pipe rings, micro trim).",
+  "explicitlyExcluded": "No HV-tier machine/pump casings (no gt.blockcasings2@10 pump casing, no HV circuits), no infusion/progress-gated items, no prismarine/sea lanterns, no Labyrinth/Twilight-tier blocks, no Botania/Thaumcraft working blocks (bark is the tower-standard greatwood log shell only, as in sibling rooms).",
+  "pushes": [
+   "Bronze supply: firebox/gearbox arcs (~21 firebox + 38 gearbox casing blocks) plus 44 bronze fluid pipes and bronze-bolted micro trim - build arcs after bronze plates are available; fallback swap wall arcs to LV casing if bronze lags.",
+   "Brass supply: 38 brass item pipes (y4 halo + feeds/riser) - the y4 ring is the single largest brass spend; fallback is a second bronze fluid ring.",
+   "Forestry clockwork engine needs clockwork/clock components; the framed clock and engines are single blocks - do not duplicate the clock (single gauge rule)."
+  ]
+ },
+ "materials": {
+  "bark": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0
+  },
+  "floorBrick": {
+   "reg": "chisel:brickCustom",
+   "meta": 13
+  },
+  "floorBronze": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10
+  },
+  "discIron": {
+   "reg": "chisel:iron_block",
+   "meta": 6
+  },
+  "ceilingIron": {
+   "reg": "chisel:iron_block",
+   "meta": 5
+  },
+  "ceilingSteel": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0
+  },
+  "wallUpper": {
+   "reg": "chisel:brickCustom",
+   "meta": 5
+  },
+  "wallLowerBack": {
+   "reg": "minecraft:brick_block",
+   "meta": 0
+  },
+  "wallPanel": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2
+  },
+  "wallTrim": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 1
+  },
+  "pilaster": {
+   "reg": "Railcraft:cube",
+   "meta": 8
+  },
+  "windowFrame": {
+   "reg": "chisel:iron_block",
+   "meta": 5
+  },
+  "windowGlass": {
+   "reg": "gregtech:gt.blocktintedglass",
+   "meta": 4
+  },
+  "stairWall": {
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10
+  },
+  "pitDoorMaterial": {
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2
+  },
+  "pitFrame": {
+   "reg": "chisel:iron_block",
+   "meta": 5
+  },
+  "trapdoorMaterial": {
+   "reg": "chisel:iron_block",
+   "meta": 6
+  },
+  "cableIso": {
+   "reg": "chisel:iron_block",
+   "meta": 5
+  },
+  "beam": {
+   "reg": "minecraft:planks",
+   "meta": 5
+  },
+  "balconyDeck": {
+   "reg": "Railcraft:cube",
+   "meta": 8
+  },
+  "balconyThreshold": {
+   "reg": "minecraft:planks",
+   "meta": 5
+  },
+  "light": {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 5
+  },
+  "lightCeiling": {
+   "reg": "Railcraft:lantern.metal",
+   "meta": 2
+  },
+  "lightFloor": {
+   "reg": "minecraft:glowstone",
+   "meta": 0
+  },
+  "microTrim": {
+   "reg": "chisel:bronzeblock",
+   "meta": 5
+  },
+  "barrierIron": {
+   "reg": "minecraft:iron_block",
+   "meta": 0
+  },
+  "firebrick": {
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15
+  },
+  "brassBlock": {
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15
+  },
+  "chisel_iron_block_6": {
+   "reg": "chisel:iron_block",
+   "meta": 6
+  },
+  "wallLowerDark": {
+   "reg": "chisel:brickCustom",
+   "meta": 9
+  }
+ },
+ "discMat": "discIron",
+ "tunnelAngleDeg": 270,
+ "floorPattern": {
+  "mode": "rings",
+  "field": "floorBrick",
+  "accent": "floorBronze",
+  "accentRadii": [
+   [
+    5.6,
+    6.6
+   ],
+   [
+    7.6,
+    8.4
+   ]
+  ],
+  "segmented": false,
+  "description": "R12: continuous rings under Loop-6 halo [5.6,6.6] and RG3 machine fronts [7.6,8.4]"
+ },
+ "ceilingPattern": {
+  "mode": "ringsWithStars",
+  "field": "ceilingIron",
+  "accent": "ceilingSteel",
+  "accentRadii": [
+   [
+    5.5,
+    6.5
+   ]
+  ],
+  "accent2": "ceilingSteel",
+  "accentRadii2": [
+   [
+    9.5,
+    10.5
+   ]
+  ],
+  "rune": {
+   "radii": [
+    [
+     3.5,
+     4.5
+    ]
+   ],
+   "spokes": 8,
+   "tickDeg": 8,
+   "mat": "brassBlock"
+  },
+  "starMat": "microTrim",
+  "starMod": {
+   "a": 1,
+   "b": 1,
+   "m": 4
+  },
+  "starR": [
+   6.5,
+   11.0
+  ],
+  "description": "R12: steel accent ring [5.5,6.5] kept (hanger tops) + accent2 cornice ring [9.5,10.5]; stars widened"
+ },
+ "wallPattern": {
+  "lower": "wallLowerDark",
+  "lowerH": 1,
+  "upper": "wallUpper",
+  "trim": "wallTrim",
+  "trimRows": [
+   4
+  ],
+  "pilasterAnglesDeg": [
+   22,
+   67,
+   112,
+   158,
+   203,
+   248,
+   293,
+   338
+  ],
+  "pilaster": "pilaster",
+  "description": "R12: lower band wallLowerDark brickCustom@9 (darker plinth), segmentedLower deleted, trimRows[4] + pilasters auto RG2"
+ },
+ "windows": {
+  "relAnglesDeg": [
+   45,
+   135,
+   200,
+   315
+  ],
+  "glass": "windowGlass",
+  "frame": "windowFrame",
+  "sillY": 2,
+  "widthCells": 3,
+  "heightCells": 2,
+  "sizes": [
+   {
+    "widthCells": 3,
+    "heightCells": 2,
+    "sillY": 2
+   },
+   {
+    "widthCells": 3,
+    "heightCells": 2,
+    "sillY": 2
+   },
+   {
+    "widthCells": 3,
+    "heightCells": 2,
+    "sillY": 2
+   },
+   {
+    "widthCells": 2,
+    "heightCells": 3,
+    "sillY": 1
+   }
+  ]
+ },
+ "balcony": {
+  "present": true,
+  "relAngleDeg": 90,
+  "widthCells": 2,
+  "custom": true,
+  "lanternCell": [
+   0,
+   14
+  ],
+  "deck": "balconyDeck",
+  "threshold": "balconyThreshold",
+  "jamb": "wallTrim",
+  "corbel": "beam",
+  "post": "barrierIron",
+  "rail": "barrierIron"
+ },
+ "cablePit": {
+  "relAngleDeg": 0,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersGarageDoor",
+  "material": "pitDoorMaterial",
+  "frame": "pitFrame"
+ },
+ "trapdoor": {
+  "relAngleDeg": 180,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "inlays": [
+  {
+   "cx": -6,
+   "cz": 0,
+   "r": 1,
+   "mat": "brassBlock",
+   "layer": "floor"
+  }
+ ],
+ "lighting": [
+  {
+   "type": "sconce",
+   "mat": "light",
+   "y": 3,
+   "relAnglesDeg": [
+    22,
+    67,
+    112,
+    160,
+    292,
+    338
+   ],
+   "description": "Steel Railcraft lanterns replacing RG2 wall cells at y3, at midpoints between windows/features (builder skips any cell claimed by an opening)."
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "lightCeiling",
+   "y": 6,
+   "radius": 5,
+   "relAnglesDeg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "description": "Copper Railcraft lanterns inset in the ceiling ring above the halo corners."
+  },
+  {
+   "type": "floorInset",
+   "mat": "lightFloor",
+   "radius": 6,
+   "relAnglesDeg": [
+    22,
+    338
+   ],
+   "description": "Glowstone floor insets NE/SE of the halo, clear of spokes (pit spoke z=-1,0 avoided), trapdoor (-6,0) and arc plinths."
+  }
+ ],
+ "microTrim": {
+  "mat": "microTrim",
+  "thicknessEighths": 2,
+  "places": [
+   "wallRail",
+   "windowSill"
+  ]
+ },
+ "cableIso": "cableIso",
+ "customCells": [
+  {
+   "x": -4,
+   "y": 0,
+   "z": 13,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 14,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 15,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 13,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 14,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 15,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 13,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 14,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 15,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 13,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 14,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 15,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 13,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 14,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 15,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 13,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 14,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 15,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 13,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 14,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 15,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 13,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 14,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 15,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 13,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 14,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 15,
+   "role": "balconyDeck creosote wood (tangential 9 wide x radial 3 deep) (R12: z+1 with deck to z13-15)",
+   "mat": "balconyDeck"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 15,
+   "role": "balconyUnderframe front beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 15,
+   "role": "balconyUnderframe front beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 15,
+   "role": "balconyUnderframe front beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 15,
+   "role": "balconyUnderframe front beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": 15,
+   "role": "balconyUnderframe front beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": 15,
+   "role": "balconyUnderframe front beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": 15,
+   "role": "balconyUnderframe front beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": 15,
+   "role": "balconyUnderframe front beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": 15,
+   "role": "balconyUnderframe front beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 14,
+   "role": "balconyUnderframe side beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": 14,
+   "role": "balconyUnderframe side beam dark oak (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 13,
+   "role": "balconyWallCorbel solid-steel bracket against bark (R12: z+1 with deck to z13-15)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": 13,
+   "role": "balconyWallCorbel solid-steel bracket against bark (R12: z+1 with deck to z13-15)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 13,
+   "role": "balconyWallBracket steel foot under back edge at bark (R12: z+1 with deck to z13-15)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": 13,
+   "role": "balconyWallBracket steel foot under back edge at bark (R12: z+1 with deck to z13-15)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 12,
+   "role": "balconyLanternBeam steel plate against bark y4 (R12: z+1 with deck to z13-15)",
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 13,
+   "role": "balconyLanternBeam dark-oak beam y4 (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 14,
+   "role": "balconyLanternBeam dark-oak beam y4 over lantern cell (R12: z+1 with deck to z13-15)",
+   "mat": "beam"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -7,
+   "role": "fireboxChimney bronze stack y4",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "up"
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -7,
+   "role": "fireboxChimney bronze stack y5 capped",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "down"
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2 disc floor carving y0: brass cross dist1 (GT brass block) (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2 disc floor carving y0: brass cross dist1 (GT brass block) (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2 disc floor carving y0: brass cross dist1 (GT brass block) (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -1,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "pass2 disc floor carving y0: brass cross dist1 (GT brass block) (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "role": "pass2 disc floor carving y0: iron-plate diagonals dist sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -1,
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "role": "pass2 disc floor carving y0: iron-plate diagonals dist sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 1,
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "role": "pass2 disc floor carving y0: iron-plate diagonals dist sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -1,
+   "reg": "chisel:iron_block",
+   "meta": 5,
+   "role": "pass2 disc floor carving y0: iron-plate diagonals dist sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze ring dist2 orthogonal (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze ring dist2 orthogonal (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze ring dist2 orthogonal (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze ring dist2 orthogonal (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "pass2 disc floor carving y0: sooty accents dist 2sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -2,
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "pass2 disc floor carving y0: sooty accents dist 2sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 2,
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "pass2 disc floor carving y0: sooty accents dist 2sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -2,
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "pass2 disc floor carving y0: sooty accents dist 2sqrt2 (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze studs dist3 orthogonal (disc rim) (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze studs dist3 orthogonal (disc rim) (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze studs dist3 orthogonal (disc rim) (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings",
+   "meta": 10,
+   "role": "pass2 disc floor carving y0: bronze studs dist3 orthogonal (disc rim) (elevator (0,0,0) untouched; no y1-5 intrusion)"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "pass3 ceiling cap over NE bronze riser (pipeConnect)",
+   "pipeConnect": true
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "pass3 ceiling cap over SW brass riser (pipeConnect)",
+   "pipeConnect": true
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 0,
+   "role": "R12 §2d west feed alcove-mouth pipe (-8,2,0) [east,west] to niche junction (-9,2,0)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "east",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 0,
+   "role": "pass3 feedWest run west at y2 (1/2)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "west",
+     "east",
+     "up"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -4,
+   "role": "pass3 feedFirebox cast-iron run west (1/2)",
+   "pipe": {
+    "id": 5261,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 0,
+   "role": "pass3 feedWest drop from halo west edge (-6,3,0)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "up",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -3,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -2,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -1,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 0,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "down",
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 1,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 2,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 3,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -3,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -2,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -1,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 0,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 1,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 2,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 3,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "up",
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 3,
+   "role": "pass3 riserSW brass vertical y5 above halo SW corner to ceiling",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "down",
+     "up"
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -4,
+   "role": "pass3 feedFirebox cast-iron drop from halo NW cell (-5,-4)",
+   "pipe": {
+    "id": 5261,
+    "connections": [
+     "up",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -4,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "down",
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -3,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 3,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 4,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -4,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -3,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 3,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 4,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -5,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -4,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 4,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 5,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -4,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 4,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -5,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 5,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §2c junction cap: steel casing pipeConnect replacing haloLower end pipe at spoke break",
+   "pipeConnect": true
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §2c junction cap: steel casing pipeConnect replacing haloLower end pipe at spoke break",
+   "pipeConnect": true
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §2c junction cap: steel casing pipeConnect replacing haloLower end pipe at spoke break",
+   "pipeConnect": true
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §2c junction cap: steel casing pipeConnect replacing haloLower end pipe at spoke break",
+   "pipeConnect": true
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -5,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 5,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 6,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 6,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -5,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -4,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 4,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 5,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -4,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 4,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 5,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -4,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -3,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 3,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 4,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -4,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §2c NE riser break: steel junction casing pipeConnect replacing brass end (5,4,-3)",
+   "pipeConnect": true
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 3,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 4,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -3,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "up",
+     "south",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §2c junction cap: steel casing pipeConnect replacing haloLower end pipe at spoke break",
+   "pipeConnect": true
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §2c junction cap: steel casing pipeConnect replacing haloLower end pipe at spoke break",
+   "pipeConnect": true
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 2,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 3,
+   "role": "pass3 haloLower bronze fluid ring y3 (broken at spokes)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "north",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -3,
+   "role": "pass3 haloY4 NE corner taken by bronze riser (brass ring breaks here, riser rises to ceiling)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "down",
+     "up"
+    ]
+   },
+   "pipeConnect": true
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -2,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "south",
+     "north"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -1,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 0,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 1,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 2,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "south"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 3,
+   "role": "pass3 haloUpper brass item ring y4 (continuous, crosses spokes at y4)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "north",
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -3,
+   "role": "pass3 riserNE bronze vertical y5 to ceiling",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "down",
+     "up"
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 3,
+   "role": "pass3 feedEast brass step east from halo y4 to wall junction cell (8,4,3)",
+   "pipe": {
+    "id": 5602,
+    "connections": [
+     "west",
+     "east"
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "pass3 brass standpipe feed endpoint: wall cell becomes steel junction (pipeConnect) (R12: pipeConnect field set per design §2d)",
+   "pipeConnect": true
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 0,
+   "role": "R12 §2d capillary copper-small 5111 (-7,3,0) [down,west]: down to (-7,2,0), west into proud clock (-8,3,0)",
+   "pipe": {
+    "id": 5111,
+    "connections": [
+     "down",
+     "west"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -5,
+   "role": "R12 §1a firebox flue chimney bronze 5122 y4 [up] on (-6,-5)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "up"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -5,
+   "role": "R12 §1a firebox flue chimney bronze 5122 y5 [down] capped, on (-6,-5)",
+   "pipe": {
+    "id": 5122,
+    "connections": [
+     "down"
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "role": "R12 §1a firebox RG3 plinth firebrick y0"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "role": "R12 §1a firebox RG3 plinth firebrick y0"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "role": "R12 §1a firebox RG3 plinth firebrick y0"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "role": "R12 §1a firebox RG3 plinth firebrick y0"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "role": "R12 §1a firebox RG3 plinth firebrick y0"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "R12 §1a firebox return wing casing@13 y1 (y0-y1 only, below 200deg window sill)"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "R12 §1a firebox casing@13 y1"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "R12 §1a firebox casing@13 y1"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -5,
+   "reg": "minecraft:lit_furnace",
+   "meta": 2,
+   "role": "R12 §1a lit-furnace mouth A recessed in RG3 y1 facing east",
+   "facing": {
+    "dx": 1,
+    "dz": 0
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -7,
+   "reg": "minecraft:lit_furnace",
+   "meta": 2,
+   "role": "R12 §1a lit-furnace mouth B recessed in RG3 y1 facing south",
+   "facing": {
+    "dx": 0,
+    "dz": 1
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "R12 §1a/§2d firebox feed junction y2 casing@13 pipeConnect (replaces old (-7,2,-5))",
+   "pipeConnect": true
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "R12 §1a grate vent casings3@10 y2"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "R12 §1a grate vent casings3@10 y2"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "R12 §1a firebox casing@13 y2 mortar between mouth B and east grate"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "R12 §1a firebox header casing@13 y3"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "R12 §1a firebox header casing@13 y3"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "R12 §1a chimney column casing@13 y3 pipeConnect",
+   "pipeConnect": true
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 13,
+   "role": "R12 §1a chimney column casing@13 y3 pipeConnect",
+   "pipeConnect": true
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "role": "R12 §1b gearbox RG3 plinth firebrick y0"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "role": "R12 §1b gearbox RG3 plinth firebrick y0"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings4",
+   "meta": 15,
+   "role": "R12 §1b gearbox RG3 plinth firebrick y0"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1b gearbox casing@2 y1"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "R12 §1b grate vent y1"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings3",
+   "meta": 10,
+   "role": "R12 §1b grate vent y1"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1b gearbox casing@2 y2"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §1b solid-steel top rail casings2@0 y3"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1b gearbox casing@2 y2"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §1b solid-steel top rail casings2@0 y3"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1b gearbox casing@2 y2"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §1b solid-steel top rail casings2@0 y3"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 6,
+   "reg": "Railcraft:anvil",
+   "meta": 0,
+   "role": "R12 §1b steel anvil free-standing at (-4,1,6) (absolute keep; RG3 in front of gearbox (-4,7))"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -4,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "R12 §1c bench body pipe casing@12 y1"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "R12 §1c bench body pipe casing@12 y1"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "R12 §1c bench body pipe casing@12 y1"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "reg": "minecraft:coal_block",
+   "meta": 0,
+   "role": "R12 §1c coal store y2 behind bench lip"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "minecraft:coal_block",
+   "meta": 0,
+   "role": "R12 §1c coal store y2 behind bench lip"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "R12 §1c raised bench back pipe casing@12 y2"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1d west niche proud pillar RG3 gearbox casing@2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1d west niche proud pillar RG3 gearbox casing@2"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1d west niche proud pillar RG3 gearbox casing@2"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1d west niche proud pillar RG3 gearbox casing@2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1d west niche proud pillar RG3 gearbox casing@2"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 1,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1d west niche proud pillar RG3 gearbox casing@2"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -1,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "R12 §1d west niche brass lintel y4"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 0,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "R12 §1d west niche brass lintel y4"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 1,
+   "reg": "gregtech:gt.blockmetal1",
+   "meta": 15,
+   "role": "R12 §1d west niche brass lintel y4"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §1d west niche steel plinth (absolute keep)"
+  },
+  {
+   "x": -9,
+   "y": 1,
+   "z": 0,
+   "reg": "Forestry:engine",
+   "meta": 4,
+   "role": "R12 §1d clockwork engine recessed back row (absolute keep; RG3 at R12, seen through (-8,*,0) mouth)"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §1d west junction solid-steel casing pipeConnect (absolute keep)",
+   "pipeConnect": true
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 0,
+   "reg": "BiblioCraft:BiblioClock",
+   "meta": 6,
+   "role": "R12 §1d framed clock proud between y3 pillars facing east (singleton; moved from (-9,3,0))",
+   "facing": {
+    "dx": 1,
+    "dz": 0
+   },
+   "pipeConnect": true
+  },
+  {
+   "x": -10,
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "R12 §1d copper back plate (absolute keep; RG2 wall sealing niche back at R12)"
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "z": 0,
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "R12 §1d copper back plate (absolute keep; RG2 wall sealing niche back at R12)"
+  },
+  {
+   "x": -10,
+   "y": 3,
+   "z": 0,
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "R12 §1d copper back plate (absolute keep; RG2 wall sealing niche back at R12)"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §1e SE niche steel plinth (absolute keep)"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 7,
+   "reg": "Forestry:engine",
+   "meta": 2,
+   "role": "R12 §1e bronze/biogas engine recessed centre (absolute keep; RG3 at R12)"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "reg": "chisel:copperblock",
+   "meta": 5,
+   "role": "R12 §1e copper back plate (absolute keep; RG2 wall face behind engine at R12)"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1e SE pillar gearbox casing@2 y1"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 2,
+   "role": "R12 §1e SE pillar gearbox casing@2 y1"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "R12 §1e SE lintel proud header pipe casing@12 y2 over RG3 row"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 8,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "R12 §1e SE lintel proud header pipe casing@12 y2 over RG3 row"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 12,
+   "role": "R12 §1e SE lintel proud header pipe casing@12 y2 over RG3 row"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -6,
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "R12 §4 firebox soot gradient brickCustom@13 y5 on RG2 wall above firebox arc"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -7,
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "R12 §4 firebox soot gradient brickCustom@13 y5 on RG2 wall above firebox arc"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -8,
+   "reg": "chisel:brickCustom",
+   "meta": 13,
+   "role": "R12 §4 firebox soot gradient brickCustom@13 y5 on RG2 wall above firebox arc"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -9,
+   "reg": "chisel:brickCustom",
+   "meta": 9,
+   "role": "R12 §4 tunnel soot brickCustom@9 y5 on RG2 wall over tunnel mouth"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -10,
+   "reg": "chisel:brickCustom",
+   "meta": 9,
+   "role": "R12 §4 tunnel soot brickCustom@9 y5 on RG2 wall over tunnel mouth"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -10,
+   "reg": "chisel:brickCustom",
+   "meta": 9,
+   "role": "R12 §4 tunnel soot brickCustom@9 y5 on RG2 wall over tunnel mouth"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -10,
+   "reg": "chisel:brickCustom",
+   "meta": 9,
+   "role": "R12 §4 tunnel soot brickCustom@9 y5 on RG2 wall over tunnel mouth"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -9,
+   "reg": "chisel:brickCustom",
+   "meta": 9,
+   "role": "R12 §4 tunnel soot brickCustom@9 y5 on RG2 wall over tunnel mouth"
+  }
+ ],
+ "customMicro": [
+  {
+   "x": 0,
+   "y": 3,
+   "z": 13,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "balconyLanternBeam diagonal brace stub mask17 (bits0,4 west-bottom column) under beam back cell; lantern cell (0,3,13) kept clear for builder EU chandelier (R12: z+1)",
+   "part": {
+    "type": "corners",
+    "mask": 17
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "floor bolt plate cover face-up on iron-ring floor tile (bolted bronze)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "floor bolt plate cover face-up on iron-ring floor tile (bolted bronze)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "floor bolt plate cover face-up on iron-ring floor tile (bolted bronze)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "floor bolt plate cover face-up on iron-ring floor tile (bolted bronze)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "floor bolt plate cover face-up on iron-ring floor tile (bolted bronze) +merged: R12 §2d halo support post iron corner columns size3 bottom+top at outward corner (floor to y3 pipe)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 15,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 15,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + rail only (sparse span) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 15,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 15,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + rail only (sparse span) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 15,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 15,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + rail only (sparse span) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 15,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 15,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + rail only (sparse span) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 15,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 13,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 13,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 14,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass3 slim balcony rail: size2 top edge rail + sparse size3 balusters (bottom+top corner posts) - total height 1.0 above deck (R12: z+1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 1,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 4,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring +merged: R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 4,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -1,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -4,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring +merged: R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "gregtech:gt.blockcasings2",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -4,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2b halo ceiling hanger iron corner columns size3 bottom+top at outward corner, y5 strap to steel ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -4,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2d halo support post iron corner columns size3 bottom+top at outward corner (floor to y3 pipe)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2d halo support post iron corner columns size3 bottom+top at outward corner (floor to y3 pipe)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2d halo support post iron corner columns size3 bottom+top at outward corner (floor to y3 pipe)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2d halo support post iron corner columns size3 bottom+top at outward corner (floor to y3 pipe)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2d halo support post iron corner columns size3 bottom+top at outward corner (floor to y3 pipe)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -3,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2d halo support post iron corner columns size3 bottom+top at outward corner (floor to y3 pipe)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -3,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §2d halo support post iron corner columns size3 bottom+top at outward corner (floor to y3 pipe)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -5,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -6,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -7,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -2,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -3,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §3a ceiling rib soffit cover down thickness2 steel@0 (merged with hanger if coincident)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@22deg wall cell (8, 3) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 22deg RG2 cell (9, 3))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 pilaster base skirt: size2 corner stud toward pilaster@22deg wall cell (8, 3) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 22deg RG2 cell (9, 3))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@67deg wall cell (3, 8) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 67deg RG2 cell (3, 9))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@112deg wall cell (-3, 8) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 112deg RG2 cell (-3, 9))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@158deg wall cell (-8, 3) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 158deg RG2 cell (-9, 3))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 pilaster base skirt: size2 corner stud toward pilaster@158deg wall cell (-8, 3) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 158deg RG2 cell (-9, 3))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@203deg wall cell (-8, -3) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 203deg RG2 cell (-9, -3))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@248deg wall cell (-3, -8) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 248deg RG2 cell (-3, -9))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 pilaster base skirt: size2 corner stud toward pilaster@248deg wall cell (-3, -8) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 248deg RG2 cell (-3, -9))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@293deg wall cell (3, -8) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 293deg RG2 cell (3, -9))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -8,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "pass2 pilaster base skirt: size2 corner stud toward pilaster@293deg wall cell (3, -8) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 293deg RG2 cell (3, -9))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pass2 pilaster capital stud: size1 corner stud toward pilaster@338deg wall cell (8, -3) (R12 re-anchored to inward-diagonal neighbour of pilaster@ 338deg RG2 cell (9, -3))",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@22deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@22deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@67deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@158deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@158deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@203deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@203deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@248deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@248deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@293deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@293deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3b pilaster shaft panel face size2 bronze toward pilaster@338deg",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 4,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §3b wall relief panel bay 30deg face size2 iron toward RG2 wall cell (8, 5)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3c floor ring tick cover face-up thickness2 bronze@5 on inner accent ring",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3c floor ring tick cover face-up thickness2 bronze@5 on inner accent ring",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3c floor ring tick cover face-up thickness2 bronze@5 on inner accent ring",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3c floor ring tick cover face-up thickness2 bronze@5 on inner accent ring",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §3c floor ring tick cover face-up thickness2 bronze@5 on inner accent ring +merged: R12 §1c bench band stud corner size1 idx6 bronze@5",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -4,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §1a mouth A RG4 frame: NW+SW corner jamb columns size2 (idx0/1,2/3) + west face skin size1 idx4, iron",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §1a mouth B RG4 frame: NW+NE corner jamb columns size2 (idx0/1,4/5), iron",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -5,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §1a grate skin 1 (over grate (-5,-6)): face size2 idx4 + corner size1 idx4, iron",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §1a grate skin 2 (over grate (-3,-7)): face size2 idx4 + corner size1 idx4, bronze",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §1b gearbox RG4 relief skin: face size2 toward RG3 casing, iron",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -3,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §1c bench-top lip cover down thickness2 iron@6 overhanging RG3 bench at y2 soffit",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": -3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §1c bench band stud corner size1 idx6 bronze@5",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -2,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §1c bench-top lip cover down thickness2 iron@6 overhanging RG3 bench at y2 soffit",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "down": true
+    }
+   }
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": 0,
+   "reg": "gregtech:gt.blockcasings2",
+   "meta": 0,
+   "role": "R12 §1d alcove threshold step plate cover face-up thickness2 steel@0 in niche mouth (-8,1,0)",
+   "part": {
+    "type": "cover",
+    "thicknessEighths": 2,
+    "face": {
+     "up": true
+    }
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §1d bracket arm + rivet: corner size2 idx2/3 (SW column nearest clock) + face size1 idx4 bronze",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §1d bracket arm + rivet: corner size2 idx0/1 (NW column nearest clock) + face size1 idx4 bronze",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §1d bracket top-row studs corner size1 idx6/idx7 bronze@5",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 7,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §1d bracket top-row studs corner size1 idx6/idx7 bronze@5",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 7,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §1d rivet stud face size1 idx4 bronze@5 against west niche pillar front",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "R12 §1d rivet stud face size1 idx4 bronze@5 against west niche pillar front",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §1e engine bezel RG4 y1: bottom corner size1 idx0/2/4/6 iron + south face stud size1 idx3 bronze (mixed-material parts in one cell entry, reg=iron cell mat; bronze part carries own reg)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 2,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 4,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 6,
+   "reg": "chisel:iron_block",
+   "meta": 6,
+   "role": "R12 §1e gauge bezel RG4 y2: south face size2 idx3 iron + corner size1 idx6/7/0/2 bronze",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:iron_block",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 6,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 7,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 1,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  }
+ ],
+ "notes": "Redesign round new room (subagent proposal, ID 14-boilerheart). Geometry: floor disc RG>=3 (centre dist<=3 y1-y5 empty - halo min radius 5.0, posts/feeds all dist>3); y1-y5 usable, y6 ceiling, hidden EU chandelier (0,8,0) builder default; windows punch RG0-2 with glass in RG1 (builder handles cavity isolation); no-build spokes at tunnel 270 / balcony 90 / pit 0 (2-wide, interior y1-y5) contain zero customCells/customMicro (generator-asserted). Wall-arc customs intentionally overwrite RG2 wall segments (firebox/gearbox/bench) - they are the wall there, backed by RG1 cavity/bark as usual. R12 rework (apply.py per DESIGN.md): diameter 12, RG2 plain wall / RG3 machine rows (firebox NW 218-248, gearbox SW 104-122, bench NE 328-346, west niche alcove, SE niche 58-76) / RG4 FMB relief; Loop-6 halo kept absolute with steel junction caps, ~14 y5 hangers, 4 floor posts, risers/feeds rerouted (west feed +1 to (-8,2,0), firebox junction (-6,2,-5)); ceiling steel rings [5.5,6.5]+[9.5,10.5] with radial ribs; floor continuous rings; balcony customs z+1.",
+ "radius": 12,
+ "proposalTextureCheck": null
+}

@@ -1,31 +1,23 @@
 {
  "room": "07-amber-foundry-hall",
- "totalBlocks": 1812,
+ "totalBlocks": 960,
  "microblockParts": 177,
  "items": [
   {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 2,
    "material": null,
-   "display": "Greatwood Log",
-   "count": 757,
-   "stacks": 12
+   "display": "Seared Bricks",
+   "count": 249,
+   "stacks": 4
   },
   {
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "material": null,
    "display": "Block of Bronze",
-   "count": 286,
-   "stacks": 5
-  },
-  {
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "material": null,
-   "display": "Seared Bricks",
-   "count": 269,
-   "stacks": 5
+   "count": 220,
+   "stacks": 4
   },
   {
    "reg": "TConstruct:Smeltery",
@@ -89,14 +81,6 @@
    "material": null,
    "display": "Cracked Seared Bricks",
    "count": 13,
-   "stacks": 1
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "display": "Oak Leaves",
-   "count": 9,
    "stacks": 1
   },
   {

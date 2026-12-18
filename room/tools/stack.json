@@ -1,0 +1,14 @@
+{
+  "_comment": "Bottom-to-top room stack for the tree. Edit room order here; radii/elevator offsets/tunnel angles come from each room's own plan.json. floorY = 10 + 9*k (world y of room floor, y0).",
+  "neckRadius": 12,
+  "floors": [
+    { "k": 1, "room": "10-mana-glasshouse", "floorY": 19 },
+    { "k": 2, "room": "09-nether-relay-antechamber", "floorY": 28 },
+    { "k": 3, "room": "14-boilerheart", "floorY": 37 },
+    { "k": 4, "room": "07-amber-foundry-hall", "floorY": 46 },
+    { "k": 5, "room": "13-mv-grid", "floorY": 55 },
+    { "k": 6, "room": "04-eldritch-archive", "floorY": 64 },
+    { "k": 7, "room": "03-silverwood-conservatory", "floorY": 73 },
+    { "k": 8, "room": "01-astral-observatory", "floorY": 82 }
+  ]
+}

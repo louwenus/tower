@@ -29,27 +29,22 @@ Ceiling model used here:
   = ceiling plane). A ceiling thickness T means the solid ceiling occupies the
   top T eighths of that block: y in [8-T,8]. This is a top face slab (slot 1).
 - "star height relative to the ceiling" = P eighths the star protrudes BELOW the
-  ceiling bottom surface (into the room). P>0 means visible from below.
+  ceiling bottom surface/underside (into the room). P>0 means visible from below.
 
-Two placements exist:
-  (A) SAME BLOCK as ceiling (embedded): star is a BOTTOM corner in the ceiling
-      block. A bottom corner size S occupies y in [0,S]; it protrudes below the
-      ceiling bottom (8-T) by P = S - (8-T) = S + T - 8. Legal only when the
-      star does NOT intrude into the ceiling solid (S <= 8-T, i.e. P <= 0 means
-      flush/hidden) OR when we accept the star replacing ceiling volume but then
-      different materials overlap in the ceiling volume and share coplanar faces.
-      => For a visible protruding star (P>0) in the SAME block as a top-face
-         ceiling, there is NO legal FMP layout with "no visible mixed texture":
-         the star corner must reach above y=8-T to connect to ceiling, which puts
-         it inside the ceiling slab (different material, same space) and creates
-         coplanar z-fights on outer faces. IMPOSSIBLE for P>0.
-  (B) BLOCK BELOW ceiling (separate block, recommended): ceiling occupies top T
-      eighths of block Yc. Star is a TOP corner in block Yc-1, size S=P, so it
-      occupies y in [8-S,8] of block Yc-1 = just below the ceiling plane,
-      protruding P eighths down into the room. No shared block, no overlap, no
-      mixed texture. This is always legal for P in 1..7.
+Placements (summary):
+  (A) SAME BLOCK, TOP-corner + top-face slab (face+corner replacement): NOT clean
+      for different materials. A top corner reaching below the underside intrudes
+      into the slab volume and creates coplanar outer-face z-fighting/mixed texture.
+  (B) BLOCK BELOW ceiling (separate block): a TOP corner in block Yc-1 reaches up
+      to that block's y=8 (= ceiling block bottom y=0). With a recessed slab above
+      (underside at y=8-T in the ceiling block), this leaves an air gap of (8-T)/8.
+      It is clean/FMP-legal by itself, but floats under a recessed slab.
+  (C) SAME BLOCK, BOTTOM corner (recommended when P == 8-T): top-face slab size T
+      occupies y=[8-T,8]; a BOTTOM corner size S=8-T occupies y=[0,S]=[0,8-T] in the
+      same block, touching the slab underside exactly. Flush, no overlap, no mixed
+      texture. Mapping: desired top corner idx -> bottom counterpart (idx & ~1).
 
-The script reports both and gives legal combinations.
+The script reports A/B/C and gives legal combinations.
 """
 from __future__ import annotations
 import argparse, json, sys, os
@@ -147,20 +142,20 @@ def plan(star_size, star_reg, star_meta, star_corner, ceil_reg, ceil_meta, ceil_
     # Option B: separate block below ceiling (existing behavior, kept for full-block/floating use)
     out.append("== OPTION B: star in block BELOW ceiling (separate block, full top-corner) ==")
     out.append("  Use when a free-floating/full top corner is desired, or when ceiling is a full block above.")
-    out.append("  NOTE: this places a TOP corner in the block below; it reaches that block's y=8.")
-    out.append("  With a recessed top-face ceiling slab of thickness T in the block above, the slab underside is at y=8-T of the ceiling block,")
-    out.append("  so this option leaves a T/8 AIR GAP between the star top and the ceiling underside (visually floats).")
+    out.append("  NOTE: this places a TOP corner in the block below; it reaches that block's y=8 (= ceiling block bottom y=0).")
+    out.append(f"  With a recessed top-face ceiling slab of thickness T={T} in the block above, the slab underside is at y=8-T={ceil_bottom} of the ceiling block,")
+    out.append(f"  so this option leaves an (8-T)={8-T}/8 AIR GAP between the star top and the ceiling underside (visually floats).")
     ok_b = True
     S = S_req
     parts_b = [fmp_corner(star_reg, star_meta, S, top_corner)]
     probs, warns, occ, invalid, diff_warns, same_warns = _validate_parts(parts_b)
     star_bounds_b = corner_bounds(top_corner, S)
-    gap_b = T  # gap below recessed ceiling slab underside when ceiling above is T-thick top slab
+    gap_b = 8 - T  # gap between block-below top (ceiling block y=0) and recessed slab underside (ceiling block y=8-T)
     out.append(f"  placement: block Y = ceiling_block_y - 1 (the block directly below ceiling)")
     out.append(f"  star part: corner idx={top_corner} ({TOP_CORNERS[top_corner]}) size={S} material={star_reg}@{star_meta}")
     out.append(f"  star bounds in that block: x={star_bounds_b[0]}..{star_bounds_b[3]} y={star_bounds_b[1]}..{star_bounds_b[4]} z={star_bounds_b[2]}..{star_bounds_b[5]} (eighths)")
     out.append(f"  protrudes {S}/8 below the ceiling plane (block boundary).")
-    out.append(f"  gap to recessed T={T}/8 top-slab underside above: {gap_b}/8 ({'flush only if T==0/full-block ceiling above' if gap_b else 'flush'})")
+    out.append(f"  gap to recessed T={T}/8 top-slab underside above (underside y={ceil_bottom} in ceiling block): {gap_b}/8 ({'flush only if T==8 (full block, not FMP slab)' if gap_b else 'flush'})")
     out.append(f"  FMP part data: {json.dumps([{'kind':'corner','size':S,'idx':top_corner,'reg':star_reg,'meta':star_meta}])}")
     out.append(f"  exporter part: {{cls:'mcr_cnr', shape:{((S<<4)|top_corner)}, material:'{star_reg}_{star_meta}'}} in cell (ceiling_x, ceiling_y - 1, ceiling_z)")
     out.append(f"  occlusion/valid: {'OK' if not occ and not invalid else 'PROBLEM'}; mixed-texture warnings: {len(warns)}")
@@ -180,7 +175,7 @@ def plan(star_size, star_reg, star_meta, star_corner, ceil_reg, ceil_meta, ceil_
         'occlusion_ok': len(occ) == 0 and len(invalid) == 0,
         'mixed_texture_warnings': warns,
         'problems': [list(p) for p in (occ+invalid)],
-        'note': 'Top corner in the block below ceiling. Clean by itself, but floats T/8 below a recessed T-thick top-face ceiling slab in the block above.'
+        'note': 'Top corner in the block below ceiling. Clean by itself, but floats (8-T)/8 below a recessed T-thick top-face ceiling slab in the block above (reaches ceiling block bottom y=0, not slab underside y=8-T).'
     }
     out.append("")
 
@@ -210,7 +205,7 @@ def plan(star_size, star_reg, star_meta, star_corner, ceil_reg, ceil_meta, ceil_
         out.append(f"          Legal no-overlap choices: P={S_flush} (flush, Option C) OR keep P={P} only by using a different mechanism (not a same-block bottom corner).")
     else: # P > S_flush
         out.append(f"  VERDICT: requested P={P}/8 is LARGER than legal same-block size S={S_flush}/8. Size P would occupy y=[0,{P}] and intrude {P-S_flush}/8 into ceiling slab y=[{ceil_bottom},8] (overlap/z-fight). IMPOSSIBLE for same-block no-overlap.")
-        out.append(f"          Legal no-overlap choices: P={S_flush} (flush, Option C) OR place a top corner in block below (Option B, but it floats T/8 under recessed slab).")
+        out.append(f"          Legal no-overlap choices: P={S_flush} (flush, Option C) OR place a top corner in block below (Option B, but it floats (8-T)={8-T}/8 under recessed slab).")
     out.append(f"  FMP part data: {json.dumps([{'kind':'face','size':T,'slot':1,'reg':ceil_reg,'meta':ceil_meta}, {'kind':'corner','size':S_flush,'idx':c_corner,'reg':star_reg,'meta':star_meta}])}")
     out.append(f"  exporter part: {{cls:'mcr_cnr', shape:{((S_flush<<4)|c_corner)}, material:'{star_reg}_{star_meta}'}} in cell (ceiling_x, ceiling_y, ceiling_z)  (same block as ceiling top-face)")
     out.append(f"  mapping: desired top corner idx={top_corner} -> bottom counterpart idx={c_corner} (idx & ~1)")
@@ -249,7 +244,7 @@ def plan(star_size, star_reg, star_meta, star_corner, ceil_reg, ceil_meta, ceil_
         out.append(f"  Legal options: use P={S_flush} (Option C, flush) OR accept gap (not recommended).")
     else:
         out.append(f"  P={P} > 8-T={S_flush}: bottom corner size P overlaps ceiling slab by {P-S_flush}/8. IMPOSSIBLE without overlap/z-fight.")
-        out.append(f"  Legal options: use P={S_flush} (Option C, flush) OR Option B in block below (floats T/8 under recessed slab).")
+        out.append(f"  Legal options: use P={S_flush} (Option C, flush) OR Option B in block below (floats (8-T)={8-T}/8 under recessed slab).")
     out.append("")
 
     # Option A: same block top-corner / face+corner replacement (kept, with explicit warning)
@@ -287,9 +282,9 @@ def plan(star_size, star_reg, star_meta, star_corner, ceil_reg, ceil_meta, ceil_
     for tidx, name in TOP_CORNERS.items():
         bidx = tidx & ~1
         out.append(f"    desired top {tidx} {name} -> bottom {bidx} {BOTTOM_CORNERS[bidx]} size {S_flush}, same block as ceiling (dy=0)")
-    out.append(f"  OPTION B (separate block below ceiling, top corner) — always FMP-legal for size 1..7, but floats T/8 below recessed slab:")
+    out.append(f"  OPTION B (separate block below ceiling, top corner) — always FMP-legal for size 1..7, but floats (8-T)={8-T}/8 below recessed slab:")
     for idx,name in TOP_CORNERS.items():
-        out.append(f"    corner {idx} {name}: top-corner size S=P, place in block (ceiling_y - 1); gap to recessed underside = {T}/8")
+        out.append(f"    corner {idx} {name}: top-corner size S=P, place in block (ceiling_y - 1); gap to recessed underside = {8-T}/8")
     out.append(f"  OPTION A (same block, top corner + top-face slab, different materials) — NO: coplanar z-fighting / overlap.")
     out.append("")
 

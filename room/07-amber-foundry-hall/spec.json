@@ -1,0 +1,5480 @@
+{
+ "id": "07-amber-foundry-hall",
+ "name": "Amber Foundry Hall",
+ "theme": "Thaumcraft amber foundry: translucent-looking amber brick walls, dark seared stone, bronze trim, glowing amber ceiling ring.",
+ "mood": "Molten-amber warmth held in a black seared shell; the brightest band is the ceiling ring. No balcony: three large amber windows compensate.",
+ "progression": {
+  "tier": "Early Thaumcraft (amber) pushed a little + TConstruct smeltery + LV GT bronze trim blocks (sparingly)",
+  "notes": "Amber Block/Bricks are Thaumcraft cosmetic blocks from amber (early-mid Thaumcraft). Seared bricks/stone are basic smeltery. Bronze blocks are LV GT metal blocks but 9 ingots each - trim/pilasters only, microblock substitute noted. User confirmed (2026-12-12): advanced Thaumcraft research and good alchemy setup; Glowing Amber is fine (no infusion, modest vis). Ceiling ring is now fully Glowing Amber.",
+  "pushes": [
+   "Amber economy: amber gems/ore are finite; walls of Amber Bricks are the main material cost of this room - flagged as design-critical spend.",
+   "Block of Bronze trim: expensive per block; restrict to y3 band microblocks + pilaster caps, full blocks only at jambs."
+  ]
+ },
+ "materials": {
+  "floor": {
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 1
+  },
+  "floorAccent": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 4
+  },
+  "ceiling": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 2
+  },
+  "ceilingAccent": {
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0
+  },
+  "beam": {
+   "reg": "chisel:bronzeblock",
+   "meta": 5
+  },
+  "wallLower": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 9
+  },
+  "wallUpper": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 10
+  },
+  "wallTrim": {
+   "reg": "chisel:bronzeblock",
+   "meta": 5
+  },
+  "windowGlass": {
+   "reg": "TConstruct:GlassBlock.StainedClear",
+   "meta": 4
+  },
+  "windowFrame": {
+   "reg": "chisel:bronzeblock",
+   "meta": 5
+  },
+  "stairWall": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 2
+  },
+  "pitDoorMaterial": {
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0
+  },
+  "trapdoorMaterial": {
+   "reg": "chisel:bronzeblock",
+   "meta": 5
+  },
+  "light": {
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0
+  },
+  "lightAccent": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7
+  },
+  "microTrim": {
+   "reg": "chisel:bronzeblock",
+   "meta": 5
+  },
+  "amberBop": {
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15
+  },
+  "amberGT": {
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1
+  },
+  "bark": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0
+  },
+  "Smeltery_6": {
+   "reg": "TConstruct:Smeltery",
+   "meta": 6
+  },
+  "blockTranslucent_1": {
+   "reg": "Automagy:blockTranslucent",
+   "meta": 1
+  },
+  "blockCustomOre_7": {
+   "reg": "Thaumcraft:blockCustomOre",
+   "meta": 7
+  },
+  "gemOre_14": {
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 14
+  },
+  "blockMetalDevice_0": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 0
+  },
+  "SearedBlock_2": {
+   "reg": "TConstruct:SearedBlock",
+   "meta": 2
+  }
+ },
+ "floorPattern": {
+  "mode": "field",
+  "field": "floorAccent"
+ },
+ "ceilingPattern": {
+  "mode": "ringsWithStars",
+  "field": "ceiling",
+  "accent": "light",
+  "accentRadii": [
+   [
+    5.9,
+    6.4
+   ]
+  ],
+  "segmented": true,
+  "accent2": "beam",
+  "accentRadii2": [
+   [
+    3.9,
+    4.15
+   ],
+   [
+    7.35,
+    7.6
+   ]
+  ]
+ },
+ "wallPattern": {
+  "lower": "wallLower",
+  "lowerH": 2,
+  "upper": "ceiling",
+  "trim": "beam",
+  "trimRows": [
+   3
+  ]
+ },
+ "windows": {
+  "relAnglesDeg": [
+   310,
+   10,
+   70
+  ],
+  "widthCells": 3,
+  "heightCells": 3,
+  "sillY": 2,
+  "glass": "windowGlass",
+  "frame": "windowFrame",
+  "sizes": [
+   {
+    "widthCells": 4,
+    "heightCells": 4,
+    "sillY": 2
+   },
+   {
+    "widthCells": 3,
+    "heightCells": 4,
+    "sillY": 2
+   },
+   {
+    "widthCells": 4,
+    "heightCells": 4,
+    "sillY": 2
+   }
+  ]
+ },
+ "balcony": {
+  "present": false
+ },
+ "cablePit": {
+  "relAngleDeg": 250,
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "trapdoor": {
+  "relAngleDeg": 250,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "lighting": [],
+ "microTrim": {
+  "mat": "microTrim",
+  "places": [
+   "wallRail",
+   "windowSill"
+  ],
+  "thicknessEighths": 2
+ },
+ "notes": "Angular check: tunnel0, pit60 (exactly 60 from tunnel; no balcony), windows 120/180/240 (each >=60 from pit, >=120 from tunnel). Window120-pit60 separation is 60. NO balcony and NO balcony spoke. Glowing Amber icon in dump (thaumcraft:amberblock) verified present; its emissiveness is an Automagy in-game property - if the pack treats it as non-emissive, use the stated Arcane-Lamp fallback (both verified). R2: ceiling seal ring is now solid Glowing Amber (reads far better than alternating amber/glowing segments). R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R7: amber rebalanced - regular Amber Block now forms the outer floor ring and the upper walls (Amber Bricks kept for the inner floor field only); GT bronze (poor striped texture) replaced everywhere by Chisel bolted-bronze (bronzeblock@5) trim/pilasters/frames/micro. R8: bands tri-mixed (glowing amber / amber bricks / regular amber woven per-cell in inner+outer floor bands and upper walls; ceiling glow ring dashed_segmented) to cut the uniform glow. Chisel amber checked: exists in dump but has no texture, not used. R9: mix selector changed from diagonal stripes to spiral arms (floor) / angular sectors with row shift (walls); BoP amber (dull, non-glowing) and GT amber block added to the mix - BoP carries ~1/4 of mixed cells. Bark: RG0 shell in plan (minecraft:log2@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 190deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. REWORK (eccentric, tree_rework/07): elevatorOffset (-3,-1) kept/authorised; builder discMat (floorAccent Smeltery@4) now centres on (-3,-1) disc r<=3, clear y1-5, on tunnel-190 axis. Old centre (0,0) re-cast as glowing casting-pool hero (y0 Automagy core) inside the KEPT 8-cell thin-carved seam ring (y0 micros unchanged; west half lies on new disc floor, same Smeltery@4 substrate). Freed EAST crescent furnished: seared smeltery chord at x=4 z=-3..2 (tank ends, drain bays (4,+/-1), controller (4,0) with bronze faceplate/amber dial micros, drain plates), micro faucets (3,+/-1) over micro-rimmed casting basins (2,+/-1), micro workbench (3,-3)/(3,2), hero casting table (1,0,1) + crucible prop (1,1,1); operator spot (3,0) kept empty. Amber wall climbs/tributaries/chunks: full blocks removed, recessed face<=2/8 TC-raw-amber vein micros on seared RG2 backing (Automagy/BoP never as micros). 1-block bronze pilasters slimmed to flush face2/8 panels y1-2 (y0 plinth/y4 lamp/y5 cap kept, y3 reverts to trim row). Ceiling: glow ring narrowed+segmented 5.9-6.4, bronze coffer rings r3.9-4.15/7.35-7.6, radial bronze ribs face-down2/8 at y6 on 8 rays from old centre, bracket lamps y4 (+y5 chain micros) over NE/SE/S pools and hero pool. Windows 310/10/70, pit250, tunnel190, niche130 unchanged.",
+ "proposalTextureCheck": {
+  "allVerified": true,
+  "missing": []
+ },
+ "discMat": "floorAccent",
+ "tunnelAngleDeg": 190,
+ "tunnelPatch": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth",
+ "niche": {
+  "angleDeg": 130,
+  "widthCells": 2,
+  "heightCells": 3,
+  "sillY": 2,
+  "back": "floorAccent",
+  "frame": "wallTrim"
+ },
+ "customCells": [
+  {
+   "x": 0,
+   "y": 0,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -3,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool NE core"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -2,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "pool NE east lobe: BoP amber block, feeds wall climb at (8,-3)"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 4,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 4,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "pool SE east lobe BoP amber, feeds wall climb (6,5)"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 5,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "pool S west lobe BoP amber, feeds wall climb (-5,6)"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 5,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "pool SE south lobe GT amber block, feeds south vein"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 6,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool S core"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pool S inner ring raw, feeds east vein"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "floorApron"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -2,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool NE core: glowing amber deposit (angle 342, r6.3)"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -2,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool NE core"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pool NE inner ring: raw amber block"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pool NE inner ring: raw amber block"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -1,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool NE west lobe"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 4,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool SE core (angle 39, r6.4)"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 4,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool SE core"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 3,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool SE core"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pool SE inner ring raw"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pool SE inner ring raw"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 5,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool S core (angle 129, r6.4)"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 5,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "pool S core"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "pool S inner ring raw"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCustomOre",
+   "meta": 7,
+   "role": "random chunk: Thaumcraft amber-bearing stone (raw ore look), NE"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -3,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wall-base pool NE: glowing amber at skirting row below climb (RG2)"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "wall-base pool NE west lobe raw"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 5,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wall-base pool SE skirting glow (angle 40, midway windows 10/70)"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 6,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "wall-base pool S skirting glow (angle 130)"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pilaster 45deg: bolted-bronze pilaster column y0 (y4 lamp interrupts)"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pilaster 45deg: bolted-bronze pilaster column y5 (y4 lamp interrupts)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pilaster 90deg: bolted-bronze pilaster column y0 (y4 lamp interrupts)"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pilaster 90deg: bolted-bronze pilaster column y5 (y4 lamp interrupts)"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pilaster 135deg: bolted-bronze pilaster column y0 (y4 lamp interrupts)"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pilaster 135deg: bolted-bronze pilaster column y5 (y4 lamp interrupts)"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pilaster/jamb 330deg flanking NE climb: bolted-bronze pilaster column y0 (y4 lamp interrupts)"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pilaster/jamb 330deg flanking NE climb: bolted-bronze pilaster column y5 (y4 lamp interrupts)"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": -3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": -3,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -9,
+   "y": 6,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -9,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -9,
+   "y": 6,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 5,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 6,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 8,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceilingCornice"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -2,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 4,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 5,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "light"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 9,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -4,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 2,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 0,
+   "role": "Crucible on east wall apron below window 10 (angle"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -1,
+   "reg": "TConstruct:SearedBlock",
+   "meta": 2,
+   "role": "Casting basin at east edge of NE pool (adjacent to"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 7,
+   "reg": "TConstruct:SearedBlock",
+   "meta": 2,
+   "role": "Casting basin at end of V3 east branch south wall "
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: east plinth below window10/crucible (RG2)"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: east plinth below window10 south jamb (RG2)"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: east flank of NE climb at plinth (RG2)"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: west flank of SE climb at plinth (replaces pass1 micro corner) (RG2)"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: west flank of S climb at plinth (RG2)"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 7,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: east flank of S climb at plinth (replaces pass1 micro corner) (RG2)"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: south plinth east of pilaster (0,9) (RG2)"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: south plinth below window70 approach (RG2)"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: north plinth segment (RG2)"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: north plinth segment west (RG2)"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 above NE climb (RG2, below bronze cornice y6)"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 NE climb west tributary top (RG2, below bronze cornice y6)"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 above SE climb (RG2, below bronze cornice y6)"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 5,
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 SE climb east tributary top (RG2, below bronze cornice y6)"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 6,
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "PASS2 wall top band y5 chiseled Smeltery@10 above S climb (RG2, below bronze cornice y6)"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 5,
+   "role": "PASS2 wall mid panel y2 Seared Cobblestone@5 inset: east wall panel above wall chunk, south of NE climb (RG2)"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 5,
+   "role": "PASS2 wall mid panel y2 Seared Cobblestone@5 inset: south-east panel east of pilaster (0,9) (RG2)"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -8,
+   "reg": "TConstruct:Smeltery",
+   "meta": 5,
+   "role": "PASS2 wall mid panel y2 Seared Cobblestone@5 inset: north panel between NE climb and pit arc (RG2)"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "PASS3 restore full-block chunk (was pass-1 GT chunk converted to a carved micro in pass2 integration; concept has no x=5 seam, chunk returns as a standalone full amber block east of centre)"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 1,
+   "reg": "BiomesOPlenty:gemOre",
+   "meta": 15,
+   "role": "PASS3 restore full-block chunk (pass-1 BoP chunk by the crucible; full block only - BoP gemOre is CHECKER as a micro and is never used as one here)"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS3 restore full-block chunk south of disc (pass-1 raw chunk; its pass2 carved-B conversion is removed, no x=0 seam in the new concept)"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery plinth floor NE tank end"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery plinth floor under drain bay N"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery plinth floor under controller"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery plinth floor under drain bay S"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery plinth floor SE tank end"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "REWORK heat-cracked pad under casting basin N"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "REWORK heat-cracked pad under casting basin S"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 7,
+   "role": "REWORK operator pad in front of controller (standing spot, keep clear above)"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery NE tank end y1 (feeds NE pool, 2-away via (5,-3) pool ring)"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery NE tank end y2"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -3,
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "REWORK smeltery NE tank cap y3 chiseled fancy brick"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery bay y1 on NE seam arm (arm ends at its foot)"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "REWORK smeltery bay y2 paver course"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "REWORK smeltery drain bay N y1 (drain plate micro at y2)"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "REWORK smeltery drain bay N y2 (bronze drain plate micro, west face)"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 0,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 0,
+   "role": "REWORK smeltery CONTROLLER bay centre y1 (bronze faceplate + amber dial micros)"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 0,
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "REWORK smeltery controller hood y2 chiseled fancy brick"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "REWORK smeltery drain bay S y1 (drain plate micro at y2)"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 1,
+   "reg": "TConstruct:Smeltery",
+   "meta": 6,
+   "role": "REWORK smeltery drain bay S y2 (bronze drain plate micro, west face)"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery SE tank end y1"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 9,
+   "role": "REWORK smeltery SE tank end y2 (west of SE seam arm spur)"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 2,
+   "reg": "TConstruct:Smeltery",
+   "meta": 10,
+   "role": "REWORK smeltery SE tank cap y3 chiseled fancy brick"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -1,
+   "reg": "TConstruct:SearedBlock",
+   "meta": 2,
+   "role": "REWORK casting basin N under faucet (3,-1), fed by NE seam/pool side"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 1,
+   "reg": "TConstruct:SearedBlock",
+   "meta": 2,
+   "role": "REWORK casting basin S under faucet (3,1), fed by SE seam/pool side"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "reg": "Automagy:blockTranslucent",
+   "meta": 0,
+   "role": "REWORK hero casting-pool core at old centre (0,0): glowing amber pool in floor, east of new disc (dist 3.16), fed by the kept seam ring + 3 pool arms"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "REWORK bracket lamp over NE pool (task light at y4)"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 4,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "REWORK bracket lamp over SE pool (task light at y4)"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "REWORK bracket lamp over S pool (task light at y4)"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 0,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "REWORK bracket lamp over hero pool (task light at y4)"
+  }
+ ],
+ "customMicro": [
+  {
+   "x": 4,
+   "y": 0,
+   "z": -3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pool NE west rim smoothing on field cell",
+   "part": {
+    "type": "corners",
+    "mask": 8
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pool SE west rim smoothing",
+   "part": {
+    "type": "corners",
+    "mask": 8
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "pool S NW rim smoothing",
+   "part": {
+    "type": "corners",
+    "mask": 64
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "ceiling rim corner west of pool vent (6,-2,6)",
+   "part": {
+    "type": "corners",
+    "mask": 8
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 wall relief panel y2 west flank of SE pilaster/climb: paver cover proud of fancy-brick field",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 wall relief panel y2 east flank of S climb: paver cover proud of field",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 shadow-gap strip y2 just below bronze trim y3, east wall segment (dark cracked cover)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 shadow-gap strip y2 below trim, south wall segment west of window70",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -1,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "PASS2 amber seam accent y2: BoP amber cover hairline on east wall south of NE climb (sparingly, micro only)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 wall amber hairline y4: NE climb west tributary dies as thin glowing cover above chiseled band base",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 wall amber hairline y4: SE climb east tributary thin glowing cover",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "PASS2 wall amber hairline y4: S climb east tributary thin raw cover tip",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "PASS2 sill relief: bronze cover strip at y1 below window10 (east wall RG2 cell (9,0)), shadow line under sill over heat-cracked plinth",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "PASS2 pilaster relief: bronze corner cap pixel on RG2 cell (5,7) at y3 trim junction, SW flank of SE pilaster (6,6)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "PASS2 top-band corner: bronze corner pixel east of NE chiseled y5 cell (8,-3,5), frames climb head",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "PASS2 top-band corner: bronze corner pixel west of S chiseled flanks, frames climb head zone",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 4,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,NE,SE,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,NE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours N,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,N,SE,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case C: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,S)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,N,NE,SE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,N,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 6,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,S,SE,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,N,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,NE,SE,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,NE,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,S,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,S,N,NE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,N,SW,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,N,SE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours S,N,SE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case C: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,N)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case D: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours NE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case A: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,NE,SE,NW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 6,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,NE,SW)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours E,W,NE,SE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "removeBlock": true,
+   "role": "PASS3 thin-carved seam (layered carving v4, case E: size6 TConstruct:Smeltery@4 base slab + exact disjoint top-layer tiling; seam neighbours W,N,NE)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein recessed face2/8 on seared backing (was full-block climb y1); bronze trim band crosses at y3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein recessed face2/8 on seared backing (was full-block climb y2); bronze trim band crosses at y3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein recessed face2/8 on seared backing (was full-block climb y3); bronze trim band crosses at y3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein tip face1/8 at y4 (tapered, dies below cornice)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein recessed face2/8 on seared backing (was full-block climb y1); bronze trim band crosses at y3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein recessed face2/8 on seared backing (was full-block climb y2); bronze trim band crosses at y3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein recessed face2/8 on seared backing (was full-block climb y3); bronze trim band crosses at y3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein tip face1/8 at y4 (tapered, dies below cornice)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein recessed face2/8 on seared backing (was full-block climb y1); bronze trim band crosses at y3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein recessed face2/8 on seared backing (was full-block climb y2); bronze trim band crosses at y3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein recessed face2/8 on seared backing (was full-block climb y3); bronze trim band crosses at y3",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber vein tip face1/8 at y4 (tapered, dies below cornice)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber tributary hairline face1/8 at y1 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber tributary hairline face1/8 at y2 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber tributary hairline face1/8 at y1 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber tributary hairline face1/8 at y2 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber tributary hairline face1/8 at y1 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber tributary hairline face1/8 at y2 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber tributary hairline face1/8 at y1 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber tributary hairline face1/8 at y1 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK amber tributary hairline face1/8 at y2 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK wall-chunk amber recessed face1/8 at y1 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK wall-chunk amber recessed face1/8 at y1 (was full block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK pilaster flush bronze panel face2/8 y1 on seared backing (was 1-block full bronze column)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK pilaster flush bronze panel face2/8 y2 on seared backing (was 1-block full bronze column)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK pilaster flush bronze panel face2/8 y1 on seared backing (was 1-block full bronze column)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 9,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK pilaster flush bronze panel face2/8 y2 on seared backing (was 1-block full bronze column)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK pilaster flush bronze panel face2/8 y1 on seared backing (was 1-block full bronze column)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK pilaster flush bronze panel face2/8 y2 on seared backing (was 1-block full bronze column)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK pilaster flush bronze panel face2/8 y1 on seared backing (was 1-block full bronze column)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK pilaster flush bronze panel face2/8 y2 on seared backing (was 1-block full bronze column)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK controller faceplate bronze face2/8 west (indicator light micro on hood cell above)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 0,
+   "reg": "gregtech:gt.blockgem1",
+   "meta": 1,
+   "role": "REWORK controller indicator light GT-amber face1/8 west on hood block (4,2,0)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK drain frame bronze corner3/8 x4 at west corners of (4,2,-1), dark seared mouth centre shows between",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK drain frame bronze corner3/8 x4 at west corners of (4,2,1), dark seared mouth centre shows between",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK faucet N micro: east mounting plate2/8 + NW-top spout lug3/8 + NW-bottom nozzle2/8 over basin (2,-1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK faucet S micro: east mounting plate2/8 + SW-top spout lug3/8 + SW-bottom nozzle2/8 over basin (2,1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK casting basin rim bronze corner2/8 x4 on top corners at (2,1,-1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK casting basin rim bronze corner2/8 x4 on top corners at (2,1,1)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK north workbench micro table: bronze legs corner2/8 x4 + paver top corner4/8 quadrants, NE quadrant is bronze hammer-head",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK south tool bench micro table: bronze legs corner2/8 x4 + paver top corner4/8 quadrants, SE quadrant is raw-amber chunk",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticOpaque",
+   "meta": 0,
+   "role": "REWORK hero casting table micro beside pool: bronze legs corner2/8 x4 + paver top corner4/8 quadrants, SE quadrant is molten GT-amber ingot",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticOpaque",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK crucible prop micro beside hero pool: bronze bowl rim corner4/8 x3 quadrants + molten GT-amber quadrant SE (disjoint tiling, no overlay)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "gregtech:gt.blockgem1",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 0deg r2: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 0deg r3: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 0deg r4: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 0deg r5: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 0deg r6: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 0deg r7: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 45deg r2: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 45deg r3: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 45deg r4: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 45deg r5: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 45deg r7: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 90deg r2: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 90deg r3: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 90deg r4: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 90deg r5: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 90deg r6: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 90deg r7: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 135deg r2: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 135deg r3: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 135deg r4: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 135deg r5: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 135deg r7: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 180deg r2: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 180deg r3: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 180deg r4: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 180deg r5: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 180deg r6: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 180deg r7: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 225deg r2: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 225deg r3: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 225deg r4: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 225deg r5: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 225deg r7: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 270deg r2: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 270deg r3: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 270deg r4: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 270deg r5: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -6,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 270deg r6: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -7,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 270deg r7: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -1,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 315deg r2: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 315deg r3: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -3,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 315deg r4: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 315deg r5: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK ceiling radial rib 315deg r7: bronze face-down cover2/8 below y6 field, centred on old-centre pool; breaks flush glow ring",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK lamp bracket corner2/8 at lamp cell over NE pool",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -2,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK lamp chain plate face1/8 at y5 linking lamp to ceiling over NE pool",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK lamp bracket corner2/8 at lamp cell over SE pool",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 4,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK lamp chain plate face1/8 at y5 linking lamp to ceiling over SE pool",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK lamp bracket corner2/8 at lamp cell over S pool",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 5,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK lamp chain plate face1/8 at y5 linking lamp to ceiling over S pool",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK lamp bracket corner2/8 at lamp cell over hero pool",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 0,
+   "reg": "chisel:bronzeblock",
+   "meta": 5,
+   "role": "REWORK lamp chain plate face1/8 at y5 linking lamp to ceiling over hero pool",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 0,
+      "reg": "chisel:bronzeblock",
+      "meta": 5
+     }
+    ]
+   }
+  }
+ ],
+ "elevatorOffset": {
+  "dx": -3,
+  "dz": -1
+ }
+}

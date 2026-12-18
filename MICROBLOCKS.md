@@ -4,7 +4,8 @@ Status: **2026-12-14.** The active export/render path is `view.html` -> `.schema
 **ScreenshotJob**. The `Schematica-Plus/` port is **unused/reference only**. The `Schematica-GTNH/`
 GT-pipe printer coremod is **installed again for rooms with GT pipes during
 design**; ScreenshotJob remains the active renderer for normal builds. See
-`Schematica-GTNH/README.md` and `GT_PIPES.md`.
+`Schematica-GTNH/README.md` and `GT_PIPES.md`. For when/why to use FMB in designs
+(human-scale detail, sculpting depth, smooth curves), see `BUILD_PRACTICES.md`.
 
 For the exact legal combinations of parts in one block (corner/face/edge
 occlusion, entity collision, 250-part cap, survival consumption), see
@@ -290,6 +291,11 @@ stone pairs are only legal because they are the same material.
 
 Use `python3 microblock_limits.py` to check a planned part list before putting it
 in a blueprint.
+
+For ceiling-star/protruding-corner layouts (flush vs separate-block, gap/z-fight
+tradeoffs, and the legal `T/S/P/idx` combination), use
+`python3 room/tools/star_fmb.py --json` and see
+[`room/fmp_carving_method.md` §7](room/fmp_carving_method.md#7-ceiling-star--protruding-fmp-corner-method-planner-roomtoolsstar_fmbpy).
 
 ### Test files
 

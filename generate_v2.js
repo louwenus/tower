@@ -86,6 +86,8 @@ if (DEFAULT_PARAMS.stairStartDeg === 200) DEFAULT_PARAMS.stairStartDeg = 60;
 if (DEFAULT_PARAMS.canopyThickness === 5) DEFAULT_PARAMS.canopyThickness = 4;
 // two regular cable panels per floor is enough now that each stair tunnel has side access
 if (DEFAULT_PARAMS.accessPanels === 8) DEFAULT_PARAMS.accessPanels = 2;
+// Catwalk disabled by default per user (later problem to fix); re-enable with floorBelts=1.
+if (DEFAULT_PARAMS.floorBelts === 1) DEFAULT_PARAMS.floorBelts = 0;
 
 function addParam(spec) {
   if (PARAM_SPEC.some(e => e[0] === spec[0])) return;
@@ -208,7 +210,10 @@ function generate(Pin) {
     set(x, y, z, bands[y]);
   }
 
-  const th0 = (P.stairStartDeg % 360) * Math.PI / 180;
+  // The stair slider is now a PREFERRED azimuth: the actual foot is snapped to
+  // the closest authored root arm (see section 3 / root selection below).
+  let th0 = (P.stairStartDeg % 360) * Math.PI / 180;
+  const th0Preferred = th0;
   const thE = (P.entranceDeg % 360) * Math.PI / 180;
 
   /* ---- 2. optional desert elevator (tunnel through the mesa) ---- */
@@ -226,8 +231,10 @@ function generate(Pin) {
   }
 
   /* ---- 3. roots (two big magic ones flank the entrance) ---- */
+  const rootArms = [];   // every root() arm, for stair-foot selection (not the anchor loop)
   const root = (a0, len, rise, thick, wig, key) => {
     const col = key || 'bark';
+    rootArms.push({ a0, len, rise, thick, wig, key: col });
     for (let s = 0; s <= len; s += 0.35) {
       const t = s / len, a = a0 + wig * Math.sin(t * 3), rr = R - 0.5 + s;
       const cx = rr * Math.cos(a), cz = rr * Math.sin(a), cy = y0 - 1 + rise * (1 - t) * (1 - t), th = thick * (1 - t) + 0.7;
@@ -289,12 +296,59 @@ function generate(Pin) {
   const vein = (x, y, z) => { const a = ang(x, z);
     return Math.sin(3 * a + y * 0.13 + ph[3]) * Math.sin(7 * a - y * 0.06 + ph[4]) > 1 - 2.2 * P.accentAmount; };
 
+  /* ---- 3b. root-selected stair start (2026-12-13, rootstart round) ----
+     The user asked for the stairs to START ON A ROOT instead of on a flat
+     ground-level approach: pick the authored root arm whose base azimuth is
+     closest to the slider value (stairStartDeg is now a PREFERRED azimuth) and
+     let the stair generator use that azimuth as th0. Stair creation gets the
+     chosen arm parameters in its ctx (`rootStart`) so the first stations can
+     be flagged as rootstart and their bark/root cells textured as bark.
+     The vertical anchor-root loop above is intentionally NOT a root() call and
+     is not a candidate (it does not follow the arm formula). */
+  let chosenRoot = null, chosenDist = Infinity;
+  for (const r of rootArms) {
+    const d = angDist(r.a0, th0Preferred);
+    if (d < chosenDist) { chosenDist = d; chosenRoot = r; }
+  }
+  // The foot sits at the stair-centre radius, where the arm centreline is at
+  // a0 + wig*sin(3tFoot) (tFoot = s/len, s = foot radius - root base radius).
+  // Sample the actual bark face along the a0 ray at y0 (same flare/bump rule as
+  // the stair's faceOuterAt), then rC = face + 0.5 + gap + BW/2. Starting at
+  // that ACTUAL foot azimuth is both closer to the root centreline and avoids
+  // a discrete landing/stack collision (c/x idx17) that the bare a0 causes.
+  let footOffset = 0;
+  if (chosenRoot) {
+    const ca = Math.cos(chosenRoot.a0), sa = Math.sin(chosenRoot.a0);
+    let faceR = R + 0.5;
+    for (let r = 0.5; r <= R + 8; r += 0.125) {
+      const bx = Math.round(r * ca), bz = Math.round(r * sa), rg = RG(bx, bz);
+      if (rg === 0 || (rg < 0 && -rg <= Math.round(bumpF(ang(bx, bz), y0)))) faceR = r;
+    }
+    const rC = faceR + 0.5 + G + 1;        // outer face + gap + half ribbon (1 block)
+    const tFoot = Math.max(0, Math.min(1, (rC - (R - 0.5)) / Math.max(0.01, chosenRoot.len)));
+    footOffset = (chosenRoot.wig || 0) * Math.sin(3 * tFoot);
+    th0 = chosenRoot.a0 + footOffset;
+  }
+  const preferredDeg = (P.stairStartDeg % 360 + 360) % 360;
+  const rootStartInfo = chosenRoot ? {
+    preferredDeg,
+    a0Deg: (chosenRoot.a0 * 180 / Math.PI + 360) % 360,
+    footA0Deg: ((chosenRoot.a0 + footOffset) * 180 / Math.PI + 360) % 360,
+    footOffsetDeg: footOffset * 180 / Math.PI,
+    angularDistDeg: chosenDist * 180 / Math.PI,
+    len: chosenRoot.len, rise: chosenRoot.rise, thick: chosenRoot.thick,
+    wig: chosenRoot.wig, key: chosenRoot.key
+  } : null;
+
   /* ---- stair subsystem: schedule, radius helpers, door reservations, ramp ---- */
   const reserved = new Set(), rkey = (x, y, z) => x + ',' + y + ',' + z;
   const stair = (T.TowerStairs && T.TowerStairs.create)({
     P, R, S, N, SW, half, W, H, L, I, y0, yRoof, th0, ph, AMP,
     alignK, alignOuter, bumpF,
     reserved, rkey, RG, ray, nearestCell, N8,
+    rootStart: chosenRoot,
+    barkSlots: [SLOT_INDEX.bark, SLOT_INDEX.barkAccent, SLOT_INDEX.magicRoot],
+    barkSlot: SLOT_INDEX.bark,
     set, air, protect, vox, met, warn
   });
   if (!stair) throw new Error('TowerStairs is missing: load stair_generator.js before generate_v2.js');
@@ -344,7 +398,7 @@ function generate(Pin) {
       const px = x + dx, pz = z + dz;
       if (RG(px, pz) !== 1) continue;                  // only tangential cavity cells
       if (openSet.has(px + ',' + pz)) continue;        // don't panel between adjacent opening cells
-      set(px, y, pz, 'doorPanel', 0, true);
+      set(px, y, pz, 'innerWall', null, true);
       protect(px, y, pz);
       reserved.add(rkey(px, y, pz));
     }
@@ -388,6 +442,8 @@ function generate(Pin) {
       nq.push(n); } } q = nq; }
     return null; };
   const riserInfo = [];
+  let rootTrimInfo = null;   // rootstart corridor trim result (section 7b)
+  let rootStubInfo = null;   // disconnected root-stub clearing result (section 7c)
   const nR = P.riserCount | 0;
   let straightA = null;
   if (nR > 0) { // the straight hanging riser: as far as possible from every stair door
@@ -560,6 +616,157 @@ function generate(Pin) {
   /* ---- 7. stair ramp: build + carve tunnels (stair_generator.js) ---- */
   const sr = stair.build({ cavityPanelSides });
   const { stairPath, stairCol, stairTopSet, stairUnderSet } = sr;
+
+  /* ---- 7b. rootstart corridor safety trim (rootstart round, 2026-12-13) ----
+     There is no entry approach any more: the stair foot is the first regular
+     station at the chosen root arm's azimuth. The first 6 regular stations
+     define the ground corridor. As a safety net, trim ONLY magicRoot voxels
+     that protrude into that corridor at ground/tread layers:
+       - y in [y0, y0+2] (tread block + two headroom layers),
+       - plan distance <= 1.6 blocks from the first-6-station centreline,
+       - NEVER a plan cell that holds a rootstart tread quadrant (those root
+         voxels are the stair start itself: they are carved minimally by the
+         stair generator and textured with bark microblocks).
+     Roots elsewhere, bark, thresholds and the dy1..3/backing rules are
+     untouched. The trim runs after stair.build (later of roots and stairs) so
+     final stair voxels are never removed. Stub cells left outside the corridor
+     are counted for the report. */
+  {
+    // stairPath is in schedule order; there are no entry stations now.
+    const firstPts = stairPath.slice(0, Math.min(6, stairPath.length))
+      .map(p => ({ x: p.x, z: p.z, t: p.t }));
+    const segDist2 = (px, pz, ax, az, bx, bz) => {
+      const dx = bx - ax, dz = bz - az, ll = dx * dx + dz * dz || 1;
+      let tt = ((px - ax) * dx + (pz - az) * dz) / ll;
+      tt = Math.max(0, Math.min(1, tt));
+      const qx = ax + dx * tt, qz = az + dz * tt;
+      return (px - qx) * (px - qx) + (pz - qz) * (pz - qz);
+    };
+    const corridorD2 = (x, z) => {
+      // A block is in the corridor if ANY of its four plan half-cells is within
+      // the band (the literal "plan half-cells intersect the ribbon footprint").
+      let best = Infinity;
+      for (let u = 2 * x; u <= 2 * x + 1; u++) for (let v = 2 * z; v <= 2 * z + 1; v++) {
+        const px = u * 0.5 + 0.25, pz = v * 0.5 + 0.25;
+        for (let i = 0; i < firstPts.length - 1; i++) {
+          const d2 = segDist2(px, pz, firstPts[i].x, firstPts[i].z, firstPts[i + 1].x, firstPts[i + 1].z);
+          if (d2 < best) best = d2;
+        }
+      }
+      return best;
+    };
+    const ROOT_TRIM_BAND = 1.6;   // blocks from the centreline (tread edge + 0.6)
+    const rootStartPlan = sr.rootStartPlan || new Set();
+    const clips = [];
+    let skippedRootStart = 0;
+    for (let z = -half; z <= half; z++) for (let x = -half; x <= half; x++) {
+      if (corridorD2(x, z) > ROOT_TRIM_BAND * ROOT_TRIM_BAND) continue;
+      if (rootStartPlan.has(x + ',' + z)) { skippedRootStart++; continue; }
+      for (let y = y0; y <= y0 + 2; y++) {
+        if (!inb(x, y, z)) continue;
+        if (vox[I(x, y, z)] === SLOT_INDEX.magicRoot) { air(x, y, z, true); clips.push([x, y, z]); }
+      }
+    }
+    // Stubs: remaining magicRoot cells in the ground slab that are within 2.5
+    // blocks of the corridor but have no 26-neighbour magicRoot outside the
+    // corridor band and no magicRoot below y0. Reported only, never chased.
+    let stubCells = 0;
+    const near = [];
+    for (let z = -half; z <= half; z++) for (let x = -half; x <= half; x++) {
+      const d2 = corridorD2(x, z);
+      if (d2 > 2.5 * 2.5) continue;
+      if (rootStartPlan.has(x + ',' + z)) continue;   // the stair start root itself
+      for (let y = y0; y <= y0 + 2; y++) {
+        if (!inb(x, y, z) || vox[I(x, y, z)] !== SLOT_INDEX.magicRoot) continue;
+        let anchored = false;
+        for (let dz = -1; dz <= 1 && !anchored; dz++) for (let dx = -1; dx <= 1 && !anchored; dx++) for (let dy = -1; dy <= 1; dy++) {
+          const nx = x + dx, ny = y + dy, nz = z + dz;
+          if (!inb(nx, ny, nz) || (nx === x && nz === z)) continue;
+          if (vox[I(nx, ny, nz)] !== SLOT_INDEX.magicRoot) continue;
+          if (ny < y0 || corridorD2(nx, nz) > 2.5 * 2.5) { anchored = true; break; }
+        }
+        if (!anchored) { stubCells++; if (near.length < 40) near.push([x, y, z]); }
+      }
+    }
+    rootTrimInfo = { kind: 'rootstart-corridor', cells: clips.length, cellsList: clips.slice(0, 80),
+      skippedRootStart, stubCells, stubList: near };
+  }
+
+  /* ---- 7c. disconnected root-stub clearing (rootstart round, 2026-12-13) ----
+     The stair ribbon crosses the chosen root arm tangentially at the foot and
+     can sever its outer segment; the leftover magicRoot cells in the ground
+     slab read as abandoned floating root blocs (user [13,18,15]). Find every
+     magicRoot component in the y0..y0+3 slab using 26-connectivity among slab
+     cells, classify it as trunk-connected when any cell is on/plan-adjacent
+     to the RG0 trunk ring or touches a bark/barkAccent voxel (26-neighbour,
+     diagonals included), and air the cells of every non-connected component.
+     Only magicRoot is touched; only slab cells (y0..y0+3), so anchor roots
+     climbing the bark above y0+3 are never removed. Components that extend
+     above y0+3 are reported (their above-slab cells are left in place). */
+  {
+    const N26 = [];
+    for (let dy = -1; dy <= 1; dy++) for (let dz = -1; dz <= 1; dz++) for (let dx = -1; dx <= 1; dx++)
+      if (dx || dy || dz) N26.push([dx, dy, dz]);
+    const slab = [], cellSet = new Set();
+    for (let y = y0; y <= y0 + 3; y++) for (let z = -half; z <= half; z++) for (let x = -half; x <= half; x++) {
+      if (!inb(x, y, z) || vox[I(x, y, z)] !== SLOT_INDEX.magicRoot) continue;
+      slab.push([x, y, z]); cellSet.add(x + ',' + y + ',' + z);
+    }
+    const seen = new Set(), comps = [];
+    for (const c of slab) {
+      const ck = c.join(',');
+      if (seen.has(ck)) continue;
+      const q = [c]; seen.add(ck); const cells = [];
+      while (q.length) {
+        const [x, y, z] = q.pop(); cells.push([x, y, z]);
+        for (const [dx, dy, dz] of N26) {
+          const nk = (x + dx) + ',' + (y + dy) + ',' + (z + dz);
+          if (!cellSet.has(nk) || seen.has(nk)) continue;
+          seen.add(nk); q.push([x + dx, y + dy, z + dz]);
+        }
+      }
+      let connected = false, extendedAbove = false;
+      const why = [];
+      for (const [x, y, z] of cells) {
+        if (RG(x, z) === 0) { connected = true; if (why.length < 6) why.push('rg0-self'); }
+        for (const [dx, dy, dz] of N26) {
+          const nx = x + dx, ny = y + dy, nz = z + dz;
+          if (!inb(nx, ny, nz)) continue;
+          const v = vox[I(nx, ny, nz)];
+          if (v === SLOT_INDEX.bark || v === SLOT_INDEX.barkAccent) { connected = true; if (why.length < 6) why.push('bark@' + nx + ',' + ny + ',' + nz); }
+          else if (RG(nx, nz) === 0 && v !== 0) { connected = true; if (why.length < 6) why.push('rg0@' + nx + ',' + ny + ',' + nz); }
+          if (ny > y0 + 3 && v === SLOT_INDEX.magicRoot) extendedAbove = true;
+        }
+      }
+      comps.push({ cells, connected, extendedAbove, why });
+    }
+    // Tread-slot safety count: only magicRoot is removed, so the number of
+    // micro/stairFull voxels must be identical before and after.
+    const treadCount = () => {
+      let n = 0;
+      for (let i = 0; i < vox.length; i++) if (vox[i] === SLOT_INDEX.micro || vox[i] === SLOT_INDEX.stairFull) n++;
+      return n;
+    };
+    const treadBefore = treadCount();
+    const stubs = [], cleared = [];
+    for (const comp of comps) {
+      if (comp.connected) continue;
+      const rec = { size: comp.cells.length, extendedAbove: comp.extendedAbove, cells: comp.cells.slice() };
+      stubs.push(rec);
+      for (const [x, y, z] of comp.cells) {
+        if (!inb(x, y, z) || vox[I(x, y, z)] !== SLOT_INDEX.magicRoot) continue;
+        air(x, y, z, true);
+        cleared.push([x, y, z]);
+      }
+    }
+    const treadAfter = treadCount();
+    rootStubInfo = {
+      slabCells: slab.length, components: comps.length, stubs: stubs.length,
+      cleared: cleared.length, clearedList: cleared.slice(0, 200),
+      stubList: stubs.slice(0, 40), treadBefore, treadAfter,
+      connectivity: '26-neighbour within y0..y0+3; trunk-connected = cell on RG0 ring or 26-adjacent to bark/barkAccent (diagonals included)'
+    };
+  }
 
   /* ---- 8. straight hanging riser: pierces the inner stair lane, the stairs wrap around it ---- */
   if (straightA != null) {
@@ -901,13 +1108,13 @@ function generate(Pin) {
   }
 
   if (roomH < 2) warn.push('Rooms are less than 2 blocks high: raise floor spacing or lower the plenum height.');
-  return { W, H, L, half, vox, met, P, info: { floors: N, spacing: S, y0, yRoof, roomHeight: roomH,
+  return { W, H, L, half, vox, met, microMaterials: sr.microMaterials, P, info: { floors: N, spacing: S, y0, yRoof, roomHeight: roomH,
     towerAboveMesa: yRoof + 2 - y0, totalHeight: H, stairSteps: sr.stairSteps, risers: riserInfo.join(' + ') || 'none', balconies: balc,
     stairFloatThick: P.stairFloatThick, stairStepCheck: { maxStep: sr.maxStep, violations: sr.violations,
       transMax: sr.transMax, transViolations: sr.transViolations, sameHeightStairs: sr.sameHeightStairs, cappedRises: sr.cappedRises,
       balconyArrivalStep, balconyDepartureStep, microCount: sr.microCount },
     grandBalcony: alignK > 0 ? { floor: alignK, angle: stair.alignA, y: alignYs } : null, warn,
-    debug: sr.debug() } };
+    rootStart: rootStartInfo, rootTrim: rootTrimInfo, rootStub: rootStubInfo, debug: sr.debug() } };
 }
 
 T.generate = generate;

@@ -106,6 +106,152 @@ def resolve_icon(name, index, index_ci):
             return key, (jar, entry)
     return None
 
+def pipe_size(rec):
+    """Friendly size key from the extracted thickness/amount, matching GT's own
+    texture selection in MTEFluidPipe.getBaseTexture()."""
+    t = float(rec.get('thickness') or 0)
+    amount = int(rec.get('pipeAmount') or 1)
+    if rec.get('kind') == 'fluid':
+        if amount >= 9: return 'nonuple'
+        if amount >= 4: return 'quadruple'
+    if t < 0.124: return 'normal'
+    if t < 0.374: return 'tiny'
+    if t < 0.499: return 'small'
+    if t < 0.749: return 'medium'
+    if t < 0.874: return 'large'
+    return 'huge'
+
+
+PIPE_MECHANICS = {
+    'storage': 'BaseMetaPipeEntity.mConnections is a byte bitmask using ForgeDirection.flag. '
+               'The same value is saved in the tile NBT key mConnections (MTEFluidPipe/MTEItemPipe '
+               're-save it when GT6 pipe mode is on).',
+    'sideToSide': 'Two pipes connect only when one pipe class is an instance of the other '
+                  '(fluid<->fluid, item<->item); a fluid pipe never connects to an item pipe. '
+                  'connect() is symmetric and sets the bit on both tiles.',
+    'colour': 'A coloured pipe connects only to a neighbour whose colourization is -1 '
+              '(uncoloured) or equal to its own; an uncoloured pipe accepts any colour.',
+    'cover': 'A side with a cover blocks the connection unless the cover allows input/output or '
+             'alwaysLookConnected() is true. A cover on the clicked face also changes the face '
+             'the wrench acts on.',
+    'fluidMachine': 'MTEFluidPipe.canConnect accepts IFluidHandler neighbours with non-empty tank '
+                    'info, CoverDrain, a Tinkers Construct faucet, a fluid regulator cover, or a '
+                    'fluid translocator.',
+    'itemMachine': 'MTEItemPipe.canConnect accepts GTUtility.isConnectableNonInventoryPipe, a GT '
+                   'meta tile entity whose connectsToItemPipe(side) is true, or any '
+                   'ItemUtil.getItemIO capability.',
+    'gt6Update': 'gt6Pipe=true (GTNH default) makes mConnections authoritative across loads. A '
+                 'neighbour block change schedules checkConnections(), which reconnects a missing '
+                 'bit when the adjacent pipe can connect. Keep a side deliberately blocked by '
+                 'placing the pipe first, letting neighbours settle, then wrenching that side.',
+    'wrench': 'Normal wrench right-click on a pipe toggles the clicked side bit (MTEItemPipe and '
+              'MTEFluidPipe). Sneak-wrench on a fluid pipe toggles mDisableInput for that side. '
+              'The wrench side is determineWrenchingSide(clickedFace, hitX, hitY, hitZ), so click '
+              'face centres.',
+    'facing': 'Pipes have no mFacing. Their visual orientation and their schematic facing are '
+              'entirely mConnections; do not write a separate rotation.',
+}
+
+
+def process_pipes(index, index_ci, icon_key, used_icons):
+    """Read the optional GT pipe dump and turn it into gtnh_pipes.js.
+
+    The pipe item is a normal gt.blockmachines item whose damage value is the meta
+    tile entity id; the placed block metadata is getTileEntityBaseType() (4..11).
+    """
+    path = os.path.join(ROOT, 'gtnh_data', 'gtnh_pipe_dump.json')
+    if not os.path.exists(path):
+        alt = os.path.join(INSTANCE, 'dumps', 'gtnh_pipe_dump.json')
+        if os.path.exists(alt): path = alt
+        else:
+            log('no gtnh_pipe_dump.json; skipping GT pipe map')
+            return None
+    raw = json.load(open(path))
+    te_ids = raw.get('tileEntityIds') or {}
+    te_id = te_ids.get('gregtech.api.metatileentity.BaseMetaPipeEntity')
+    if not te_id:
+        for cls, tid in te_ids.items():
+            if cls.endswith('BaseMetaPipeEntity'):
+                te_id = tid; break
+    pipes, by_id = [], {}
+    for rec in raw.get('pipes') or []:
+        pid = rec.get('id', -1)
+        if not isinstance(pid, int) or pid < 0:
+            continue
+        cls = rec.get('class') or ''
+        name = rec.get('name') or ''
+        kind = rec.get('kind') or 'pipe'
+        # MetaPipeEntity also covers frame boxes and a few GT++/addon pipe
+        # subclasses. Normalise by class/name and drop frames (not pipes).
+        if 'Frame' in cls or 'Frame' in name:
+            continue
+        if 'FluidPipe' in cls or 'Fluid Pipe' in name:
+            kind = 'fluid'
+        elif 'ItemPipe' in cls or 'Item Pipe' in name:
+            kind = 'item'
+        elif 'Cable' in cls or 'Wire' in cls or ' Wire' in name or ' Cable' in name:
+            kind = 'cable'
+        elif 'Pipe' in cls or 'Pipe' in name:
+            kind = 'pipe'
+        else:
+            continue
+        icon = icon_key(rec.get('icon'))
+        item_icon = icon_key(rec.get('itemIcon'))
+        if icon: used_icons.add(icon)
+        if item_icon: used_icons.add(item_icon)
+        out = {
+            'id': pid,
+            'class': cls,
+            'kind': kind,
+            'name': rec.get('name'),
+            'nameKey': rec.get('nameKey'),
+            'display': rec.get('display') or rec.get('name'),
+            'material': rec.get('material'),
+            'color': rec.get('color'),
+            'size': pipe_size(rec),
+            'thickness': rec.get('thickness'),
+            'capacity': rec.get('capacity'),
+            'heatResistance': rec.get('heatResistance'),
+            'pipeAmount': rec.get('pipeAmount'),
+            'gasProof': rec.get('gasProof'),
+            'stepSize': rec.get('stepSize'),
+            'tickTime': rec.get('tickTime'),
+            'block': rec.get('block') or 'gregtech:gt.blockmachines',
+            'blockMeta': rec.get('blockMeta'),
+            'itemDamage': rec.get('itemDamage', pid),
+            'icon': icon,
+            'itemIcon': item_icon,
+        }
+        by_id[str(pid)] = len(pipes)
+        pipes.append(out)
+    if not pipes:
+        log('pipe dump had no MetaPipeEntity entries; skipping GT pipe map')
+        return None
+    block = next((p['block'] for p in pipes if p.get('block')), 'gregtech:gt.blockmachines')
+    data = {
+        'version': 1,
+        'block': block,
+        'teId': te_id,
+        'gt6Pipe': raw.get('gt6Pipe'),
+        'gt6Cable': raw.get('gt6Cable'),
+        'connectionBits': raw.get('connectionBits') or {
+            'DOWN': 1, 'UP': 2, 'NORTH': 4, 'SOUTH': 8, 'WEST': 16, 'EAST': 32},
+        'connectionOrder': raw.get('connectionOrder') or [
+            'DOWN', 'UP', 'NORTH', 'SOUTH', 'WEST', 'EAST'],
+        'textureIndex': raw.get('textureIndex') or {},
+        'mechanics': raw.get('mechanics') or PIPE_MECHANICS,
+        'sampleNbt': raw.get('sampleNbt') or {},
+        'pipes': pipes,
+        'byId': by_id,
+    }
+    target = os.path.join(ROOT, 'gtnh_pipes.js')
+    open(target, 'w').write('window.GTNH_PIPES = ' + json.dumps(data, separators=(',', ':')) + ';\n')
+    log('pipes', len(pipes), 'fluid', sum(1 for p in pipes if p['kind'] == 'fluid'),
+        'item', sum(1 for p in pipes if p['kind'] == 'item'),
+        'other', sum(1 for p in pipes if p['kind'] not in ('fluid', 'item')))
+    return data
+
+
 def main():
     if not os.path.exists(DUMP):
         raise SystemExit('missing dump: ' + DUMP)
@@ -206,6 +352,8 @@ def main():
     open(os.path.join(ROOT, 'gtnh_meta.js'), 'w').write('window.GTNH_META = ' + json.dumps(meta_map, separators=(',', ':')) + ';\n')
     open(os.path.join(ROOT, 'gtnh_blocks.js'), 'w').write('window.GTNH_BLOCKS = ' + json.dumps(library, separators=(',', ':')) + ';\n')
     log('blocks', len(blocks), 'ids', len(ids), 'library entries', len(library), 'icons used', len(used_icons))
+
+    process_pipes(index, index_ci, icon_key, used_icons)
 
     # embed every icon used by the library, plus the palette texture keys already known.
     # Icons are cropped to their first animation frame, resized to 16x16 and

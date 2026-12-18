@@ -1,12 +1,11 @@
 # Bill of material — 09-nether-relay-antechamber (Nether Relay Antechamber)
 
-Total plan blocks: **1949** · microblock trim parts: **174**
+Total plan blocks: **1006** · microblock trim parts: **174**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 845 | 14 |  |
-| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 300 | 5 |  |
-| `minecraft:nether_brick@0` | Nether Bricks | 247 | 4 |  |
+| `Thaumcraft:blockCosmeticSolid@1` | Obsidian Tile | 229 | 4 |  |
+| `minecraft:nether_brick@0` | Nether Bricks | 225 | 4 |  |
 | `etfuturum:red_netherbrick@0` | Red Nether Bricks | 180 | 3 |  |
 | `chisel:netherrack@2` | Netherrack | 131 | 3 |  |
 | `etfuturum:red_netherbrick@2` | Chiseled Nether Bricks | 93 | 2 |  |
@@ -21,7 +20,6 @@ Total plan blocks: **1949** · microblock trim parts: **174**
 | `etfuturum:red_netherbrick@1` | Cracked Nether Bricks | 10 | 1 |  |
 | `ForgeMicroblock:minecraft_obsidian@0` | ForgeMicroblock:minecraft_obsidian | 8 | 1 | microblock cover x2/8 material minecraft:obsidian@0 |
 | `etfuturum:magma@0` | Magma Block | 7 | 1 |  |
-| `minecraft:leaves@0` | Oak Leaves | 5 | 1 |  |
 | `minecraft:glowstone@0` | Glowstone | 4 | 1 |  |
 | `chisel:netherrack@9` | Netherrack | 4 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 2 | 1 | cablePitDoor copies etfuturum:red_netherbrick@0 |

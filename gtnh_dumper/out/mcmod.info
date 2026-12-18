@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "gtnhdumper",
+    "name": "GTNH Block Dumper",
+    "description": "Dumps block registry names, numeric ids, icons, tints and shapes, then shuts the client down.",
+    "version": "1.0",
+    "mcversion": "1.7.10",
+    "authorList": ["local"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": "",
+    "useDependencyInformation": false
+  }
+]

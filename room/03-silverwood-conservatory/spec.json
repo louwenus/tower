@@ -1,0 +1,8181 @@
+{
+ "id": "03-silverwood-conservatory",
+ "name": "Silverwood Conservatory",
+ "theme": "Nature-magic conservatory: silverwood/greatwood, livingrock/livingwood, pale glass, leaf canopy ceiling",
+ "mood": "Bright, botanical, hushed; pale silver wood and stone with green-gold glimmer",
+ "progression": {
+  "tier": "late MV / early Thaumcraft + extremely-early Botania (flagged)",
+  "notes": "Silverwood planks/logs/leaves need silverwood trees (TC exploration). Botania livingwood/livingrock only (no higher Botania blocks). Lamp of Growth is TC alchemy-tier.",
+  "pushes": [
+   "Botania livingrock/livingwood: requires basic mana generation (source/petal tier) - flagged as the only Botania push, per 'extremely early ok'. Silverwood is biome-rare: allow substitution note in build (silverwood planks -> greatwood planks keeps pattern)."
+  ]
+ },
+ "materials": {
+  "floor": {
+   "reg": "Botania:livingwood",
+   "meta": 1
+  },
+  "floorAccent": {
+   "reg": "Botania:livingrock",
+   "meta": 0
+  },
+  "ceiling": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7
+  },
+  "ceilingAccent": {
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1
+  },
+  "beam": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1
+  },
+  "wallLower": {
+   "reg": "Botania:livingrock",
+   "meta": 1
+  },
+  "wallUpper": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7
+  },
+  "wallTrim": {
+   "reg": "Botania:livingwood",
+   "meta": 3
+  },
+  "windowGlass": {
+   "reg": "EnderIO:blockFusedQuartz",
+   "meta": 1
+  },
+  "windowFrame": {
+   "reg": "Botania:livingwood",
+   "meta": 0
+  },
+  "stairWall": {
+   "reg": "Botania:livingrock",
+   "meta": 0
+  },
+  "pitDoorMaterial": {
+   "reg": "Botania:livingwood",
+   "meta": 1
+  },
+  "trapdoorMaterial": {
+   "reg": "Botania:livingwood",
+   "meta": 1
+  },
+  "balconyDeck": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7
+  },
+  "balconyThreshold": {
+   "reg": "Botania:livingrock",
+   "meta": 0
+  },
+  "light": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8
+  },
+  "lightAccent": {
+   "reg": "Botania:livingwood",
+   "meta": 5
+  },
+  "microTrim": {
+   "reg": "Forestry:resourceStorage",
+   "meta": 3
+  },
+  "bark": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0
+  },
+  "railMat": {
+   "reg": "minecraft:iron_bars",
+   "meta": 0
+  },
+  "livingrock_2": {
+   "reg": "Botania:livingrock",
+   "meta": 2
+  },
+  "blockWoodenDevice_6": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6
+  },
+  "bookshelf_0": {
+   "reg": "minecraft:bookshelf",
+   "meta": 0
+  },
+  "dirt_0": {
+   "reg": "minecraft:dirt",
+   "meta": 0
+  },
+  "blockMagicalLeaves_0": {
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0
+  },
+  "tile_TFPlank_3": {
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3
+  },
+  "blockCosmeticSolid_4": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4
+  }
+ },
+ "floorPattern": {
+  "mode": "ringsWithStars",
+  "field": "floor",
+  "accent": "floorAccent",
+  "accentRadii": [
+   [
+    4.01,
+    5.0
+   ],
+   [
+    7.01,
+    99
+   ]
+  ],
+  "rune": {
+   "mat": "lightAccent",
+   "radii": [
+    [
+     5.01,
+     6.99
+    ]
+   ],
+   "spokes": 8,
+   "tickDeg": 10
+  },
+  "starMat": "lightAccent",
+  "starMod": {
+   "a": 1,
+   "b": -1,
+   "m": 6
+  },
+  "starR": [
+   6.0,
+   7.5
+  ]
+ },
+ "ceilingPattern": {
+  "mode": "field",
+  "field": "ceiling"
+ },
+ "wallPattern": {
+  "lower": "floorAccent",
+  "lowerH": 1,
+  "upper": "ceiling",
+  "trim": "wallTrim",
+  "trimRows": [
+   3
+  ],
+  "pilasterAnglesDeg": [],
+  "pilaster": "beam"
+ },
+ "windows": {
+  "relAnglesDeg": [
+   130,
+   265
+  ],
+  "widthCells": 2,
+  "heightCells": 3,
+  "sillY": 2,
+  "glass": "windowGlass",
+  "frame": "windowFrame",
+  "sizes": [
+   {
+    "widthCells": 2,
+    "heightCells": 2,
+    "sillY": 3
+   },
+   {
+    "widthCells": 3,
+    "heightCells": 4,
+    "sillY": 1
+   }
+  ]
+ },
+ "balcony": {
+  "present": true,
+  "relAngleDeg": 40,
+  "widthCells": 2,
+  "deck": "balconyDeck",
+  "threshold": "balconyThreshold",
+  "jamb": "wallTrim",
+  "corbel": "beam",
+  "passage": "Open 2x2 (y1-y2) with livingrock threshold and silverwood deck outside; livingwood microblock lintel at y3. Radial 2-wide keep-clear; no door leaf.",
+  "rail": "railMat",
+  "post": "bark",
+  "custom": true,
+  "lanternCell": [
+   10,
+   9
+  ],
+  "lantern": false
+ },
+ "cablePit": {
+  "relAngleDeg": 175,
+  "widthCells": 1,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "trapdoor": {
+  "relAngleDeg": 175,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "lighting": [
+  {
+   "type": "ceilingInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    355,
+    85,
+    175,
+    265
+   ],
+   "radius": 5
+  },
+  {
+   "type": "floorInset",
+   "mat": "light",
+   "relAnglesDeg": [
+    130,
+    265
+   ],
+   "radius": 7
+  }
+ ],
+ "microTrim": null,
+ "notes": "Separations: tunnel0; balcony90; pit225 (135deg from tunnel and balcony); windows180 (90deg from balcony, 45deg from pit225 - meets >=45 exactly) and 315 (45deg from tunnel wrap, 90deg from pit, 135deg from balcony). Carpenter textures via copied livingwood planks (verified). Leaf accents beside pilasters from the proposal are represented by the leaf ceiling rim ring; wall leaf cells omitted to keep pilasters clean. R2: silverwood leaves moved one block DOWN from the ceiling (semi-transparent, cannot be microblock-sliced): plain silverwood-plank ceiling at y6, leaf canopy fringe + glimmering accents hang at y5 rim. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed Botania livingwood -> Forestry bronze (livingwood is not FMP-registered in this client; bronze renders). Thaumium-family micro keys fixed in tower exporter (tile.*). Bark: RG0 shell in plan (Botania:livingwood@0), openings framed through bark depth. R10 fixed-position rework: tunnel at 310deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec. Glass updated to non-vanilla clear/tinted variant (see materials.windowGlass). R11: silverwood leaves (noisy blue texture, reads buggy) -> greatwood leaves fringe; ceiling inlay glimmering-dark -> silverwood log medallion. R12: reverted — the blue speckle was a stale-build artefact in the render world (previous room not fully cleaned), not the silverwood leaves; ceiling fringe back to silverwood leaves meta1. Ceiling inlay stays silverwood log. R-REWORK (eccentric hero bed): elevatorOffset (+2,-2) kept (az315, tunnel310 corridor); hero planting bed + silverwood sapling at old centre, trunk (-2,-1) (d=4.12 from new disc; (-1,-1) rejected: tunnel-spoke pt=-1.41). Raised soil/ring bed y1 NW of disc, canopy lobes y4-5 below y6 medallion, 3 bronze-cage hanging lanterns. Solid y5 hangingRing fringe replaced by 7 leaf clusters (gaps over windows130/265 + all spokes); checker floor customs replaced by concentric livingrock rings + glimmer rune ticks + retained branch-vein micros emanating from bed. Balcony custom deck untouched.",
+ "proposalTextureCheck": {
+  "allVerified": true,
+  "missing": []
+ },
+ "discMat": "floorAccent",
+ "tunnelAngleDeg": 310,
+ "tunnelPatch": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth",
+ "niche": {
+  "angleDeg": 220,
+  "widthCells": 2,
+  "heightCells": 3,
+  "sillY": 2,
+  "back": "floorAccent",
+  "frame": "wallTrim"
+ },
+ "inlays": [
+  {
+   "mat": "beam",
+   "layer": "ceiling",
+   "cx": 0,
+   "cz": 0,
+   "r": 2
+  }
+ ],
+ "customCells": [
+  {
+   "x": -1,
+   "y": 0,
+   "z": -9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floor star tip glimmering (overrides checker); SW tip is lamp below"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floor star tip glimmering (overrides checker); SW tip is lamp below"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floor star tip glimmering (overrides checker); SW tip is lamp below"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 0,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floor star tip glimmering (overrides checker); SW tip is lamp below"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floor star tip glimmering (overrides checker); SW tip is lamp below"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 0,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 4,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 4,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 8,
+   "role": "light"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 5,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floor star tip glimmering (overrides checker); SW tip is lamp below"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "floor star tip glimmering (overrides checker); SW tip is lamp below"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBase"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 0,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 1,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 2,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 3,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 5,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 6,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 8,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 9,
+   "reg": "Botania:livingrock",
+   "meta": 1,
+   "role": "wallBrickY2"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "niche220 sill (current niche footprint retained)"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "niche220 sill"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "niche220 sill"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "niche220 back, mossy livingrock (fresh botanical tint vs plain livingrock)"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "niche220 back mossy"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "niche220 back mossy"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -6,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "niche220 back mossy"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "niche220 lintel"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "niche220 lintel"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceilingOuterRing"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling radial branch beam (1-wide ray r3-7; cardinal r5 cells are lamps)"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "ceiling centre medallion star (current inlay footprint retained)"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "south bisector cluster (85deg, 45deg from balcony4"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 7,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "south book stack y2 (do not exceed y2 - leaves fri"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 7,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "south cluster second stack base (angle~82deg)"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 7,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "south cluster second stack top"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 6,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "interior planter on south floor star tip (0,0,6 gl"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "interior planter greatwood-leaves foliage (green) "
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -4,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "niche220 bisector cluster (angle219, dist6.4): boo"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -4,
+   "reg": "minecraft:bookshelf",
+   "meta": 0,
+   "role": "niche cluster stack y2, below niche lintel y5"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony deck silverwood planks (tangential deck: r=11.0-14.6, s=-3.6..+3.6 at 40deg)"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "balcony front corner post full block greatwood log (y1-y2; thaumium cap micro at y3)"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 11,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "balcony front corner post full block greatwood log (y1-y2; thaumium cap micro at y3)"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 6,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "balcony corner planter soil (solid barrier segment inside rail line)"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 10,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "balcony corner planter soil (solid barrier segment inside rail line)"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": 8,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony under-deck support/fascia darkwood planks hugging front edge (no central wedge)"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 9,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony under-deck support/fascia darkwood planks hugging front edge (no central wedge)"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": 10,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony under-deck support/fascia darkwood planks hugging front edge (no central wedge)"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 5,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony under-deck support/fascia darkwood planks hugging front edge (no central wedge)"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": 10,
+   "reg": "TwilightForest:tile.TFPlank",
+   "meta": 3,
+   "role": "balcony under-deck support/fascia darkwood planks hugging front edge (no central wedge)"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "balcony wall-hugging bracket under back deck corner"
+  },
+  {
+   "x": 8,
+   "y": -1,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "balcony wall-hugging bracket under back deck corner"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "wall pilaster strip: greatwood log vertical fibre break (south/east bisector), flush RG2"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "wall pilaster strip: greatwood log vertical fibre break (south/east bisector), flush RG2"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "wall pilaster strip: greatwood log vertical fibre break (south/east bisector), flush RG2"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "wall pilaster strip: greatwood log vertical fibre break (south/east bisector), flush RG2"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "wall skirting fibre break: pilaster greatwood continues through y1 skirting row"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "wall skirting fibre break: pilaster greatwood continues through y1 skirting row"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall bay accent panel: greatwood planks bay reversal in silverwood upper field"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall bay accent panel: greatwood planks bay reversal in silverwood upper field"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall bay accent panel: greatwood planks bay reversal in silverwood upper field"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall bay accent panel: greatwood planks bay reversal in silverwood upper field"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall bay accent panel: greatwood planks bay reversal in silverwood upper field"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall bay accent panel: greatwood planks bay reversal in silverwood upper field"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall bay accent panel: greatwood planks bay reversal in silverwood upper field"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall bay accent panel: greatwood planks bay reversal in silverwood upper field"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall bay accent panel: greatwood planks bay reversal in silverwood upper field"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 8,
+   "reg": "chisel:silverwood_planks",
+   "meta": 5,
+   "role": "wall bay centre: chisel silverwood parquet breaks plank texture repeat"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": -1,
+   "reg": "chisel:silverwood_planks",
+   "meta": 5,
+   "role": "wall bay centre: chisel silverwood parquet breaks plank texture repeat"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 1,
+   "reg": "chisel:silverwood_planks",
+   "meta": 5,
+   "role": "wall bay centre: chisel silverwood parquet breaks plank texture repeat"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": 3,
+   "reg": "chisel:silverwood_planks",
+   "meta": 5,
+   "role": "wall bay centre: chisel silverwood parquet breaks plank texture repeat"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": -7,
+   "reg": "chisel:silverwood_planks",
+   "meta": 5,
+   "role": "wall bay centre: chisel silverwood parquet breaks plank texture repeat"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall cornice rhythm: silverwood log corbel cell in y5 top row"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 8,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall cornice rhythm: silverwood log corbel cell in y5 top row"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall cornice rhythm: silverwood log corbel cell in y5 top row"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall cornice rhythm: silverwood log corbel cell in y5 top row"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall cornice rhythm: silverwood log corbel cell in y5 top row"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": 2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall cornice rhythm: silverwood log corbel cell in y5 top row"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall cornice rhythm: silverwood log corbel cell in y5 top row"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -8,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall cornice rhythm: silverwood log corbel cell in y5 top row"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall damp break: mossy livingrock brick y2 in wet zone under big window265"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall damp break: mossy livingrock brick y2 in wet zone under big window265"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall damp break: mossy livingrock brick y2 in wet zone under big window265"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall damp break: mossy livingrock brick y2 in wet zone under big window265"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -8,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall damp break: mossy livingrock brick y2 in wet zone under big window265"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 5,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall damp break: mossy livingrock y2 below window130 sill"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 7,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "wall damp break: mossy livingrock y2 below window130 sill"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony under-deck fascia (SWAP from TFPlank@3): greatwood planks full block"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony under-deck fascia (SWAP from TFPlank@3): greatwood planks full block"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony under-deck fascia (SWAP from TFPlank@3): greatwood planks full block"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony under-deck fascia (SWAP from TFPlank@3): greatwood planks full block"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony under-deck fascia (SWAP from TFPlank@3): greatwood planks full block"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": 8,
+   "reg": "ExtraUtilities:chandelier",
+   "meta": 0,
+   "role": "hidden balcony chandelier UNDER deck (spawn protection, invisible behind fascia cross)"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "hidden-chandelier enclosure fascia under deck"
+  },
+  {
+   "x": 9,
+   "y": -1,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "hidden-chandelier enclosure fascia under deck"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "hidden-chandelier enclosure fascia under deck"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony deck front border: greatwood planks framing silverwood deck"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony deck front border: greatwood planks framing silverwood deck"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony deck front border: greatwood planks framing silverwood deck"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony deck front border: greatwood planks framing silverwood deck"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony deck front border: greatwood planks framing silverwood deck"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": 7,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "balcony deck corner hanging leaves fringe (under-deck corner, replaces fascia cell)"
+  },
+  {
+   "x": 9,
+   "y": -1,
+   "z": 11,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "balcony deck corner hanging leaves fringe (under-deck corner, replaces fascia cell)"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "pit screen A panel (blocks window265 sightline to pit door)"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "pit screen A panel y2"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -2,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "pit screen A hedge soil"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "pit screen A hedge silverwood leaves"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "pit screen B panel (blocks window130 sightline to pit door)"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 4,
+   "reg": "Botania:livingwood",
+   "meta": 3,
+   "role": "pit screen B panel y2"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": 4,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "pit screen B hedge soil"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "pit screen B hedge silverwood leaves"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "pit screen B tall hedge top (blocks downward sightline from window130 y3-4)"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "wall vein south terminus: greatwood log completes pilaster climb y1-5"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall vein south: silverwood log in trim row aligned with floor vein V1"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "wall vein east terminus: greatwood log completes pilaster climb"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall vein east: silverwood log in trim row aligned with V2"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -6,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall vein NW: silverwood log niche jamb aligned with V3"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall vein SW: silverwood log trim cell above V4 terminus"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "wall vein SW: greatwood panel above V4"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "wall vein NNW: silverwood log trim cell above V5 terminus"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -3,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -3,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -3,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -2,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -2,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -2,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -1,
+   "reg": "minecraft:dirt",
+   "meta": 0,
+   "role": "heroBed03 soil: raised planting bed on old centre disc (dirt y1 over floor y0), trunk at (-2,-1)"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -2,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -1,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -3,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -4,
+   "reg": "Botania:livingrock",
+   "meta": 2,
+   "role": "heroBed03 retaining ring: mossy livingrock garden-side edge of raised bed (disc/spoke side left open)"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 trunk: silverwood sapling trunk y2-4 at (-2,-1), d=4.12 from elevator disc centre (+2,-2), clear of tunnel spoke"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 trunk: silverwood sapling trunk y2-4 at (-2,-1), d=4.12 from elevator disc centre (+2,-2), clear of tunnel spoke"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 trunk: silverwood sapling trunk y2-4 at (-2,-1), d=4.12 from elevator disc centre (+2,-2), clear of tunnel spoke"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "heroTree03 root buttress: greatwood log flare y2 on bed soil, west of trunk"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0,
+   "role": "heroTree03 root buttress: greatwood log flare y2 on bed soil, west of trunk"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 1,
+   "role": "heroTree03 branch arm: silverwood log at y4, three arms W/NW/N from trunk fork (no arm enters disc r<=3 or any spoke)"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroBed03 underplanting shrub: greatwood leaves y2 on bed soil"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroBed03 underplanting shrub: greatwood leaves y2 on bed soil"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroBed03 underplanting shrub: greatwood leaves y2 on bed soil"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "heroTree03 canopy lobe top: silverwood leaves y5 below ceiling medallion (sky hole left at (-3,-2)y5)"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -2,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "heroTree03 canopy glimmer cluster: livingwood5 berry cell in crown lobe y5 (replaces leaf at (-2,-2)y5)"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroTree03 canopy underside: greatwood leaves y4 darker lobe/droop below y5 top"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroTree03 canopy underside: greatwood leaves y4 darker lobe/droop below y5 top"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroTree03 canopy underside: greatwood leaves y4 darker lobe/droop below y5 top"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "heroTree03 canopy underside: greatwood leaves y4 darker lobe/droop below y5 top"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C1 NWdiag: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C1 NWdiag: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -5,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "canopyCluster03 C1 NWdiag: clustered leaf lobe glimmer accent y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C1 NWdiag: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -1,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C2 W-N: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C3 SWfar: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C3 SWfar: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 4,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C3 SWfar: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C4 S: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 6,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "canopyCluster03 C4 S: clustered leaf lobe glimmer accent y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C4 S: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C4 S: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C5 SE: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C5 SE: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 5,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C5 SE: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C6 E: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 0,
+   "reg": "Botania:livingwood",
+   "meta": 5,
+   "role": "canopyCluster03 C6 E: clustered leaf lobe glimmer accent y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 0,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C6 E: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C7 NE: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 1,
+   "role": "canopyCluster03 C7 NE: clustered leaf lobe silverwood top y5 replacing solid hangingRing fringe band"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -3,
+   "reg": "Thaumcraft:blockMagicalLeaves",
+   "meta": 0,
+   "role": "canopyCluster03 C7 NE: clustered leaf lobe dark underside y4 replacing solid hangingRing fringe band"
+  }
+ ],
+ "customMicro": [
+  {
+   "x": 8,
+   "y": 1,
+   "z": 0,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "pilaster plinth skirting only: flush collar at pilaster foot",
+   "part": {
+    "type": "corners",
+    "mask": 2
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "pilaster plinth skirting only: flush collar at pilaster foot",
+   "part": {
+    "type": "corners",
+    "mask": 1
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "pilaster plinth skirting only: flush collar at pilaster foot",
+   "part": {
+    "type": "corners",
+    "mask": 1
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "pilaster plinth skirting only: flush collar at pilaster foot",
+   "part": {
+    "type": "corners",
+    "mask": 16
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "wall relief panel: thin face panel proud of east wall bay at y2 (1/8), silverwood corner feet",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 1,
+   "reg": "etfuturum:smooth_quartz",
+   "meta": 0,
+   "role": "wall relief panel: thin face panel proud of east wall bay at y2 (1/8), silverwood corner feet",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 4,
+      "reg": "etfuturum:smooth_quartz",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wall relief panel: thin face panel proud of south wall bay at y2 (1/8), silverwood corner feet",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wall relief panel: thin face panel proud of south wall bay at y2 (1/8), silverwood corner feet",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "wall relief panel: thicker silverwood-log face panel (2/8) south bay centre",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T1 panel (top=1.0): outward face panel + top edge rail trim",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T1 panel (top=1.0): outward face panel + top edge rail trim",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T2 lattice-low (top=1.0 at y1): twin outward bottom corner columns + top edge rail",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T2 knob (top=1.375): single bottom-outward corner part in y2",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T2 lattice-low (top=1.0 at y1): twin outward bottom corner columns + top edge rail",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T2 knob (top=1.375): single bottom-outward corner part in y2",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T3 slatted (top=1.0): twin vertical outward edge bars + thin face panel",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T3 little rail (top=1.25): bottom-outward edge part in y2",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T3 slatted (top=1.0): twin vertical outward edge bars + thin face panel",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T3 little rail (top=1.25): bottom-outward edge part in y2",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T3 slatted (top=1.0): twin vertical outward edge bars + thin face panel",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T3 little rail (top=1.25): bottom-outward edge part in y2",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 10,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T4 solid-low (top=1.0): thick outward face panel + top corner knobs",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 9,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T4 cap slab (top=1.25): bottom face part in y2 across cell",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T4 solid-low (top=1.0): thick outward face panel + top corner knobs",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T4 cap slab (top=1.25): bottom face part in y2 across cell",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T4 solid-low (top=1.0): thick outward face panel + top corner knobs",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony barrier T4 cap slab (top=1.25): bottom face part in y2 across cell",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony planter rim (top=1.375): bottom-outward edge rim + corner knob in y2 over retained y1 dirt planter (leaves y2 removed for height)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 10,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "balcony planter rim (top=1.375): bottom-outward edge rim + corner knob in y2 over retained y1 dirt planter (leaves y2 removed for height)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 10,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony corner post knob natural wood: greatwood@6 corner4 + bottom face2 (replaces thaumium cap, top=1.5)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 11,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "balcony corner post knob natural wood: greatwood@6 corner4 + bottom face2 (replaces thaumium cap, top=1.5)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 0,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "ceiling lamp FMP inset panel: top slab face1 size6 silverwood@7 + bottom lamp panel face0 size2 LampOfGrowth@8 (flush underside, non-full-block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "minecraft:glowstone",
+      "meta": 0
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 0,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "ceiling lamp FMP inset panel: top slab face1 size6 silverwood@7 + bottom lamp panel face0 size2 LampOfGrowth@8 (flush underside, non-full-block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "minecraft:glowstone",
+      "meta": 0
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 5,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "ceiling lamp FMP inset panel: top slab face1 size6 silverwood@7 + bottom lamp panel face0 size2 LampOfGrowth@8 (flush underside, non-full-block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "minecraft:glowstone",
+      "meta": 0
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -5,
+   "reg": "minecraft:glowstone",
+   "meta": 0,
+   "role": "ceiling lamp FMP inset panel: top slab face1 size6 silverwood@7 + bottom lamp panel face0 size2 LampOfGrowth@8 (flush underside, non-full-block)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "minecraft:glowstone",
+      "meta": 0
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case D, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case D, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case D, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case A, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 11,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 6,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case D, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "floor branch vein carved (case E, layered carving: silverwood slab+fills, greatwood seam)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 5,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -7,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "ceiling branch vein carved quadrant-mode bottom plane (silverwood top slab, greatwood seam quadrants)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ],
+    "removeBlock": true
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 7,
+   "role": "heroBed03 retaining-ring cap: silverwood plank face0 size2 slab on ring top (y2 cell bottom)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "heroTree03 root flare relief: greatwood corner knobs (mask51 bottom corners) on soil at trunk base",
+   "part": {
+    "type": "corners",
+    "mask": 51
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "heroTree03 root flare relief: greatwood corner knobs (mask51 bottom corners) on soil at trunk base",
+   "part": {
+    "type": "corners",
+    "mask": 51
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "heroBed03 glimmer petal: livingwood5 face0 size1-of-8 plate on bed soil",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "heroBed03 glimmer petal: livingwood5 face0 size1-of-8 plate on bed soil",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -1,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "heroTree03 hanging lantern: bronze vertical edge cage (size3) + bottom lamp face (LampOfGrowth size2) + top bronze cap, hung under branch tip y4",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 2,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "minecraft:glowstone",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -3,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "heroTree03 hanging lantern: bronze vertical edge cage (size3) + bottom lamp face (LampOfGrowth size2) + top bronze cap, hung under branch tip y4",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 2,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "minecraft:glowstone",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -2,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "heroTree03 hanging lantern: bronze vertical edge cage (size3) + bottom lamp face (LampOfGrowth size2) + top bronze cap, hung under branch tip y4",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 0,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 2,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "edge",
+      "size": 3,
+      "idx": 3,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 0,
+      "reg": "minecraft:glowstone",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Forestry:resourceStorage",
+      "meta": 3
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -5,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 5,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 4,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -3,
+   "reg": "Forestry:resourceStorage",
+   "meta": 3,
+   "role": "floorVein03 bronze tick: Forestry bronze face1 size2 inlay on concentric livingrock ring, vein datum from hero bed to star tips",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1
+     }
+    ]
+   }
+  }
+ ],
+ "elevatorOffset": {
+  "dx": 2,
+  "dz": -2
+ }
+}

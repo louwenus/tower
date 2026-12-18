@@ -1,12 +1,11 @@
 # Bill of material — 07-amber-foundry-hall (Amber Foundry Hall)
 
-Total plan blocks: **1812** · microblock trim parts: **177**
+Total plan blocks: **960** · microblock trim parts: **177**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 757 | 12 |  |
-| `chisel:bronzeblock@5` | Block of Bronze | 286 | 5 |  |
-| `TConstruct:Smeltery@2` | Seared Bricks | 269 | 5 |  |
+| `TConstruct:Smeltery@2` | Seared Bricks | 249 | 4 |  |
+| `chisel:bronzeblock@5` | Block of Bronze | 220 | 4 |  |
 | `TConstruct:Smeltery@9` | Fancy Seared Bricks | 143 | 3 |  |
 | `TConstruct:GlassBlock.StainedClear@4` | Yellow Stained Glass | 123 | 2 |  |
 | `ForgeMicroblock:chisel_bronzeblock@5` | ForgeMicroblock:chisel_bronzeblock | 116 | 2 | microblock cover x2/8 material chisel:bronzeblock@5 |
@@ -15,7 +14,6 @@ Total plan blocks: **1812** · microblock trim parts: **177**
 | `TConstruct:Smeltery@6` | Seared Paver | 31 | 1 |  |
 | `Automagy:blockTranslucent@0` | Glowing Amber | 31 | 1 |  |
 | `TConstruct:Smeltery@7` | Cracked Seared Bricks | 13 | 1 |  |
-| `minecraft:leaves@0` | Oak Leaves | 9 | 1 |  |
 | `Thaumcraft:blockCosmeticOpaque@0` | Amber Block | 8 | 1 |  |
 | `TConstruct:Smeltery@10` | Chiseled Seared Bricks | 8 | 1 |  |
 | `Thaumcraft:blockMetalDevice@7` | Arcane Lamp | 8 | 1 |  |

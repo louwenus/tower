@@ -50,11 +50,11 @@ for m in p["micro"]:
         m["role"] = "dome ceiling lining v5 mixed flush/inset/outset stars (hash-assigned size x depth)"
 json.dump(p, open("room/entrance-B/proposal.json", "w"))
 
-data = json.load(open("room/rooms.json"))
-room = [r for r in data["rooms"] if r["id"].startswith("01")][0]
+data = json.load(open("room/01-astral-observatory/spec.json"))
+room = data
 room["customMicro"] = mix(room["customMicro"], "01")
 for m in room["customMicro"]:
     if "dome ceiling lining" in m.get("role", ""):
         m["role"] = "dome ceiling lining v5 mixed flush/inset/outset stars (hash-assigned size x depth)"
-json.dump(data, open("room/rooms.json", "w"), indent=1, ensure_ascii=False)
+json.dump(data, open("room/01-astral-observatory/spec.json", "w"), indent=1, ensure_ascii=False)
 print("done")

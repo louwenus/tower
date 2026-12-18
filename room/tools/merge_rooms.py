@@ -70,7 +70,8 @@ def get(c, key):
     return None
 
 def main():
-    rooms=json.load(open('room/rooms.json'))['rooms']
+    import glob
+    rooms=[json.load(open(f)) for f in sorted(glob.glob('room/[0-9][0-9]-*/spec.json'))]
     ids=json.load(open('/tmp/opencode/gtnh_ids.json')) if False else None
     # GTNH ids from gtnh_ids.js GTNH_IDS part before alloc scope
     import re

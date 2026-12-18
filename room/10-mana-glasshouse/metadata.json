@@ -38,16 +38,9 @@
   "radius": 5,
   "material": "trapdoorMaterial"
  },
- "bark": {
-  "material": {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "display": "Greatwood Log",
-   "shape": "cube",
-   "texture": "thaumcraft:greatwoodside"
-  },
-  "accent": "beam",
-  "note": "RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring."
+ "exterior": {
+  "note": "All exterior non-balcony per-room features were removed (no bark shell/bumps/branches/stair portal in plan.json). Unified exterior bark shell is owned by room/tools/exterior_shell.json and applied by room/tools/build_tree.js.",
+  "shellConfig": "room/tools/exterior_shell.json"
  },
  "tunnel": {
   "angleDeg": 230,
@@ -436,10 +429,10 @@
    ],
    "block": "ExtraUtilities:chandelier",
    "radius": 16,
-   "maxSpawnableDist": 16.03,
-   "uncoveredSpawnableCells": 1
+   "maxSpawnableDist": 13.93,
+   "uncoveredSpawnableCells": 0
   },
-  "verdict": "CHECK: spawnable cells outside chandelier radius (or no chandelier) - see uncovered count"
+  "verdict": "OK: spawn-proof via chandelier 16-block-radius spheres (plenum + balcony lantern where present); light levels are aesthetic only, dark cells below are intentional where present"
  },
  "mobSpawnNote": "Spawn protection is by the Extra Utilities chandelier hidden in the plenum at (0,8,0) (16-block radius, covers the whole room - see lightingAudit.chandelier). Room lighting is therefore purely aesthetic: cells below light 8 in the audit are intentional darkness (notably 04-eldritch-archive), NOT a mob-spawn risk, as long as the chandelier is placed. The chandelier does not need to be visible/lit through the ceiling.",
  "progression": {
@@ -458,13 +451,12 @@
   "ok": true,
   "errors": [],
   "warnings": [
-   "mob-spawn: 1 spawnable cells outside chandelier radius",
    "angle crowding: tunnel@0 vs window@5 = 5deg (< 45)",
    "angle crowding: tunnel@0 vs cablePit@320 = 40deg (< 45)"
   ]
  },
  "counts": {
-  "blocks": 2504,
+  "blocks": 1557,
   "microblockParts": 85,
   "gtPipes": 0,
   "openings": [
@@ -552,9 +544,9 @@
   ]
  },
  "integration": [
-  "Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.",
-  "Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.",
-  "Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.",
+  "Tree stack: edit room/tools/stack.json order/floors; build_stairs.js routes each room tunnel from the generator helix (room rotated by a 90-degree multiple and shifted so its elevator sits on the single world column x=0,z=0).",
+  "Room plan = interior + balcony only. Exterior bark shell, smoothing, tunnel connectors and neck/canopy are owned by room/tools/build_tree.js + exterior_shell.json; per-room bark/bumps/branches/portal are stripped.",
+  "build_tree.js reads room/<id>/plan.json directly (separate per-room file); rebuild one room with node room/build_rooms.js build <id> then node room/tools/build_tree.js.",
   "Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).",
   "Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side."
  ],

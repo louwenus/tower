@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "screenshotjob",
+    "name": "Screenshot Job",
+    "description": "Local HTTP API that builds .schematic files in a creative world and captures no-HUD camera screenshots at requested viewpoints.",
+    "version": "1.0.9",
+    "mcversion": "1.7.10",
+    "authorList": ["mwa"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": "",
+    "requiredMods": ["ForgeMultipart"]
+  }
+]

@@ -171,17 +171,46 @@ function generate(Pin) {
   const N8 = [...N4, [1, 1], [1, -1], [-1, 1], [-1, -1]];
 
   /* ring map: 0 = outer bark, 1 = cable cavity, 2 = inner wall, >=3 interior; -1.. outside layers.
-     FORK (tree-stack): banded RG(x,z,y). Ring maps precomputed for R=11,12,13; band schedule
-     by TG rel layer (rel = y-y0; world Y = rel+10 after the -8 rebase in the merge):
-       rel<2 R12 (neck flare world10-11), rel2-17 R11 (neck12-18 + 03), rel18-26 R12 (09),
-       rel27-53 R11 (07/04/13), rel54-62 R12 (14), rel63-71 R11 (01), rel72 R12 (10 transition
-       world82), rel73+ R13 (10 world83+). Envelope R (=towerRadius:13) kept for loop bounds. */
-  const bandRforY = (y) => { const rel = (y == null ? y0 : y) - y0;
-    if (rel < 2) return 12; if (rel <= 17) return 11; if (rel <= 26) return 12;
-    if (rel <= 53) return 11; if (rel <= 62) return 12; if (rel <= 71) return 11;
-    if (rel === 72) return 12; return 13; };
+     FORK (tree-stack, 2026-12-16): stack schedule comes from P.stackRooms (per floor {R,cx,cz})
+     and P.neckRadius. Room k occupies rel 9k .. 9k+8 (world floorY..floorY+8); solid room
+     layers rel 9k..9k+6 use the room's own radius and centre, plenum rel 9k+7/+8 blend
+     toward the next floor (smooth taper/sway). rel<9 is the neck (centre 0, neckRadius). */
+  const _defRooms = [
+    { k: 1, R: 13, cx: 0, cz: 0 }, { k: 2, R: 12, cx: 0, cz: 0 },
+    { k: 3, R: 12, cx: 0, cz: 0 }, { k: 4, R: 11, cx: 0, cz: 0 },
+    { k: 5, R: 11, cx: 0, cz: 0 }, { k: 6, R: 11, cx: 0, cz: 0 },
+    { k: 7, R: 11, cx: 0, cz: 0 }, { k: 8, R: 11, cx: 0, cz: 0 },
+  ];
+  const stackRooms = [];
+  for (let k = 1; k <= N; k++) {
+    const src = (P.stackRooms && P.stackRooms[k - 1]) || (k <= _defRooms.length ? _defRooms[k - 1] : _defRooms[_defRooms.length - 1]);
+    stackRooms.push({ k, R: src.R | 0, cx: Math.round(src.cx || 0), cz: Math.round(src.cz || 0) });
+  }
+  const neckR = (P.neckRadius != null ? P.neckRadius : stackRooms[0].R) | 0;
+  function stackBandAt(y) {
+    const rel = (y == null ? y0 : y) - y0;
+    if (rel < 9) return { R: neckR, cx: 0, cz: 0, k: 0, zone: 'neck' };
+    const k = Math.floor(rel / 9);
+    if (k >= 1 && k <= N) {
+      const base = stackRooms[k - 1], off = rel - 9 * k;
+      if (off <= 6 || k === N) return { R: base.R, cx: base.cx, cz: base.cz, k, zone: 'room', offset: off };
+      const next = stackRooms[k];
+      const t = (off - 6) / 3;
+      return {
+        R: Math.round(base.R + (next.R - base.R) * t),
+        cx: Math.round(base.cx + (next.cx - base.cx) * t),
+        cz: Math.round(base.cz + (next.cz - base.cz) * t),
+        k: 0, zone: 'transition', fromK: k, toK: k + 1, offset: off,
+      };
+    }
+    const last = stackRooms[N - 1];
+    return { R: last.R, cx: last.cx, cz: last.cz, k: N, zone: 'top' };
+  }
+  const bandRforY = y => stackBandAt(y).R;
+  const uniqueR = new Set([neckR]);
+  for (const sr of stackRooms) uniqueR.add(sr.R);
   const ringsByR = {};
-  for (const Rb of [11, 12, 13]) {
+  for (const Rb of uniqueR) {
     const ringRb = new Int16Array(W * L);
     const r2 = (Rb + 0.5) * (Rb + 0.5), inside = new Uint8Array(W * L), dist = new Int16Array(W * L);
     for (let z = -half; z <= half; z++) for (let x = -half; x <= half; x++) if (x * x + z * z <= r2) inside[(z + half) * W + x + half] = 1;
@@ -196,11 +225,18 @@ function generate(Pin) {
     for (let i = 0; i < W * L; i++) ringRb[i] = inside[i] ? dOut[i] - 1 : -dIn[i];
     ringsByR[Rb] = ringRb;
   }
-  const RG = (x, z, y) => (x < -half || x > half || z < -half || z > half) ? -999
-    : ringsByR[bandRforY(y == null ? y0 : y)][(z + half) * W + x + half];
-  const ROOM_R = [11, 12, 11, 11, 11, 12, 11, 13];
-  const RGroom = (k, x, z) => (x < -half || x > half || z < -half || z > half) ? -999
-    : ringsByR[ROOM_R[k - 1] || 11][(z + half) * W + x + half];
+  const ringAt = (Rb, cx, cz, x, z) => {
+    const lx = x - cx, lz = z - cz;
+    if (lx < -half || lx > half || lz < -half || lz > half) return -999;
+    return (ringsByR[Rb] || ringsByR[neckR])[(lz + half) * W + lx + half];
+  };
+  const RG = (x, z, y) => { const b = stackBandAt(y); return ringAt(b.R, b.cx, b.cz, x, z); };
+  const ROOM_R = stackRooms.map(s => s.R);
+  const ROOM_C = stackRooms.map(s => ({ cx: s.cx, cz: s.cz }));
+  const RGroom = (k, x, z) => {
+    const sr = stackRooms[Math.max(0, Math.min(N - 1, (k | 0) - 1))];
+    return ringAt(sr.R, sr.cx, sr.cz, x, z);
+  };
   const ray = (x, z, a) => { const c = Math.cos(a), s = Math.sin(a); return { pr: x * c + z * s, pp: Math.abs(-x * s + z * c) }; };
   const nearestCell = (a, rg, rad, y) => { let b = null, bd = 1e9; const r = rad != null ? rad : R - rg;
     for (let z = -half; z <= half; z++) for (let x = -half; x <= half; x++) if (RG(x, z, y) === rg) {
@@ -362,7 +398,8 @@ function generate(Pin) {
     P, R, S, N, SW, half, W, H, L, I, y0, yRoof, th0, ph, AMP,
     alignK, alignOuter, bumpF,
     reserved, rkey, RG, ray, nearestCell, N8,
-    bandRforY, roomRG: RGroom, roomR: ROOM_R, roomTunnelDeg: [310, 110, 190, 140, 270, 270, 0, 230],
+    bandRforY, stackBandAt, roomRG: RGroom, roomR: ROOM_R, roomCenters: ROOM_C,
+    roomRot: P.roomRot || [], roomTunnelDeg: P.roomTunnelDeg || [230, 110, 270, 190, 270, 140, 310, 0],
     rootStart: chosenRoot,
     barkSlots: [SLOT_INDEX.bark, SLOT_INDEX.barkAccent, SLOT_INDEX.magicRoot],
     barkSlot: SLOT_INDEX.bark,

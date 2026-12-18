@@ -95,186 +95,6 @@
  ],
  "blocks": [
   {
-   "x": 3,
-   "y": 0,
-   "z": -12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 0,
-   "z": -10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 0,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 0,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 0,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 0,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 0,
    "z": -9,
@@ -299,60 +119,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 0,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 0,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 0,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -416,42 +182,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 0,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 0,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 0,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -551,33 +281,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 0,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 0,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -707,33 +410,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 0,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 0,
    "z": -5,
@@ -866,42 +542,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 0,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -1037,42 +677,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "pilaster/jamb 330deg flanking NE climb: bolted-bronze pilaster column y0 (y4 lamp interrupts)",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 0,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalPost",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -1229,33 +833,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 0,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "threshold",
-   "shape": "cube"
-  },
-  {
    "x": -10,
    "y": 0,
    "z": -2,
@@ -1388,33 +965,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 0,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 12,
-   "y": 0,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": -1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "threshold",
    "shape": "cube"
   },
   {
@@ -1572,33 +1122,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 0,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 0,
-   "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalPost",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -9,
    "y": 0,
    "z": 0,
@@ -1752,24 +1275,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 0,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -9,
    "y": 0,
    "z": 1,
@@ -1914,24 +1419,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 0,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 0,
    "z": 2,
@@ -2064,33 +1551,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 0,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -2229,42 +1689,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 0,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 0,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 0,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 0,
    "z": 4,
@@ -2370,33 +1794,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -2535,42 +1932,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 0,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 0,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 0,
-   "z": 5,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 0,
    "z": 6,
@@ -2652,42 +2013,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 0,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 0,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 0,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -5,
    "y": 0,
    "z": 7,
@@ -2760,51 +2085,6 @@
    "shape": "cube"
   },
   {
-   "x": 8,
-   "y": 0,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 0,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 0,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 0,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 0,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -3,
    "y": 0,
    "z": 8,
@@ -2865,51 +2145,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallBase",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 0,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 0,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 0,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 0,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -2940,312 +2175,6 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 0,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 0,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 0,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 0,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 0,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 0,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 0,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 0,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 0,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 0,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 0,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 0,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 0,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 0,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": -12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 1,
    "z": -9,
@@ -3270,51 +2199,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -3399,42 +2283,6 @@
    "shape": "cube"
   },
   {
-   "x": 7,
-   "y": 1,
-   "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": -8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -5,
    "y": 1,
    "z": -7,
@@ -3516,42 +2364,6 @@
    "shape": "cube"
   },
   {
-   "x": 8,
-   "y": 1,
-   "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 1,
    "z": -6,
@@ -3606,33 +2418,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 1,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 1,
    "z": -5,
@@ -3669,42 +2454,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 1,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -5,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 1,
    "z": -4,
@@ -3720,51 +2469,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 1,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalPost",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -3813,24 +2517,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 1,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 1,
    "z": -2,
@@ -3855,15 +2541,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -3912,42 +2589,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 1,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 12,
-   "y": 1,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 1,
-   "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalPost",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
    "x": -10,
    "y": 1,
    "z": 0,
@@ -3981,24 +2622,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 7,
    "role": "PASS2 wall plinth y1 heat-cracked Smeltery@7: east plinth below window10/crucible (RG2)",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -4065,33 +2688,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 1,
-   "z": 1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 1,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 1,
    "z": 2,
@@ -4146,33 +2742,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 1,
-   "z": 2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 1,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 1,
    "z": 3,
@@ -4218,33 +2787,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 1,
-   "z": 3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 1,
    "z": 4,
@@ -4260,42 +2802,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 1,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -4335,33 +2841,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 1,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 1,
    "z": 6,
@@ -4395,33 +2874,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -4488,51 +2940,6 @@
    "shape": "cube"
   },
   {
-   "x": 8,
-   "y": 1,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 1,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 1,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 1,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -3,
    "y": 1,
    "z": 8,
@@ -4596,51 +3003,6 @@
    "shape": "cube"
   },
   {
-   "x": 7,
-   "y": 1,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 1,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 1,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 1,
    "z": 9,
@@ -4695,69 +3057,6 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 1,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 1,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 1,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 1,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 1,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 1,
    "z": 10,
@@ -4776,276 +3075,6 @@
    "shape": "cube"
   },
   {
-   "x": 3,
-   "y": 1,
-   "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 1,
-   "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 1,
-   "z": 10,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 1,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 1,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 1,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 1,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 1,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "sill",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 1,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 1,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 1,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 2,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 2,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 2,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 2,
    "z": -9,
@@ -5070,42 +3099,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 2,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -5190,24 +3183,6 @@
    "shape": "cube"
   },
   {
-   "x": -9,
-   "y": 2,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -5,
    "y": 2,
    "z": -7,
@@ -5289,15 +3264,6 @@
    "shape": "cube"
   },
   {
-   "x": -9,
-   "y": 2,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 2,
    "z": -6,
@@ -5352,33 +3318,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 2,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 2,
    "z": -5,
@@ -5424,33 +3363,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 2,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 2,
    "z": -4,
@@ -5465,42 +3377,6 @@
    "z": -4,
    "reg": "chisel:bronzeblock",
    "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 2,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalPost",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 2,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
    "role": "jamb",
    "shape": "cube"
   },
@@ -5550,24 +3426,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 2,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 2,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 2,
    "z": -2,
@@ -5595,15 +3453,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 2,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": 4,
    "y": 2,
    "z": -1,
@@ -5628,42 +3477,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 5,
    "role": "PASS2 wall mid panel y2 Seared Cobblestone@5 inset: east wall panel above wall chunk, south of NE climb (RG2)",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 2,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 12,
-   "y": 2,
-   "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 2,
-   "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalPost",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 2,
-   "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "jamb",
    "shape": "cube"
   },
   {
@@ -5709,24 +3522,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "cableEdgeIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 2,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 2,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -5784,15 +3579,6 @@
    "shape": "cube"
   },
   {
-   "x": -11,
-   "y": 2,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 2,
    "z": 2,
@@ -5838,24 +3624,6 @@
    "shape": "cube"
   },
   {
-   "x": -11,
-   "y": 2,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 2,
    "z": 3,
@@ -5901,15 +3669,6 @@
    "shape": "cube"
   },
   {
-   "x": -10,
-   "y": 2,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 2,
    "z": 4,
@@ -5925,42 +3684,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 2,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 2,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -5997,33 +3720,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 2,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -6051,33 +3747,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 9,
    "role": "wallLower",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 2,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -6123,42 +3792,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 2,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 2,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -6252,51 +3885,6 @@
    "shape": "cube"
   },
   {
-   "x": 7,
-   "y": 2,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 2,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 2,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 2,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 2,
    "z": 9,
@@ -6351,60 +3939,6 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 2,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 2,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 2,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 2,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 2,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 2,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 2,
    "z": 10,
@@ -6423,231 +3957,6 @@
    "shape": "cube"
   },
   {
-   "x": -3,
-   "y": 2,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 2,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 2,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 2,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 2,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -12,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": -11,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "barkLeafPatch",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 3,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 3,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 3,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 3,
    "z": -9,
@@ -6672,33 +3981,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 3,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -6771,33 +4053,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": -7,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -6870,15 +4125,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -6933,33 +4179,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7008,33 +4227,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 3,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 3,
    "z": -4,
@@ -7050,42 +4242,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 3,
-   "z": -3,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalPost",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7134,42 +4290,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 3,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 3,
-   "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalLintel",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": -2,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "lintel",
-   "shape": "cube"
-  },
-  {
    "x": -10,
    "y": 3,
    "z": -2,
@@ -7203,33 +4323,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 3,
-   "z": -1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalLintel",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": -1,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "lintel",
    "shape": "cube"
   },
   {
@@ -7275,33 +4368,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 3,
-   "z": 0,
-   "reg": "TConstruct:Smeltery",
-   "meta": 2,
-   "role": "stairPortalPost",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7329,24 +4395,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "cableEdgeIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 3,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7392,24 +4440,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 3,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 3,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7458,24 +4488,6 @@
    "shape": "cube"
   },
   {
-   "x": -11,
-   "y": 3,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 3,
    "z": 3,
@@ -7521,15 +4533,6 @@
    "shape": "cube"
   },
   {
-   "x": -10,
-   "y": 3,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 3,
    "z": 4,
@@ -7545,33 +4548,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 3,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7608,33 +4584,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 3,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7662,33 +4611,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "wallTrim",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 3,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7734,42 +4656,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 3,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -7863,60 +4749,6 @@
    "shape": "cube"
   },
   {
-   "x": 7,
-   "y": 3,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 3,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 3,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "branchStub",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 3,
    "z": 9,
@@ -7971,60 +4803,6 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 3,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 3,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 3,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 3,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 3,
    "z": 10,
@@ -8043,222 +4821,6 @@
    "shape": "cube"
   },
   {
-   "x": -5,
-   "y": 3,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 3,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 3,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 3,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 3,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 3,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": -12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 4,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 4,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 4,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 4,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 4,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 4,
    "z": -9,
@@ -8283,33 +4845,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 4,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -8382,24 +4917,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -8472,15 +4989,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -8535,33 +5043,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -8607,33 +5088,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "cableEdgeIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -8655,33 +5109,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 4,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 4,
    "z": -3,
@@ -8715,33 +5142,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -8772,24 +5172,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 4,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -9,
    "y": 4,
    "z": -1,
@@ -8823,24 +5205,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -8880,24 +5244,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 4,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -9,
    "y": 4,
    "z": 1,
@@ -8943,15 +5289,6 @@
    "shape": "cube"
   },
   {
-   "x": -11,
-   "y": 4,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 4,
    "z": 2,
@@ -8985,24 +5322,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -9048,24 +5367,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 4,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "branchStub",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -9093,33 +5394,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -9168,51 +5442,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 4,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 4,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 4,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 4,
    "z": 6,
@@ -9237,33 +5466,6 @@
    "reg": "Thaumcraft:blockMetalDevice",
    "meta": 7,
    "role": "light",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 4,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -9312,42 +5514,6 @@
    "shape": "cube"
   },
   {
-   "x": 8,
-   "y": 4,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 4,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 4,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 4,
    "z": 8,
@@ -9435,51 +5601,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "cableEdgeIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 4,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 4,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -9537,78 +5658,6 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 4,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 4,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 4,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 4,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 4,
-   "z": 9,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "branchLeaves",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 4,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 4,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 4,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 4,
    "z": 10,
@@ -9627,195 +5676,6 @@
    "shape": "cube"
   },
   {
-   "x": -3,
-   "y": 4,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 4,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 4,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 4,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 4,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 5,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 5,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 5,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 5,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 5,
    "z": -9,
@@ -9840,33 +5700,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 5,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -9939,24 +5772,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10032,15 +5847,6 @@
    "shape": "cube"
   },
   {
-   "x": -9,
-   "y": 5,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 5,
    "z": -6,
@@ -10092,33 +5898,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10167,33 +5946,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 5,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 5,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 5,
    "z": -4,
@@ -10209,33 +5961,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "pilaster/jamb 330deg flanking NE climb: bolted-bronze pilaster column y5 (y4 lamp interrupts)",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 5,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10275,42 +6000,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 12,
-   "y": 5,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 5,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 5,
    "z": -2,
@@ -10326,24 +6015,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 5,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 5,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10380,24 +6051,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 5,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 5,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10428,24 +6081,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 5,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 5,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -9,
    "y": 5,
    "z": 1,
@@ -10491,15 +6126,6 @@
    "shape": "cube"
   },
   {
-   "x": -11,
-   "y": 5,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 5,
    "z": 2,
@@ -10533,24 +6159,6 @@
    "reg": "TConstruct:GlassBlock.StainedClear",
    "meta": 4,
    "role": "windowGlassCavity",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 5,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 5,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10599,15 +6207,6 @@
    "shape": "cube"
   },
   {
-   "x": -10,
-   "y": 5,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 5,
    "z": 4,
@@ -10623,42 +6222,6 @@
    "reg": "TConstruct:Smeltery",
    "meta": 2,
    "role": "wallUpper",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 5,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 5,
-   "z": 5,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "branchLeaves",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10698,33 +6261,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 5,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 5,
    "z": 6,
@@ -10758,33 +6294,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "pilaster 45deg: bolted-bronze pilaster column y5 (y4 lamp interrupts)",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10839,42 +6348,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 5,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -10947,51 +6420,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "cableEdgeIsolation",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 5,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -11049,78 +6477,6 @@
    "shape": "cube"
   },
   {
-   "x": 5,
-   "y": 5,
-   "z": 9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 5,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 5,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 5,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 5,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 5,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 5,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": 1,
    "y": 5,
    "z": 10,
@@ -11139,222 +6495,6 @@
    "shape": "cube"
   },
   {
-   "x": -3,
-   "y": 5,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 5,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 5,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 5,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 5,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "jamb",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 5,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 6,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 6,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 6,
    "z": -9,
@@ -11379,69 +6519,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "ceilingCornice",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 6,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -11505,51 +6582,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "ceilingCornice",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 6,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -11649,42 +6681,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "ceilingCornice",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 6,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 6,
-   "z": -6,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 6,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -11805,33 +6801,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 6,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 6,
    "z": -5,
@@ -11967,42 +6936,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 6,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 6,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 6,
    "z": -4,
@@ -12135,33 +7068,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "ceilingCornice",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 6,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 6,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 6,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -12318,33 +7224,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 6,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 6,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 6,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 6,
    "z": -2,
@@ -12498,33 +7377,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 6,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 12,
-   "y": 6,
-   "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 6,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -9,
    "y": 6,
    "z": -1,
@@ -12693,24 +7545,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "ceilingCornice",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 6,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 6,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -12885,33 +7719,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 6,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 6,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 6,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -9,
    "y": 6,
    "z": 1,
@@ -13083,33 +7890,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 6,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 6,
-   "z": 2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 6,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 6,
    "z": 2,
@@ -13263,42 +8043,6 @@
    "shape": "cube"
   },
   {
-   "x": 11,
-   "y": 6,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 6,
-   "z": 3,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 6,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 6,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -8,
    "y": 6,
    "z": 3,
@@ -13449,42 +8193,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "ceilingCornice",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 6,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 6,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 6,
-   "z": 4,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "barkLeafPatch",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 6,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -13623,42 +8331,6 @@
    "shape": "cube"
   },
   {
-   "x": 10,
-   "y": 6,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 6,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 6,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 6,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -7,
    "y": 6,
    "z": 5,
@@ -13794,42 +8466,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 6,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 6,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 6,
-   "z": 6,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "barkLeafPatch",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 6,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -6,
    "y": 6,
    "z": 6,
@@ -13947,33 +8583,6 @@
    "shape": "cube"
   },
   {
-   "x": 9,
-   "y": 6,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 6,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 6,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -5,
    "y": 6,
    "z": 7,
@@ -14073,42 +8682,6 @@
    "shape": "cube"
   },
   {
-   "x": 8,
-   "y": 6,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 6,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 6,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 6,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -3,
    "y": 6,
    "z": 8,
@@ -14172,60 +8745,6 @@
    "shape": "cube"
   },
   {
-   "x": 7,
-   "y": 6,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 6,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 6,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 6,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 6,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
    "x": -1,
    "y": 6,
    "z": 9,
@@ -14250,1707 +8769,6 @@
    "reg": "chisel:bronzeblock",
    "meta": 5,
    "role": "ceilingCornice",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 6,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 6,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 6,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 6,
-   "z": 10,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "barkLeafPatch",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 6,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 6,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 6,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 6,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 6,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 6,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 6,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 6,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 6,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 6,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 6,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 6,
-   "z": 12,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 7,
-   "z": -13,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 7,
-   "z": -12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 7,
-   "z": -12,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 7,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 7,
-   "z": -11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 7,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 7,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 7,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 7,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 7,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 7,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 7,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 7,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 7,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 7,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 7,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 7,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 7,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 7,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 7,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 7,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 7,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 7,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 7,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 7,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 7,
-   "z": -9,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 7,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 7,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 7,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 7,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 7,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 7,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 7,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 7,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 7,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 7,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 7,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 7,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 7,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 7,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 7,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 7,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 7,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 7,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 7,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 7,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 7,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 7,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 7,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 7,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 7,
-   "z": -1,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 7,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 7,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 7,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 7,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 7,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 7,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 7,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 7,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 7,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 7,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -13,
-   "y": 7,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 7,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 7,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 7,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 7,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 7,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 7,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 7,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 12,
-   "y": 7,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 7,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 7,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 7,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 12,
-   "y": 7,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 7,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 7,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 7,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 7,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 7,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 7,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 7,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 7,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 7,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 7,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 7,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 7,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 7,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 7,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 7,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 7,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 7,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 7,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 7,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 7,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 7,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 7,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 7,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 7,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 7,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 7,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 7,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 7,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 7,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 7,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 7,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 7,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 7,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 7,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 7,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 7,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 7,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 7,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 7,
-   "z": 11,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 7,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 7,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 7,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 7,
-   "z": 13,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 8,
-   "z": -12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 8,
-   "z": -12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 8,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 8,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 8,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 8,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 8,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 8,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 8,
-   "z": -11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 8,
-   "z": -11,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "barkLeafPatch",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 8,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 8,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 8,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 8,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 8,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 8,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 8,
-   "z": -10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 8,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 8,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 8,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 8,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 8,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 8,
-   "z": -9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 8,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 8,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 8,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 8,
-   "z": -8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 8,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 8,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 8,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 8,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 8,
-   "z": -7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 8,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 8,
-   "z": -6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 8,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 8,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 8,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 8,
-   "z": -5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 8,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 8,
-   "z": -4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 8,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 8,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 8,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 8,
-   "z": -3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 8,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 8,
-   "z": -2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 12,
-   "y": 8,
-   "z": -2,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 8,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 8,
-   "z": -1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -12,
-   "y": 8,
-   "z": 0,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 8,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
    "shape": "cube"
   },
   {
@@ -15960,492 +8778,6 @@
    "reg": "ExtraUtilities:chandelier",
    "meta": 0,
    "role": "spawnChandelier",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 8,
-   "z": 0,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 8,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 8,
-   "z": 1,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 8,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 8,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 12,
-   "y": 8,
-   "z": 2,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 8,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 8,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 8,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 11,
-   "y": 8,
-   "z": 3,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -11,
-   "y": 8,
-   "z": 4,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 8,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 8,
-   "z": 4,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 8,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 8,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 8,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 10,
-   "y": 8,
-   "z": 5,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 8,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 8,
-   "z": 6,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -10,
-   "y": 8,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 8,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 8,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 8,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 8,
-   "z": 7,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -9,
-   "y": 8,
-   "z": 8,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "barkLeafPatch",
-   "shape": "cube"
-  },
-  {
-   "x": -8,
-   "y": 8,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 8,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 8,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 8,
-   "y": 8,
-   "z": 8,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 9,
-   "y": 8,
-   "z": 8,
-   "reg": "chisel:bronzeblock",
-   "meta": 5,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -7,
-   "y": 8,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -6,
-   "y": 8,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 8,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 8,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 6,
-   "y": 8,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 8,
-   "z": 9,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -5,
-   "y": 8,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -4,
-   "y": 8,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 8,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 8,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 8,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 5,
-   "y": 8,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 7,
-   "y": 8,
-   "z": 10,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -3,
-   "y": 8,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -2,
-   "y": 8,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 8,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 0,
-   "y": 8,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 8,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 2,
-   "y": 8,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 8,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "bark",
-   "shape": "cube"
-  },
-  {
-   "x": 4,
-   "y": 8,
-   "z": 11,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": -1,
-   "y": 8,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 1,
-   "y": 8,
-   "z": 12,
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "role": "barkBump",
-   "shape": "cube"
-  },
-  {
-   "x": 3,
-   "y": 8,
-   "z": 12,
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "role": "barkLeafPatch",
    "shape": "cube"
   }
  ],

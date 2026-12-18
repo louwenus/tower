@@ -1,23 +1,15 @@
 {
  "room": "10-mana-glasshouse",
- "totalBlocks": 2504,
+ "totalBlocks": 1557,
  "microblockParts": 85,
  "items": [
-  {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "material": null,
-   "display": "Greatwood Log",
-   "count": 764,
-   "stacks": 12
-  },
   {
    "reg": "Botania:livingrock",
    "meta": 0,
    "material": null,
    "display": "Livingrock",
-   "count": 397,
-   "stacks": 7
+   "count": 376,
+   "stacks": 6
   },
   {
    "reg": "minecraft:quartz_block",
@@ -25,14 +17,6 @@
    "material": null,
    "display": "Block of Quartz",
    "count": 297,
-   "stacks": 5
-  },
-  {
-   "reg": "Botania:livingwood",
-   "meta": 0,
-   "material": null,
-   "display": "Livingwood",
-   "count": 295,
    "stacks": 5
   },
   {
@@ -56,7 +40,15 @@
    "meta": 1,
    "material": null,
    "display": "Livingwood Planks",
-   "count": 171,
+   "count": 164,
+   "stacks": 3
+  },
+  {
+   "reg": "Botania:livingwood",
+   "meta": 0,
+   "material": null,
+   "display": "Livingwood",
+   "count": 149,
    "stacks": 3
   },
   {
@@ -129,14 +121,6 @@
    "material": null,
    "display": "Livingwood Slab",
    "count": 12,
-   "stacks": 1
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "display": "Oak Leaves",
-   "count": 9,
    "stacks": 1
   },
   {

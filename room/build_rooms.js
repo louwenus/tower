@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Room plan builder: rooms.json (specs) -> room/<id>/{plan.json,bill_of_materials.*,metadata.json}
+/* Room plan builder: room/<id>/spec.json (per-room source of truth) + room/tower.json -> room/<id>/{plan.json,bill_of_materials.*,metadata.json}
    Geometry mirrors generate_v2.js ring map (R=11, S=9, plenum=2 => room y0..y6, usable y1..y5).
    All azimuths are RELATIVE to the stair tunnel mouth (rel 0 deg), atan2(z,x) convention.
    Fails (exit 1) on: unknown block reg:meta, missing texture icon, opening overlap,
@@ -306,21 +306,8 @@ function buildRoom(spec, tower) {
     const e = matEntry(mk, role); if (e) set(x, y, z, e);
   }
 
-  /* bark shell (RG0, y0..y8 incl. plenum): themed log material, accent stripes at pilaster angles.
-     Interior rooms sit inside it; the tower generator's noisy bark outside RG0 remains generator-side. */
-  if (spec.bark && spec.bark.mat) {
-    const barkAccentCells = new Set();
-    for (const a of pilasterAngles) {
-      const c = nearestCellAt(a, Rr, 0); if (c) barkAccentCells.add(c[0] + ',' + c[1]);
-    }
-    const accentKey = spec.bark.accent || wp.pilaster || 'wallTrim';
-    for (let y = 0; y <= 8; y++) for (let z = -Lb; z <= Lb; z++) for (let x = -Lb; x <= Lb; x++) {
-      if (RG(x, z) !== 0) continue;
-      const useAccent = spec.bark.accentEveryDeg !== 0 && barkAccentCells.has(x + ',' + z) && y >= 1 && y <= 5;
-      const e = matEntry(useAccent ? accentKey : spec.bark.mat, useAccent ? 'barkAccent' : 'bark');
-      if (e) set(x, y, z, e);
-    }
-  }
+  /* NOTE: exterior bark shell is owned by the tree builder (exterior_shell config),
+     not per-room. Room plans only contain interior + balcony cells. */
 
   /* openings: tunnel / balcony / windows punch RG0..RG2 */
   const openings = [];
@@ -353,7 +340,7 @@ function buildRoom(spec, tower) {
       if (jambMatKey && inSpan && yHi + 1 <= 5) { const e = matEntry(jambMatKey, 'lintel'); if (e) set(x, yHi + 1, z, e); }
       if (jambMatKey && inSpan && yLo - 1 >= 1) { const e = matEntry(jambMatKey, 'sill'); if (e) set(x, yLo - 1, z, e); }
     }
-    if (floorMatKey) for (const [x, z] of cells) { const e = matEntry(floorMatKey, 'threshold'); if (e) set(x, 0, z, e); }
+    if (floorMatKey) for (const [x, z] of cells) { const e = matEntry(floorMatKey, name === 'balcony' ? 'balconyThreshold' : 'threshold'); if (e) set(x, 0, z, e); }
     openings.push({ name, relAngleDeg: aDeg, angleDeg: aDeg, widthCells: width, yLo, yHi, cells: cells.length });
     return cells;
   }
@@ -580,57 +567,6 @@ function buildRoom(spec, tower) {
     }
   }
 
-  /* exterior branch stubs peeking out of the bark (stair-band conflict to be patched at integration) */
-  for (const br of (spec.branches || [])) {
-    const c1 = nearestCellAt(br.angleDeg, Rr + 1, -1);
-    if (c1 && !get(c1[0], br.y, c1[1])) { const e = matEntry((spec.bark || {}).mat || 'bark', 'branchStub'); if (e) set(c1[0], br.y, c1[1], e); }
-    const c2 = nearestCellAt(br.angleDeg, Rr + 2, -2);
-    if (c2 && !get(c2[0], br.y + 1, c2[1])) set(c2[0], br.y + 1, c2[1], { reg: 'minecraft:leaves', meta: 0, role: 'branchLeaves', shape: 'cube' });
-  }
-
-  /* stair portal: separate pluggable frame at the tunnel mouth (posts + lintel just outside
-     the bark at RG-1), distinct from the balcony; the generator stair ribbon passes between posts. */
-  {
-    for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
-      if (RG(x, z) !== -1) continue;
-      const { pr, pt } = ptPr(x, z, tunnelAngle);
-      if (pr <= 0) continue;
-      const inSpan = pt >= -1.5 && pt <= 0.5;
-      const post = (pt >= -2.5 && pt < -1.5) || (pt > 0.5 && pt <= 1.5);
-      if (inSpan && !get(x, 3, z)) { const e = matEntry('stairWall', 'stairPortalLintel'); if (e) set(x, 3, z, e); }
-      if (post) for (const yy of [0, 1, 2, 3]) if (!get(x, yy, z)) { const e = matEntry('stairWall', 'stairPortalPost'); if (e) set(x, yy, z, e); }
-    }
-  }
-
-  /* exterior bark noise: seeded protruding bark bumps (RG-1; root flare RG-2 at the base and
-     branch bases up high), occasional leaf patches. Skips openings (inward RG0 missing or a
-     jamb/lintel/sill cell) and any occupied cell (deck, portal, branches). Deterministic per room. */
-  if (spec.bark && spec.bark.mat) {
-    let seed = 2166136261 >>> 0;
-    for (const ch of spec.id) { seed ^= ch.codePointAt(0); seed = Math.imul(seed, 16777619) >>> 0; }
-    const rand = () => { seed = (seed + 0x6D2B79F5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-    const accentKey = spec.bark.accent || spec.bark.mat;
-    for (let y = 0; y <= 8; y++) for (const tier of [-1, -2]) for (let z = -17; z <= 17; z++) for (let x = -17; x <= 17; x++) {
-      if (RG(x, z) !== tier) continue;
-      if (get(x, y, z)) continue;
-      const dx = Math.abs(x) >= Math.abs(z) ? -Math.sign(x) : 0, dz = dx ? 0 : -Math.sign(z);
-      // RG-2 bumps attach to an existing RG-1 bump (tier order guarantees it was placed this pass)
-      if (tier === -2 && !get(x + dx, y, z + dz)) continue;
-      const behind = get(x + (tier === -1 ? dx : 2 * dx), y, z + (tier === -1 ? dz : 2 * dz));
-      if (!behind || /jamb|lintel|sill|threshold/i.test(behind.role || '')) continue;
-      // No base root flare: which room lands on the ground is undecided (roots/floor will be
-      // added later, probably with a specialized entrance room and great door).
-      const dens = tier === -1 ? (y <= 1 ? 0.14 : y >= 6 ? 0.20 : 0.11)
-                               : (y >= 7 ? 0.20 : 0);
-      if (!dens || rand() >= dens) continue;
-      if (tier === -1 && y >= 3 && rand() < 0.10) {
-        set(x, y, z, { reg: 'minecraft:leaves', meta: 0, role: 'barkLeafPatch', shape: 'cube' });
-      } else {
-        const e = matEntry(rand() < 0.22 ? accentKey : spec.bark.mat, 'barkBump'); if (e) set(x, y, z, e);
-      }
-    }
-  }
-
   /* underfloor trapdoor (Carpenter hatch flush in floor) */
   if (spec.trapdoor) {
     const t = spec.trapdoor, [tx, tz] = polar(t.relAngleDeg, t.radius);
@@ -841,6 +777,31 @@ function buildRoom(spec, tower) {
   for (let i = micro.length - 1; i >= 0; i--)
     if (_protected.has(key(micro[i].x, micro[i].y, micro[i].z))) micro.splice(i, 1);
 
+  /* ---------- strip all exterior non-balcony features ----------
+     The exterior bark shell, bark bumps, branch stubs, stair portal and opening
+     frames in bark depth are owned by the tree builder's exterior shell pass.
+     Room plans keep interior + balcony cells; the balcony threshold (floor) at
+     RG0 is kept as functional deck access. */
+  const BALCONY_ROLE = /balcony|deck|planter|chandelier|flower|pot|fascia|under-deck|nosing|shrub|bed back|post|rail|return|barrier/i;
+  const EXT_ROLES = new Set(['bark', 'barkAccent', 'barkBump', 'barkLeafPatch',
+    'branchStub', 'branchLeaves', 'stairPortalPost', 'stairPortalLintel']);
+  let strippedExterior = 0;
+  for (const [k, e] of [...grid]) {
+    const rg = RG(e.x, e.z);
+    if (rg > 0) continue;
+    const role = e.role || '';
+    if (EXT_ROLES.has(role)
+      || (rg === 0 && (role === 'jamb' || role === 'lintel' || role === 'sill' || role === 'threshold'))
+      || (rg < 0 && !BALCONY_ROLE.test(role))) {
+      grid.delete(k); strippedExterior++;
+    }
+  }
+  for (let i = micro.length - 1; i >= 0; i--) {
+    const mc = micro[i];
+    if (RG(mc.x, mc.z) <= 0 && !BALCONY_ROLE.test(mc.role || '')) { micro.splice(i, 1); strippedExterior++; }
+  }
+  if (strippedExterior) console.log('  stripped exterior cells: ' + spec.id + ' ' + strippedExterior);
+
   /* ---------- mob-spawn light audit (BFS light propagation) ---------- */
   const EMISSIVE = {
     'minecraft:glowstone|0': 14, 'Thaumcraft:blockMetalDevice|7': 14, 'Thaumcraft:blockMetalDevice|8': 14,
@@ -981,11 +942,15 @@ function bom(room) {
 }
 
 /* ---------- main ---------- */
-const specFile = JSON.parse(fs.readFileSync(path.join(__dirname, 'rooms.json'), 'utf8'));
-const tower = specFile.tower;
+/* Per-room separate spec files: room/<id>/spec.json (independently editable by a
+   separate agent). Tower-wide palette metadata lives in room/tower.json.
+   Usage: node room/build_rooms.js [build|check] [room-id-prefix] */
+const tower = JSON.parse(fs.readFileSync(path.join(__dirname, 'tower.json'), 'utf8'));
+const specs = fs.readdirSync(__dirname).filter(d => /^\d\d-/.test(d) && fs.existsSync(path.join(__dirname, d, 'spec.json')))
+  .sort().map(d => JSON.parse(fs.readFileSync(path.join(__dirname, d, 'spec.json'), 'utf8')));
 let failed = false;
-for (const spec of specFile.rooms) {
-  if (onlyId && spec.id !== onlyId) continue;
+for (const spec of specs) {
+  if (onlyId && spec.id !== onlyId && !spec.id.startsWith(onlyId)) continue;
   const room = buildRoom(spec, tower);
   const rows = bom(room);
   const matSummary = {};
@@ -1028,8 +993,10 @@ for (const spec of specFile.rooms) {
     id: spec.id, name: spec.name, theme: spec.theme, mood: spec.mood || null,
     balcony: spec.balcony && spec.balcony.present ? { present: true, relAngleDeg: spec.balcony.relAngleDeg, widthCells: spec.balcony.widthCells || 2, heightCells: 2, passageLook: spec.balcony.passage || null } : { present: false },
     windows: win0(spec), cablePit: spec.cablePit || null, underfloorTrapdoor: spec.trapdoor || null,
-    bark: spec.bark ? { material: matSummary.bark, accent: spec.bark.accent || null,
-      note: 'RG0 bark shell y0..y8 in plan; window/balcony/tunnel openings are framed through the bark depth (barkJamb/lintel/sill roles). Tower generator keeps its noisy outer bark (RG<0) and stair ribbon outside this ring.' } : null,
+    exterior: {
+      note: 'All exterior non-balcony per-room features were removed (no bark shell/bumps/branches/stair portal in plan.json). Unified exterior bark shell is owned by room/tools/exterior_shell.json and applied by room/tools/build_tree.js.',
+      shellConfig: 'room/tools/exterior_shell.json',
+    },
     tunnel: { angleDeg: spec.tunnelAngleDeg || 0, relAngleDeg: 0, note: 'FIXED absolute position (experiment): tunnel mouth designed at this azimuth. Final integration: rotate whole room so tunnelAngle matches generator doorAngle(k) (multiples of 90° preferred), distort the stair path, or manually patch the tunnel mouth - see tunnelPatch.',
       stairWall: matSummary.stairWall, patchEasiness: spec.tunnelPatch || 'medium: rotate room by delta to align; jambs/lining are parametric per angle' },
     materials: matSummary, lighting: spec.lighting || [],
@@ -1047,9 +1014,9 @@ for (const spec of specFile.rooms) {
     validation: { ok: !room.errors.length, errors: room.errors, warnings: room.warnings },
     counts: { blocks: room.blocks.length, microblockParts: room.micro.length, gtPipes: room.blocks.filter(b => b.pipe).length, openings: room.openings },
     integration: [
-      'Rotate room by doorAngle(k) for its floor (rel 0 = tunnel mouth); voxelise openings with generator bore footprint.',
-      'Remap generator slots per floor: floor/ceiling/innerWall/window/stairFull-threshold from this room spec; keep plenum (y7..y8 rel) and cable cavity (RG1) air except pit recess.',
-      'Bark: replace generator bark at RG0 for this floor slice (y0..y8 rel incl. plenum) with room bark material + accent stripes; openings framed through bark depth per plan barkJamb roles. Generator bark bumps (RG<0) and the stair ribbon remain outside RG0.',
+      'Tree stack: edit room/tools/stack.json order/floors; build_stairs.js routes each room tunnel from the generator helix (room rotated by a 90-degree multiple and shifted so its elevator sits on the single world column x=0,z=0).',
+      'Room plan = interior + balcony only. Exterior bark shell, smoothing, tunnel connectors and neck/canopy are owned by room/tools/build_tree.js + exterior_shell.json; per-room bark/bumps/branches/portal are stripped.',
+      'build_tree.js reads room/<id>/plan.json directly (separate per-room file); rebuild one room with node room/build_rooms.js build <id> then node room/tools/build_tree.js.',
       'Skip windows whose abs angle falls within the generator tunnel mouth; balcony only where a deck is generated (balconyEvery).',
       'Trapdoor cell must remain above plenum air (generator plenum layers y-1,y-2 rel); hatch ladder access is tower-side.',
     ],

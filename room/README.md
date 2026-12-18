@@ -1,8 +1,10 @@
 # Themed rooms — carved tree tower interiors (R=11, floor-to-floor 9, 5-tall rooms)
 
-Standing brief: [`agent.md`](agent.md). Specs (source of truth): [`rooms.json`](rooms.json).
-Builder/validator: `node room/build_rooms.js build` (unknown block, missing texture, overlap,
+Standing brief: [`agent.md`](agent.md). Build craft: [`../BUILD_PRACTICES.md`](../BUILD_PRACTICES.md). Specs (source of truth): per-room `room/<id>/spec.json` + tower palette `room/tower.json` (the old merged `rooms.json` is archived at `archive/rooms_merged_pre_split_2026-12-16.json`).
+Builder/validator: `node room/build_rooms.js build [room-id]` (unknown block, missing texture, overlap,
 centre-disc/spoke violations, light + spawn-chandelier audit). Renderer: `node room/tools/render_all.js [room] [views…]`.
+
+Tree pipeline (rooms, stairs and exterior shell are independent): `room/tools/stack.json` sets the bottom→top order; `node room/tools/build_stairs.js` builds `room/tree/stairs.json` with the forked Tower generator; `node room/tools/build_tree.js` combines stairs + each separate `room/<id>/plan.json` + `room/tools/exterior_shell.json` into `room/tree/tree*.schematic`. Room plans contain interior + balcony only — all exterior non-balcony per-room features were removed; the unified exterior bark shell lives in `exterior_shell.json`/`build_tree.js`. See [`TREE_STACK.md`](TREE_STACK.md) and [`tree/README.md`](tree/README.md).
 Real-renderer export: `node room/tools/export_schematics.js` (reuses the tower's `buildSchematic`).
 
 All azimuths are **relative to the stair tunnel mouth** (rel 0°, generator-fixed — not chosen).
@@ -70,6 +72,12 @@ tanks/endpoints that are not `gt.blockmachines`). `export_schematics.js` writes 
 coremod is installed again for rooms with GT pipes during design; it only matters
 for a Schematica survival print. A pipe's facing is `mConnections`; there is no
 separate `mFacing`.
+
+FMP star/ceiling accents: plan with `python3 room/tools/star_fmb.py --json` (flush
+same-block bottom-corner vs non-flush separate-block top-corner tradeoff), verify
+with `python3 room/tools/check_fmp.py`, then export/render via the normal
+`export_schematics.js` + ScreenshotJob pipeline. Method details:
+[`fmp_carving_method.md` §7](fmp_carving_method.md#7-ceiling-star--protruding-fmp-corner-method-planner-roomtoolsstar_fmbpy).
 
 Texture rule: every reg:meta verified against `../gtnh_blocks.js` + `../gtnh_meta.js` icons +
 `../gtnh_textures.js`; Carpenters blocks verify via their copied material. Build: **11/11 OK,

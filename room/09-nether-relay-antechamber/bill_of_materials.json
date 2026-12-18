@@ -1,30 +1,22 @@
 {
  "room": "09-nether-relay-antechamber",
- "totalBlocks": 1949,
+ "totalBlocks": 1006,
  "microblockParts": 174,
  "items": [
-  {
-   "reg": "Thaumcraft:blockMagicalLog",
-   "meta": 0,
-   "material": null,
-   "display": "Greatwood Log",
-   "count": 845,
-   "stacks": 14
-  },
   {
    "reg": "Thaumcraft:blockCosmeticSolid",
    "meta": 1,
    "material": null,
    "display": "Obsidian Tile",
-   "count": 300,
-   "stacks": 5
+   "count": 229,
+   "stacks": 4
   },
   {
    "reg": "minecraft:nether_brick",
    "meta": 0,
    "material": null,
    "display": "Nether Bricks",
-   "count": 247,
+   "count": 225,
    "stacks": 4
   },
   {
@@ -137,14 +129,6 @@
    "material": null,
    "display": "Magma Block",
    "count": 7,
-   "stacks": 1
-  },
-  {
-   "reg": "minecraft:leaves",
-   "meta": 0,
-   "material": null,
-   "display": "Oak Leaves",
-   "count": 5,
    "stacks": 1
   },
   {

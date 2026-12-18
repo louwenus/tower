@@ -62,7 +62,12 @@ A placement is only attempted if the player's ray trace hits a block face
      added to the **same** block. This is how multiple “Nook” parts are layered.
 5. **Size**
    - Corner/face/edge microblocks use sizes 1..7. Size 8 is the full block and
-     is not a microblock part.
+     is not a microblock part. **Never emit size 8 as an FMP shape**: `shape` is a
+     signed byte and `FaceMicroblock.getBounds()` indexes a 256-entry table with
+     it; `size 8, idx 2` = `0x82` becomes index `-126` and crashes the client while
+     handling the multipart packet. `view.html`, `room/build_rooms.js` and
+     `room/tools/check_fmp.py` reject it, and `ScreenshotJob` drops invalid parts
+     before sending the tile entity.
 
 ## 3. Exact occlusion rule
 

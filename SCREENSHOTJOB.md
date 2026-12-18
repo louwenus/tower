@@ -23,6 +23,13 @@ mistaken for the game.
 This file is the usage documentation. The CLI-level reference is also available with
 `python3 render_schematic.py --help`.
 
+Crash hardening (2026-12-14): `LoadedSchematic` drops invalid ForgeMultipart parts
+before creating/sending a `savedMultipart` tile (notably face/corner/edge `size=8`,
+which makes `FaceMicroblock.getBounds()` index `-126`), and `JobManager` now
+refuses/aborts jobs when the client or integrated-server world is unloaded instead
+of throwing `world is null` in `clientReady`. Room 04's SLIT SHUTTER panels were
+the source of the `0x82` shape; they are now size 7 and the room was rebuilt.
+
 ## Why a custom mod?
 
 Searched 1.7.10 options: Camera Studio / MineCamera / Multishot / Minema do camera paths and

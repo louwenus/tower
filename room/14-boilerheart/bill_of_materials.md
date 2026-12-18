@@ -1,18 +1,17 @@
 # Bill of material — 14-boilerheart (The Boilerheart)
 
-Total plan blocks: **2170** · microblock trim parts: **155**
+Total plan blocks: **1284** · microblock trim parts: **155**
 
 | block (registry@meta) | display | count | stacks (64) | note |
 |---|---|---:|---:|---|
-| `Thaumcraft:blockMagicalLog@0` | Greatwood Log | 755 | 12 |  |
-| `chisel:iron_block@5` | Iron Block | 371 | 6 |  |
+| `chisel:iron_block@5` | Iron Block | 317 | 5 |  |
 | `chisel:brickCustom@5` | Brick Block | 130 | 3 |  |
-| `gregtech:gt.blockcasings@1` | LV Machine Casing | 123 | 2 |  |
 | `chisel:brickCustom@13` | Brick Block | 116 | 2 |  |
 | `chisel:brickCustom@9` | Brick Block | 114 | 2 |  |
-| `gregtech:gt.blockcasings@10` | Bronze Plated Bricks | 110 | 2 |  |
+| `gregtech:gt.blockcasings@10` | Bronze Plated Bricks | 92 | 2 |  |
 | `ForgeMicroblock:chisel_bronzeblock@5` | ForgeMicroblock:chisel_bronzeblock | 79 | 2 | microblock cover x2/8 material chisel:bronzeblock@5 |
 | `gregtech:gt.blocktintedglass@4` | Tinted Industrial Glass (Brown) | 72 | 2 |  |
+| `gregtech:gt.blockcasings@1` | LV Machine Casing | 71 | 2 |  |
 | `gregtech:gt.blockcasings2@0` | Solid Steel Machine Casing | 69 | 2 |  |
 | `Railcraft:cube@8` | Creosote Wood Block | 50 | 1 |  |
 | `gregtech:gt.blockmachines@5602` | Brass Item Pipe | 48 | 1 | GT item pipe: Brass Item Pipe [medium] |
@@ -27,7 +26,6 @@ Total plan blocks: **2170** · microblock trim parts: **155**
 | `gregtech:gt.blockcasings4@15` | Firebricks | 8 | 1 |  |
 | `chisel:iron_block@6` | Iron Block | 8 | 1 |  |
 | `gregtech:gt.blockcasings2@12` | Bronze Pipe Casing | 7 | 1 |  |
-| `minecraft:leaves@0` | Oak Leaves | 7 | 1 |  |
 | `Railcraft:lantern.metal@5` | Steel Lantern | 6 | 1 |  |
 | `CarpentersBlocks:blockCarpentersGarageDoor@0` | Carpenter's Garage Door | 4 | 1 | cablePitDoor copies gregtech:gt.blockcasings2@2 |
 | `chisel:copperblock@5` | Block of Copper | 4 | 1 |  |

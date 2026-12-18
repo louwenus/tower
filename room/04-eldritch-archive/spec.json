@@ -1,0 +1,5626 @@
+{
+ "id": "04-eldritch-archive",
+ "name": "Eldritch Archive",
+ "theme": "Dark archive: ancient stone/rock, obsidian tile, warded glass, dim cyan/purple accents",
+ "mood": "Dim, oppressive, arcane-library gloom; near-black stone with cold glints",
+ "progression": {
+  "tier": "late MV / mid Thaumcraft (eldritch/obsidian cosmetic tier)",
+  "notes": "Ancient stone/rock and obsidian tile are TC cosmetic (mid TC, some need eldritch-era research in GTNH - flagged as mild push). No Botania.",
+  "pushes": [
+   "Ancient Stone/Rock (Thaumcraft meta 11/12) may require later TC research than early TC; if gated, substitute cracked stone bricks (verified) for wallLower/floorAccent without changing pattern."
+  ]
+ },
+ "materials": {
+  "floor": {
+   "reg": "minecraft:obsidian",
+   "meta": 0
+  },
+  "floorAccent": {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1
+  },
+  "ceiling": {
+   "reg": "chisel:obsidian",
+   "meta": 6
+  },
+  "ceilingAccent": {
+   "reg": "minecraft:obsidian",
+   "meta": 0
+  },
+  "beam": {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1
+  },
+  "wallLower": {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 0
+  },
+  "wallUpper": {
+   "reg": "minecraft:obsidian",
+   "meta": 0
+  },
+  "wallTrim": {
+   "reg": "chisel:hempcrete",
+   "meta": 10
+  },
+  "windowGlass": {
+   "reg": "minecraft:stained_glass",
+   "meta": 10
+  },
+  "windowFrame": {
+   "reg": "minecraft:obsidian",
+   "meta": 0
+  },
+  "stairWall": {
+   "reg": "chisel:obsidian",
+   "meta": 6
+  },
+  "pitDoorMaterial": {
+   "reg": "minecraft:obsidian",
+   "meta": 0
+  },
+  "trapdoorMaterial": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11
+  },
+  "light": {
+   "reg": "minecraft:glowstone",
+   "meta": 0
+  },
+  "lightAccent": {
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5
+  },
+  "microTrim": {
+   "reg": "minecraft:obsidian",
+   "meta": 0
+  },
+  "bark": {
+   "reg": "Thaumcraft:blockMagicalLog",
+   "meta": 0
+  },
+  "blockCosmeticSolid_14": {
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10
+  },
+  "Natura_bookshelf_11": {
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11
+  },
+  "blockBookshelfEnchanted_1": {
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0
+  },
+  "Natura_bookshelf_8": {
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8
+  },
+  "blockCrystal_5": {
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5
+  },
+  "blockMetalDevice_7": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7
+  },
+  "arcaneLamp": {
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7
+  },
+  "greatwoodPlanks": {
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6
+  },
+  "candle": {
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0
+  },
+  "voidMetal": {
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0
+  },
+  "thaumium": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 4
+  },
+  "spineDark1": {
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10
+  },
+  "spineDark2": {
+   "reg": "chisel:obsidian",
+   "meta": 7
+  },
+  "spineDark3": {
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1
+  },
+  "spineDark4": {
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12
+  }
+ },
+ "floorPattern": {
+  "mode": "field",
+  "field": "floor"
+ },
+ "ceilingPattern": {
+  "mode": "ringsWithStars",
+  "field": "ceiling",
+  "accent": "ceilingAccent",
+  "accentRadii": [
+   [
+    5.01,
+    7.0
+   ]
+  ],
+  "accent2": "beam",
+  "accentRadii2": [
+   [
+    3.01,
+    4.0
+   ]
+  ],
+  "rune": {
+   "mat": "ceilingAccent",
+   "radii": [
+    [
+     5,
+     7
+    ]
+   ],
+   "spokes": 12,
+   "tickDeg": 9
+  }
+ },
+ "wallPattern": {
+  "lower": "ceiling",
+  "lowerH": 1,
+  "upper": "floor",
+  "trim": "wallTrim",
+  "trimRows": [
+   4
+  ]
+ },
+ "windows": {
+  "relAnglesDeg": [
+   80
+  ],
+  "widthCells": 2,
+  "heightCells": 2,
+  "sillY": 3,
+  "glass": "windowGlass",
+  "frame": "windowFrame",
+  "sizes": [
+   {
+    "widthCells": 1,
+    "heightCells": 2,
+    "sillY": 3
+   }
+  ]
+ },
+ "balcony": {
+  "present": false
+ },
+ "cablePit": {
+  "relAngleDeg": 340,
+  "widthCells": 1,
+  "heightCells": 2,
+  "sillY": 1,
+  "door": "CarpentersBlocks:blockCarpentersDoor",
+  "material": "pitDoorMaterial",
+  "frame": "wallTrim"
+ },
+ "trapdoor": {
+  "relAngleDeg": 340,
+  "radius": 6,
+  "material": "trapdoorMaterial"
+ },
+ "lighting": [
+  {
+   "type": "sconce",
+   "mat": "arcaneLamp",
+   "y": 3,
+   "relAnglesDeg": [
+    122,
+    158,
+    320
+   ],
+   "description": "Arcane-lamp sconces replacing RG2 wall cells at y3: 122/158 flank the tunnel140 mouth (fixes lampless tunnel quadrant), 320 crowns the focal wall opposite the tunnel (pit door is at 340, 20deg clear). Builder skips claimed/opening cells."
+  },
+  {
+   "type": "sconce",
+   "mat": "arcaneLamp",
+   "y": 4,
+   "relAnglesDeg": [
+    232,
+    42
+   ],
+   "description": "Cornice-row arcane lamps over the NW ensorcelled centrepiece (232deg) and SE bay (42deg), reinforcing the existing hidden y4 MetalDevice lamps behind the cornice; cells at y4 are cornice/cheek cells, shelves are y1-3 so no book cell is replaced."
+  },
+  {
+   "type": "ceilingInset",
+   "mat": "lightAccent",
+   "radius": 5,
+   "relAnglesDeg": [
+    140,
+    225,
+    320
+   ],
+   "description": "Water-crystal ceiling insets (lum8) at r5: over tunnel threshold (140), over the reading alcove on the 225 diagonal, and over the 320 focal wall. Ambient/accent layer against the dark ceiling; y6 so disc y1-5 unaffected."
+  }
+ ],
+ "microTrim": {
+  "mat": "microTrim",
+  "places": [
+   "windowSill"
+  ],
+  "thicknessEighths": 2
+ },
+ "notes": "Separations: tunnel0; windows90/300 (90/60deg from tunnel); pit200 (110deg from window90, 100deg from window300, 160deg from tunnel). No balcony. Carpenter textures via copied obsidian tile/ancient stone (verified). Wall-rail glass micro-panels disabled (read as floating glass in renders); trim band already warded glass full blocks. R2: rune-segmented floor glyph ring and ceiling rune ticks; intentionally dim (mob-proofing via plenum chandelier, see R3 note). R3: lighting reverted to the intentional dim design (2 ceiling + 3 floor glowstones, water-crystal glints) - spawn-proofing is by the plenum chandelier, so this room is meant to be dark. R3: spawn-proofing by Extra Utilities chandelier hidden in plenum at (0,8,0) (16-block radius); densified audit lighting removed, fixtures are aesthetic again. R4: microTrim changed warded glass -> obsidian tile (warded-glass micro not registered; obsidian renders via tile.* key). R5: warded glass REMOVED entirely (requires nether star + infusion; micro also unavailable) - trim band now Ztones Cray@10 purple tile, window glass purple stained glass. Bark: RG0 shell in plan (TwilightForest:tile.TFLog@3), openings framed through bark depth. R10 fixed-position rework: tunnel at 140deg absolute; windows sealed at cable cavity (glass in RG1 + split micro edges + isolation panels); niche/inlay/branches added per spec.",
+ "proposalTextureCheck": {
+  "allVerified": true,
+  "missing": []
+ },
+ "discMat": "floorAccent",
+ "tunnelAngleDeg": 140,
+ "tunnelPatch": "medium: rotate by delta (non-90) or distort stair path / manually patch tunnel mouth",
+ "inlays": [
+  {
+   "mat": "floorAccent",
+   "layer": "floor",
+   "cx": 3,
+   "cz": -4,
+   "r": 2
+  },
+  {
+   "mat": "ceilingAccent",
+   "layer": "ceiling",
+   "cx": 0,
+   "cz": 0,
+   "r": 1
+  }
+ ],
+ "customCells": [
+  {
+   "x": -1,
+   "y": 0,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -3,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "diagonal inlay toward NW bay (225deg axis)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 3,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "diagonal inlay toward SE bay (45deg axis)"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorInnerRing"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "floorOuterRing"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "floorSkirt"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 0deg"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 22.5deg"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 45deg (also on bay-to-bay diagonal)"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 67.5deg"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 90deg"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 112.5deg"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 135deg (tunnel spoke line, floor only)"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 157.5deg"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 0,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 180deg"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 202.5deg"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 225deg (also on bay-to-bay diagonal)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 247.5deg"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 270deg"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": -5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 292.5deg"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -4,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 315deg"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -2,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "r5 tick inlay 337.5deg"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "diagonal inlay toward SE bay, just inside skirt ring"
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -5,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "diagonal inlay toward NW bay, just inside skirt ring"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -9,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -9,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -9,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -9,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "NW bay mid pilaster break"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -5,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -5,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "NW bay mid pilaster break"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -4,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -4,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -3,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -3,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -3,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "NW bay west end pilaster"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": -1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 0,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": -9,
+   "y": 2,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 1,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 4,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 5,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 5,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 5,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 5,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 6,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 6,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 6,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 6,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 7,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 7,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY3Relief"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 9,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "wallY2"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -3,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -3,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -4,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -5,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 1,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -9,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -9,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": -8,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 11,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 4,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 5,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 5,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 6,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 6,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 7,
+   "reg": "Natura:Natura.bookshelf",
+   "meta": 8,
+   "role": "bookshelfBay"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "NW bay west end pilaster y1-y3 (y4 niche glass, y5 crystal - see lighting)"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "NW bay mid pilaster break y1-y3 @12 between darkwood and ensorcelled panels"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 12,
+   "role": "NW bay mid pilaster break y1-y3 @12 between ensorcelled and darkwood panels"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "NW bay east end pilaster y1-y5 @11 (plain wall begins north of here toward pit)"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "SE bay north flank pilaster (plain wall @11 y1-y3, @10 cornice y4, @1 y5)"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 11,
+   "role": "SE bay south flank pilaster (plain wall)"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 6,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -6,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -2,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 6,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "entropy crystal in ceiling cell directly above SE niche column (6,6) - niche stack reads floor-to-ceiling"
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -6,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "entropy crystal in ceiling cell above NW centre niche column (-6,-6)"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -9,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "entropy crystal in ceiling cell above north niche column (0,-9)"
+  },
+  {
+   "x": -8,
+   "y": 6,
+   "z": -2,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "entropy crystal in ceiling cell above west niche pilaster (-8,-2)"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 6,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 6,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "custom"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -6,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light"
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -6,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "custom"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -10,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -9,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "custom"
+  },
+  {
+   "x": -9,
+   "y": 4,
+   "z": -2,
+   "reg": "Thaumcraft:blockMetalDevice",
+   "meta": 7,
+   "role": "light"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -2,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "custom"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": -1,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 0,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -9,
+   "y": 3,
+   "z": 1,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -8,
+   "y": 1,
+   "z": -2,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": -8,
+   "y": 2,
+   "z": -2,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -1,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 1,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 2,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -3,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "niche halo: flat chisel obsidian blocks(lum8) frieze cell flanking crystal cap"
+  },
+  {
+   "x": -8,
+   "y": 5,
+   "z": -1,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "niche halo: flat chisel obsidian blocks(lum8) frieze cell flanking crystal cap"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 4,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 5,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -5,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "niche halo: flat chisel obsidian blocks(lum8) frieze cell flanking crystal cap"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -5,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -5,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 5,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": 6,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -6,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 6,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -7,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "niche halo: flat chisel obsidian blocks(lum8) frieze cell flanking crystal cap"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -7,
+   "reg": "Automagy:blockBookshelfEnchanted",
+   "meta": 0,
+   "role": "bookshelfBay centrepiece: ensorcelled silverwood(lum119) -> ensorcelled greatwood(lum54)"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 0,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "centre disc carving: cardinal anchor points at disc edge, flat obsidian blocks"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -7,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -7,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 8,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre disc carving: diamond ring (Manhattan2) vanilla obsidian on GT cobble disc"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 8,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre disc carving: diamond ring (Manhattan2) vanilla obsidian on GT cobble disc"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 0,
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "centre disc carving: inner cross (Manhattan1) chisel obsidian chunks around elevator"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre disc carving: diamond ring (Manhattan2) vanilla obsidian on GT cobble disc"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -9,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 8,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 9,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -8,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "niche halo: flat chisel obsidian blocks(lum8) frieze cell flanking crystal cap"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -3,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "centre disc carving: cardinal anchor points at disc edge, flat obsidian blocks"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -2,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre disc carving: diamond ring (Manhattan2) vanilla obsidian on GT cobble disc"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -1,
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "centre disc carving: inner cross (Manhattan1) chisel obsidian chunks around elevator"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "centre disc carving: inner cross (Manhattan1) chisel obsidian chunks around elevator"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre disc carving: diamond ring (Manhattan2) vanilla obsidian on GT cobble disc"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "centre disc carving: cardinal anchor points at disc edge, flat obsidian blocks"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre disc carving: diamond ring (Manhattan2) vanilla obsidian on GT cobble disc"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "centre disc carving: inner cross (Manhattan1) chisel obsidian chunks around elevator"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre disc carving: diamond ring (Manhattan2) vanilla obsidian on GT cobble disc"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 8,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -8,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "niche halo: flat chisel obsidian blocks(lum8) frieze cell flanking crystal cap"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 0,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "centre disc carving: diamond ring (Manhattan2) vanilla obsidian on GT cobble disc"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -8,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "centre disc carving: cardinal anchor points at disc edge, flat obsidian blocks"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -8,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": -7,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 8,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 7,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 7,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": -7,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -7,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": -6,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 6,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "niche halo: flat chisel obsidian blocks(lum8) frieze cell flanking crystal cap"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -6,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": -5,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 5,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "niche halo: flat chisel obsidian blocks(lum8) frieze cell flanking crystal cap"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 3,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 3,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "pilaster body full-height GT black granite cobble(lum23) - pilaster rhythm by texture"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -5,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -4,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -3,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -3,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -2,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": -1,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 1,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 2,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 3,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": -1,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 0,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "wallY3 relief: TC@11 pale -> obsidian growth(lum9)"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 1,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "wallY3 relief: TC@14 Crusted(lum89) -> cracked black terracotta(lum22)"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -9,
+   "reg": "chisel:hempcrete",
+   "meta": 10,
+   "role": "RELOCATED nicheLintel panel: cornice-row panel restored at (1,-9) y4 (was floating at y5)"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -9,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "y5 frieze restored after lintel relocation (wallUpper material)"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -8,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "y5 frieze restored after lintel relocation (wallUpper material)"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 8,
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "south wall restore: (0,8) y1 wallLower (column was AIR in plan - slit punch)"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 8,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 0,
+   "role": "south wall restore: (0,8) y2 wallY2 flat black granite"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 8,
+   "reg": "minecraft:obsidian",
+   "meta": 0,
+   "role": "south wall restore: (0,8) y5 frieze"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -2,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)"
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal pilaster capital band (replaces GT granite@1 pilaster y3 cell - geometry unchanged)"
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal cornice stud at pilaster rhythm point (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": -5,
+   "y": 4,
+   "z": -7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": -8,
+   "y": 4,
+   "z": -1,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal lamp-cage cheek framing purple glass pane (replaces hempcrete@10 cornice cell)"
+  },
+  {
+   "x": -8,
+   "y": 3,
+   "z": -3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal shelf end-cap bracket on top shelf row (replaces bookshelf cell at bay end column)"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": -8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal shelf end-cap bracket on top shelf row (replaces bookshelf cell at bay end column)"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 4,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "void metal shelf end-cap bracket on top shelf row (replaces bookshelf cell at bay end column)"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG2 layer (opaque backing removed) - daylight leak"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG2 layer (opaque backing removed) - daylight leak"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG2 layer (opaque backing removed) - daylight leak"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 9,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG2 layer (opaque backing removed) - daylight leak"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG1 cavity layer - daylight leak"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG1 cavity layer - daylight leak"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG1 cavity layer - daylight leak"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 10,
+   "reg": "minecraft:stained_glass",
+   "meta": 10,
+   "role": "windowGlass unsealed slit RG1 cavity layer - daylight leak"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "focal lectern plinth (225 diagonal alcove, r4.2 outside disc)"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -4,
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "role": "candle cluster on catalogue table (task light, lum10)"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -5,
+   "reg": "Thaumcraft:blockCandle",
+   "meta": 0,
+   "role": "candle cluster on catalogue table (task light, lum10)"
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -4,
+   "reg": "Thaumcraft:blockCrystal",
+   "meta": 5,
+   "role": "crystal uplight beside catalogue table (accent pool on alcove diagonal)"
+  }
+ ],
+ "customMicro": [
+  {
+   "x": 1,
+   "y": 3,
+   "z": 7,
+   "reg": "Ztones:tile.crayBlock",
+   "meta": 10,
+   "role": "purple sill lip under the slit window, echoes cornice row (Z",
+   "part": {
+    "type": "cover",
+    "face": {
+     "dx": 0,
+     "dz": -1
+    }
+   }
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -2,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "floor skirt softening: ancient-rock corner micro at skirt/fi",
+   "part": {
+    "type": "corners",
+    "mask": 7
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "pilaster base cover at interior cell of pilaster (-3,-7) y1 - cracked black terracotta ties pilaster to y3 relief band",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 3,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -7,
+   "reg": "chisel:obsidian",
+   "meta": 12,
+   "role": "shelf shadow-line cover above NW Panel C: flat black line under cornice where niche light grazes",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 1,
+      "idx": 2,
+      "reg": "chisel:obsidian",
+      "meta": 12
+     }
+    ]
+   }
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 7,
+   "reg": "chisel:hempcrete",
+   "meta": 10,
+   "role": "slit window sill lip - material updated from Ztones cray@10 to borderless purple hempcrete (chisel micro verified)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:hempcrete",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -7,
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "floor skirt corner micro at skirt/field junction (chisel obsidian chunks)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 7,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 4,
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "floor skirt corner micro at skirt/field junction (chisel obsidian chunks)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 2,
+   "reg": "chisel:obsidian",
+   "meta": 6,
+   "role": "floor skirt corner micro at skirt/field junction (chisel obsidian chunks)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 1,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 3,
+      "reg": "chisel:obsidian",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -2,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -2,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -2,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -4,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 1,
+   "z": -3,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -4,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 2,
+   "z": -3,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -4,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -6,
+   "y": 3,
+   "z": -3,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 1,
+   "z": -3,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "floor tome stack (lower slab); floor tome stack (upper tome)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 2,
+   "z": -5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -5,
+   "y": 3,
+   "z": -5,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -6,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -5,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "catalogue table leg; catalogue table top (1-block-high, human scale)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "catalogue table leg; catalogue table top (1-block-high, human scale)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -6,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -5,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "catalogue book stack on table (lower tome); catalogue book stack on table (upper tome corner); scroll tube rod on catalogue table",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "corner",
+      "size": 2,
+      "idx": 7,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 1,
+      "idx": 8,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 4
+     }
+    ]
+   }
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -6,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 10,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "floor tome stack (lower slab); floor tome stack (upper tome)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 6,
+      "idx": 0,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -4,
+   "reg": "Thaumcraft:blockWoodenDevice",
+   "meta": 6,
+   "role": "reading stool leg; reading stool top",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 1,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 0,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 4,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "corner",
+      "size": 4,
+      "idx": 6,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "lectern open tome spread +x/+z corner; lectern open tome spread +x/-z corner; lectern top plate",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 7,
+      "reg": "chisel:hempcrete",
+      "meta": 10
+     },
+     {
+      "kind": "corner",
+      "size": 3,
+      "idx": 5,
+      "reg": "chisel:hempcrete",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -7,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -7,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -7,
+   "reg": "chisel:obsidian",
+   "meta": 7,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 10,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 4,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -8,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -8,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:obsidian",
+      "meta": 7
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -8,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 4,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 2,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 10,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "slit window louver upright (replaces sealed shutter plate) - glass centre stays open",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 8,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "slit window louver upright (replaces sealed shutter plate) - glass centre stays open",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": -7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": -7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": -7,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 2,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 6,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 6,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 6,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face); pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     },
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 3,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 5,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 5,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 5,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 4,
+   "reg": "gregtech:gt.blockgranites",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "gregtech:gt.blockgranites",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 4,
+   "reg": "Thaumcraft:blockCosmeticSolid",
+   "meta": 1,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "Thaumcraft:blockCosmeticSolid",
+      "meta": 1
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 3,
+   "reg": "thaumicbases:voidBlock",
+   "meta": 0,
+   "role": "pilaster strip: void-metal face between shelf bays",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 3,
+      "idx": 5,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     }
+    ]
+   }
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 4,
+   "reg": "chisel:hardened_clay_black",
+   "meta": 10,
+   "role": "FMB shelf frame: void-metal upright strip; FMB shelf front: greatwood top board strip under cornice; FMB shelf front: recessed muted spine cover (dark cycle, replaces rainbow face)",
+   "part": {
+    "type": "parts",
+    "parts": [
+     {
+      "kind": "face",
+      "size": 2,
+      "idx": 5,
+      "reg": "chisel:hardened_clay_black",
+      "meta": 10
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 1,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 0,
+      "reg": "thaumicbases:voidBlock",
+      "meta": 0
+     },
+     {
+      "kind": "edge",
+      "size": 2,
+      "idx": 3,
+      "reg": "Thaumcraft:blockWoodenDevice",
+      "meta": 6
+     }
+    ]
+   }
+  }
+ ]
+}
