@@ -1,1 +1,10 @@
 __pycache__/
+# Local nested checkout (separate git repository)
+/Schematica-Plus/
+# Gradle/build outputs (regenerate with gradlew)
+ScreenshotJob/build/
+ScreenshotJob/.gradle/
+ScreenshotJob/run/
+Schematica-GTNH/coremod/out/
+# Compiled artifacts
+*.class

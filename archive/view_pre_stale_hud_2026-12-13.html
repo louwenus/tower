@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magic Tree Tower — Schematic Generator</title>
+<meta name="claude:search" content="An interactive Minecraft 1.7.10 schematic generator for a round magic-tree tower with steampunk pipes, standing on a desert mesa. Adjust sliders for size, floors, stairs, roots and canopy, preview it in 3D or layer by layer, edit the block palette, and export a .schematic file for Schematica. Similar to a voxel builder or MCEdit filter.">
+<style>
+/* plan: dark workshop UI, brass accent, three columns (params | 3D | tabs) */
+:root{--bg:#16130f;--panel:#201b15;--line:#3a3127;--text:#eadfcc;--mute:#a8987f;--brass:#d6a64b;--brass2:#8a6a2c;--ok:#7fb069;--bad:#e0705a}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:13px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+button,select,input{font:inherit;color:var(--text);background:#2a231b;border:1px solid var(--line);border-radius:6px;padding:4px 8px}
+button{cursor:pointer}button:hover{border-color:var(--brass)}button.primary{background:var(--brass);color:#1b140a;border-color:var(--brass);font-weight:600}
+h3{margin:12px 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--brass)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#top{display:flex;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+#top h1{font-size:15px;margin:0 12px 0 0;color:var(--brass)}#top .sp{flex:1}#status{color:var(--mute)}
+#app{display:grid;grid-template-columns:270px 1fr 420px;height:calc(100% - 46px)}
+#params{overflow:auto;padding:4px 12px 20px;border-right:1px solid var(--line);background:var(--panel)}
+.prm{display:grid;grid-template-columns:1fr 64px;gap:2px 6px;align-items:center;margin:4px 0}
+.prm label{color:var(--mute);font-size:12px}.prm input[type=range]{grid-column:1/3;width:100%;padding:0;accent-color:var(--brass)}
+.prm input[type=number]{width:64px;padding:2px 4px}
+details.pgroup{border-bottom:1px solid var(--line);margin:2px 0 6px}
+details.pgroup>summary{cursor:pointer;color:var(--brass);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 0;list-style:none;user-select:none}
+details.pgroup>summary::-webkit-details-marker{display:none}
+details.pgroup>summary:before{content:'▸';display:inline-block;width:14px}
+details.pgroup[open]>summary:before{content:'▾'}
+#app.hideParams{grid-template-columns:0 1fr 420px}
+#app.hideParams #params{display:block;width:0;min-width:0;padding:0;border:0;overflow:hidden;visibility:hidden}
+#app.hideSide{grid-template-columns:270px 1fr 0}
+#app.hideSide #side{display:flex;width:0;min-width:0;padding:0;border:0;overflow:hidden;visibility:hidden}
+#app.hideParams.hideSide{grid-template-columns:0 1fr 0}
+#palBody tr.sel td{background:#3a2c1a}
+#palBody tr.sel td:first-child{box-shadow:inset 3px 0 0 var(--brass)}
+#dbgInfo{position:absolute;right:10px;top:10px;z-index:6;display:none;max-width:46%;max-height:70%;overflow:auto;margin:0;background:#16130fee;border:1px solid var(--line);border-radius:8px;padding:8px;color:#e8dcc4;font:11px/1.35 ui-monospace,monospace;white-space:pre-wrap}
+#view{position:relative;min-width:0;min-height:0;overflow:hidden}#app>*{min-height:0}#c3d{width:100%;height:100%;display:block}
+#vbar{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;background:#16130fcc;padding:6px;border-radius:8px}
+#vbar label{display:flex;gap:4px;align-items:center}#vinfo{position:absolute;left:10px;bottom:10px;color:var(--mute);background:#16130fcc;padding:6px 8px;border-radius:8px;max-width:70%}
+#clickHud{position:absolute;left:10px;bottom:52px;z-index:7;pointer-events:none;background:rgba(5,10,16,0.82);color:#bfeaff;border:1px solid #2a6a80;border-radius:8px;padding:6px 8px;font:11px/1.35 ui-monospace,monospace;white-space:pre-wrap;max-width:72%}
+#side{display:flex;flex-direction:column;border-left:1px solid var(--line);background:var(--panel);min-width:0}
+#tabs{display:flex;border-bottom:1px solid var(--line)}#tabs button{border:0;border-radius:0;background:none;padding:8px 12px;color:var(--mute)}
+#tabs button.on{color:var(--brass);box-shadow:inset 0 -2px var(--brass)}
+.tab{display:none;overflow:auto;padding:8px 12px 24px;flex:1}.tab.on{display:block}
+table{border-collapse:collapse;width:100%}td,th{padding:3px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{color:var(--mute);font-weight:500;font-size:12px}
+.pal td input[type=text]{width:100%;min-width:0;font-family:ui-monospace,monospace;font-size:11px;padding:2px 4px}
+.pal td input[type=number]{width:44px;padding:2px 4px}.pal input[type=color]{width:28px;height:24px;padding:0;border:0;background:none}
+.texsw{width:22px;height:22px;image-rendering:pixelated;border:1px solid var(--line);border-radius:3px;vertical-align:middle;margin-right:3px}
+.blocklist{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:6px;margin:6px 0;background:#191510}
+.bitem{display:flex;gap:6px;align-items:center;padding:3px 6px;cursor:pointer;border-bottom:1px solid #2a231b;font-size:12px}
+.bitem:hover{background:#2a231b}.bsw{width:16px;height:16px;flex:0 0 16px;image-rendering:pixelated;border:1px solid var(--line);border-radius:2px}
+.bsw.invis{background:repeating-conic-gradient(#555 0 25%,#2a2a2a 0 50%) 0 0/6px 6px!important}
+.bcat{color:var(--brass);font-size:11px;margin:7px 6px 2px;text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;background:#191510;padding:2px 0}
+.bname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.breg{color:var(--mute);font-family:ui-monospace,monospace;font-size:10px;margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:55%}
+.pickbtn{padding:0 5px;line-height:18px;margin-left:4px}
+.pal .lab{font-size:12px}.pal .note{font-size:11px;color:var(--brass)}.num{color:var(--mute);font-size:11px}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.mute{color:var(--mute)}.warn{color:var(--bad)}
+#layerCv{width:100%;image-rendering:pixelated;border:1px solid var(--line);border-radius:6px;background:#0e0c09}
+#hover{min-height:20px;font-family:ui-monospace,monospace;font-size:12px}
+.guide p,.guide li{color:var(--text)}.guide code{background:#2a231b;padding:0 4px;border-radius:4px;font-size:12px}
+.guide ol,.guide ul{padding-left:18px}
+@media (max-width:1000px){#app{grid-template-columns:1fr;height:auto}#app.hideParams,#app.hideSide,#app.hideParams.hideSide{grid-template-columns:1fr}#app.hideParams #params,#app.hideSide #side{display:none}#view{height:60vh}#params,#side{border:0}}
+</style>
+<div id="top">
+  <h1>⚙ Magic Tree Tower</h1>
+  <select id="preset" title="Block palette preset"><option value="themed" selected>Palette: GTNH themed (extracted)</option><option value="vanilla">Palette: vanilla-safe</option></select>
+  <button id="btnReset">Reset parameters</button>
+  <label class="mute"><input type="checkbox" id="optSliders" checked> Sliders</label>
+  <label class="mute"><input type="checkbox" id="optBlocks" checked> Blocks</label>
+  <button id="btnFoldAll" title="Fold / unfold parameter groups">Fold groups</button>
+  <span class="sp"></span><span id="status">Generating…</span>
+  <button class="primary" id="btnExport">Export .schematic</button>
+</div>
+<div id="app">
+  <div id="params"></div>
+  <div id="view">
+    <canvas id="c3d"></canvas>
+    <div id="vbar">
+      <label><input type="checkbox" id="optCut"> Cut-away</label>
+      <label><input type="checkbox" id="optMesa"> Hide mesa</label>
+      <label><input type="checkbox" id="optLeaves"> Hide leaves</label>
+      <label><input type="checkbox" id="optDebugStairs"> Debug stairs</label>
+      <button id="btnDebugInfo" title="Show a summary of res.info.debug">Debug info</button>
+      <label>Show up to y <input type="range" id="optY" min="0" max="120" value="120" style="width:110px"> <span id="optYv"></span></label>
+    </div>
+    <pre id="dbgInfo"></pre>
+    <div id="clickHud">click a block → coords/slot/mask readout</div>
+    <div id="vinfo"></div>
+  </div>
+  <div id="side">
+    <div id="tabs"><button data-t="tPal" class="on">Palette</button><button data-t="tLayer">Layers</button><button data-t="tBom">Materials</button><button data-t="tGuide">Guide</button></div>
+    <div class="tab on" id="tPal">
+      <div class="row">
+        <label class="mute">Import palette sample (.schematic) <input type="file" id="fSample" accept=".schematic,.nbt"></label>
+      </div>
+      <div class="row">
+        <label class="mute">Import colors.json <input type="file" id="fColors" accept=".json"></label>
+      </div>
+      <div class="row"><button id="btnPalSave">Save palette .json</button><label class="mute">Load palette .json <input type="file" id="fPal" accept=".json"></label></div>
+      <div id="sampleMsg" class="mute"></div>
+      <details class="pgroup" id="blockLib" open>
+        <summary>Block library — search &amp; groups</summary>
+        <div class="row">
+          <input id="blockSearch" placeholder="Search blocks: bronze casing, silverwood, log, glass…" style="flex:1;min-width:180px">
+          <select id="blockCat" title="Block group">
+            <option value="">All groups</option>
+            <option value="Natural / wood">Natural / wood</option>
+            <option value="Stone / terrain">Stone / terrain</option>
+            <option value="Metal / tech">Metal / tech</option>
+            <option value="Magic">Magic</option>
+            <option value="Glass / light">Glass / light</option>
+            <option value="Other">Other</option>
+            <option value="__color">By colour</option>
+          </select>
+        </div>
+        <div id="blockTarget" class="mute">Click the ⌕ button on a slot row to choose its block.</div>
+        <div id="blockList" class="blocklist"></div>
+      </details>
+      <table class="pal"><thead><tr><th>#</th><th></th><th>Slot / registry name</th><th>meta</th></tr></thead><tbody id="palBody"></tbody></table>
+    </div>
+    <div class="tab" id="tLayer">
+      <div class="row"><button id="lyDown">▼</button><input type="range" id="lyY" min="0" max="120" value="20" style="flex:1"><button id="lyUp">▲</button><span id="lyYv" style="min-width:60px"></span></div>
+      <canvas id="layerCv" width="600" height="600"></canvas>
+      <div id="hover" class="mute">Hover a cell to see its block.</div>
+      <p class="mute">Coordinates are schematic coordinates (0,0,0 = the corner Schematica places at your chosen origin). The lighter overlay is the layer below.</p>
+    </div>
+    <div class="tab" id="tBom">
+      <div class="row"><button id="btnBomCopy">Copy as CSV</button><span id="bomTot" class="mute"></span></div>
+      <table><thead><tr><th>Item</th><th>meta</th><th>count</th><th>stacks</th></tr></thead><tbody id="bomBody"></tbody></table>
+    </div>
+    <div class="tab guide" id="tGuide">
+      <h3>What the generator builds</h3>
+      <ul>
+        <li><b>Microblock export</b>: stair corner fillers are written as real Forge Multipart <code>mcr_cnr</code> parts (size 4, 0.5³ corner cubes) of the stair full-block material inside a <code>savedMultipart</code> tile entity; the material list counts <code>ForgeMicroblock:microblock</code> items (damage 516, <code>mat=&lt;stair material&gt;</code>), not the old magenta marker. The separate magenta <code>cableMarker</code> risers still appear as <code>minecraft:stained_glass@2</code>. Future blueprints can give each corner its own material with <code>TowerGen.setMicroMaterials(res, x, y, z, [m0..m7])</code> (1-based palette slot, block name, or <code>{name, meta}</code>); the 3D view and export honour it, and there is no per-corner UI yet. Modded materials need a matching entry in <code>config/microblocks.cfg</code>.</li>
+        <li><b>Mesa</b>: banded terracotta, red-sand top, optional hollow core (filler slot). A tunnel at its foot leads to an <b>OpenBlocks elevator</b> at desert level that jumps straight to the ground floor.</li>
+        <li><b>Trunk</b>: round tower, triple wall: bark (outer) · <b>1-block cable cavity ring</b> · inner wall, with noisy bark bumps. Stair/balcony openings are walkable tunnels; their left/right sides are <b>closed cable-shaft access panels</b>, plus openable cable access doors in the inner wall. On balcony floors the nearest regular access door becomes a solid bronze blanking plate so the other one stays useful.</li>
+        <li><b>Entrance</b>: a monumental arcane-stone portal spanning the ground floor, flanked by two magic roots, with a bronze forecourt and a grand arch.</li>
+        <li><b>Floors</b>: surface · <b>2-block-tall walkable cable plenum</b> · ceiling. Trapdoor <b>hatches</b> have a supported ladder underneath, and a <b>ladder shaft</b> in the cavity opens into every plenum. One elevator pad per floor on the centre axis, with a short brass support column instead of a continuous open shaft.</li>
+        <li><b>Steampunk</b>: magenta <b>riser markers</b> run up the bark from the ground plenum to the roof (one straight + weaving ones) — place real GT pipes/cables there (they become the visible functional pipes), brass clamps, and chimney caps on top. A <b>waxed copper-trapdoor catwalk</b> is generated on balcony floors (the desert/ground floor is skipped; it is a closed top-half trapdoor laid as the walk surface, with no support beam). Normal balconies get an outer catwalk at the deck edge, cut clear of the stairs; the great balcony keeps its current inner-gap ring. The stairs use the normal slope (one block rise per cell, half-block steps) with a 1/8-quantized schedule and 1/8 microblock corner fillers at turns; the main treads merge to slabs / stairs / full blocks. An optional underground <b>cable duct</b> runs out from under the trunk into the mesa.</li>
+        <li><b>Roof</b>: open deck with solar-panel markers (daylight sensors) on a grid with walkways; optional warded-glass dome. No leaves are ever placed above the roof footprint.</li>
+        <li><b>Tree</b>: a rounder, sagging crown with per-branch <b>height / width / jitter</b> controls and hanging mana pods; magic ley-roots and bark-climbing anchor roots; magic leaves, veins, vines and glowing blocks.</li>
+        <li><b>Exterior stairs</b>: start <i>beside</i> the entrance (no ground-floor door), spiral up with a railing and a tunnel into each floor. Treads are smoothed per ring lane to <b>half-block steps</b>; the underside follows the tread with a configurable <b>stair float thickness</b> (1.5 default), and support branches may replace full blocks or underside pieces but never a walked-on stair/slab. Random-width metal <b>balconies</b> appear where the stairs leave room. One <b>grand balcony</b> pauses the climb and is anchored to the real <b>straight riser pipe</b> (configurable floor): the stairs arrive at one edge, the pipe passes through the deck, and the climb restarts at the far edge.</li>
+      </ul>
+      <h3>UI shortcuts</h3>
+      <ul>
+        <li>Top bar: <b>Sliders</b> / <b>Blocks</b> hide the left/right panels; <b>Fold groups</b> collapses or opens every parameter group. Each group header also folds individually.</li>
+        <li><b>Block library</b> (Palette tab): search by name/registry/texture, filter by group (natural/wood, stone, metal/tech, magic, glass/light) or <b>By colour</b>. Click a block to apply it to the slot you targeted with the <b>⌕</b> button.</li>
+        <li>The 3D and layer views use the real extracted PNG textures per block and per meta, including modded wood and chisel variants; missing textures fall back to the slot colour.</li>
+      </ul>
+      <h3>GTNH data (local instance)</h3>
+      <p class="mute">The <b>GTNH themed</b> preset is generated from the local instance at
+      <code>/home/mwa/.local/share/PrismLauncher/instances/GTNH.2.9.2/.minecraft</code>.
+      <code>extract_gtnh.py</code> scans the jars for 24k+ block texture colours and reads the
+      pack's registry list; <code>build_gtnh_palette.py</code> turns that into <code>gtnh_palette.js</code>.
+      Re-run both after a pack update. The live client dump from <code>gtnh_dumper/</code> supplies
+      real numeric ids, per-meta icons/tints and block shapes; <code>process_gtnh_dump.py</code>
+      builds <code>gtnh_ids.js</code>, <code>gtnh_meta.js</code>, <code>gtnh_blocks.js</code> and
+      <code>gtnh_textures.js</code>. The schematic uses the real id when it fits in 12 bits and
+      always writes registry names + metas into <code>SchematicaMapping</code>.</p>
+      <h3>Palette sample (creative test)</h3>
+      <ol>
+        <li>In a creative world, stand somewhere flat and place <b>one block per palette slot in a straight row along +X</b> (east), in the slot order shown by the <b>#</b> column. Leave a slot's spot <b>empty (air)</b> to keep the current block for it.</li>
+        <li>Place leaves by hand (that gives the no-decay meta). Stairs, trapdoors and vines can face any way: the generator sets their orientation. For <i>log</i> slots place the log upright.</li>
+        <li>Select exactly that row with Schematica-Plus and save it as a <code>.schematic</code>.</li>
+        <li>Load it here with <b>Import palette sample</b>. Names and metas are read from the file's <code>SchematicaMapping</code>, so modded blocks resolve to their registry names.</li>
+      </ol>
+      <p class="mute">A slot marked <b>log</b> gets axis bits added to its meta (bark-all-sides for roots and branches). If you put a non-log block (e.g. a GT casing) into a log slot, untick <b>log</b> on that row, or the meta will be wrong.</p>
+      <h3>Placing the schematic</h3>
+      <ul>
+        <li>Layer y=0 is the desert floor: the bottom of the mesa and the desert elevator. Put the schematic origin on the sand surface (or one block into it).</li>
+        <li>OpenBlocks elevators default to a 20-block range: keep mesa height ≤ 20 and floor spacing ≤ 20, and turn off XP drain in <code>OpenBlocks.cfg</code> if your pack has it on. Elevators connect only if they are the same colour.</li>
+        <li>GT cables and pipes are tile entities and cannot be in the schematic; the magenta markers show where to put them, then route them through the cavity ring and the floor plenums.</li>
+      </ul>
+      <h3>Exporting</h3>
+      <p class="mute">Inside Claude the file arrives as a .zip (the viewer only allows common file types); unzip it into <code>.minecraft/schematics/</code>. If you open this page as a local file, Export saves the <code>.schematic</code> directly.</p>
+    </div>
+  </div>
+</div>
+ 
+<script src="three.min.js"></script>
+<script>
+/* Magic-tree steampunk mesa tower — generator core (shared by the web tool and node build).
+   Minecraft 1.7.10 / GTNH. Output = classic MCEdit "Alpha" .schematic with SchematicaMapping. */
+(function (G) {
+'use strict';
+ 
+/* ---------- vanilla 1.7.10 numeric ids (used when the name is vanilla; mods get 3000+) ---------- */
+const VANILLA_IDS = {
+  'minecraft:air':0,'minecraft:stone':1,'minecraft:grass':2,'minecraft:dirt':3,'minecraft:cobblestone':4,
+  'minecraft:planks':5,'minecraft:sand':12,'minecraft:gravel':13,'minecraft:log':17,'minecraft:leaves':18,
+  'minecraft:glass':20,'minecraft:sandstone':24,'minecraft:wool':35,'minecraft:gold_block':41,
+  'minecraft:iron_block':42,'minecraft:double_stone_slab':43,'minecraft:stone_slab':44,'minecraft:brick_block':45,
+  'minecraft:bookshelf':47,'minecraft:mossy_cobblestone':48,'minecraft:obsidian':49,'minecraft:torch':50,
+  'minecraft:oak_stairs':53,'minecraft:diamond_block':57,'minecraft:fence':85,'minecraft:glowstone':89,
+  'minecraft:stained_glass':95,'minecraft:trapdoor':96,'minecraft:stonebrick':98,'minecraft:iron_bars':101,
+  'minecraft:ladder':65,
+  'minecraft:glass_pane':102,'minecraft:vine':106,'minecraft:brick_stairs':108,'minecraft:stone_brick_stairs':109,
+  'minecraft:nether_brick':112,'minecraft:nether_brick_fence':113,'minecraft:end_stone':121,
+  'minecraft:redstone_lamp':123,'minecraft:wooden_slab':126,'minecraft:sandstone_stairs':128,
+  'minecraft:emerald_block':133,'minecraft:spruce_stairs':134,'minecraft:birch_stairs':135,'minecraft:jungle_stairs':136,
+  'minecraft:cobblestone_wall':139,'minecraft:daylight_detector':151,'minecraft:redstone_block':152,
+  'minecraft:quartz_block':155,'minecraft:quartz_stairs':156,'minecraft:stained_hardened_clay':159,
+  'minecraft:stained_glass_pane':160,'minecraft:leaves2':161,'minecraft:log2':162,'minecraft:acacia_stairs':163,
+  'minecraft:dark_oak_stairs':164,'minecraft:hay_block':170,'minecraft:carpet':171,'minecraft:hardened_clay':172,
+  'minecraft:coal_block':173,'minecraft:packed_ice':174
+};
+const VANILLA_BY_ID = {}; for (const k in VANILLA_IDS) VANILLA_BY_ID[VANILLA_IDS[k]] = k;
+ 
+/* ---------- palette slots ----------
+   kind: 'log'  -> generator adds axis bits (0 vertical, 12 = bark on all sides) to (meta & 3)
+         'stairs','trapdoor','vine' -> generator sets the meta itself (orientation)
+         'block' -> meta used as is
+   trans: rendered/treated as see-through in the preview
+   v = vanilla-safe preset, t = GTNH themed preset (names marked verify = check with the palette sample) */
+const SLOTS = [
+ {key:'mesaA',   label:'Mesa band A', group:'Mesa', kind:'block', v:['minecraft:stained_hardened_clay',1,'#a15325','minecraft:hardened_clay_stained_orange']},
+ {key:'mesaB',   label:'Mesa band B', group:'Mesa', kind:'block', v:['minecraft:hardened_clay',0,'#965d43','minecraft:hardened_clay']},
+ {key:'mesaC',   label:'Mesa band C', group:'Mesa', kind:'block', v:['minecraft:stained_hardened_clay',4,'#ba8523','minecraft:hardened_clay_stained_yellow']},
+ {key:'mesaD',   label:'Mesa band D', group:'Mesa', kind:'block', v:['minecraft:stained_hardened_clay',0,'#d1b2a1','minecraft:hardened_clay_stained_white']},
+ {key:'mesaE',   label:'Mesa band E', group:'Mesa', kind:'block', v:['minecraft:stained_hardened_clay',14,'#8f3d2e','minecraft:hardened_clay_stained_red']},
+ {key:'mesaF',   label:'Mesa band F', group:'Mesa', kind:'block', v:['minecraft:stained_hardened_clay',12,'#4d3323','minecraft:hardened_clay_stained_brown']},
+ {key:'mesaTop', label:'Mesa top (red sand)', group:'Mesa', kind:'block', v:['minecraft:sand',1,'#a95821','minecraft:red_sand']},
+ {key:'mesaFill',label:'Mesa core filler (air = hollow)', group:'Mesa', kind:'block', v:['minecraft:cobblestone',0,'#7a7a7a','minecraft:cobblestone']},
+ {key:'path',    label:'Tunnel floor', group:'Mesa', kind:'block', v:['minecraft:sandstone',2,'#d8cb9b','minecraft:sandstone_top']},
+ 
+ {key:'bark',    label:'Trunk bark (log)', group:'Tree', kind:'log', v:['minecraft:log2',1,'#3e2e1a','minecraft:log_big_oak'],
+                 t:['TwilightForest:tile.TFLog',3,'#2b2118',null,'verify: Darkwood log']},
+ {key:'barkAccent',label:'Bark magic veins (log)', group:'Tree', kind:'log', v:['minecraft:log',2,'#d8d7d2','minecraft:log_birch'],
+                 t:['Thaumcraft:blockMagicalLog',1,'#d9dde2',null,'verify: Silverwood log']},
+ {key:'leaves',  label:'Canopy leaves', group:'Tree', kind:'block', trans:true, v:['minecraft:leaves2',5,'#3f6b22','minecraft:leaves_big_oak'],
+                 t:['TwilightForest:tile.TFLeaves',1,'#3d6b2a',null,'verify: Canopy leaves, no-decay meta']},
+ {key:'leavesAccent',label:'Accent leaves', group:'Tree', kind:'block', trans:true, v:['minecraft:leaves',6,'#7fa64a','minecraft:leaves_birch'],
+                 t:['Thaumcraft:blockMagicalLeaves',1,'#9fc0c8',null,'verify: Silverwood leaves']},
+ {key:'glow',    label:'Magic glow (lights)', group:'Tree', kind:'block', v:['minecraft:glowstone',0,'#f0cf78','minecraft:glowstone']},
+ {key:'vine',    label:'Vines', group:'Tree', kind:'vine', trans:true, v:['minecraft:vine',0,'#3a6e1a','minecraft:vine']},
+ 
+ {key:'floor',   label:'Floor surface', group:'Interior', kind:'block', v:['minecraft:planks',5,'#42301c','minecraft:planks_big_oak'],
+                 t:['Thaumcraft:blockWoodenDevice',6,'#5a3f2a',null,'verify: Greatwood planks']},
+ {key:'ceiling', label:'Ceiling', group:'Interior', kind:'block', v:['minecraft:planks',1,'#684e2e','minecraft:planks_spruce'],
+                 t:['Thaumcraft:blockWoodenDevice',7,'#c9c2b0',null,'verify: Silverwood planks']},
+ {key:'innerWall',label:'Inner wall', group:'Interior', kind:'block', v:['minecraft:planks',1,'#684e2e','minecraft:planks_spruce'],
+                 t:['Thaumcraft:blockWoodenDevice',6,'#5a3f2a',null,'verify: Greatwood planks']},
+ {key:'accessPanel',label:'Cable access panel (inner wall)', group:'Interior', kind:'block', trans:true, v:['minecraft:glass',0,'#c0dde0','minecraft:glass']},
+ {key:'window',  label:'Windows', group:'Interior', kind:'block', trans:true, v:['minecraft:stained_glass',1,'#d87f33','minecraft:glass_orange']},
+ {key:'hatch',   label:'Floor hatch (open ladder access)', group:'Interior', kind:'ladder', trans:true, v:['minecraft:ladder',2,'#8a6a3a','minecraft:ladder']},
+ {key:'elevator',label:'Elevator', group:'Interior', kind:'block', v:['OpenBlocks:elevator',0,'#e8e8e8',null,'OpenBlocks elevator, meta = colour']},
+ 
+ {key:'stairs',  label:'Exterior stairs', group:'Stairs', kind:'stairs', v:['minecraft:dark_oak_stairs',0,'#4a3520','minecraft:planks_big_oak']},
+ {key:'railing', label:'Stair railing', group:'Stairs', kind:'block', trans:true, v:['minecraft:fence',0,'#9c7f4e','minecraft:planks_oak'],
+                 t:['minecraft:iron_bars',0,'#8a8a8a','minecraft:iron_bars']},
+ 
+ {key:'brass',   label:'Steampunk brass (bands, clamps, caps)', group:'Steampunk', kind:'block', v:['minecraft:gold_block',0,'#e8c04a','minecraft:gold_block'],
+                 t:['gregtech:gt.blockcasings',10,'#b08a3a',null,'verify: Bronze Plated Bricks']},
+ {key:'decorPipe',label:'Steampunk decor pipe (chimney/casing)', group:'Steampunk', kind:'block', v:['minecraft:brick_block',0,'#96614f','minecraft:brick'],
+                 t:['gregtech:gt.blockcasings2',12,'#a9793c',null,'verify: Bronze Pipe Casing']},
+ {key:'cableMarker',label:'Functional riser marker (put GT pipe/cable here)', group:'Steampunk', kind:'block', trans:true, v:['minecraft:stained_glass',2,'#c04ce0','minecraft:glass_magenta']},
+ {key:'solar',   label:'Solar panel marker', group:'Roof', kind:'block', trans:true, v:['minecraft:daylight_detector',0,'#3d5f8f','minecraft:daylight_detector_top']},
+ {key:'dome',    label:'Glass dome', group:'Roof', kind:'block', trans:true, v:['minecraft:glass',0,'#c0dde0','minecraft:glass']}
+];
+const SLOT_INDEX = {}; SLOTS.forEach((s, i) => SLOT_INDEX[s.key] = i + 1);
+ 
+function presetPalette(which) {
+  const metaData = G.GTNH_META || {};
+  return SLOTS.map(s => {
+    const src = (which === 'themed' && s.t) ? s.t : s.v;
+    const m = metaData[src[0]];
+    return { key: s.key, name: src[0], meta: src[1], color: src[2], tex: src[3] || '', note: src[4] || '',
+             kind: s.kind, trans: !!s.trans,
+             icons: m ? m.icons : null, colors: m ? m.colors : null,
+             shape: m ? m.shape : null, id: m ? m.id : null };
+  });
+}
+ 
+const DEFAULT_PARAMS = {
+  seed: 2929,
+  mesaHeight: 18, mesaBaseRadius: 34, mesaTopRadius: 26, mesaRough: 0.10, mesaShell: 4,
+  towerRadius: 11, towerHeight: 84, floorSpacing: 9,
+  stairWidth: 2, stairStartDeg: 200, doorEvery: 1,
+  windowsPerFloor: 6, accessPanels: 8, riserCount: 3, floorBelts: 1,
+  rootCount: 7, rootLength: 11,
+  branchCount: 7, canopyRadius: 19, canopyThickness: 5,
+  accentAmount: 0.10, vineDensity: 0.06, glowAmount: 0.012,
+  roofStyle: 0, domeHeight: 6,          // 0 = open roof, 1 = glass dome
+  desertElevator: 1
+};
+const PARAM_SPEC = [ // key, label, min, max, step, group
+ ['seed','Random seed',1,99999,1,'General'],
+ ['mesaHeight','Mesa height',8,30,1,'Mesa'],['mesaBaseRadius','Mesa base radius',16,48,1,'Mesa'],
+ ['mesaTopRadius','Mesa top radius',14,44,1,'Mesa'],['mesaRough','Mesa cliff roughness',0,0.3,0.01,'Mesa'],
+ ['mesaShell','Mesa shell thickness (0 = solid)',0,10,1,'Mesa'],['desertElevator','Elevator from desert floor (0/1)',0,1,1,'Mesa'],
+ ['towerRadius','Trunk outer radius',6,16,1,'Tower'],['towerHeight','Tower height above mesa',40,140,1,'Tower'],
+ ['floorSpacing','Floor-to-floor spacing',5,12,1,'Tower'],['windowsPerFloor','Windows per floor',0,12,1,'Tower'],
+ ['accessPanels','Cable access panels per floor',0,16,1,'Tower'],
+ ['stairWidth','Stair width',1,3,1,'Stairs'],['stairStartDeg','Stair start angle (deg)',0,359,1,'Stairs'],
+ ['doorEvery','Stair door every N floors',1,4,1,'Stairs'],
+ ['riserCount','Functional exterior risers',0,6,1,'Steampunk'],['floorBelts','Catwalk on balcony floors (0/1)',0,1,1,'Steampunk'],
+ ['rootCount','Roots',0,12,1,'Tree'],['rootLength','Root length',4,20,1,'Tree'],
+ ['branchCount','Branches',0,14,1,'Tree'],['canopyRadius','Canopy radius',10,32,1,'Tree'],
+ ['canopyThickness','Canopy thickness',2,9,1,'Tree'],['accentAmount','Magic vein amount',0,0.4,0.01,'Tree'],
+ ['vineDensity','Vine density',0,0.3,0.01,'Tree'],['glowAmount','Glow in canopy',0,0.05,0.002,'Tree'],
+ ['roofStyle','Roof: 0 open, 1 glass dome',0,1,1,'Roof'],['domeHeight','Dome height',2,12,1,'Roof']
+];
+ 
+/* ---------- helpers ---------- */
+function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a);
+  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function hash3(x, y, z, s) { let h = (x * 374761393 + y * 668265263 + z * 2147483647 + s * 1274126177) | 0;
+  h = Math.imul(h ^ (h >>> 13), 1274126177); h ^= h >>> 16; return (h >>> 0) / 4294967296; }
+const TAU = Math.PI * 2;
+function ang(x, z) { let a = Math.atan2(z, x); return a < 0 ? a + TAU : a; }
+function angDist(a, b) { let d = Math.abs(((a - b) % TAU + TAU) % TAU); return Math.min(d, TAU - d); }
+function stairMeta(phi) { const tx = -Math.sin(phi), tz = Math.cos(phi);   // ascending direction (counter-clockwise seen from above with x=east,z=south)
+  if (Math.abs(tx) >= Math.abs(tz)) return tx > 0 ? 0 : 1; return tz > 0 ? 2 : 3; }
+ 
+/* ---------- resolve final (name, meta) for a cell ---------- */
+function resolve(slotIdx, m, pal) {
+  const p = pal[slotIdx - 1]; if (!p || !p.name || p.name === 'minecraft:air') return null;
+  let meta = p.meta | 0;
+  if (m !== 255) {
+    if (p.kind === 'log') meta = (p.meta & 3) | m;
+    else if (p.kind === 'slab') meta = (p.meta & 7) | (m & 8);
+    else if (p.kind === 'micro') meta = p.meta & 15;   // hover/layer marker only; buildSchematic writes FMP parts
+    else if (p.kind !== 'block') meta = m;
+  }
+  return [p.name, meta & 15];
+}
+ 
+/* ---------- NBT ---------- */
+function nbtWriter() {
+  let buf = new Uint8Array(1 << 20), n = 0;
+  const grow = k => { if (n + k <= buf.length) return; let nb = new Uint8Array(Math.max(buf.length * 2, n + k + 1024)); nb.set(buf); buf = nb; };
+  const u8 = v => { grow(1); buf[n++] = v & 255; };
+  const i16 = v => { grow(2); buf[n++] = (v >> 8) & 255; buf[n++] = v & 255; };
+  const i32 = v => { grow(4); buf[n++] = (v >>> 24) & 255; buf[n++] = (v >>> 16) & 255; buf[n++] = (v >>> 8) & 255; buf[n++] = v & 255; };
+  const str = s => { const b = new TextEncoder().encode(s); i16(b.length); grow(b.length); buf.set(b, n); n += b.length; };
+  return {
+    tag(type, name) { u8(type); str(name); },
+    short(name, v) { this.tag(2, name); i16(v); },
+    int(name, v) { this.tag(3, name); i32(v); },
+    string(name, v) { this.tag(8, name); str(v); },
+    bytes(name, arr) { this.tag(7, name); i32(arr.length); grow(arr.length); buf.set(arr, n); n += arr.length; },
+    byte(name, v) { this.tag(1, name); u8(v); },
+    beginCompound(name) { this.tag(10, name); },
+    beginList(name, type, count) { this.tag(9, name); u8(type); i32(count); },
+    beginListElement() {},
+    end() { u8(0); },
+    emptyList(name) { this.tag(9, name); u8(10); i32(0); },
+    result() { return buf.slice(0, n); }
+  };
+}
+ 
+/* ---------- Forge Multipart microblock export ----------
+   The stair generator's micro cells are 0.5^3 corner cubes (one bit per corner of the block).
+   FMP's corner microblock with size 4 is exactly that 0.5^3 cube, so each set bit becomes one
+   mcr_cnr part (size 4) in a savedMultipart tile entity.
+
+   Per-corner materials are optional and backward compatible. res.microMaterials is a
+   Map<cellIndex, Array(8)>; each entry is null (default = stairFull), a 1-based palette slot,
+   a block name string, or {name, meta}. Future blueprints can call setMicroMaterials(res, ...)
+   after generate(); the stair generator itself keeps emitting the default stair material. */
+function microCellIndex(res, x, y, z) { return (y * res.L + z) * res.W + x; }
+function microInBounds(res, x, y, z) {
+  return !!res && x >= 0 && y >= 0 && z >= 0 && x < res.W && y < res.H && z < res.L;
+}
+function microMaterialSpec(spec, pal) {
+  if (spec == null) spec = SLOT_INDEX.stairFull;
+  if (typeof spec === 'number') {
+    const p = pal[spec - 1];
+    if (p && p.kind !== 'micro' && p.name && p.name !== 'minecraft:air') return { name: p.name, meta: p.meta | 0 };
+    const q = pal[SLOT_INDEX.stairFull - 1];
+    if (q && q.kind !== 'micro' && q.name && q.name !== 'minecraft:air') return { name: q.name, meta: q.meta | 0 };
+    return { name: 'minecraft:stone', meta: 0 };
+  }
+  if (typeof spec === 'string') return { name: spec, meta: 0 };
+  if (typeof spec === 'object' && spec.name) return { name: spec.name, meta: spec.meta | 0 };
+  return { name: 'minecraft:stone', meta: 0 };
+}
+/* FMP material key for a block. Most mods register under their registry name, but
+   Thaumcraft registers its blocks under their unlocalised tile.* names
+   (verified in-game: thaumium slab item mat="tile.blockCosmeticSolid_4"), so a
+   registry-name key renders as the pink/black missing-material checker. */
+function fmpMaterialKey(name, meta) {
+  let base = name;
+  if (base.indexOf('Thaumcraft:') === 0) base = 'tile.' + base.slice('Thaumcraft:'.length);
+  return base + (meta > 0 ? '_' + meta : '');
+}
+function microMaterialKeyOf(spec, pal) {
+  const s = microMaterialSpec(spec, pal);
+  return fmpMaterialKey(s.name, s.meta);
+}
+/* Palette-entry-like view for the 3D renderer. Returns the palette slot itself when possible,
+   otherwise resolves the block's icons/colors from GTNH_META (Ztones etc.). */
+function microMaterialView(spec, pal) {
+  const slotView = n => { const p = pal[n - 1]; return p && p.kind !== 'micro' && p.name && p.name !== 'minecraft:air' ? p : null; };
+  if (typeof spec === 'number') { const p = slotView(spec); if (p) return p; }
+  if (spec == null) { const q = slotView(SLOT_INDEX.stairFull); if (q) return q; }
+  const s = microMaterialSpec(spec, pal);
+  const fallback = slotView(SLOT_INDEX.stairFull);
+  if (fallback && fallback.name === s.name && (fallback.meta | 0) === s.meta) return fallback;
+  const m = (G.GTNH_META || {})[s.name];
+  return { key: 'microMaterial', name: s.name, meta: s.meta, kind: 'block', trans: false,
+    color: (m && m.colors && m.colors[s.meta & 15]) || '#ffffff',
+    tex: '', icons: m ? m.icons : null, colors: m ? m.colors : null, shape: m ? m.shape : null, id: m ? m.id : null };
+}
+function microMaterialAt(res, x, y, z, corner) {
+  if (!microInBounds(res, x, y, z)) return null;
+  const map = res.microMaterials;
+  if (!map) return null;
+  const a = map.get(microCellIndex(res, x, y, z));
+  return a ? a[corner & 7] : null;
+}
+function setMicroMaterial(res, x, y, z, corner, material) {
+  if (!microInBounds(res, x, y, z)) {
+    throw new Error('setMicroMaterial: voxel index out of range (use 0-based res.vox indices)');
+  }
+  if (!res.microMaterials) res.microMaterials = new Map();
+  const i = microCellIndex(res, x, y, z);
+  let a = res.microMaterials.get(i);
+  if (!a) { a = new Array(8).fill(null); res.microMaterials.set(i, a); }
+  a[corner & 7] = material == null ? null : material;
+}
+function setMicroMaterials(res, x, y, z, materials) {
+  if (!materials) return;
+  for (let c = 0; c < 8; c++) setMicroMaterial(res, x, y, z, c, materials[c]);
+}
+/* Default (stair-full) material key, kept for callers that want the current default. */
+function microMaterialKey(pal) { return microMaterialKeyOf(null, pal); }
+/* Our mask bit 0=+x, 1=+y, 2=+z. FMP stores a corner as +x<<2 | +y<<0 | +z<<1. */
+function microCornerIndex(bit) {
+  return ((bit & 1) ? 4 : 0) | ((bit & 2) ? 1 : 0) | ((bit & 4) ? 2 : 0);
+}
+function buildSchematic(res, pal) {
+  const { W, H, L, vox, met } = res, total = W * H * L;
+  const ids = { 'minecraft:air': 0 };
+  const gtnhIds = G.GTNH_IDS || {};
+  const usedIds = new Set(Object.values(VANILLA_IDS).concat(Object.values(gtnhIds)));
+  let nextId = 1;
+  const allocId = () => { while (nextId < 4096 && usedIds.has(nextId)) nextId++; const id = nextId++; usedIds.add(id); return id; };
+  const idOf = name => { if (ids[name] != null) return ids[name];
+    const gid = gtnhIds[name];
+    // Classic .schematic only stores 12-bit ids. Use the real GTNH id when it fits;
+    // otherwise allocate a free placeholder and let SchematicaMapping resolve the name.
+    ids[name] = VANILLA_IDS[name] != null ? VANILLA_IDS[name]
+      : (gid != null && gid >= 0 && gid <= 4095 ? gid : allocId()); return ids[name]; };
+  const blocks = new Uint8Array(total), data = new Uint8Array(total), add = new Uint8Array(Math.ceil(total / 2));
+  let hasAdd = false; const bom = {};
+  const microSlot = SLOT_INDEX.micro;
+  const microTiles = [];
+  for (let i = 0; i < total; i++) {
+    if (!vox[i]) continue;
+    if (microSlot && vox[i] === microSlot) {
+      const mask = met[i] & 255;
+      if (!mask) continue; // no corner bits: leave the cell empty
+      const x = i % W, z = Math.floor(i / W) % L, y = Math.floor(i / (W * L));
+      if (mask === 0xFF && SLOT_INDEX.stairFull) {
+        // All eight corners: collapse to a full block only if every corner uses the same material.
+        let first = null, same = true;
+        for (let b = 0; b < 8; b++) {
+          const key = microMaterialKeyOf(microMaterialAt(res, x, y, z, b), pal);
+          if (b === 0) first = key; else if (key !== first) { same = false; break; }
+        }
+        if (same) {
+          const spec = microMaterialSpec(microMaterialAt(res, x, y, z, 0), pal);
+          const fullId = idOf(spec.name); blocks[i] = fullId & 255; data[i] = spec.meta & 15;
+          const fullHi = (fullId >> 8) & 15; if (fullHi) { hasAdd = true; add[i >> 1] |= (i & 1) ? fullHi : (fullHi << 4); }
+          const fullKey = spec.name + '@' + (spec.meta & 15); bom[fullKey] = (bom[fullKey] || 0) + 1;
+          continue;
+        }
+      }
+      const id = idOf('ForgeMultipart:block');
+      blocks[i] = id & 255; data[i] = 0;
+      const hi = (id >> 8) & 15; if (hi) { hasAdd = true; add[i >> 1] |= (i & 1) ? hi : (hi << 4); }
+      const parts = [];
+      for (let b = 0; b < 8; b++) if (mask & (1 << b)) {
+        const matKey = microMaterialKeyOf(microMaterialAt(res, x, y, z, b), pal);
+        // One size-4 corner item per 0.5^3 cube: ItemMicroPart damage = class 2 << 8 | size 4.
+        parts.push({ shape: (4 << 4) | microCornerIndex(b), mat: matKey });
+        const key = 'ForgeMicroblock:microblock@516#' + matKey;
+        bom[key] = (bom[key] || 0) + 1;
+      }
+      microTiles.push({ x, y, z, parts });
+      continue;
+    }
+    const r = resolve(vox[i], met[i], pal); if (!r) continue;
+    const id = idOf(r[0]); blocks[i] = id & 255; data[i] = r[1];
+    const hi = (id >> 8) & 15; if (hi) { hasAdd = true; add[i >> 1] |= (i & 1) ? hi : (hi << 4); }
+    const k = r[0] + '@' + r[1]; bom[k] = (bom[k] || 0) + 1;
+  }
+  const w = nbtWriter();
+  w.beginCompound('Schematic');
+  w.short('Width', W); w.short('Height', H); w.short('Length', L); w.string('Materials', 'Alpha');
+  w.bytes('Blocks', blocks); w.bytes('Data', data); if (hasAdd) w.bytes('AddBlocks', add);
+  w.emptyList('Entities');
+  w.beginList('TileEntities', 10, microTiles.length);
+  for (const t of microTiles) {
+    w.beginListElement();
+    w.string('id', 'savedMultipart');
+    w.int('x', t.x); w.int('y', t.y); w.int('z', t.z);
+    w.beginList('parts', 10, t.parts.length);
+    for (const p of t.parts) {
+      w.beginListElement();
+      w.string('id', 'mcr_cnr');
+      w.byte('shape', p.shape);
+      w.string('material', p.mat);
+      w.end();
+    }
+    w.end();
+  }
+  w.beginCompound('SchematicaMapping'); for (const k in ids) w.short(k, ids[k]); w.end();
+  w.end();
+  return { nbt: w.result(), bom, ids };
+}
+ 
+function parseNBT(bytes) {
+  let p = 0; const dv = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength), td = new TextDecoder();
+  const str = () => { const l = dv.getUint16(p); p += 2; const s = td.decode(bytes.subarray(p, p + l)); p += l; return s; };
+  function payload(t) {
+    switch (t) {
+      case 1: return dv.getInt8(p++); case 2: { const v = dv.getInt16(p); p += 2; return v; }
+      case 3: { const v = dv.getInt32(p); p += 4; return v; } case 4: { const v = dv.getBigInt64(p); p += 8; return v; }
+      case 5: { const v = dv.getFloat32(p); p += 4; return v; } case 6: { const v = dv.getFloat64(p); p += 8; return v; }
+      case 7: { const l = dv.getInt32(p); p += 4; const v = bytes.slice(p, p + l); p += l; return v; }
+      case 8: return str();
+      case 9: { const et = bytes[p++]; const l = dv.getInt32(p); p += 4; const a = []; for (let i = 0; i < l; i++) a.push(payload(et)); return a; }
+      case 10: { const o = {}; for (;;) { const tt = bytes[p++]; if (tt === 0) break; const nm = str(); o[nm] = payload(tt); } return o; }
+      case 11: { const l = dv.getInt32(p); p += 4; const a = []; for (let i = 0; i < l; i++) { a.push(dv.getInt32(p)); p += 4; } return a; }
+      case 12: { const l = dv.getInt32(p); p += 4; const a = []; for (let i = 0; i < l; i++) { a.push(dv.getBigInt64(p)); p += 8; } return a; }
+      default: throw new Error('Unknown NBT tag ' + t);
+    }
+  }
+  const t = bytes[p++]; str(); return payload(t);
+}
+ 
+/* read a palette sample: a 1-block-high row of blocks along +X (air = keep default) */
+function readPaletteSample(root) {
+  const W = root.Width, H = root.Height, L = root.Length, B = root.Blocks, D = root.Data;
+  const add = root.AddBlocks || null, map = root.SchematicaMapping || null, byId = {};
+  if (map) for (const k in map) byId[map[k]] = k;
+  const nameOf = id => byId[id] || VANILLA_BY_ID[id] || ('#' + id);
+  const row = [], found = {};
+  for (let x = 0; x < W; x++) { let hit = null;
+    for (let y = 0; y < H && !hit; y++) for (let z = 0; z < L && !hit; z++) { const i = (y * L + z) * W + x;
+      let id = B[i] & 255; if (add) id |= ((i & 1) ? (add[i >> 1] & 15) : ((add[i >> 1] >> 4) & 15)) << 8;
+      if (id) hit = [nameOf(id), D[i] & 15]; }
+    row.push(hit); if (hit) found[hit[0] + '@' + hit[1]] = hit; }
+  return { row, found: Object.values(found), hasMapping: !!map };
+}
+ 
+/* uncompressed (stored) zip, used because the artifact viewer only allows common file extensions */
+function crc32(b) { let c, crc = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) { c = (crc ^ b[i]) & 255;
+  for (let k = 0; k < 8; k++) c = c & 1 ? (c >>> 1) ^ 0xEDB88320 : c >>> 1; crc = (crc >>> 8) ^ c; } return (crc ^ 0xFFFFFFFF) >>> 0; }
+function makeZip(files) { // [{name, data:Uint8Array}]
+  const parts = [], central = []; let off = 0;
+  for (const f of files) { const nm = new TextEncoder().encode(f.name), crc = crc32(f.data), sz = f.data.length;
+    const h = new DataView(new ArrayBuffer(30)); h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true);
+    h.setUint32(14, crc, true); h.setUint32(18, sz, true); h.setUint32(22, sz, true); h.setUint16(26, nm.length, true);
+    parts.push(new Uint8Array(h.buffer), nm, f.data);
+    const c = new DataView(new ArrayBuffer(46)); c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true);
+    c.setUint32(16, crc, true); c.setUint32(20, sz, true); c.setUint32(24, sz, true); c.setUint16(28, nm.length, true); c.setUint32(42, off, true);
+    central.push(new Uint8Array(c.buffer), nm); off += 30 + nm.length + sz; }
+  const cs = central.reduce((a, b) => a + b.length, 0), e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true);
+  e.setUint32(12, cs, true); e.setUint32(16, off, true);
+  const all = parts.concat(central, [new Uint8Array(e.buffer)]), out = new Uint8Array(all.reduce((a, b) => a + b.length, 0));
+  let p = 0; for (const a of all) { out.set(a, p); p += a.length; } return out; }
+ 
+G.TowerGen = { SLOTS, SLOT_INDEX, DEFAULT_PARAMS, PARAM_SPEC, presetPalette, resolve, buildSchematic,
+  parseNBT, readPaletteSample, makeZip, VANILLA_IDS,
+  microCellIndex, microInBounds, microMaterialSpec, microMaterialKeyOf, fmpMaterialKey, microMaterialView, microMaterialAt,
+  setMicroMaterial, setMicroMaterials };
+})(typeof window !== 'undefined' ? window : globalThis);
+ 
+</script>
+<!-- generator v2: adds its own palette slots + params and replaces TowerGen.generate -->
+<script src="stair_generator.js"></script>
+<script src="generate_v2.js"></script>
+<!-- static palette colours extracted from the local GTNH instance -->
+<script src="gtnh_palette.js"></script>
+<!-- searchable block library built from the GTNH registry dump -->
+<script src="gtnh_blocks.js"></script>
+<!-- real runtime numeric ids for Schematica export -->
+<script src="gtnh_ids.js"></script>
+<!-- per-meta icons, tints and shapes from the live GTNH client -->
+<script src="gtnh_meta.js"></script>
+<!-- palette textures embedded as data URLs so WebGL can upload them from file:// -->
+<script src="gtnh_textures.js"></script>
+<script>
+'use strict';
+const T = window.TowerGen;
+const $ = id => document.getElementById(id);
+const store = { get(k){ try { return JSON.parse(localStorage.getItem('mtt.'+k)); } catch(e){ return null; } },
+                set(k,v){ try { localStorage.setItem('mtt.'+k, JSON.stringify(v)); } catch(e){} } };
+ 
+let params = Object.assign({}, T.DEFAULT_PARAMS, store.get('params') || {});
+let palette = store.get('palette');
+if (!Array.isArray(palette)) palette = T.presetPalette('themed');
+else if (palette.length < T.SLOTS.length) {
+  const base = T.presetPalette('themed');
+  for (let i = palette.length; i < base.length; i++) palette.push(base[i]);
+} else if (palette.length > T.SLOTS.length) palette = T.presetPalette('themed');
+{
+  // Migrate palettes saved by older versions: they have no per-meta icons/shape
+  // fields and may still point at the old TwilightForest/OpenBlocks blocks.
+  const md = window.GTNH_META || {}, themed = store.get('ui.preset') !== 'vanilla';
+  palette.forEach((p, i) => {
+    const key = T.SLOTS[i].key;
+    if (key === 'hatch') {
+      const want = themed ? 'OpenBlocks:ladder' : 'minecraft:ladder';
+      if (p.name !== want) {
+        p.name = want; p.meta = 2; p.tex = ''; p.icons = null; p.colors = null; p.shape = null; p.id = null;
+      }
+      p.kind = 'ladder';
+    }
+    if (key === 'ladder') {
+      if (p.name !== 'minecraft:ladder') {
+        p.name = 'minecraft:ladder'; p.meta = 2; p.tex = ''; p.icons = null; p.colors = null; p.shape = null; p.id = null;
+      }
+      p.kind = 'ladder';
+    }
+    if ((key === 'doorPanel' || key === 'accessDoor') && p.name === 'TwilightForest:TFTrapDoorDarkwood') {
+      p.name = 'minecraft:trapdoor'; p.meta = 0;
+      p.tex = ''; p.icons = null; p.colors = null; p.shape = null; p.id = null;
+    }
+    const m = md[p.name];
+    if (m) {
+      if (!p.icons || !p.icons.length) p.icons = m.icons;
+      if (!p.colors || !p.colors.length) p.colors = m.colors;
+      if (!p.shape) p.shape = m.shape;
+      if (p.id == null) p.id = m.id;
+      if (!p.kind) p.kind = T.SLOTS[i].kind;
+      const im = p.kind === 'log' ? ((p.meta | 0) & 3) : ((p.meta | 0) & 15);
+      if (m.icons[im] && (!p.tex || !window.GTNH_TEXTURES || !(p.tex in window.GTNH_TEXTURES))) p.tex = m.icons[im];
+    }
+    p.trans = !!T.SLOTS[i].trans;
+  });
+  savePal();
+}
+syncStairPalette();
+const savedPreset = store.get('ui.preset');
+if (savedPreset === 'themed' || savedPreset === 'vanilla') $('preset').value = savedPreset;
+let colorMap = null, res = null, gen = 0;
+function updateDebugInfo() {
+  const el = $('dbgInfo'); if (!el) return;
+  if (!res || !res.info || !res.info.debug) { el.textContent = 'No debug data. Generate first.'; return; }
+  const d = res.info.debug;
+  el.textContent = JSON.stringify({
+    rawOuter: d.rawOuter ? d.rawOuter.length : 0,
+    smoothOuter: d.smoothOuter ? d.smoothOuter.length : 0,
+    inner: d.inner ? d.inner.length : 0,
+    micro: d.micro ? d.micro.length : 0,
+    badSteps: d.badSteps ? d.badSteps.length : 0,
+    firstBadStep: d.badSteps ? d.badSteps.slice(0, 5) : [],
+    firstMicro: d.micro ? d.micro.slice(0, 8) : [],
+    lastMicro: d.micro ? d.micro.slice(-8) : [],
+    how: 'window.getDebug() returns the full object; copy it from the console, or call copy(window.getDebug()).'
+  }, null, 2);
+}
+window.getDebug = () => res && res.info && res.info.debug;
+
+/* ---------- block textures ---------- */
+const texCache = new Map();
+let texRedrawT = null;
+function texUrl(key) { const i = key.indexOf(':'); return 'gtnh_data/textures/' + key.slice(0, i) + '/' + key.slice(i + 1) + '.png'; }
+function texSrc(key) {
+  const v = window.GTNH_TEXTURES && window.GTNH_TEXTURES[key];
+  if (typeof v === 'number') return (window.GTNH_TEXTURE_DATA || [])[v];
+  return v || texUrl(key);
+}
+function loadTex(key, trans) {
+  if (texCache.has(key)) return texCache.get(key);
+  const rec = { tex: null, loaded: false, failed: false, trans: !!trans, gray: false, embed: !!(window.GTNH_TEXTURES && key != null && (key in window.GTNH_TEXTURES)) };
+  texCache.set(key, rec);
+  // raw Image, not THREE.TextureLoader: the loader sets crossOrigin=anonymous,
+  // which blocks file:// subresources in Chromium
+  const img = new Image();
+  img.onload = () => {
+    const t = new THREE.Texture(img);
+    t.magFilter = THREE.NearestFilter; t.minFilter = THREE.NearestFilter; t.generateMipmaps = false;
+    t.wrapS = t.wrapT = THREE.RepeatWrapping; t.needsUpdate = true;
+    try {                                            // detect biome-tinted (grayscale) textures
+      const c = document.createElement('canvas'); c.width = img.width; c.height = img.height;
+      const cx = c.getContext('2d'); cx.drawImage(img, 0, 0);
+      const d = cx.getImageData(0, 0, img.width, img.height).data;
+      let sat = 0, n = 0;
+      for (let i = 0; i < d.length; i += 4) {
+        if (d[i + 3] < 32) continue;
+        const r = d[i] / 255, g = d[i + 1] / 255, b = d[i + 2] / 255;
+        const mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+        sat += mx ? (mx - mn) / mx : 0; n++;
+      }
+      rec.gray = n > 0 && sat / n < 0.12;
+    } catch (e) { rec.gray = false; }
+    rec.tex = t; rec.loaded = true;
+    clearTimeout(texRedrawT); texRedrawT = setTimeout(redraw, 60);
+  };
+  img.onerror = () => { rec.failed = true; };
+  img.src = texSrc(key);
+  return rec;
+}
+function preloadPaletteTextures() {
+  palette.forEach(p => {
+    if (p.tex) loadTex(p.tex, p.trans);
+    if (p.icons) for (const k of p.icons) if (k) loadTex(k, p.trans);
+  });
+}
+ 
+/* ---------- parameter panel ---------- */
+const foldState = store.get('ui.folds') || {};
+function buildParams() {
+  const box = $('params'); box.innerHTML = ''; let group = '', details = null;
+  T.PARAM_SPEC.forEach(([k, lab, mn, mx, st, g]) => {
+    if (g !== group) {
+      group = g; details = document.createElement('details'); details.className = 'pgroup';
+      details.open = foldState[g] !== false;
+      const sum = document.createElement('summary'); sum.textContent = g; details.appendChild(sum);
+      details.addEventListener('toggle', () => { foldState[g] = details.open; store.set('ui.folds', foldState); });
+      box.appendChild(details);
+    }
+    const d = document.createElement('div'); d.className = 'prm';
+    const l = document.createElement('label'); l.textContent = lab;
+    const n = document.createElement('input'); n.type = 'number'; n.min = mn; n.max = mx; n.step = st; n.value = params[k];
+    const r = document.createElement('input'); r.type = 'range'; r.min = mn; r.max = mx; r.step = st; r.value = params[k];
+    const upd = v => { v = Math.min(mx, Math.max(mn, +v)); if (isNaN(v)) return; params[k] = v; n.value = v; r.value = v; schedule(); };
+    n.onchange = () => upd(n.value); r.oninput = () => upd(r.value);
+    d.append(l, n, r); details.appendChild(d);
+  });
+}
+let tmr = null; function schedule() { clearTimeout(tmr); $('status').textContent = 'Generating…'; tmr = setTimeout(regen, 120); }
+ 
+/* ---------- palette panel ---------- */
+function buildPalette() {
+  const tb = $('palBody'); tb.innerHTML = '';
+  palette.forEach((p, i) => {
+    const s = T.SLOTS[i], tr = document.createElement('tr');
+    const c0 = document.createElement('td'); c0.className = 'num'; c0.textContent = i + 1;
+    const c1 = document.createElement('td'); const col = document.createElement('input'); col.type = 'color'; col.value = p.color;
+    col.oninput = () => { p.color = col.value; p.colors = null; savePal(); redraw(); };
+    const pIcon = (p.icons && p.icons[iconMetaOf(p)]) || p.tex;
+    if (pIcon) { const im = document.createElement('img'); im.className = 'texsw'; im.src = texSrc(pIcon); im.alt = ''; im.onerror = () => { im.style.display = 'none'; }; c1.appendChild(im); }
+    c1.appendChild(col);
+    const c2 = document.createElement('td');
+    const lab = document.createElement('div'); lab.className = 'lab'; lab.textContent = s.label + (p.kind !== 'block' ? '  ' : '');
+    if (s.kind === 'log' || p.kind === 'block' && s.kind === 'log') {
+      const cb = document.createElement('label'); cb.className = 'num'; const ch = document.createElement('input'); ch.type = 'checkbox';
+      ch.checked = p.kind === 'log'; ch.onchange = () => { p.kind = ch.checked ? 'log' : 'block'; savePal(); refreshExport(); };
+      cb.append(' ', ch, ' log'); lab.appendChild(cb); }
+    const nm = document.createElement('input'); nm.type = 'text'; nm.value = p.name; nm.spellcheck = false;
+    nm.onchange = () => { p.name = nm.value.trim(); p.icons = null; p.colors = null; p.shape = null; p.id = null; if (T.SLOTS[i].key === 'stairs') syncStairPalette(); savePal(); refreshExport(); redraw(); };
+    const pick = document.createElement('button'); pick.className = 'pickbtn'; pick.textContent = '⌕'; pick.title = 'Choose block from the library';
+    pick.onclick = () => selectSlot(i);
+    c2.append(lab, nm, pick);
+    if (p.note) { const no = document.createElement('div'); no.className = 'note'; no.textContent = p.note; c2.appendChild(no); }
+    const c3 = document.createElement('td'); const me = document.createElement('input'); me.type = 'number'; me.min = 0; me.max = 15; me.value = p.meta;
+    me.onchange = () => { p.meta = Math.max(0, Math.min(15, me.value | 0)); if (T.SLOTS[i].key === 'stairs') syncStairPalette(); savePal(); refreshExport(); buildPalette(); redraw(); }; c3.appendChild(me);
+    tr.append(c0, c1, c2, c3); tb.appendChild(tr);
+  });
+  preloadPaletteTextures();
+  markActiveSlot();
+}
+function savePal() { store.set('palette', palette); }
+
+/* ---------- stair material family sync ---------- */
+function deriveStairParts(name, meta) {
+  const wood = { oak: 0, spruce: 1, birch: 2, jungle: 3, acacia: 4, dark_oak: 5 };
+  const stone = {
+    stone: ['minecraft:stone', 'minecraft:stone_slab', 0],
+    sandstone: ['minecraft:sandstone', 'minecraft:stone_slab', 1],
+    cobblestone: ['minecraft:cobblestone', 'minecraft:stone_slab', 3],
+    brick: ['minecraft:brick_block', 'minecraft:stone_slab', 4],
+    stone_brick: ['minecraft:stonebrick', 'minecraft:stone_slab', 5],
+    nether_brick: ['minecraft:nether_brick', 'minecraft:stone_slab', 6],
+    quartz: ['minecraft:quartz_block', 'minecraft:stone_slab', 7]
+  };
+  if (name.startsWith('minecraft:') && name.endsWith('_stairs')) {
+    const base = name.slice(10, -7);
+    if (wood[base] != null) return { full: ['minecraft:planks', wood[base]], slab: ['minecraft:wooden_slab', wood[base]] };
+    if (stone[base]) return { full: [stone[base][0], 0], slab: [stone[base][1], stone[base][2]] };
+  }
+  // Best-effort modded pairing: look for a matching planks/full/slab block.
+  const base = name.replace(/_?stairs$/i, '').replace(/Stairs$/i, '');
+  if (!base || base === name) return null;
+  const md = window.GTNH_META || {};
+  const keys = Object.keys(md);
+  const slab = keys.find(k => k !== name && k.toLowerCase().startsWith(base.toLowerCase()) && /slab/i.test(k) && !/stairs/i.test(k));
+  const full = keys.find(k => k !== name && k.toLowerCase().startsWith(base.toLowerCase()) && /(planks|block|wood)/i.test(k) && !/stairs|slab/i.test(k));
+  if (!slab && !full) return null;
+  return { full: full ? [full, 0] : null, slab: slab ? [slab, 0] : null };
+}
+function syncStairPalette() {
+  const si = T.SLOT_INDEX.stairs; if (!si || !palette[si - 1]) return;
+  const parts = deriveStairParts(palette[si - 1].name, palette[si - 1].meta);
+  if (!parts) return;
+  const md = window.GTNH_META || {};
+  for (const [key, val] of [['stairFull', parts.full], ['stairSlab', parts.slab]]) {
+    if (!val) continue;
+    const idx = T.SLOT_INDEX[key]; if (!idx) continue;
+    const p = palette[idx - 1]; if (!p) continue;
+    p.name = val[0]; p.meta = val[1];
+    const m = md[p.name];
+    if (m) {
+      p.icons = m.icons; p.colors = m.colors; p.shape = m.shape; p.id = m.id;
+      const im = p.kind === 'log' ? ((p.meta | 0) & 3) : ((p.meta | 0) & 15);
+      p.tex = m.icons[im] || m.icons[0] || '';
+      p.color = m.colors[im] || p.color;
+    } else { p.icons = null; p.colors = null; p.shape = null; p.id = null; p.tex = ''; }
+  }
+  savePal();
+}
+
+/* ---------- searchable block library ---------- */
+let activeSlot = null, libTimer = null;
+function markActiveSlot() {
+  const tb = $('palBody'); if (!tb) return;
+  [...tb.children].forEach((tr, i) => tr.classList.toggle('sel', i === activeSlot));
+}
+function selectSlot(i, filter) {
+  activeSlot = i;
+  markActiveSlot();
+  const s = T.SLOTS[i];
+  $('blockTarget').textContent = `Target: slot ${i + 1} — ${s.label}`;
+  $('blockLib').open = true;
+  $('blockLib').scrollIntoView({ block: 'nearest' });
+  if (filter) {
+    $('blockCat').value = '';
+    $('blockSearch').value = filter;
+    renderBlockLibrary();
+  }
+}
+function colorGroup(hex) {
+  if (!hex) return 'Unknown';
+  const r = parseInt(hex.slice(1, 3), 16) / 255, g = parseInt(hex.slice(3, 5), 16) / 255, b = parseInt(hex.slice(5, 7), 16) / 255;
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+  if (d < 0.08) return l > 0.85 ? 'White' : l < 0.18 ? 'Black' : 'Grey';
+  let h; if (mx === r) h = (g - b) / d + (g < b ? 6 : 0); else if (mx === g) h = (b - r) / d + 2; else h = (r - g) / d + 4;
+  h *= 60;
+  if (h < 20 || h >= 340) return 'Red'; if (h < 50) return 'Orange'; if (h < 75) return 'Yellow';
+  if (h < 160) return 'Green'; if (h < 200) return 'Cyan'; if (h < 260) return 'Blue';
+  if (h < 300) return 'Purple'; return 'Pink';
+}
+function renderBlockLibrary() {
+  const list = $('blockList'); list.innerHTML = '';
+  const all = window.GTNH_BLOCKS || [];
+  if (!all.length) { list.textContent = 'gtnh_blocks.js did not load.'; return; }
+  const q = $('blockSearch').value.trim().toLowerCase(), cat = $('blockCat').value;
+  const words = q.split(/\s+/).filter(Boolean);
+  const stairsSlot = T.SLOT_INDEX.stairs ? activeSlot === T.SLOT_INDEX.stairs - 1 : false;
+  const items = all.filter(b => {
+    if (cat && cat !== '__color' && b[2] !== cat) return false;
+    if (stairsSlot && (!/stairs/i.test(b[0] + ' ' + (b[1] || '')) || !deriveStairParts(b[0], b[6]))) return false;
+    if (!words.length) return true;
+    const hay = (b[0] + ' ' + b[1] + ' ' + b[2] + ' ' + (b[3] || '') + ' ' + (b[6] || '') + ' ' + (b[7] || '')).toLowerCase();
+    return words.every(w => hay.includes(w));
+  });
+  if (!items.length) { list.textContent = 'No blocks match.'; return; }
+  const groups = new Map();
+  for (const b of items) { const g = cat === '__color' ? colorGroup(b[4]) : b[2]; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(b); }
+  const order = cat === '__color'
+    ? ['Red', 'Orange', 'Yellow', 'Green', 'Cyan', 'Blue', 'Purple', 'Pink', 'White', 'Grey', 'Black', 'Unknown']
+    : ['Natural / wood', 'Stone / terrain', 'Metal / tech', 'Magic', 'Glass / light', 'Other'];
+  const rank = g => { const i = order.indexOf(g); return i < 0 ? 99 : i; };
+  for (const g of [...groups.keys()].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b))) {
+    const h = document.createElement('div'); h.className = 'bcat'; h.textContent = g; list.appendChild(h);
+    for (const b of groups.get(g).slice(0, 800)) {
+      const d = document.createElement('div'); d.className = 'bitem'; d.title = b[0] + (b[1] ? ' — ' + b[1] : '') + (b[6] ? ' @' + b[6] : '');
+      const sw = document.createElement('span'); sw.className = 'bsw'; sw.style.background = b[4] || '#333';
+      if (b[7] === 'invisible') { sw.classList.add('invis'); d.title += ' (invisible)'; }
+      else if (b[3]) { const im = document.createElement('img'); im.className = 'bsw'; im.src = texSrc(b[3]); im.onerror = () => { im.style.display = 'none'; }; sw.appendChild(im); }
+      const nm = document.createElement('span'); nm.className = 'bname'; nm.textContent = b[1] || b[0];
+      const rg = document.createElement('span'); rg.className = 'breg'; rg.textContent = b[0] + (b[6] ? ' @' + b[6] : '');
+      d.append(sw, nm, rg);
+      d.onclick = () => {
+        if (activeSlot == null) { $('blockTarget').textContent = 'Choose a slot first (click its ⌕ button).'; return; }
+        const m = (window.GTNH_META || {})[b[0]];
+        const p = palette[activeSlot];
+        p.name = b[0]; p.meta = b[6] | 0; p.color = b[4] || '#888888'; p.tex = b[3] || (m && m.icons && m.icons[b[6]]) || '';
+        p.icons = m ? m.icons : null; p.colors = m ? m.colors : null;
+        p.shape = b[7] || (m ? m.shape : null); p.id = b[5]; p.note = b[1] || '';
+        if (T.SLOTS[activeSlot].key === 'stairs') syncStairPalette();
+        savePal(); buildPalette(); refreshExport(); redraw();
+        $('blockTarget').textContent = `Slot ${activeSlot + 1} → ${b[0]}` + (b[6] ? ' @' + b[6] : '');
+      };
+      list.appendChild(d);
+    }
+  }
+}
+$('blockSearch').oninput = () => { clearTimeout(libTimer); libTimer = setTimeout(renderBlockLibrary, 100); };
+$('blockCat').onchange = renderBlockLibrary;
+ 
+/* ---------- 3D view ---------- */
+const cv = $('c3d');
+const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true });
+renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xc9b48f);
+scene.fog = new THREE.Fog(0xc9b48f, 700, 1600);
+const camera = new THREE.PerspectiveCamera(45, 1, 0.5, 2000);
+scene.add(new THREE.HemisphereLight(0xfff4e0, 0x6b5638, 0.75));
+const sun = new THREE.DirectionalLight(0xffffff, 0.65); sun.position.set(0.6, 1, 0.35); scene.add(sun);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(1200, 1200), new THREE.MeshLambertMaterial({ color: 0xdcc591 }));
+ground.rotation.x = -Math.PI / 2; ground.position.y = -0.501; scene.add(ground);
+const SHAPES = {
+  cube: [1, 1, 1, 0], slab: [1, 0.5, 1, -0.25], slab_top: [1, 0.5, 1, 0.25],
+  thin: [0.25, 1, 0.25, 0], flat: [1, 0.2, 1, 0.4], vine: [0.9, 1, 0.9, 0],
+  pane: [0.12, 1, 1, 0], fence: [0.18, 1, 1, 0], fence_gate: [0.18, 1, 1, 0],
+  ladder: [0.08, 1, 1, 0], door: [0.08, 1, 1, 0], trapdoor: [1, 0.16, 1, 0.92], micro: [1, 1, 1, 0],
+  small: [0.5, 0.5, 0.5, -0.25], stairs: [1, 1, 1, 0], stairs_flip: [1, 1, 1, 0]
+};
+function mergeGeos(geos) {
+  const pos = [], norm = [], uv = [], idx = []; let off = 0;
+  for (const g of geos) {
+    const p = g.attributes.position.array, n = g.attributes.normal.array, u = g.attributes.uv.array, ix = g.index.array;
+    for (let i = 0; i < p.length; i++) pos.push(p[i]);
+    for (let i = 0; i < n.length; i++) norm.push(n[i]);
+    for (let i = 0; i < u.length; i++) uv.push(u[i]);
+    for (let i = 0; i < ix.length; i++) idx.push(ix[i] + off);
+    off += p.length / 3;
+    g.dispose();
+  }
+  const out = new THREE.BufferGeometry();
+  out.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  out.setAttribute('normal', new THREE.Float32BufferAttribute(norm, 3));
+  out.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  out.setIndex(idx);
+  return out;
+}
+const stairGeom = mergeGeos([
+  new THREE.BoxGeometry(1, 0.5, 1).translate(0, -0.25, 0),
+  new THREE.BoxGeometry(0.5, 0.5, 1).translate(0.25, 0.25, 0)
+]);
+const stairGeomFlip = mergeGeos([
+  new THREE.BoxGeometry(1, 0.5, 1).translate(0, 0.25, 0),
+  new THREE.BoxGeometry(0.5, 0.5, 1).translate(0.25, -0.25, 0)
+]);
+// Closed trapdoor: recessed panel + frame + hinge, centred on y=0 so the
+// per-meta top/bottom offset in the instance matrix places it correctly.
+const trapdoorGeom = mergeGeos([
+  new THREE.BoxGeometry(0.90, 0.06, 0.90),
+  new THREE.BoxGeometry(1.00, 0.16, 0.10).translate(0, 0, 0.45),
+  new THREE.BoxGeometry(1.00, 0.16, 0.10).translate(0, 0, -0.45),
+  new THREE.BoxGeometry(0.10, 0.16, 0.80).translate(0.45, 0, 0),
+  new THREE.BoxGeometry(0.10, 0.16, 0.80).translate(-0.45, 0, 0),
+  new THREE.BoxGeometry(0.28, 0.18, 0.08).translate(0, 0, -0.44)
+]);
+const STAIR_ANG = [0, Math.PI, -Math.PI / 2, Math.PI / 2];
+// Connected pane/fence geometry: central post plus two rails only toward matching
+// neighbours. Mask bits: 1=+x, 2=-x, 4=+z, 8=-z.
+const paneGeoms = new Map();
+function paneGeometry(mask, bars) {
+  const key = mask + (bars ? 'b' : '');
+  if (paneGeoms.has(key)) return paneGeoms.get(key);
+  const boxes = [new THREE.BoxGeometry(0.28, 1, 0.28)];
+  for (const y of [-0.25, 0.25]) {
+    if (mask & 1) boxes.push(new THREE.BoxGeometry(0.36, 0.12, 0.12).translate(0.32, y, 0));
+    if (mask & 2) boxes.push(new THREE.BoxGeometry(0.36, 0.12, 0.12).translate(-0.32, y, 0));
+    if (mask & 4) boxes.push(new THREE.BoxGeometry(0.12, 0.12, 0.36).translate(0, y, 0.32));
+    if (mask & 8) boxes.push(new THREE.BoxGeometry(0.12, 0.12, 0.36).translate(0, y, -0.32));
+  }
+  const g = mergeGeos(boxes);
+  if (bars) {
+    // Iron bars: sample a narrow vertical bar strip instead of stretching the whole
+    // 16x16 bars texture across every small post/arm box.
+    const uv = g.attributes.uv;
+    for (let i = 0; i < uv.count; i++) uv.setXY(i, 0.4 + uv.getX(i) * 0.2, uv.getY(i));
+    uv.needsUpdate = true;
+  }
+  paneGeoms.set(key, g);
+  return g;
+}
+const microGeoms = new Map();
+function microGeometry(mask) {
+  if (microGeoms.has(mask)) return microGeoms.get(mask);
+  const boxes = [];
+  for (let i = 0; i < 8; i++) if (mask & (1 << i)) {
+    const sx = (i & 1) ? 0.25 : -0.25, sy = (i & 2) ? 0.25 : -0.25, sz = (i & 4) ? 0.25 : -0.25;
+    boxes.push(new THREE.BoxGeometry(0.5, 0.5, 0.5).translate(sx, sy, sz));
+  }
+  if (!boxes.length) boxes.push(new THREE.BoxGeometry(0.5, 0.5, 0.5));
+  const g = mergeGeos(boxes); microGeoms.set(mask, g); return g;
+}
+function shapeOf(k, p) {
+  if (p && p.shape === 'invisible') return 'invisible';
+  if (k === 'micro' || (p && p.kind === 'micro')) return 'micro';
+  if (p && /ladder/i.test(p.name || '')) return 'ladder';
+  if (p && /trapdoor/i.test(p.name || '')) return k === 'catwalk' ? 'trapdoor' : 'door';
+  if (p && /door/i.test(p.name || '')) return 'door';
+  if (k === 'ladder' || k === 'hatch') return 'ladder';
+  if (k === 'doorPanel' || k === 'accessDoor') return 'door';
+  if (p && p.shape && p.shape !== 'cube') return p.shape;
+  return k === 'stairs' ? 'stairs' : (k === 'railing' || k === 'metalRail') ? 'pane' : k === 'hatch' ? 'flat' : k === 'solar' ? 'flat' : (k === 'vine' || k === 'magicLeaf') ? 'vine' : 'cube';
+}
+// The generator owns the shape/orientation meta; the palette meta owns the texture variant.
+function iconMetaOf(p) { return p.kind === 'log' ? ((p.meta | 0) & 3) : ((p.meta | 0) & 15); }
+// `trans` on a slot means "needs a cutout/alpha material"; it is not the same as
+// "shape is not a cube" (stairs need face culling but are opaque). Glass can also
+// arrive from the library without the explicit flag, and a fence in a rail slot
+// should not inherit the iron-bars alpha flag.
+function isTransparentBlock(p) {
+  const n = p.name || '';
+  if (/glass/i.test(n)) return true;
+  if (/fence$|fence_gate$/i.test(n)) return false;
+  return !!p.trans;
+}
+let meshes = [], debugMeshes = [];
+const orbit = { theta: 0.8, phi: 1.15, dist: 190, target: new THREE.Vector3(0, 50, 0) };
+const ZMIN = 2, ZMAX = 2000;
+/* Click-debug HUD (mirrors the render tool's HUD in render_views.js, adapted
+   to this viewer's custom orbit). The #clickHud div is static DOM inside
+   #view, created once in the markup above, so draw3D() mesh rebuilds never
+   remove it. Coordinate convention: block=[world x,y,z] with x/z in
+   [-half..half] (bx = xIdx - half, bz = zIdx - half — same as audits/debug
+   lines) and y = voxel y index (by = yIdx). mask is the full
+   res.met[(y*L+z)*W+x] & 255 value (the packed 2x2x2 half-cell mask; set for
+   every block, not only micro blocks — micro instances are one merged
+   geometry per mask group, so there is no per-subcell instance to report).
+   On a click hit: window.__lastClick =
+   {meta:{x,y,z,key,mask,v}, point:[hit.point xyz], index:[xIdx,yIdx,zIdx]}
+   (v = 1-based slot index, key = slot key); on a miss it is null.
+   window.__hudInfo = {cam, target, az, el, theta, phi, dist} is refreshed on
+   every click and every placeCam() (orbit/wheel/pan all go through it).
+   az = atan2(dx,dz), el = atan2(dy,hypot(dx,dz)) in degrees, with
+   d = camera position - orbit.target (same convention as render_views.js);
+   theta/phi/dist are the raw orbit values, also shown in the HUD. */
+const clickHudEl = $('clickHud');
+window.__lastClick = null;
+let clickHudLine = 'click a block → coords/slot/mask readout';
+function camReadout() {
+  const cam = [camera.position.x, camera.position.y, camera.position.z];
+  const tgt = [orbit.target.x, orbit.target.y, orbit.target.z];
+  const dx = cam[0] - tgt[0], dy = cam[1] - tgt[1], dz = cam[2] - tgt[2];
+  return { cam: cam, target: tgt,
+    az: Math.atan2(dx, dz) * 180 / Math.PI,
+    el: Math.atan2(dy, Math.hypot(dx, dz)) * 180 / Math.PI,
+    theta: orbit.theta, phi: orbit.phi, dist: orbit.dist };
+}
+function updateClickHud(firstLine) {
+  if (firstLine !== undefined) clickHudLine = firstLine;
+  const c = camReadout(), f = n => n.toFixed(1);
+  window.__hudInfo = { cam: c.cam, target: c.target, az: c.az, el: c.el, theta: c.theta, phi: c.phi, dist: c.dist };
+  if (clickHudEl) clickHudEl.textContent = clickHudLine + '\ncam=[' + c.cam.map(f).join(', ') + '] target=[' + c.target.map(f).join(', ') + '] az=' + f(c.az) + 'deg el=' + f(c.el) + 'deg dist=' + f(c.dist) + ' theta=' + c.theta.toFixed(3) + ' phi=' + c.phi.toFixed(3);
+  return c;
+}
+function placeCam() {
+  const o = orbit, s = Math.sin(o.phi);
+  camera.position.set(o.target.x + o.dist * s * Math.cos(o.theta), o.target.y + o.dist * Math.cos(o.phi), o.target.z + o.dist * s * Math.sin(o.theta));
+  camera.lookAt(o.target); updateClickHud(); render();
+}
+function resize() { const r = cv.parentElement.getBoundingClientRect(); renderer.setSize(r.width, r.height, false);
+  camera.aspect = r.width / Math.max(1, r.height); camera.updateProjectionMatrix(); render(); }
+function applyPanelVisibility() {
+  const app = $('app');
+  app.classList.toggle('hideParams', !$('optSliders').checked);
+  app.classList.toggle('hideSide', !$('optBlocks').checked);
+  store.set('ui.showParams', $('optSliders').checked);
+  store.set('ui.showBlocks', $('optBlocks').checked);
+  setTimeout(resize, 0);
+}
+$('optSliders').checked = store.get('ui.showParams') !== false;
+$('optBlocks').checked = store.get('ui.showBlocks') !== false;
+$('optSliders').onchange = applyPanelVisibility;
+$('optBlocks').onchange = applyPanelVisibility;
+$('btnFoldAll').onclick = () => {
+  const ds = [...document.querySelectorAll('#params details.pgroup')];
+  const anyOpen = ds.some(d => d.open);
+  ds.forEach(d => { d.open = !anyOpen; foldState[[...d.children].find(c => c.tagName === 'SUMMARY')?.textContent] = d.open; });
+  store.set('ui.folds', foldState);
+};
+applyPanelVisibility();
+let rq = false; function render() { if (rq) return; rq = true; requestAnimationFrame(() => { rq = false; renderer.render(scene, camera); }); }
+(function controls() {
+  let drag = null; const pts = new Map();
+  cv.addEventListener('contextmenu', e => e.preventDefault());
+  cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
+    drag = { x: e.clientX, y: e.clientY, pan: e.button === 2 || e.shiftKey }; });
+  cv.addEventListener('pointermove', e => { if (!drag || !pts.has(e.pointerId)) return;
+    if (pts.size === 2) { const [a, b] = [...pts.values()], d0 = Math.hypot(a[0] - b[0], a[1] - b[1]);
+      pts.set(e.pointerId, [e.clientX, e.clientY]); const [c, d] = [...pts.values()], d1 = Math.hypot(c[0] - d[0], c[1] - d[1]);
+      orbit.dist = Math.max(ZMIN, Math.min(ZMAX, orbit.dist * d0 / Math.max(1, d1))); placeCam(); return; }
+    pts.set(e.pointerId, [e.clientX, e.clientY]);
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY;
+    if (drag.pan) { const k = orbit.dist / 600; const fw = new THREE.Vector3(); camera.getWorldDirection(fw);
+      const right = new THREE.Vector3().crossVectors(fw, camera.up).normalize(); const up = new THREE.Vector3().crossVectors(right, fw).normalize();
+      orbit.target.addScaledVector(right, -dx * k).addScaledVector(up, dy * k); }
+    else { orbit.theta += dx * 0.008; orbit.phi = Math.max(0.1, Math.min(Math.PI - 0.1, orbit.phi - dy * 0.008)); }
+    placeCam(); });
+  const up = e => { pts.delete(e.pointerId); if (!pts.size) drag = null; };
+  cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+  cv.addEventListener('wheel', e => { e.preventDefault(); orbit.dist = Math.max(ZMIN, Math.min(ZMAX, orbit.dist * Math.exp(e.deltaY * 0.001))); placeCam(); }, { passive: false });
+})();
+ 
+/* click a block in the 3D view to target its slot in the block library */
+const pickRay = new THREE.Raycaster(), pickNdc = new THREE.Vector2();
+let pickDown = null;
+cv.addEventListener('pointerdown', e => { if (e.button === 0) pickDown = [e.clientX, e.clientY]; });
+cv.addEventListener('pointerup', e => {
+  if (!pickDown || e.button !== 0) return;
+  const [x0, y0] = pickDown; pickDown = null;
+  if (Math.hypot(e.clientX - x0, e.clientY - y0) > 5) return;
+  const r = cv.getBoundingClientRect();
+  pickNdc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  pickRay.setFromCamera(pickNdc, camera);
+  const hit = pickRay.intersectObjects(meshes, false)[0];
+  if (!hit || !hit.object.userData.voxels || !res) {
+    window.__lastClick = null;
+    updateClickHud('CLICK no block hit');
+    return;
+  }
+  const voxArr = hit.object.userData.voxels, o4 = hit.instanceId * 4;
+  const xIdx = voxArr[o4], yIdx = voxArr[o4 + 1], zIdx = voxArr[o4 + 2], v = voxArr[o4 + 3];
+  const bx = xIdx - res.half, by = yIdx, bz = zIdx - res.half;
+  const mask = res.met[(yIdx * res.L + zIdx) * res.W + xIdx] & 255;
+  const key = v ? slotKey(v) : null;
+  window.__lastClick = { meta: { x: bx, y: by, z: bz, key: key, mask: mask, v: v }, point: [hit.point.x, hit.point.y, hit.point.z], index: [xIdx, yIdx, zIdx] };
+  updateClickHud('CLICK block=[' + bx + ', ' + by + ', ' + bz + '] slot=' + (key || '?') + ' mask=0x' + mask.toString(16) + ' v=' + v);
+  if (v) selectSlot(v - 1, palette[v - 1].name);
+});
+ 
+function slotKey(v) { return T.SLOTS[v - 1].key; }
+function isMesa(k) { return k.startsWith('mesa') || k === 'path'; }
+function draw3D() {
+  meshes.forEach(m => { scene.remove(m); m.geometry.dispose(); m.material.dispose(); }); meshes = [];
+  debugMeshes.forEach(m => { scene.remove(m); m.geometry.dispose(); m.material.dispose(); }); debugMeshes = [];
+  if (!res) return;
+  const { W, H, L, half, vox, met } = res, cut = $('optCut').checked, hideM = $('optMesa').checked, hideL = $('optLeaves').checked, ymax = +$('optY').value;
+  const keys = T.SLOTS.map(s => s.key);
+  const hidden = new Uint8Array(T.SLOTS.length + 1), face = new Uint8Array(T.SLOTS.length + 1), alpha = new Uint8Array(T.SLOTS.length + 1);
+  T.SLOTS.forEach((s, i) => { const k = s.key, p = palette[i], sh = shapeOf(k, p), tr = isTransparentBlock(p);
+    if ((hideM && isMesa(k)) || (hideL && (k === 'leaves' || k === 'leavesAccent' || k === 'vine')) || !p.name || p.name === 'minecraft:air' || sh === 'invisible') hidden[i + 1] = 1;
+    if (sh !== 'cube' || tr) face[i + 1] = 1;
+    if (tr) alpha[i + 1] = 1; });
+  const shown = (x, y, z) => { if (x < 0 || y < 0 || z < 0 || x >= W || y >= H || z >= L) return 0;
+    const v = vox[(y * L + z) * W + x]; if (!v || hidden[v] || y > ymax || (cut && x > half)) return 0; return v; };
+  const groups = new Map(), visibleVoxels = new Set();
+  for (let y = 0; y < H; y++) for (let z = 0; z < L; z++) for (let x = 0; x < W; x++) {
+    const v = shown(x, y, z); if (!v) continue;
+    let vis = face[v] || y === ymax || (cut && x === half);
+    if (!vis) for (const [dx, dy, dz] of [[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]]) {
+      const n = shown(x + dx, y + dy, z + dz); if (!n || face[n]) { vis = true; break; } }
+    if (!vis) continue;
+    visibleVoxels.add(x + ',' + y + ',' + z);
+    const p = palette[v - 1], m = met[(y * L + z) * W + x] & 15;
+    let sh = shapeOf(keys[v - 1], p);
+    if (sh === 'slab' && (m & 8)) sh = 'slab_top';
+    if (sh === 'stairs' && (m & 4)) sh = 'stairs_flip';
+    // Normalise stairs/slabs from the voxel meta, not from a palette entry's
+    // shape. A library item like stairs @4 has shape 'stairs_flip' in the
+    // palette; without this it would flip every generated stair in the preview.
+    if (keys[v - 1] === 'stairs') sh = (m & 4) ? 'stairs_flip' : 'stairs';
+    else if (keys[v - 1] === 'stairSlab' || p.kind === 'slab') sh = (m & 8) ? 'slab_top' : 'slab';
+    if (sh === 'micro') {
+      // Split the cell into one group per corner material so each 0.5^3 cube uses its own
+      // texture. The default (no per-corner data) is the stair full-block material.
+      const bits = met[(y * L + z) * W + x] & 255;
+      const byMat = new Map();
+      for (let b = 0; b < 8; b++) if (bits & (1 << b)) {
+        const view = T.microMaterialView(T.microMaterialAt(res, x, y, z, b), palette);
+        const key = view.name + '@' + (view.meta | 0);
+        let mg = byMat.get(key);
+        if (!mg) { mg = { view, mask: 0 }; byMat.set(key, mg); }
+        mg.mask |= 1 << b;
+      }
+      for (const mg of byMat.values()) {
+        const texP = mg.view, im = iconMetaOf(texP);
+        const icon = (texP.icons && texP.icons[im]) || texP.tex;
+        const color = (texP.colors && texP.colors[im]) || texP.color;
+        const rec = icon && texCache.get(icon);
+        const tex = rec && rec.loaded && rec.embed ? icon : null;
+        const tr = isTransparentBlock(texP);
+        const gk = 'micro|' + (tex || '#' + color) + '|' + (tr ? 1 : 0) + '|0|' + mg.mask;
+        let gr = groups.get(gk); if (!gr) { gr = { sh: 'micro', tex, color, trans: tr, mask: 0, microMask: mg.mask, arr: [] }; groups.set(gk, gr); }
+        gr.arr.push(x, y, z, v);
+      }
+      continue;
+    }
+    let texP = p;
+    const im = iconMetaOf(texP);
+    const icon = (texP.icons && texP.icons[im]) || texP.tex;
+    const color = (texP.colors && texP.colors[im]) || texP.color;
+    const rec = icon && texCache.get(icon);
+    const tex = rec && rec.loaded && rec.embed ? icon : null;
+    const tr = !!alpha[v];
+    let mask = 0;
+    if (sh === 'pane' || sh === 'fence' || sh === 'fence_gate') {
+      const same = (dx, dz) => { const n = shown(x + dx, y, z + dz); return n && palette[n - 1].name === p.name; };
+      if (same(1, 0)) mask |= 1; if (same(-1, 0)) mask |= 2;
+      if (same(0, 1)) mask |= 4; if (same(0, -1)) mask |= 8;
+    }
+    const microMask = 0;
+    const gk = sh + '|' + (tex || '#' + color) + '|' + (tr ? 1 : 0) + '|' + mask + '|' + microMask;
+    let g = groups.get(gk); if (!g) { g = { sh, tex, color, trans: tr, mask, microMask, arr: [] }; groups.set(gk, g); }
+    g.arr.push(x, y, z, v);
+  }
+  const m4 = new THREE.Matrix4(), col = new THREE.Color(); let total = 0;
+  for (const g of groups.values()) { const arr = g.arr, n = arr.length / 4; if (!n) continue;
+    const isStair = g.sh === 'stairs' || g.sh === 'stairs_flip';
+    const isPane = g.sh === 'pane' || g.sh === 'fence' || g.sh === 'fence_gate';
+    const shape = SHAPES[g.sh] || SHAPES.cube;
+    const [sx, sy, sz, oy] = shape;
+    const geom = isStair ? (g.sh === 'stairs_flip' ? stairGeomFlip : stairGeom).clone()
+      : isPane ? paneGeometry(g.mask, /iron_bars|bars$/i.test(g.tex || '')).clone()
+      : g.sh === 'micro' ? microGeometry(g.microMask).clone()
+      : g.sh === 'trapdoor' ? trapdoorGeom.clone() : new THREE.BoxGeometry(sx, sy, sz);
+    const mat = g.tex
+      ? new THREE.MeshLambertMaterial({ map: texCache.get(g.tex).tex, transparent: g.trans, opacity: g.trans ? 0.82 : 1, alphaTest: g.trans ? 0.28 : 0, side: THREE.DoubleSide })
+      : new THREE.MeshLambertMaterial({ color: g.color, transparent: g.trans, opacity: g.trans ? 0.82 : 1 });
+    const mesh = new THREE.InstancedMesh(geom, mat, n);
+    mesh.userData.voxels = arr;
+    mesh.userData.icon = g.tex;
+    mesh.userData.trans = g.trans;
+    for (let i = 0; i < n; i++) { const x = arr[i * 4], y = arr[i * 4 + 1], z = arr[i * 4 + 2], v = arr[i * 4 + 3];
+      if (isStair) { const sm = met[(y * L + z) * W + x] & 3;
+        const ang = STAIR_ANG[sm];
+        m4.makeRotationY(ang || 0); m4.setPosition(x - half, y, z - half); }
+      else if (isPane) m4.makeTranslation(x - half, y, z - half);
+      else if (g.sh === 'ladder' || g.sh === 'door') {
+        const mm = met[(y * L + z) * W + x] & 7;
+        m4.makeRotationY((mm === 2 || mm === 3) ? Math.PI / 2 : 0);
+        m4.setPosition(x - half, y, z - half);
+      }
+      else if (g.sh === 'trapdoor') {
+        // 1.7.10 trapdoor bit 3 = top half; bit 2 = open (vertical).
+        const mm = met[(y * L + z) * W + x] & 15;
+        if (mm & 4) { m4.makeRotationX(Math.PI / 2); m4.setPosition(x - half, y + 0.5, z - half); }
+        else m4.makeTranslation(x - half, y + ((mm & 8) ? 0.92 : 0.08), z - half);
+      }
+      else m4.makeTranslation(x - half, y + oy, z - half);
+      mesh.setMatrixAt(i, m4);
+      const j = 0.85 + 0.15 * (((x * 73856093) ^ (y * 19349663) ^ (z * 83492791)) >>> 0) / 4294967296;
+      if (g.tex) { const rec = texCache.get(g.tex); if (rec && rec.gray) col.set(g.color).multiplyScalar(j); else col.setScalar(j); }
+      else col.set(g.color).multiplyScalar(j);
+      mesh.setColorAt(i, col); }
+    mesh.instanceMatrix.needsUpdate = true; if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+    scene.add(mesh); meshes.push(mesh); }
+  if ($('optDebugStairs').checked && res.info && res.info.debug) {
+    const d = res.info.debug, M = new THREE.Matrix4();
+    // Debug data is already in world coordinates (x/z in [-half..half], y in
+    // block units), so it must NOT be shifted by the voxel-array `half` offset.
+    // The preview draws cell y centred on y (block top = y + 0.5), i.e. one half
+    // block below the generator's Minecraft height; lane heights need that shift.
+    const line = (pts, color) => {
+      if (!pts || pts.length < 2) return;
+      const g = new THREE.BufferGeometry().setFromPoints(pts.map(p => new THREE.Vector3(p[0], p[1], p[2])));
+      const l = new THREE.Line(g, new THREE.LineBasicMaterial({ color, depthTest: false, transparent: true, opacity: 0.95 }));
+      l.renderOrder = 999; scene.add(l); debugMeshes.push(l);
+    };
+    line(d.rawOuter.map(p => [p[0], p[1] - 0.5, p[2]]), 0xff3030);       // outer lane before smoothing
+    line(d.smoothOuter.map(p => [p[0], p[1] - 0.5, p[2]]), 0x30ff60);    // smoothed outer lane
+    line(d.inner.map(p => [p[0], p[1] - 0.5, p[2]]), 0x4080ff);          // inner lane
+    for (const b of (d.badSteps || [])) {
+      const a = b.p, c = b.c || b.q; if (!a || !c) continue;
+      line([[a[0], a[1] + 0.5, a[2]], [c[0], c[1] + 0.5, c[2]]], 0xff00ff);
+    }
+    const by = new Map();
+    for (const [x, y, z, reason, mask] of d.micro) {
+      if (!visibleVoxels.has((x + half) + ',' + y + ',' + (z + half))) continue;
+      const k = (mask & 255) + '|' + reason;
+      let a = by.get(k); if (!a) { a = []; by.set(k, a); }
+      a.push(x, y, z);
+    }
+    const colors = [0x40ff70, 0xffa030, 0xff4040];   // walk, support, thin
+    for (const [k, arr] of by) {
+      const [mask, reason] = k.split('|').map(Number);
+      const geom = microGeometry(mask);
+      const mat = new THREE.MeshBasicMaterial({ color: colors[reason] || 0xffffff, transparent: true, opacity: 0.72, depthTest: false, depthWrite: false });
+      const mesh = new THREE.InstancedMesh(geom, mat, arr.length / 3);
+      for (let i = 0; i < arr.length / 3; i++) { M.makeTranslation(arr[i * 3], arr[i * 3 + 1], arr[i * 3 + 2]); mesh.setMatrixAt(i, M); }
+      mesh.instanceMatrix.needsUpdate = true; mesh.renderOrder = 1001; mesh.frustumCulled = false; scene.add(mesh); debugMeshes.push(mesh);
+    }
+  }
+  total = visibleVoxels.size;
+  $('vinfo').textContent = total.toLocaleString() + ' visible blocks · drag = rotate · right-drag / shift-drag = pan · wheel = zoom';
+  if ($('dbgInfo').style.display === 'block') updateDebugInfo();
+  render();
+}
+ 
+/* ---------- layer view ---------- */
+const lc = $('layerCv'), lx = lc.getContext('2d');
+function drawLayer() {
+  if (!res) return; const { W, H, L, vox, met } = res, y = +$('lyY').value; $('lyYv').textContent = 'y = ' + y;
+  const cs = Math.floor(600 / W); lc.width = W * cs; lc.height = L * cs;
+  lx.fillStyle = '#0e0c09'; lx.fillRect(0, 0, lc.width, lc.height);
+  lx.imageSmoothingEnabled = false;
+  for (let z = 0; z < L; z++) for (let x = 0; x < W; x++) {
+    const v = vox[(y * L + z) * W + x];
+    if (v) {
+      const m = met[(y * L + z) * W + x] & 15, p = palette[v - 1];
+      const im = iconMetaOf(p);
+      const icon = (p.icons && p.icons[im]) || p.tex;
+      const color = (p.colors && p.colors[im]) || p.color;
+      const rec = icon && texCache.get(icon);
+      lx.globalAlpha = isTransparentBlock(p) ? 0.85 : 1;
+      if (rec && rec.loaded) {
+        lx.drawImage(rec.tex.image, x * cs, z * cs, cs, cs);
+        if (rec.gray) { lx.globalCompositeOperation = 'multiply'; lx.fillStyle = color; lx.fillRect(x * cs, z * cs, cs, cs); lx.globalCompositeOperation = 'source-over'; }
+      } else { lx.fillStyle = color; lx.fillRect(x * cs, z * cs, cs, cs); }
+      const sh = shapeOf(T.SLOTS[v - 1].key, p);
+      if (sh === 'stairs' || sh === 'stairs_flip') { lx.fillStyle = '#0007'; const sm = m & 3;
+        const h = cs / 2; if (sm === 0) lx.fillRect(x * cs + h, z * cs, h, cs); else if (sm === 1) lx.fillRect(x * cs, z * cs, h, cs);
+        else if (sm === 2) lx.fillRect(x * cs, z * cs + h, cs, h); else lx.fillRect(x * cs, z * cs, cs, h); } }
+    else if (y > 0) { const b = vox[((y - 1) * L + z) * W + x]; if (b) {
+      const bm = met[((y - 1) * L + z) * W + x] & 15, bp = palette[b - 1];
+      lx.globalAlpha = 0.22; lx.fillStyle = (bp.colors && bp.colors[bm]) || bp.color; lx.fillRect(x * cs, z * cs, cs, cs); } }
+  }
+  lx.globalAlpha = 1; lx.strokeStyle = '#ffffff10'; lx.beginPath();
+  for (let i = 0; i <= W; i++) { lx.moveTo(i * cs + .5, 0); lx.lineTo(i * cs + .5, lc.height); }
+  for (let i = 0; i <= L; i++) { lx.moveTo(0, i * cs + .5); lx.lineTo(lc.width, i * cs + .5); } lx.stroke();
+}
+lc.addEventListener('mousemove', e => { if (!res) return; const r = lc.getBoundingClientRect(), cs = lc.width / res.W;
+  const x = Math.floor((e.clientX - r.left) * lc.width / r.width / cs), z = Math.floor((e.clientY - r.top) * lc.height / r.height / cs), y = +$('lyY').value;
+  if (x < 0 || z < 0 || x >= res.W || z >= res.L) return; const i = (y * res.L + z) * res.W + x, v = res.vox[i];
+  const rr = v ? T.resolve(v, res.met[i], palette) : null;
+  $('hover').textContent = `x ${x}  y ${y}  z ${z}   ` + (v ? `${T.SLOTS[v - 1].label} → ${rr ? rr[0] + ' @' + rr[1] : 'air'}` : 'air'); });
+$('lyY').oninput = drawLayer; $('lyUp').onclick = () => { $('lyY').value = +$('lyY').value + 1; drawLayer(); };
+$('lyDown').onclick = () => { $('lyY').value = +$('lyY').value - 1; drawLayer(); };
+ 
+/* ---------- materials ---------- */
+let lastBuild = null;
+function refreshExport() {
+  if (!res) return; lastBuild = T.buildSchematic(res, palette);
+  const rows = Object.entries(lastBuild.bom).sort((a, b) => b[1] - a[1]), tb = $('bomBody'); tb.innerHTML = ''; let tot = 0;
+  const splitKey = k => { const at = k.indexOf('@'); const name = at < 0 ? k : k.slice(0, at); const rest = at < 0 ? '' : k.slice(at + 1);
+    const hash = rest.indexOf('#'); return { name, meta: hash < 0 ? rest : rest.slice(0, hash), mat: hash < 0 ? '' : rest.slice(hash + 1) }; };
+  rows.forEach(([k, n]) => { tot += n; const { name, meta, mat } = splitKey(k); const tr = document.createElement('tr');
+    [mat ? name + ' [' + mat + ']' : name, meta, n.toLocaleString(), (n / 64).toFixed(1)].forEach(t => { const td = document.createElement('td'); td.textContent = t; tr.appendChild(td); });
+    tb.appendChild(tr); });
+  $('bomTot').textContent = tot.toLocaleString() + ' items';
+}
+$('btnBomCopy').onclick = async () => { if (!lastBuild) return;
+  const splitKey = k => { const at = k.indexOf('@'); const name = at < 0 ? k : k.slice(0, at); const rest = at < 0 ? '' : k.slice(at + 1);
+    const hash = rest.indexOf('#'); return { name, meta: hash < 0 ? rest : rest.slice(0, hash), mat: hash < 0 ? '' : rest.slice(hash + 1) }; };
+  const csv = 'name,meta,material,count\n' + Object.entries(lastBuild.bom).map(([k, n]) => {
+    const { name, meta, mat } = splitKey(k); return [name, meta, mat, n].join(',');
+  }).join('\n');
+  try { await navigator.clipboard.writeText(csv); $('btnBomCopy').textContent = 'Copied'; } catch (e) { $('btnBomCopy').textContent = 'Copy blocked'; }
+  setTimeout(() => $('btnBomCopy').textContent = 'Copy as CSV', 1500); };
+ 
+/* ---------- regenerate ---------- */
+function regen() {
+  store.set('params', params);
+  if (typeof T.generate !== 'function') { $('status').textContent = 'generate_v2.js failed to load'; return; }
+  const t0 = performance.now(); res = T.generate(params); const inf = res.info; window.res = res;
+  $('optY').max = res.H - 1; if (+$('optY').value > res.H - 1 || !$('optY').dataset.touched) $('optY').value = res.H - 1;
+  $('optYv').textContent = $('optY').value; $('lyY').max = res.H - 1; if (+$('lyY').value > res.H - 1) $('lyY').value = inf.y0 + 2;
+  if (!regen.done) { orbit.target.set(0, res.H * 0.4, 0); orbit.dist = Math.max(140, res.H * 1.9); orbit.phi = 1.3; regen.done = true; placeCam(); }
+  refreshExport(); draw3D(); drawLayer();
+  $('status').innerHTML = '';
+  const s = document.createElement('span');
+  s.textContent = `${res.W}×${res.H}×${res.L} · ${inf.floors} floors (+roof) · tower ${inf.towerAboveMesa} above mesa · rooms ${inf.roomHeight} high${inf.grandBalcony ? ` · grand balcony F${inf.grandBalcony.floor}` : ''} · ${Math.round(performance.now() - t0)} ms`;
+  $('status').appendChild(s);
+  inf.warn.forEach(w => { const x = document.createElement('span'); x.className = 'warn'; x.textContent = ' ⚠ ' + w; $('status').appendChild(x); });
+}
+function redraw() { draw3D(); drawLayer(); }
+['optCut', 'optMesa', 'optLeaves', 'optDebugStairs'].forEach(id => $(id).onchange = draw3D);
+$('btnDebugInfo').onclick = () => {
+  const el = $('dbgInfo');
+  const show = el.style.display !== 'block';
+  el.style.display = show ? 'block' : 'none';
+  if (show) updateDebugInfo();
+};
+$('optY').oninput = () => { $('optY').dataset.touched = 1; $('optYv').textContent = $('optY').value; clearTimeout(tmr); tmr = setTimeout(draw3D, 60); };
+ 
+/* ---------- files in / out ---------- */
+async function gunzipMaybe(buf) { const u = new Uint8Array(buf);
+  if (u[0] === 0x1f && u[1] === 0x8b) return new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+  return u; }
+async function gzip(u) { return new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer()); }
+async function saveFile(filename, bytes, zipIt) {
+  if (window.claude && typeof window.claude.use === 'function') {
+    const dl = await window.claude.use('downloads');
+    if (!dl) throw new Error('Downloads are not available in this view. Open the page as a local file instead.');
+    let name = filename, data = bytes;
+    if (zipIt) { data = T.makeZip([{ name: filename, data: bytes }]); name = filename.replace(/\.[^.]+$/, '') + '.zip'; }
+    await dl.save({ filename: name, data: new Blob([data]) }); return name;
+  }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([bytes])); a.download = filename;
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); return filename;
+}
+$('btnExport').onclick = async () => { if (!lastBuild) return; const b = $('btnExport'); b.disabled = true;
+  try { const gz = await gzip(lastBuild.nbt); const nm = await saveFile('MagicTreeTower_' + params.seed + '.schematic', gz, true);
+    b.textContent = 'Saved ' + nm; } catch (e) { b.textContent = (e && e.code === 'declined') ? 'Cancelled' : 'Export failed'; $('vinfo').textContent = (e && e.message) || String(e); }
+  setTimeout(() => { b.textContent = 'Export .schematic'; b.disabled = false; }, 2500); };
+$('btnPalSave').onclick = async () => { try { await saveFile('tower_palette.json', new TextEncoder().encode(JSON.stringify(palette, null, 1)), false); } catch (e) {} };
+$('fPal').onchange = async e => { const f = e.target.files[0]; if (!f) return; try { const p = JSON.parse(await f.text());
+  if (Array.isArray(p)) { p.forEach(q => { const i = T.SLOTS.findIndex(s => s.key === q.key); if (i >= 0) Object.assign(palette[i], q); });
+    savePal(); buildPalette(); refreshExport(); redraw(); } } catch (err) { $('sampleMsg').textContent = 'Could not read that palette file.'; } };
+$('fColors').onchange = async e => { const f = e.target.files[0]; if (!f) return; try { colorMap = JSON.parse(await f.text()); let n = 0;
+  palette.forEach(p => { if (p.tex && colorMap[p.tex]) { p.color = colorMap[p.tex]; n++; } });
+  $('sampleMsg').textContent = `Applied ${n} texture colours (slots with a texture key). Edit any colour by hand with its swatch.`;
+  savePal(); buildPalette(); redraw(); } catch (err) { $('sampleMsg').textContent = 'Could not read colors.json.'; } };
+$('fSample').onchange = async e => { const f = e.target.files[0]; if (!f) return; const msg = $('sampleMsg');
+  try { const root = T.parseNBT(await gunzipMaybe(await f.arrayBuffer())); const s = T.readPaletteSample(root);
+    let n = 0; s.row.forEach((hit, i) => { if (hit && palette[i]) { palette[i].name = hit[0]; palette[i].meta = hit[1]; palette[i].note = 'from sample'; n++; } });
+    msg.textContent = `Read ${s.row.length} columns, assigned ${n} slots${s.hasMapping ? '' : ' (no SchematicaMapping in file: names guessed from vanilla ids)'}. Distinct blocks: ` +
+      s.found.map(h => h[0] + '@' + h[1]).join(', ');
+    savePal(); buildPalette(); refreshExport(); redraw();
+  } catch (err) { msg.textContent = 'Could not read that file as a .schematic: ' + err.message; } };
+$('preset').onchange = () => { store.set('ui.preset', $('preset').value); palette = T.presetPalette($('preset').value); syncStairPalette(); savePal(); buildPalette(); refreshExport(); redraw(); };
+$('btnReset').onclick = () => { params = Object.assign({}, T.DEFAULT_PARAMS); buildParams(); schedule(); };
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.id === b.dataset.t)); if (b.dataset.t === 'tLayer') drawLayer(); });
+ 
+/* Programmatic per-corner microblock hook for future blueprints/tests (no UI):
+   window.applyMicroMaterials(res => T.setMicroMaterial(res, x, y, z, corner, material)); */
+window.applyMicroMaterials = fn => { if (!res) return; if (typeof fn === 'function') fn(res, T); refreshExport(); redraw(); };
+window.redrawTower = redraw;
+window.addEventListener('resize', resize);
+buildParams(); buildPalette(); renderBlockLibrary(); resize(); placeCam(); regen(); placeCam();
+$('lyY').value = res.info.y0 + 2; drawLayer();
+</script>
+</body>
+</html>
+ 
